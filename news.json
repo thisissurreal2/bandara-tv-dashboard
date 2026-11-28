@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-11-28T23:15:26.849196+00:00",
+  "updated_at": "2026-11-28T23:30:36.399422+00:00",
   "national": [
+    {
+      "title": "Menang telak 4-0 atas Genoa, Inter Milan terus tempel Lazio",
+      "summary": "Inter Milan terus menempel Lazio dalam persaingan puncak klasemen Liga Italia 2026/2027 setelah meraih kemenangan telak ...",
+      "url": "https://www.antaranews.com/berita/5885719/menang-telak-4-0-atas-genoa-inter-milan-terus-tempel-lazio",
+      "source": "ANTARA",
+      "published": "2026-11-28T22:37:41+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/11/29/1000093339.jpg"
+    },
     {
       "title": "Serba-serbi Kabar US Air Force Diserang Hacker",
       "summary": "US Air Force dilaporkan diserang hacker di platform Cloud One, namun Pentagon membantahnya. Keamanan sistem tetap terjaga di tengah ancaman siber global.",
@@ -16,14 +24,6 @@
       "source": "CNN Indonesia",
       "published": "2026-11-28T17:10:59+00:00",
       "image": "https://akcdn.detik.net.id/visual/2019/05/29/8fe01362-9a46-4985-85ce-21c53088452c_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Bezzecchi naik ke posisi dua usai juara Sprint Race MotoGP Valencia",
-      "summary": "Pembalap Aprilia Racing Marco Bezzecchi berhasil menjuarai Sprint Race MotoGP Valencia 2026, di Sirkuit Ricardo Tormo, ...",
-      "url": "https://www.antaranews.com/berita/5885623/bezzecchi-naik-ke-posisi-dua-usai-juara-sprint-race-motogp-valencia",
-      "source": "ANTARA",
-      "published": "2026-11-28T16:53:53+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/11/08/AFP_20261107_D6QU4EH_v2_MidRes_MotoPrixQatQualifier.jpg"
     }
   ],
   "international": [
@@ -36,12 +36,12 @@
       "image": "https://i.guim.co.uk/img/media/81751091bd696b9c728894f6afe67e0be794ceba/364_0_3623_2900/master/3623.jpg?width=140&quality=85&auto=format&fit=max&s=5832fdc7dbec274ce239cc1fdacb2ae4"
     },
     {
-      "title": "‘GTA: West Bank Edition’ shows reality of life for Palestinians",
-      "summary": "A satirical skit is mocking National Security Minister Itamar Ben-Gvir playing ‘Grand Theft Auto: West Bank Edition’.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/gta-west-bank-edition-shows-reality-of-life-for-palestinians?traffic_source=rss",
+      "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
+      "summary": "Floods have killed at least 34 people in Ecuador since August, and forecasters warn heavy rain will continue.",
+      "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-11-28T22:01:23+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795903272.jpg?resize=1920%2C1080&quality=80"
+      "published": "2026-11-28T22:52:21+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0b4d4facb5-1795902799.jpg?resize=1920%2C1440"
     },
     {
       "title": "Argentina's bid to stop Falklands oil drilling rejected",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
