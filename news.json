@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T21:30:36.268541+00:00",
+  "updated_at": "2026-11-28T21:45:27.328607+00:00",
   "national": [
     {
       "title": "Siswi SMK di Sukabumi Terseret 10 Meter saat Pertahankan Motor dari Maling",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
