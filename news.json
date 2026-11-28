@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-11-28T17:00:41.097121+00:00",
+  "updated_at": "2026-11-28T17:15:31.266627+00:00",
   "national": [
     {
-      "title": "Kepala Bakom Sebut Listyo Sigit Bakal Rugi Jika Tak Hadir Sidang Etik",
-      "summary": "Kepala Bakom Syahganda Nainggolan menegaskan Listyo Sigit akan merugi jika tidak hadir di sidang etik terkait dugaan penyadapan. Sidang dijadwalkan 30 November.",
-      "url": "https://news.detik.com/berita/d-8774718/kepala-bakom-sebut-listyo-sigit-bakal-rugi-jika-tak-hadir-sidang-etik",
+      "title": "Guru Besar UI Dorong Penerapan DPA untuk Perkara Pidana Korporasi",
+      "summary": "Pakar menilai penerapan DPA bisa menjadi alternatif penyelesaian perkara pidana korporasi di Indonesia.",
+      "url": "https://www.cnnindonesia.com/nasional/20261128202936-12-1432774/guru-besar-ui-dorong-penerapan-dpa-untuk-perkara-pidana-korporasi",
+      "source": "CNN Indonesia",
+      "published": "2026-11-28T17:10:59+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2019/05/29/8fe01362-9a46-4985-85ce-21c53088452c_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Serangan Udara Militer Myanmar Hantam Sekolah, 30 Orang Tewas",
+      "summary": "Serangan udara militer Myanmar menghantam sekolah di Magway, menewaskan 30 orang, termasuk anak-anak. NUG mengecam tindakan ini sebagai kejahatan perang.",
+      "url": "https://news.detik.com/internasional/d-8774729/serangan-udara-militer-myanmar-hantam-sekolah-30-orang-tewas",
       "source": "Detik",
-      "published": "2026-11-28T16:28:08+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/28/bakom-ri-1795871296786_169.jpeg?w=360&q=90"
+      "published": "2026-11-28T17:05:24+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2022/04/15/myanmar-politicsburning-1_169.jpeg?w=360&q=90"
     },
     {
       "title": "Pandu Sukarya pecahkan rekor nasional 3.000 meter di Australia",
@@ -16,45 +24,33 @@
       "source": "ANTARA",
       "published": "2026-11-28T15:57:24+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/09/28/pandu-gagal-raih-medali-lari-halang-rintang-3.000-meter-2873548.jpg"
-    },
-    {
-      "title": "Wagub Jatim: 4 Tersangka Pengeroyokan Siswi Malang Dikeluarkan Sekolah",
-      "summary": "Wagub Jatim Emil Dardak menyebut sekolah keempat tersangka pengeroyokan siswi SMAN 7 Malang menetapkan mereka tak lagi berstatus siswa.",
-      "url": "https://www.cnnindonesia.com/nasional/20261128223510-20-1432788/wagub-jatim-4-tersangka-pengeroyokan-siswi-malang-dikeluarkan-sekolah",
-      "source": "CNN Indonesia",
-      "published": "2026-11-28T15:40:06+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/08/15/khofifah-emil-the-trans-luxury-hotel-surabaya-opsi-wisata-istimewa-dan-dorong-ekonomi-jatim-1786755156868_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
-    {
-      "title": "Department for Work and Pensions confirms cyber-attack on its systems",
-      "summary": "Spokesperson says DWP working to understand cause of attack after benefits and pension services taken offline The Department for Work and Pensions has confirmed it was the subject of a cyber-attack, a day after benefits and pension services were taken offline. The DWP took down several systems on Friday, with many still appearing to be offline 24 hours later. A spokesperson confirmed the attack on Saturday afternoon, adding: “Alongside the National Cyber Security Centre and Government Cyber Coordination Centre, we are working to understand the cause of an attempt to gain unauthorised access to our systems.” Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services",
-      "source": "The Guardian",
-      "published": "2026-11-28T16:46:36+00:00",
-      "image": "https://i.guim.co.uk/img/media/0d82e1461d1d579ccc389c5c6840749137a2819f/310_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=33c4539eb8f0ecaf8c9da0f6ef14dd38"
-    },
     {
       "title": "Argentina's bid to stop Falklands oil drilling rejected",
       "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
       "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-11-28T16:45:30+00:00",
+      "published": "2026-11-28T17:11:37+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg"
     },
     {
-      "title": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
-      "summary": "A rights group says that at least 21 people have been killed after Myanmar’s military struck a wedding venue.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
+      "title": "Pakistan vs Sri Lanka: ACC Men’s Asia Cup Rising Stars 2026 – teams, start time",
+      "summary": "Holders and record three-time winners Pakistan face two-time winners Sri Lanka in the ACC Asia Cup Rising Stars final.",
+      "url": "https://www.aljazeera.com/sports/2026/11/28/pakistan-vs-sri-lanka-acc-mens-asia-cup-rising-stars-2026-teams-start?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-11-28T15:59:08+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795881537.jpg?resize=1920%2C1080&quality=80"
+      "published": "2026-11-28T17:07:44+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-10-20T103009Z_407031796_UP1EMAK0T68VG_RTRMADP_3_CRICKET-ODI-PAK-ENG-1795882391.jpg?resize=1553%2C1080&quality=80"
+    },
+    {
+      "title": "Watchdog to investigate police after woman dies in Staffordshire car crash following pursuit",
+      "summary": "Police force reported itself to IOPC after Seat Ibiza involved in collision with Vauxhall Astra in Hednesford Two police forces are being investigated after a 21-year-old woman was killed when the car she was travelling in crashed following a pursuit. The Independent Office for Police Conduct said it was investigating Staffordshire police and West Mercia police after the collision between a Seat Ibiza and Vauxhall Astra in Hednesford in the West Midlands on Friday night. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/nov/28/woman-21-killed-car-crash-staffordshire-police-pursuit",
+      "source": "The Guardian",
+      "published": "2026-11-28T16:58:03+00:00",
+      "image": "https://i.guim.co.uk/img/media/5d2f8d90dbb46d381714b4312ee5de7bbd2eff1c/412_0_4116_3293/master/4116.jpg?width=140&quality=85&auto=format&fit=max&s=ff701e3e5043ffc1003c670c7ac20618"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
