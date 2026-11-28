@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T18:33:01.766313+00:00",
+  "updated_at": "2026-11-28T18:45:26.780662+00:00",
   "national": [
     {
       "title": "Kementerian HAM Minta Kejelasan soal 6 Warga Papua Dicegah ke Vanuatu",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
-      "summary": "Russia-Ukraine attacks have become more regular and hybrid, as the fifth anniversary of invasion approaches.",
-      "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
+      "title": "Magnitude 5 earthquake hits Los Angeles area",
+      "summary": "Fire department goes into earthquake mode and deploys teams from 106 stations to examine buildings for damage An earthquake of preliminary magnitude 5 hit the area of Manhattan Beach, California, on Saturday morning, according to the United States Geological Survey. There were no immediate reports of injuries or damage. The Los Angeles fire department went into earthquake mode, deploying personnel from 106 neighborhood fire stations to examine infrastructure for damages. No injuries or structural damage has been reported, the department said in an alert. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
+      "source": "The Guardian",
+      "published": "2026-11-28T18:29:42+00:00",
+      "image": "https://i.guim.co.uk/img/media/39160b0d2f12e4c4ba134bb0a041f0c388509e69/639_0_4475_3580/master/4475.jpg?width=140&quality=85&auto=format&fit=max&s=991a6c28433f1f782850c6c57a366599"
+    },
+    {
+      "title": "US civil rights group challenges ICE subpoenas as attack on speech",
+      "summary": "The ACLU lawsuit claims subpoenas violate First Amendment rights by targeting anonymous dissenters of ICE policies.",
+      "url": "https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-11-28T18:06:10+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b099b977652-1795791767.jpg?resize=1920%2C1440"
+      "published": "2026-11-28T18:27:22+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0b1730892cd-1795888944.jpg?resize=1920%2C1289"
     },
     {
       "title": "Argentina's bid to stop Falklands oil drilling rejected",
@@ -42,15 +50,11 @@
       "source": "BBC",
       "published": "2026-11-28T18:01:05+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg"
-    },
-    {
-      "title": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
-      "summary": "DPP nearly doubles number of constituencies it controls, with outcome expected to anger Beijing Taiwan’s ruling party secured its best result in a decade in Saturday’s local elections , doubling the number of constituencies it controls, in an outcome expected to anger Beijing. The Democratic Progressive party (DPP) won 10 of Taiwan’s 22 mayoral and county magistrate races, up from five in its disastrous showing in the last local elections four years ago. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
-      "source": "The Guardian",
-      "published": "2026-11-28T17:39:53+00:00",
-      "image": "https://i.guim.co.uk/img/media/1f0eb7fd86d1d5b48750744f4d17758191b19de3/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=4f78362ca34c955940579c9c2a2263c6"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
