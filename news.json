@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T17:30:35.457830+00:00",
+  "updated_at": "2026-11-28T17:45:28.034705+00:00",
   "national": [
     {
       "title": "Guru Besar UI Dorong Penerapan DPA untuk Perkara Pidana Korporasi",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Dozens reported killed in series of Myanmar air attacks",
+      "summary": "A wedding party, school, monastery, market and camp for displaced people were bombed.",
+      "url": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-11-28T17:29:28+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0b0154c98b-1795883348.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "Counter-terrorism police watching far-right group who pose as security guards",
       "summary": "Exclusive: Members of British Security UK being monitored after 12 people were arrested over ‘potential serious threat’ to Muslim event Counter-terrorism police are monitoring a far-right group whose members pose as security guards and which has threatened to disrupt a Muslim event, the Guardian can reveal. Sources in counter-terrorism policing confirmed to the Guardian that members of British Security UK were being monitored, with two on bail for public order offences. Continue reading...",
       "url": "https://www.theguardian.com/uk-news/2026/nov/28/counter-terrorism-police-watching-far-right-group-who-pose-as-security-guards-british-security-uk",
@@ -42,14 +50,6 @@
       "source": "BBC",
       "published": "2026-11-28T17:11:37+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg"
-    },
-    {
-      "title": "Pakistan vs Sri Lanka: ACC Men’s Asia Cup Rising Stars 2026 – teams, start time",
-      "summary": "Holders and record three-time winners Pakistan face two-time winners Sri Lanka in the ACC Asia Cup Rising Stars final.",
-      "url": "https://www.aljazeera.com/sports/2026/11/28/pakistan-vs-sri-lanka-acc-mens-asia-cup-rising-stars-2026-teams-start?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-11-28T17:07:44+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-10-20T103009Z_407031796_UP1EMAK0T68VG_RTRMADP_3_CRICKET-ODI-PAK-ENG-1795882391.jpg?resize=1553%2C1080&quality=80"
     }
   ],
   "feed_warnings": [
