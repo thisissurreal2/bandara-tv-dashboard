@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T16:45:26.046563+00:00",
+  "updated_at": "2026-11-28T17:00:41.097121+00:00",
   "national": [
     {
       "title": "Kepala Bakom Sebut Listyo Sigit Bakal Rugi Jika Tak Hadir Sidang Etik",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
-      "summary": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them.",
-      "url": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-11-28T16:18:58+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6add/live/9161e4a0-e9aa-11f1-859a-37130cd3a1d7.jpg"
+      "title": "Department for Work and Pensions confirms cyber-attack on its systems",
+      "summary": "Spokesperson says DWP working to understand cause of attack after benefits and pension services taken offline The Department for Work and Pensions has confirmed it was the subject of a cyber-attack, a day after benefits and pension services were taken offline. The DWP took down several systems on Friday, with many still appearing to be offline 24 hours later. A spokesperson confirmed the attack on Saturday afternoon, adding: “Alongside the National Cyber Security Centre and Government Cyber Coordination Centre, we are working to understand the cause of an attempt to gain unauthorised access to our systems.” Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services",
+      "source": "The Guardian",
+      "published": "2026-11-28T16:46:36+00:00",
+      "image": "https://i.guim.co.uk/img/media/0d82e1461d1d579ccc389c5c6840749137a2819f/310_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=33c4539eb8f0ecaf8c9da0f6ef14dd38"
     },
     {
-      "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
-      "summary": "As drought worsens, more climate migrants are trekking north – but as US deportations ramp up, rural Guatemalans are running out of options The small plots of farmland in Caparrosa, an Indigenous Maya Ch’orti’ village in eastern Guatemala, are bone dry. It’s mid-June, and the rainy season should have started a month and a half ago, but it’s barely rained at all. The maize is just a few inches tall, and some plots are completely bare. Lidia Molina is nursing her two-and-a-half-year-old daughter, Karla, sitting on a dusty step next to skinny dogs and chickens. “We haven’t planted our maize yet; it’s too dry,” Molina, 30, said. “We’re hoping it will rain soon, or else we’ll have to make do with whatever my husband sends us.” She is thin and her daughter weighs only 19lb (8.5kg), more typical for a nine-month-old. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
-      "source": "The Guardian",
-      "published": "2026-11-28T16:00:44+00:00",
-      "image": "https://i.guim.co.uk/img/media/b89ec80234738b8d7d92f09174624f3e678927ab/1561_521_6229_4983/master/6229.jpg?width=140&quality=85&auto=format&fit=max&s=cdc42eb6d96ac3ca7855ceacd788690d"
+      "title": "Argentina's bid to stop Falklands oil drilling rejected",
+      "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-11-28T16:45:30+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg"
     },
     {
       "title": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795881537.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
