@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-11-28T18:30:35.423217+00:00",
+  "updated_at": "2026-11-28T18:33:01.766313+00:00",
   "national": [
+    {
+      "title": "Kementerian HAM Minta Kejelasan soal 6 Warga Papua Dicegah ke Vanuatu",
+      "summary": "Kementerian HAM mengawal kasus enam warga Papua yang ditolak berangkat ke Vanuatu. Mereka meminta kejelasan dari imigrasi terkait alasan penolakan tersebut.",
+      "url": "https://news.detik.com/berita/d-8774737/kementerian-ham-minta-kejelasan-soal-6-warga-papua-dicegah-ke-vanuatu",
+      "source": "Detik",
+      "published": "2026-11-28T18:04:20+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/29/kementerian-ham-mengawal-kasus-enam-warga-papua-yang-ditolak-berangkat-ke-vanuatu-1795886509273_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Guru Besar UI Dorong Penerapan DPA untuk Perkara Pidana Korporasi",
       "summary": "Pakar menilai penerapan DPA bisa menjadi alternatif penyelesaian perkara pidana korporasi di Indonesia.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-11-28T17:10:59+00:00",
       "image": "https://akcdn.detik.net.id/visual/2019/05/29/8fe01362-9a46-4985-85ce-21c53088452c_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Serangan Udara Militer Myanmar Hantam Sekolah, 30 Orang Tewas",
-      "summary": "Serangan udara militer Myanmar menghantam sekolah di Magway, menewaskan 30 orang, termasuk anak-anak. NUG mengecam tindakan ini sebagai kejahatan perang.",
-      "url": "https://news.detik.com/internasional/d-8774729/serangan-udara-militer-myanmar-hantam-sekolah-30-orang-tewas",
-      "source": "Detik",
-      "published": "2026-11-28T17:05:24+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2022/04/15/myanmar-politicsburning-1_169.jpeg?w=360&q=90"
     },
     {
       "title": "Pandu Sukarya pecahkan rekor nasional 3.000 meter di Australia",
@@ -52,9 +52,5 @@
       "image": "https://i.guim.co.uk/img/media/1f0eb7fd86d1d5b48750744f4d17758191b19de3/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=4f78362ca34c955940579c9c2a2263c6"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
