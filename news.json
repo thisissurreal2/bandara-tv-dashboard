@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-28T20:15:25.891452+00:00",
+  "updated_at": "2026-11-28T20:30:36.763492+00:00",
   "national": [
     {
-      "title": "Pengeroyok Maut Siswi di Malang Diusir Warga Perumahan Usai Ricuh",
-      "summary": "Warga Emerald Garden, Malang, mengusir ABH terkait pengeroyokan siswi hingga tewas. Mereka menolak keberadaan pelaku dan keluarganya setelah kericuhan.",
-      "url": "https://news.detik.com/berita/d-8774762/pengeroyok-maut-siswi-di-malang-diusir-warga-perumahan-usai-ricuh",
+      "title": "Massa Gelar Aksi di Kantor Meta India, Protes Konten Oposisi Disensor",
+      "summary": "Massa aktivis Partai Kongres protes di kantor Meta India, menuduh penyensoran konten oposisi. Polisi membubarkan aksi dengan water cannon.",
+      "url": "https://news.detik.com/internasional/d-8774764/massa-gelar-aksi-di-kantor-meta-india-protes-konten-oposisi-disensor",
       "source": "Detik",
-      "published": "2026-11-28T19:06:40+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/28/spanduk-menolak-keberadaan-abh-berinisial-can-16-serta-keluarga-1795876641184_169.jpeg?w=360&q=90"
+      "published": "2026-11-28T20:06:26+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/29/india-protestmeta-1795890796800_169.jpeg?w=360&q=90"
     },
     {
       "title": "Guru Besar UI Dorong Penerapan DPA untuk Perkara Pidana Korporasi",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
