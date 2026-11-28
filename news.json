@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-28T22:30:34.981477+00:00",
+  "updated_at": "2026-11-28T22:45:32.739298+00:00",
   "national": [
     {
-      "title": "Siswi SMK di Sukabumi Terseret 10 Meter saat Pertahankan Motor dari Maling",
-      "summary": "Seorang siswi SMK di Sukabumi terluka parah saat mempertahankan motornya dari pencuri. Korban terseret 10 meter sebelum disabet senjata tajam.",
-      "url": "https://news.detik.com/berita/d-8774771/siswi-smk-di-sukabumi-terseret-10-meter-saat-pertahankan-motor-dari-maling",
+      "title": "Serba-serbi Kabar US Air Force Diserang Hacker",
+      "summary": "US Air Force dilaporkan diserang hacker di platform Cloud One, namun Pentagon membantahnya. Keamanan sistem tetap terjaga di tengah ancaman siber global.",
+      "url": "https://news.detik.com/internasional/d-8774783/serba-serbi-kabar-us-air-force-diserang-hacker",
       "source": "Detik",
-      "published": "2026-11-28T21:03:24+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/28/lokasi-d-16-berebut-sepeda-motor-dengan-pencuri-hingga-terkena-sabetan-senjata-tajam-1795847600513_169.jpeg?w=360&q=90"
+      "published": "2026-11-28T22:09:05+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2025/12/11/pesawat-pengebom-b-52-milik-as-mengudara-bersama-jet-tempur-jepang-menyusul-patroli-bersama-rusia-dan-china-1765433749695_169.jpeg?w=360&q=90"
     },
     {
       "title": "Guru Besar UI Dorong Penerapan DPA untuk Perkara Pidana Korporasi",
@@ -29,10 +29,10 @@
   "international": [
     {
       "title": "Victorian election 2026 live results: Labor counts cost as Jess Wilson celebrates historic Liberal victory",
-      "summary": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeat Victoria election live results: votes tracker, map and seat counts ‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in government Jess Wilson’s rapid rise is hard to believe - but Victorian Labor’s collapse has been years in the making Election winners and losers – in pictures See all of our Victorian state election coverage Get our daily political email , free app or daily news podcast The Greens are on track for their best-ever result in Victoria, and as the count continues, there will be some questions about who forms opposition when the full seat count is finalised. If the Greens end up with the same, or more, seats than Labor and One Nation wins a seat, there could be some interesting discussions in the Liberal-dominated chamber. It’s what binds the Labor party together, and there’s a collective responsibility when elections are lost, and indeed when a government loses its way, as has happened here in Victoria, I think there is a collective responsibility for members of that Victorian government to reflect upon here and to learn from as they rebuild in seeking to better serve the Victorian people. Continue reading...",
+      "summary": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeat Victoria election live results: votes tracker, map and seat counts ‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in government Jess Wilson’s rapid rise is hard to believe - but Victorian Labor’s collapse has been years in the making Election winners and losers – in pictures See all of our Victorian state election coverage Get our daily political email , free app or daily news podcast Obviously a ‘stunning and catastrophic rejection’ of Labor, Patersons says James Paterson , the shadow defence minister, is speaking on Insiders this morning after the Liberal walloping. He said the Victorian Labor government had performed “atrociously”, but Jess Wilson had performed exceedingly well to secure victory on Saturday. It’s not enough to win an election just to have a bad government. You also have to have a united determined disciplined focused opposition that meets the threshold for the voters that you are ready to govern and you’ll take the state in a better direction. Jess Wilson and her Liberal and Nationals team did that. She led from the front but her team backed her in and they had that unity and discipline and focus that is critical. This is obviously a rejection of Labor in Victoria. A stunning and catastrophic rejection of them. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
       "source": "The Guardian",
-      "published": "2026-11-28T22:15:08+00:00",
+      "published": "2026-11-28T22:34:16+00:00",
       "image": "https://i.guim.co.uk/img/media/23f4bde596676162f0b63e32153df4dc732bbdc9/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=c679bf1b04f1975e323854003ae7d4ec"
     },
     {
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
