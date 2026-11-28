@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T22:15:27.154165+00:00",
+  "updated_at": "2026-11-28T22:30:34.981477+00:00",
   "national": [
     {
       "title": "Siswi SMK di Sukabumi Terseret 10 Meter saat Pertahankan Motor dari Maling",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Victorian election 2026 live results: Labor counts cost as Jess Wilson celebrates historic Liberal victory",
+      "summary": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeat Victoria election live results: votes tracker, map and seat counts ‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in government Jess Wilson’s rapid rise is hard to believe - but Victorian Labor’s collapse has been years in the making Election winners and losers – in pictures See all of our Victorian state election coverage Get our daily political email , free app or daily news podcast The Greens are on track for their best-ever result in Victoria, and as the count continues, there will be some questions about who forms opposition when the full seat count is finalised. If the Greens end up with the same, or more, seats than Labor and One Nation wins a seat, there could be some interesting discussions in the Liberal-dominated chamber. It’s what binds the Labor party together, and there’s a collective responsibility when elections are lost, and indeed when a government loses its way, as has happened here in Victoria, I think there is a collective responsibility for members of that Victorian government to reflect upon here and to learn from as they rebuild in seeking to better serve the Victorian people. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
+      "source": "The Guardian",
+      "published": "2026-11-28T22:15:08+00:00",
+      "image": "https://i.guim.co.uk/img/media/23f4bde596676162f0b63e32153df4dc732bbdc9/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=c679bf1b04f1975e323854003ae7d4ec"
+    },
+    {
       "title": "‘GTA: West Bank Edition’ shows reality of life for Palestinians",
       "summary": "A satirical skit is mocking National Security Minister Itamar Ben-Gvir playing ‘Grand Theft Auto: West Bank Edition’.",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/gta-west-bank-edition-shows-reality-of-life-for-palestinians?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-11-28T22:01:23+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795903272.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Victorian election 2026 live results: Labor counts cost as Jess Wilson celebrates historic Liberal victory",
-      "summary": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeat Victoria election live results: votes tracker, map and seat counts ‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in government Jess Wilson’s rapid rise is hard to believe - but Victorian Labor’s collapse has been years in the making Election winners and losers – in pictures See all of our Victorian state election coverage Get our daily political email , free app or daily news podcast Labor lost its way: Sam Rae The Albanese government minister and Labor factional power player Sam Rae has told News24 the outgoing state government lost its way, and voters responded in kind. It’s what binds the Labor party together, and there’s a collective responsibility when elections are lost, and indeed when a government loses its way, as has happened here in Victoria, I think there is a collective responsibility for members of that Victorian government to reflect upon here and to learn from as they rebuild in seeking to better serve the Victorian people. There were themes that were very clear around crime and potholes and things like that. They’re obviously very Victorian-focused, but nevertheless, there’s not an election that happens where we can’t draw a lesson. There needs to be a very thorough and professional review of what led to these circumstances here in Victoria, and all of the Labor party and movement will be drawing lessons from that. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
-      "source": "The Guardian",
-      "published": "2026-11-28T22:00:50+00:00",
-      "image": "https://i.guim.co.uk/img/media/23f4bde596676162f0b63e32153df4dc732bbdc9/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=c679bf1b04f1975e323854003ae7d4ec"
     },
     {
       "title": "Argentina's bid to stop Falklands oil drilling rejected",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
