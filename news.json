@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T16:15:26.843422+00:00",
+  "updated_at": "2026-11-28T16:30:34.591313+00:00",
   "national": [
     {
       "title": "Menaker-Gubernur Banten Jamin Hak Korban Kebakaran Pabrik Permen",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
+      "summary": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them.",
+      "url": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-11-28T16:18:58+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6add/live/9161e4a0-e9aa-11f1-859a-37130cd3a1d7.jpg"
+    },
+    {
       "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
       "summary": "As drought worsens, more climate migrants are trekking north – but as US deportations ramp up, rural Guatemalans are running out of options The small plots of farmland in Caparrosa, an Indigenous Maya Ch’orti’ village in eastern Guatemala, are bone dry. It’s mid-June, and the rainy season should have started a month and a half ago, but it’s barely rained at all. The maize is just a few inches tall, and some plots are completely bare. Lidia Molina is nursing her two-and-a-half-year-old daughter, Karla, sitting on a dusty step next to skinny dogs and chickens. “We haven’t planted our maize yet; it’s too dry,” Molina, 30, said. “We’re hoping it will rain soon, or else we’ll have to make do with whatever my husband sends us.” She is thin and her daughter weighs only 19lb (8.5kg), more typical for a nine-month-old. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
@@ -36,21 +44,17 @@
       "image": "https://i.guim.co.uk/img/media/b89ec80234738b8d7d92f09174624f3e678927ab/1561_521_6229_4983/master/6229.jpg?width=140&quality=85&auto=format&fit=max&s=cdc42eb6d96ac3ca7855ceacd788690d"
     },
     {
-      "title": "Mo Salah’s red bus blunder leaves players amused",
-      "summary": "After beating CSKA Sofia in Bulgaria, Trabzonspor winger Mohamed Salah accidentally boarded the wrong team’s red bus.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_mo-salah-gets-on-wrong-team-bus-281126?traffic_source=rss",
+      "title": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
+      "summary": "A rights group says that at least 21 people have been killed after Myanmar’s military struck a wedding venue.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-11-28T15:47:31+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795880845.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-      "summary": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
-      "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-11-28T14:10:01+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bd9/live/19b5f490-eb1d-11f1-8743-3f686b14075c.jpg"
+      "published": "2026-11-28T15:59:08+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795881537.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
