@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-11-28T23:30:36.399422+00:00",
+  "updated_at": "2026-11-28T23:45:29.117334+00:00",
   "national": [
+    {
+      "title": "Maut di Tambang Ilegal Pongkor",
+      "summary": "Sebanyak 27 orang terjebak di tambang emas ilegal di Bogor. Hanya 13 yang dievakuasi, sementara operasi SAR dihentikan karena risiko tinggi.",
+      "url": "https://news.detik.com/berita/d-8774805/maut-di-tambang-ilegal-pongkor",
+      "source": "Detik",
+      "published": "2026-11-28T23:36:20+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/25/tragedi-tambang-emas-ilegal-bogor-9-penambang-tewas-dan-17-masih-dicari-1795615450318_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Menang telak 4-0 atas Genoa, Inter Milan terus tempel Lazio",
       "summary": "Inter Milan terus menempel Lazio dalam persaingan puncak klasemen Liga Italia 2026/2027 setelah meraih kemenangan telak ...",
@@ -8,14 +16,6 @@
       "source": "ANTARA",
       "published": "2026-11-28T22:37:41+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/11/29/1000093339.jpg"
-    },
-    {
-      "title": "Serba-serbi Kabar US Air Force Diserang Hacker",
-      "summary": "US Air Force dilaporkan diserang hacker di platform Cloud One, namun Pentagon membantahnya. Keamanan sistem tetap terjaga di tengah ancaman siber global.",
-      "url": "https://news.detik.com/internasional/d-8774783/serba-serbi-kabar-us-air-force-diserang-hacker",
-      "source": "Detik",
-      "published": "2026-11-28T22:09:05+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2025/12/11/pesawat-pengebom-b-52-milik-as-mengudara-bersama-jet-tempur-jepang-menyusul-patroli-bersama-rusia-dan-china-1765433749695_169.jpeg?w=360&q=90"
     },
     {
       "title": "Guru Besar UI Dorong Penerapan DPA untuk Perkara Pidana Korporasi",
@@ -29,10 +29,10 @@
   "international": [
     {
       "title": "Victorian election 2026 live results: Wilson win a ‘stunning and catastrophic rejection’ of Labor, Paterson says; One Nation hopeful of winning 3-4 seats",
-      "summary": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeat Victoria election live results: votes tracker, map and seat counts ‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in government Jess Wilson’s rapid rise is hard to believe - but Victorian Labor’s collapse has been years in the making Election winners and losers – in pictures See all of our Victorian state election coverage Get our daily political email , free app or daily news podcast Paterson was cagey when asked repeatedly about how the federal Liberal party would use lessons from the Victorian election over the next 18 months. He was pressed about any discussions to privatise enterprises like Snowy Hydro, the NBN or even the ABC. The Labor brand in Victoria was very damaged, I think particularly by the federal budget in May. It was obviously an economically reckless thing to do, to increase those taxes and to smash the housing market. But it was a politically reckless thing to do as well. Continue reading...",
+      "summary": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeat Victoria election live results: votes tracker, map and seat counts ‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in government Jess Wilson’s rapid rise is hard to believe - but Victorian Labor’s collapse has been years in the making Election winners and losers – in pictures See all of our Victorian state election coverage Get our daily political email , free app or daily news podcast Jess Wilson heads into One Treasury Place Victoria’s premier-elect Jess Wilson is continuing her victory lap this morning after the Coalition’s historic election win last night. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
       "source": "The Guardian",
-      "published": "2026-11-28T22:59:29+00:00",
+      "published": "2026-11-28T23:33:25+00:00",
       "image": "https://i.guim.co.uk/img/media/81751091bd696b9c728894f6afe67e0be794ceba/364_0_3623_2900/master/3623.jpg?width=140&quality=85&auto=format&fit=max&s=5832fdc7dbec274ce239cc1fdacb2ae4"
     },
     {
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
