@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-28T16:30:34.591313+00:00",
+  "updated_at": "2026-11-28T16:45:26.046563+00:00",
   "national": [
     {
-      "title": "Menaker-Gubernur Banten Jamin Hak Korban Kebakaran Pabrik Permen",
-      "summary": "Gubernur Banten Andra Soni dan Menteri Ketenagakerjaan Yassierli memastikan hak-hak korban kebakaran pabrik permen terpenuhi, termasuk santunan dan beasiswa.",
-      "url": "https://news.detik.com/berita/d-8774703/menaker-gubernur-banten-jamin-hak-korban-kebakaran-pabrik-permen",
+      "title": "Kepala Bakom Sebut Listyo Sigit Bakal Rugi Jika Tak Hadir Sidang Etik",
+      "summary": "Kepala Bakom Syahganda Nainggolan menegaskan Listyo Sigit akan merugi jika tidak hadir di sidang etik terkait dugaan penyadapan. Sidang dijadwalkan 30 November.",
+      "url": "https://news.detik.com/berita/d-8774718/kepala-bakom-sebut-listyo-sigit-bakal-rugi-jika-tak-hadir-sidang-etik",
       "source": "Detik",
-      "published": "2026-11-28T16:01:00+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/28/gubernur-banten-andra-soni-dan-menteri-ketenagakerjaan-yassierli-memastikan-hak-hak-korban-kebakaran-pabrik-permen-1795881603916_169.jpeg?w=360&q=90"
+      "published": "2026-11-28T16:28:08+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/28/bakom-ri-1795871296786_169.jpeg?w=360&q=90"
     },
     {
       "title": "Pandu Sukarya pecahkan rekor nasional 3.000 meter di Australia",
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795881537.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
