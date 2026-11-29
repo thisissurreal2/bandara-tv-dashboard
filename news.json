@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-11-29T08:30:35.680963+00:00",
+  "updated_at": "2026-11-29T08:45:37.998430+00:00",
   "national": [
+    {
+      "title": "Polisi Pantau 2 Titik Lubang Tambang Emas Ilegal di Nanggung Bogor",
+      "summary": "Polisi memasang garis polisi di lubang tambang emas ilegal di Bogor . Operasi pencarian oleh SAR dihentikan, kini dua titik lubang itu dipantau polisi.",
+      "url": "https://news.detik.com/berita/d-8775289/polisi-pantau-2-titik-lubang-tambang-emas-ilegal-di-nanggung-bogor",
+      "source": "Detik",
+      "published": "2026-11-29T08:36:14+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/25/lubang-tambang-emas-ilegal-tempat-orang-orang-terjebak-dok-istimewa-1795580490467_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Gunung Marapi di Sumbar Erupsi",
       "summary": "Gunung Marapi di Sumatera Barat mengalami erupsi pada Minggu (29/11). Masyarakat diimbau untuk tetap tenang dan mematuhi rekomendasi keselamatan.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-11-29T08:26:49+00:00",
       "image": "https://akcdn.detik.net.id/visual/2025/02/19/gunung-marapi-erupsi-dua-kali-pagi-ini-semburkan-abu-vulkanik-hingga-700-meter-1_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Kasus Ojol yang Lawan Arah 'Tanduk' Petugas Dishub di Jaktim Berakhir Damai",
-      "summary": "Polisi mediasi kasus pengemudi ojol yang menanduk petugas Dishub di Jakarta Timur. Kasus berakhir damai setelah pelaku meminta maaf dan mengakui kesalahan.",
-      "url": "https://news.detik.com/berita/d-8775219/kasus-ojol-yang-lawan-arah-tanduk-petugas-dishub-di-jaktim-berakhir-damai",
-      "source": "Detik",
-      "published": "2026-11-29T07:37:45+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/29/kapolsek-cakung-akp-gaesang-mustofa-kanan-dokistimewa-1795937831371_169.jpeg?w=360&q=90"
     },
     {
       "title": "MagangHub 2026 diikuti 142 ribu peserta, Kemnaker siapkan batch 3B",
@@ -27,6 +27,14 @@
     }
   ],
   "international": [
+    {
+      "title": "Spain to vote in election that could put far right in power for first time since Franco",
+      "summary": "Socialist PM Pedro Sánchez’s high-stakes gamble could end in defeat to a coalition including the far-right Vox Spaniards head to the polls on Sunday to vote in a high-stakes snap general election that could put a far-right party in government for the first time since the country’s return to democracy after the death of Gen Francisco Franco in 1975. Although the next election was not due until summer next year, Spain’s socialist prime minister, Pedro Sánchez, called the vote in October after three rightwing and far-right parties voted down the emergency legislation that his government had proposed to address the country’s housing crisis . Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
+      "source": "The Guardian",
+      "published": "2026-11-29T08:33:20+00:00",
+      "image": "https://i.guim.co.uk/img/media/b9a77ff0acafa5113462214754989b05ee5eaa94/654_0_4700_3760/master/4700.jpg?width=140&quality=85&auto=format&fit=max&s=5aa95d7f3c0f3a35c0aa42658d5cf634"
+    },
     {
       "title": "Spaniards vote in general election with PM Sanchez in tight race",
       "summary": "The prime minister called a snap election after MPs rejected planned changes to the country's housing laws.",
@@ -42,19 +50,7 @@
       "source": "Al Jazeera",
       "published": "2026-11-29T08:01:46+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-29T081016Z_2141965864_RC2KXOABTGT8_RTRMADP_3_SPAIN-ELECTION-1795939941.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "‘Historic moment’ as Europe to decide on continent’s first human space programme",
-      "summary": "Ministers will vote on €10bn space project in hopes of ending reliance on US to get astronauts into space European leaders are to make a historic decision on whether to launch the continent’s first human space-flight programme. Ministers will meet in Rome on 15 December to decide whether to give the green light to a programme that will ultimately cost €10bn (£8.4bn) and aim to cut Europe’s dependence on the US for getting astronauts into space. Continue reading...",
-      "url": "https://www.theguardian.com/science/2026/nov/29/europe-continents-first-human-space-programme-esa-nasa",
-      "source": "The Guardian",
-      "published": "2026-11-29T07:00:03+00:00",
-      "image": "https://i.guim.co.uk/img/media/a53ac149c39c41c998fa98053ccaacf5a4725460/681_0_6830_5464/master/6830.jpg?width=140&quality=85&auto=format&fit=max&s=0f6659e9129ff5d3702d82c211931446"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
