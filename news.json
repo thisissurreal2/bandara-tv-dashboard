@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T15:30:31.312758+00:00",
+  "updated_at": "2026-11-29T15:45:29.405865+00:00",
   "national": [
     {
       "title": "Prabowo Ungkap Sigit dkk Mau Turunkan Dirinya Sebelum Dilantik Presiden",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Labour must go further in tackling child poverty, UK voters say",
-      "summary": "Widespread support across main parties, including 87% of Green voters and 74% of Reform voters, poll finds Most voters want Labour to go further in tackling child poverty, a new survey suggests, as campaigners urge Andy Burnham to include action on the issue in his 10-year plan. Polling of more than 2,000 people commissioned by the Child Poverty Action Group (CPAG), found that almost 80% wanted child poverty to feature in the plan, which is expected to be published before Christmas . Continue reading...",
-      "url": "https://www.theguardian.com/society/2026/nov/29/labour-go-further-child-poverty-uk-voters-say",
+      "title": "Police called to Manchester United’s training ground after fan protest",
+      "summary": "GMP called to Carrington training complex on Sunday No arrests after protest ‘passed peacefully and dispersed’ Police were called to attend a protest outside Manchester United’s training ground on Sunday, but no arrests were made. It is understood there were very few people at the Carrington complex, with the players being on a day off following United’s 4-0 home defeat to Brentford . That match had seen fans ramp up their protests against the club’s ownership and plans to demolish Old Trafford. Continue reading...",
+      "url": "https://www.theguardian.com/football/2026/nov/29/police-called-manchester-united-training-ground-fan-protest",
       "source": "The Guardian",
-      "published": "2026-11-29T15:16:13+00:00",
-      "image": "https://i.guim.co.uk/img/media/cce2f484cc9c3efd753716a2778eb2d0a251d8ba/540_0_4680_3744/master/4680.jpg?width=140&quality=85&auto=format&fit=max&s=aeefc5b73972b6992dde3f116cf7388c"
+      "published": "2026-11-29T15:20:07+00:00",
+      "image": "https://i.guim.co.uk/img/media/3623a94dcea17a2f19594d0045bf89b9d7fdbcbf/295_0_2700_2160/master/2700.jpg?width=140&quality=85&auto=format&fit=max&s=37b58615e20794bd930d934d49d6ea1f"
     },
     {
       "title": "Ebola deaths surpass 6,000 in DR Congo’s worst outbreak",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
