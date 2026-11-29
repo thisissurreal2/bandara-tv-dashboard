@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-11-29T09:15:26.403294+00:00",
+  "updated_at": "2026-11-29T09:30:40.205717+00:00",
   "national": [
+    {
+      "title": "Banjir dan Longsor di Sukabumi, Tak Ada Korban Jiwa",
+      "summary": "Banjir dan longsor melanda Kabupaten Sukabumi, Jawa Barat, akibat hujan lebat. Kerusakan fasilitas umum terjadi, namun tidak ada korban jiwa.",
+      "url": "https://www.cnnindonesia.com/nasional/20261129153605-20-1432929/banjir-dan-longsor-di-sukabumi-tak-ada-korban-jiwa",
+      "source": "CNN Indonesia",
+      "published": "2026-11-29T09:27:03+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/01/11/longsor-di-sukabumi-petugas-bantu-pengendara-yang-terjebak-1768124551268_169.jpeg?w=360&q=90"
+    },
     {
       "title": "8 Negara Eropa Desak Otoritas Palestina Gelar Pemilu Paling Lambat 2027",
       "summary": "Delapan negara mendesak Otoritas Palestina untuk mengadakan pemilihan umum pada 2027. Mereka menyesalkan penundaan pemilu oleh Presiden Mahmoud Abbas.",
@@ -10,38 +18,30 @@
       "image": "https://akcdn.detik.net.id/community/media/visual/2021/05/15/ilustrasi-bendera-palestina_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Gunung Marapi di Sumbar Erupsi",
-      "summary": "Gunung Marapi di Sumatera Barat mengalami erupsi pada Minggu (29/11). Masyarakat diimbau untuk tetap tenang dan mematuhi rekomendasi keselamatan.",
-      "url": "https://www.cnnindonesia.com/nasional/20261129151630-20-1432927/gunung-marapi-di-sumbar-erupsi",
-      "source": "CNN Indonesia",
-      "published": "2026-11-29T08:26:49+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2025/02/19/gunung-marapi-erupsi-dua-kali-pagi-ini-semburkan-abu-vulkanik-hingga-700-meter-1_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "MagangHub 2026 diikuti 142 ribu peserta, Kemnaker siapkan batch 3B",
-      "summary": "Kementerian Ketenagakerjaan (Kemnaker) mencatat Program Magang Nasional (MagangHub) tahun 2026 telah diikuti oleh ...",
-      "url": "https://www.antaranews.com/berita/5886211/maganghub-2026-diikuti-142-ribu-peserta-kemnaker-siapkan-batch-3b",
+      "title": "Basarnas: 20 ABK selamat dalam kebakaran KM LBN 1 di Laut Jawa",
+      "summary": "Basarnas Banjarmasin memastikan seluruh atau 20 anak buah kapal (ABK) Kapal Motor (KM) LBN 1 selamat setelah kapal ...",
+      "url": "https://www.antaranews.com/berita/5886375/basarnas-20-abk-selamat-dalam-kebakaran-km-lbn-1-di-laut-jawa",
       "source": "ANTARA",
-      "published": "2026-11-29T07:00:43+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/11/29/WhatsApp-Image-2026-11-29-at-12.41.22-PM.jpeg"
+      "published": "2026-11-29T08:42:32+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/11/29/12d0c29c-22d2-44b7-b8a3-afe1ce2f94f9.jpeg"
     }
   ],
   "international": [
     {
       "title": "Israeli leadership rivals begin talks to break election deadlock",
-      "summary": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot have begun crunch talks after the former proposed a unity government.",
+      "summary": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot are meeting after the former proposed a unity government.",
       "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-11-29T08:54:45+00:00",
+      "published": "2026-11-29T09:15:55+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png"
     },
     {
-      "title": "Mexico and Canada women’s football teams qualify for World Cup, LA Olympics",
-      "summary": "Mexico defeat Haiti 4-2, and Canada thrash Panama 4-0 in their CONCACAF W quarterfinals.",
-      "url": "https://www.aljazeera.com/sports/2026/11/29/mexico-and-canada-womens-football-teams-qualify-for-world-cup-la-olympics?traffic_source=rss",
+      "title": "Saudi-led coalition strikes Houthi targets in Yemen",
+      "summary": "Saudi-led coalition released video showing strikes in Yemen targeting ‘vital resources’ of Houthi missile production.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-11-29T08:45:43+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0bbfca-1795932106_e06ea0-1795933877.jpg?resize=1200%2C630&quality=80"
+      "published": "2026-11-29T09:05:49+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795943018.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Spain to vote in election that could put far right in power for first time since Franco",
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/b9a77ff0acafa5113462214754989b05ee5eaa94/654_0_4700_3760/master/4700.jpg?width=140&quality=85&auto=format&fit=max&s=5aa95d7f3c0f3a35c0aa42658d5cf634"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: TimeoutError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
