@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-29T09:00:38.016157+00:00",
+  "updated_at": "2026-11-29T09:15:26.403294+00:00",
   "national": [
     {
-      "title": "Polisi Pantau 2 Titik Lubang Tambang Emas Ilegal di Nanggung Bogor",
-      "summary": "Polisi memasang garis polisi di lubang tambang emas ilegal di Bogor . Operasi pencarian oleh SAR dihentikan, kini dua titik lubang itu dipantau polisi.",
-      "url": "https://news.detik.com/berita/d-8775289/polisi-pantau-2-titik-lubang-tambang-emas-ilegal-di-nanggung-bogor",
+      "title": "8 Negara Eropa Desak Otoritas Palestina Gelar Pemilu Paling Lambat 2027",
+      "summary": "Delapan negara mendesak Otoritas Palestina untuk mengadakan pemilihan umum pada 2027. Mereka menyesalkan penundaan pemilu oleh Presiden Mahmoud Abbas.",
+      "url": "https://news.detik.com/internasional/d-8775321/8-negara-eropa-desak-otoritas-palestina-gelar-pemilu-paling-lambat-2027",
       "source": "Detik",
-      "published": "2026-11-29T08:36:14+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/25/lubang-tambang-emas-ilegal-tempat-orang-orang-terjebak-dok-istimewa-1795580490467_169.jpeg?w=360&q=90"
+      "published": "2026-11-29T09:08:51+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2021/05/15/ilustrasi-bendera-palestina_169.jpeg?w=360&q=90"
     },
     {
       "title": "Gunung Marapi di Sumbar Erupsi",
@@ -28,33 +28,29 @@
   ],
   "international": [
     {
+      "title": "Israeli leadership rivals begin talks to break election deadlock",
+      "summary": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot have begun crunch talks after the former proposed a unity government.",
+      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-11-29T08:54:45+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png"
+    },
+    {
+      "title": "Mexico and Canada women’s football teams qualify for World Cup, LA Olympics",
+      "summary": "Mexico defeat Haiti 4-2, and Canada thrash Panama 4-0 in their CONCACAF W quarterfinals.",
+      "url": "https://www.aljazeera.com/sports/2026/11/29/mexico-and-canada-womens-football-teams-qualify-for-world-cup-la-olympics?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-11-29T08:45:43+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0bbfca-1795932106_e06ea0-1795933877.jpg?resize=1200%2C630&quality=80"
+    },
+    {
       "title": "Spain to vote in election that could put far right in power for first time since Franco",
       "summary": "Socialist PM Pedro Sánchez’s high-stakes gamble could end in defeat to a coalition including the far-right Vox Spaniards head to the polls on Sunday to vote in a high-stakes snap general election that could put a far-right party in government for the first time since the country’s return to democracy after the death of Gen Francisco Franco in 1975. Although the next election was not due until summer next year, Spain’s socialist prime minister, Pedro Sánchez, called the vote in October after three rightwing and far-right parties voted down the emergency legislation that his government had proposed to address the country’s housing crisis . Continue reading...",
       "url": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
       "source": "The Guardian",
       "published": "2026-11-29T08:33:20+00:00",
       "image": "https://i.guim.co.uk/img/media/b9a77ff0acafa5113462214754989b05ee5eaa94/654_0_4700_3760/master/4700.jpg?width=140&quality=85&auto=format&fit=max&s=5aa95d7f3c0f3a35c0aa42658d5cf634"
-    },
-    {
-      "title": "Zelenskyy says Ukraine respects Libya’s sovereignty after Russian ships hit",
-      "summary": "Speaking to Al Jazeera, Ukraine's president says recent attacks did not target Libya's people or ports.",
-      "url": "https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-11-29T08:30:03+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-25T135230Z_791261096_RC2D8OAE0FPC_RTRMADP_3_UKRAINE-CRISIS-RUSSIA-AIRFIELD-JETS-1795940702.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Spaniards vote in general election with PM Sanchez in tight race",
-      "summary": "The prime minister called a snap election after MPs rejected planned changes to the country's housing laws.",
-      "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-11-29T08:04:28+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23db/live/6b57bb80-ebd1-11f1-b921-a7cc20e8a9fa.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
