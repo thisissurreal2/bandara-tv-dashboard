@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-29T07:30:35.138435+00:00",
+  "updated_at": "2026-11-29T07:45:28.879097+00:00",
   "national": [
     {
-      "title": "Kementerian PU Pulihkan Akses Jalan Tapan-Batas Jambi 2 Hari Lebih Cepat",
-      "summary": "Kementerian PU berhasil memulihkan akses jalan Tapan-Batas Jambi dua hari lebih cepat dari target. Penanganan darurat dilakukan untuk menjaga konektivitas.",
-      "url": "https://news.detik.com/berita/d-8775188/kementerian-pu-pulihkan-akses-jalan-tapan-batas-jambi-2-hari-lebih-cepat",
+      "title": "Kasus Ojol yang Lawan Arah 'Tanduk' Petugas Dishub di Jaktim Berakhir Damai",
+      "summary": "Polisi mediasi kasus pengemudi ojol yang menanduk petugas Dishub di Jakarta Timur. Kasus berakhir damai setelah pelaku meminta maaf dan mengakui kesalahan.",
+      "url": "https://news.detik.com/berita/d-8775219/kasus-ojol-yang-lawan-arah-tanduk-petugas-dishub-di-jaktim-berakhir-damai",
       "source": "Detik",
-      "published": "2026-11-29T07:10:03+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/29/kementerian-pu-pulihkan-akses-jalan-tapan-batas-jambi-2-hari-lebih-cepat-1795936152189_169.jpeg?w=360&q=90"
+      "published": "2026-11-29T07:37:45+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/29/kapolsek-cakung-akp-gaesang-mustofa-kanan-dokistimewa-1795937831371_169.jpeg?w=360&q=90"
     },
     {
       "title": "MagangHub 2026 diikuti 142 ribu peserta, Kemnaker siapkan batch 3B",
@@ -36,25 +36,21 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png"
     },
     {
+      "title": "Somali American Uber driver attacked in Minneapolis dies from injuries",
+      "summary": "Mohamed Yusuf, 51, had been in a coma since the November 14 attack.",
+      "url": "https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-11-29T07:13:32+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AP26322007271577-1795932396.jpg?resize=1920%2C1306"
+    },
+    {
       "title": "‘Historic moment’ as Europe to decide on continent’s first human space programme",
       "summary": "Ministers will vote on €10bn space project in hopes of ending reliance on US to get astronauts into space European leaders are to make a historic decision on whether to launch the continent’s first human space-flight programme. Ministers will meet in Rome on 15 December to decide whether to give the green light to a programme that will ultimately cost €10bn (£8.4bn) and aim to cut Europe’s dependence on the US for getting astronauts into space. Continue reading...",
       "url": "https://www.theguardian.com/science/2026/nov/29/europe-continents-first-human-space-programme-esa-nasa",
       "source": "The Guardian",
       "published": "2026-11-29T07:00:03+00:00",
       "image": "https://i.guim.co.uk/img/media/a53ac149c39c41c998fa98053ccaacf5a4725460/681_0_6830_5464/master/6830.jpg?width=140&quality=85&auto=format&fit=max&s=0f6659e9129ff5d3702d82c211931446"
-    },
-    {
-      "title": "Journalism is quietly stifled across Latin America",
-      "summary": "Journalists face not just brutal violence but also growing political and economic pressure that silences them.",
-      "url": "https://www.aljazeera.com/opinions/2026/11/29/journalism-is-quietly-stifled-across-latin-america?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-11-29T06:41:06+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2025-02-10T194114Z_1523036779_RC2QRCAB83EZ_RTRMADP_3_ECUADOR-ELECTION-1795934111.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
