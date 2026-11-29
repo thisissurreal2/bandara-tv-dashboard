@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-29T12:00:40.297643+00:00",
+  "updated_at": "2026-11-29T12:15:28.995953+00:00",
   "national": [
     {
-      "title": "Polisi Bantah Warga Tewas Ditabrak Terkait Ricuh Rumah Pelaku Bully",
-      "summary": "Polda Jatim membantah kecelakaan maut anggota Polres Malang terkait kericuhan. RAA ditetapkan tersangka setelah tabrak motor, Sugiarto tewas.",
-      "url": "https://www.cnnindonesia.com/nasional/20261129183944-12-1432977/polisi-bantah-warga-tewas-ditabrak-terkait-ricuh-rumah-pelaku-bully",
+      "title": "Polda Lampung Siagakan 1.672 Personel Buat Amankan Kongres HMI",
+      "summary": "Polda Lampung menyiagakan 1.672 personel untuk mengamankan rangkaian Kongres Himpunan Mahasiswa Islam ke-33 dan Musyawarah Nasional Korps HMI-Wati ke-26.",
+      "url": "https://www.cnnindonesia.com/nasional/20261129121727-20-1432879/polda-lampung-siagakan-1672-personel-buat-amankan-kongres-hmi",
       "source": "CNN Indonesia",
-      "published": "2026-11-29T11:59:10+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/10/28/momen-sumpah-pemuda-polda-jatim-ajak-anak-muda-bijak-bermedia-sosial-1793170573665_169.jpeg?w=360&q=90"
+      "published": "2026-11-29T12:11:48+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/10/ilustrasi-polisi-1794309378340_169.jpeg?w=360&q=90"
     },
     {
       "title": "Identitas Wanita Tewas Terbungkus Sarung di Bogor Pelajar Asal Bekasi",
@@ -29,19 +29,19 @@
   "international": [
     {
       "title": "Labour consider charging licence fee to Netflix viewers, reports say – UK politics live",
-      "summary": "Subscribers to streaming services may have to pay £180 annual fee in Labour bid to boost BBC finances The Tories have criticised the new curriculum as a “dumbing down”. The Conservative government in 2014-2015 had overhauled schooling then to focus it on academic subjects like english, maths and science. And that’s why we want to reconnect our young people, make school admissible, and give them a chance to really find their passions, get hands on, as well as develop that knowledge and skills. I meet young people all the time, who say to me, that coming to school, to do something like engineering, or construction, gives them a real sense of achievement, and then they go on to engage with their maths and English alongside that, because they’re coming to school motivated and engaged. This is about raising standards, in more subjects, and giving young people more pathways and more options to success. Continue reading...",
+      "summary": "Subscribers to streaming services may have to pay £180 annual fee in Labour bid to boost BBC finances I’ll wrap up the blog there for now: Users of streaming services like Netflix, Amazon Prime and Disney+ may have to pay for the BBC licence fee – even if they don’t use the public broadcaster – according to reports saying the government is considering the funding model change to help secure the BBC’s future Education Secretary Lucy Powell was not drawn on the reports but said Culture Secretary Lisa Nandy was looking at several options for BBC funding The change will be announced before Christmas, and could apply as early as 2028, reports The Times About 23% of British households failed to pay the £180 licence fee last year The BBC however is still the most-used media organisation in the UK, reaching over 93% of British households Continue reading...",
       "url": "https://www.theguardian.com/politics/live/2026/nov/29/labour-bbc-iplayer-licence-fee-netflix-disney-amazon-prime-education-misinformation-curriculum-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-11-29T11:38:26+00:00",
+      "published": "2026-11-29T12:02:57+00:00",
       "image": "https://i.guim.co.uk/img/media/3a8dc8b18745c4dea36521fcb73d02b8f957bd98/334_0_2662_2129/master/2662.jpg?width=140&quality=85&auto=format&fit=max&s=85d398cf981e02ecdacb2f0fce199d3b"
     },
     {
-      "title": "Iranian tennis player Yazdani withdraws from match against Israeli opponent",
-      "summary": "Ali Yazdani and his doubles partner withdrew from their ITF quarterfinal in Antalya against an Israeli-Austrian pair.",
-      "url": "https://www.aljazeera.com/sports/2026/11/29/iranian-tennis-player-yazdani-withdraws-from-match-against-israeli-opponent?traffic_source=rss",
+      "title": "Fireworks hit crowd in Myanmar balloon festival malfunction",
+      "summary": "Fireworks launched from a hot air balloon directly into the crowd below in a malfunction at Myanmar’s balloon festival.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/fireworks-hit-crowd-in-myanmar-balloon-festival-malfunction?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-11-29T11:37:11+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2019-05-26T152447Z_990018148_RC14B91679F0_RTRMADP_3_TENNIS-FRENCHOPEN-FEDERER-1795938485.jpg?resize=1920%2C1440"
+      "published": "2026-11-29T11:44:09+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795952634.jpg?resize=1200%2C675"
     },
     {
       "title": "Israeli leadership rivals hold talks to break election deadlock",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
