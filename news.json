@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-11-29T00:00:39.011480+00:00",
+  "updated_at": "2026-11-29T00:15:28.675621+00:00",
   "national": [
     {
-      "title": "Maut di Tambang Ilegal Pongkor",
-      "summary": "Sebanyak 27 orang terjebak di tambang emas ilegal di Bogor. Hanya 13 yang dievakuasi, sementara operasi SAR dihentikan karena risiko tinggi.",
-      "url": "https://news.detik.com/berita/d-8774805/maut-di-tambang-ilegal-pongkor",
+      "title": "Polisi Dalami Kabar Warga Tewas saat Bentrok di Rumah Pembuli Malang",
+      "summary": "Polda Jawa Timur menyelidiki kabar tewasnya seorang warga saat bentrokan di kawasan rumah CAN (16), tersangka penganiayaan maut siswi SMAN Malang 7 Malang.",
+      "url": "https://www.cnnindonesia.com/nasional/20261129064834-12-1432803/polisi-dalami-kabar-warga-tewas-saat-bentrok-di-rumah-pembuli-malang",
+      "source": "CNN Indonesia",
+      "published": "2026-11-29T00:10:47+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/11/polisi-tangkap-dua-orang-diduga-bawa-bom-molotov-saat-demo-di-surabaya-1794353463392_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Kecaman Bertubi-tubi ke Pengeroyok Siswi SMA hingga Tewas di Malang",
+      "summary": "Kasus pengeroyokan siswi SMAN 7 Malang, Silva Nur Intania Putri, memicu kecaman. DPR hingga KPAI berkomitmen mengawal proses hukum demi keadilan.",
+      "url": "https://news.detik.com/berita/d-8774811/kecaman-bertubi-tubi-ke-pengeroyok-siswi-sma-hingga-tewas-di-malang",
       "source": "Detik",
-      "published": "2026-11-28T23:36:20+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/25/tragedi-tambang-emas-ilegal-bogor-9-penambang-tewas-dan-17-masih-dicari-1795615450318_169.jpeg?w=360&q=90"
+      "published": "2026-11-29T00:06:55+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/28/4-abh-pengeroyok-maut-silva-dipindahkan-ke-lapas-wanita-malang-1795835328224_169.jpeg?w=360&q=90"
     },
     {
       "title": "Menang telak 4-0 atas Genoa, Inter Milan terus tempel Lazio",
@@ -16,14 +24,6 @@
       "source": "ANTARA",
       "published": "2026-11-28T22:37:41+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/11/29/1000093339.jpg"
-    },
-    {
-      "title": "Guru Besar UI Dorong Penerapan DPA untuk Perkara Pidana Korporasi",
-      "summary": "Pakar menilai penerapan DPA bisa menjadi alternatif penyelesaian perkara pidana korporasi di Indonesia.",
-      "url": "https://www.cnnindonesia.com/nasional/20261128202936-12-1432774/guru-besar-ui-dorong-penerapan-dpa-untuk-perkara-pidana-korporasi",
-      "source": "CNN Indonesia",
-      "published": "2026-11-28T17:10:59+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2019/05/29/8fe01362-9a46-4985-85ce-21c53088452c_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
@@ -32,16 +32,16 @@
       "summary": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeat Victoria election live results: votes tracker, map and seat counts ‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in government Jess Wilson’s rapid rise is hard to believe - but Victorian Labor’s collapse has been years in the making Election winners and losers – in pictures See all of our Victorian state election coverage Get our daily political email , free app or daily news podcast Ellen Sandell, the leader of the Victorian Greens, said the result was “quite extraordinary”, suggesting the party could be in contention to be the opposition. “We have at least doubled our numbers and there are a whole host of seats that could still end up in the Greens column after more counting,” she told the ABC. “And, you know, potentially we could end up even being the opposition here in Victoria. And that’s because people really I think they really connected with our message of that politics should work for people, not just big profit and care and compassion over cruelty.” Whether the Greens are the official opposition or not, we will be the real progressive alternative and opposition that Victorians deserve … The Greens are the ones who will be the real progressive opposition here in Victoria. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
       "source": "The Guardian",
-      "published": "2026-11-28T23:49:07+00:00",
+      "published": "2026-11-29T00:02:53+00:00",
       "image": "https://i.guim.co.uk/img/media/6c96c44b5f5b60a7befa98a5def2c63ebdd7ba55/760_0_4037_3230/master/4037.jpg?width=140&quality=85&auto=format&fit=max&s=39085f0161da501d3b42f69b08a2a440"
     },
     {
-      "title": "Neo-Nazi organisation marches through Sweden’s capital",
-      "summary": "Active Club, operating under the name of White Boys Stockholm, marched through Stockholm’s inner city.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/neo-nazi-organisation-marches-through-swedens-capital?traffic_source=rss",
+      "title": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
+      "summary": "Iran's navy has said an oil tanker caught fire after hitting a naval mine east of the Strait of Hormuz.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-11-28T23:37:11+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/Screenshot-2026-11-28-at-23.25.30-1795908925.png?resize=1200%2C675"
+      "published": "2026-11-29T00:00:47+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0b60eb5a1dd-1795907819.jpg?resize=1920%2C1440"
     },
     {
       "title": "Argentina's bid to stop Falklands oil drilling rejected",
