@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T21:30:37.650305+00:00",
+  "updated_at": "2026-11-29T21:45:28.321078+00:00",
   "national": [
     {
       "title": "Houthi Klaim Luncurkan Serangan ke Pelabuhan Jeddah di Arab Saudi",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Spain’s rightwing parties closing on parliamentary majority, partial results show – Europe live",
+      "summary": "PP and Vox expected to clear 176 seats required for majority, ending Sánchez’s eight-year rule as Socialist prime minister Follow official results on our interactive tool in Madrid Meanwhile, our Spain correspondent Sam Jones and I spent our day talking to voters ahead of today’s vote. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
+      "source": "The Guardian",
+      "published": "2026-11-29T21:36:12+00:00",
+      "image": "https://i.guim.co.uk/img/media/fb1c608b7c2aa6174e618a0efae26b36c2b70495/500_0_5000_4001/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=82e30b1c1812c456a7d76f7edfb9d391"
+    },
+    {
       "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
       "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
       "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-11-29T21:25:49+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/383d/live/c25c24c0-ec30-11f1-8af5-9744093ca9e9.jpg"
-    },
-    {
-      "title": "Spain’s rightwing parties closing on parliamentary majority, partial results show – Europe live",
-      "summary": "With 50% of votes counted, PP and Vox expected to clear 176 seats required for majority, ending Sánchez’s eight-year rule as Socialist prime minister Follow official results on our interactive tool in Madrid Meanwhile, our Spain correspondent Sam Jones and I spent our day talking to voters ahead of today’s vote. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
-      "source": "The Guardian",
-      "published": "2026-11-29T21:21:46+00:00",
-      "image": "https://i.guim.co.uk/img/media/fb1c608b7c2aa6174e618a0efae26b36c2b70495/500_0_5000_4001/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=82e30b1c1812c456a7d76f7edfb9d391"
     },
     {
       "title": "Egypt football fans pay tribute to victims of road tragedy",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795986771.jpg?resize=1620%2C1080&quality=80"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
