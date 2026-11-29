@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-11-29T05:30:32.192963+00:00",
+  "updated_at": "2026-11-29T05:45:26.732785+00:00",
   "national": [
     {
-      "title": "Mensos Targetkan 48 Juta Keluarga Terdaftar Perlinsos hingga Akhir 2026",
-      "summary": "Menteri Sosial targetkan 48 juta KK terdaftar dalam Perlinsos Digital hingga 2026. Sistem baru ini tingkatkan akurasi data dan penyaluran bantuan sosial.",
-      "url": "https://news.detik.com/berita/d-8775066/mensos-targetkan-48-juta-keluarga-terdaftar-perlinsos-hingga-akhir-2026",
-      "source": "Detik",
-      "published": "2026-11-29T05:09:54+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/29/mensos-targetkan-48-juta-keluarga-terdaftar-perlinsos-hingga-akhir-2026-1795928938905_169.jpeg?w=360&q=90"
+      "title": "Kejagung Bakal Cekal Raja Nikel Arif Kurniawan, Status DPO Disiapkan",
+      "summary": "Kejaksaan Agung memproses pencekalan Arif Kurniawan, tersangka pencucian uang terkait korupsi pertambangan nikel. DPO dan red notice mungkin diterapkan.",
+      "url": "https://www.cnnindonesia.com/nasional/20261129122709-12-1432882/kejagung-bakal-cekal-raja-nikel-arif-kurniawan-status-dpo-disiapkan",
+      "source": "CNN Indonesia",
+      "published": "2026-11-29T05:40:08+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/09/29/kejagung-limpahkan-enam-tersangka-mbg-ke-kejari-jakpus-1790678485076_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Gresik Betonisasi Dua Jalan Desa untuk Dongkrak Ekonomi Warga",
-      "summary": "Pemkab Gresik rampungkan betonisasi dua ruas Jalan Poros Desa untuk tingkatkan konektivitas dan aktivitas ekonomi dan mendukung mobilitas masyarakat.",
-      "url": "https://www.cnnindonesia.com/nasional/20261129104132-25-1432850/gresik-betonisasi-dua-jalan-desa-untuk-dongkrak-ekonomi-warga",
-      "source": "CNN Indonesia",
-      "published": "2026-11-29T04:00:33+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/11/29/pemkab-gresik-1795918864527_169.jpeg?w=360&q=90"
+      "title": "Gerak Cepat Polda Riau Tangkap Penipuan Lowongan Kerja di Tol Permai",
+      "summary": "Ditlantas Polda Riau bergerak cepat merespons informasi masyarakat terkait penipuan modus lowongan kerja di wilayah Kecamatan Mandau, Kabupaten Bengkalis.",
+      "url": "https://news.detik.com/melindungi-tuah-marwah/d-8775086/gerak-cepat-polda-riau-tangkap-penipuan-lowongan-kerja-di-tol-permai",
+      "source": "Detik",
+      "published": "2026-11-29T05:33:17+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/29/tangkap-penipuan-lowongan-kerja-di-riau-dok-ist-1795930382493_169.jpeg?w=360&q=90"
     },
     {
       "title": "BMKG: Gempa yang guncang Talaud tak berpotensi Tsunami",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db77/live/eabc95a0-eb98-11f1-bdd0-e527ae0222ff.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
