@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-29T18:00:38.180665+00:00",
+  "updated_at": "2026-11-29T18:15:31.635647+00:00",
   "national": [
     {
-      "title": "Legislator Gerindra Pastikan 12 Delegasi ULMWP Sudah Terbang ke Vanuatu",
-      "summary": "Anggota DPR Yan Mandenas konfirmasi 12 delegasi ULMWP terbang ke Vanuatu. Dia berharap insiden di Bandara Ngurah Rai tidak lagi diperdebatkan.",
-      "url": "https://news.detik.com/berita/d-8775791/legislator-gerindra-pastikan-12-delegasi-ulmwp-sudah-terbang-ke-vanuatu",
+      "title": "Viral Tawuran Remaja Bawa Senjata Tajam di Cibinong Bogor, Polisi Selidiki",
+      "summary": "Video viral menunjukkan tawuran remaja di Cibinong, Bogor, dengan seorang warga terluka akibat salah sasaran. Polisi masih menyelidiki insiden ini.",
+      "url": "https://news.detik.com/berita/d-8775809/viral-tawuran-remaja-bawa-senjata-tajam-di-cibinong-bogor-polisi-selidiki",
       "source": "Detik",
-      "published": "2026-11-29T17:01:33+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/29/anggota-dpr-ri-dapil-papua-yan-mandenas-1795929452217.jpeg?w=360&q=90"
+      "published": "2026-11-29T17:54:57+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2018/08/07/5318f0a8-f238-4f0e-a23e-aa8831d3ba9d_169.jpeg?w=360&q=90"
     },
     {
       "title": "Prabowo: Kasus keracunan MBG merosot usai dugaan konspirasi terungkap",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Sánchez’s political future hangs in balance as Spain votes in high-stakes election – Europe live",
+      "summary": "The snap general election could put a far-right party in government for the first time since the country’s return to democracy in Madrid Meanwhile, our Spain correspondent Sam Jones and I spent our day talking to voters ahead of today’s vote. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
+      "source": "The Guardian",
+      "published": "2026-11-29T17:56:55+00:00",
+      "image": "https://i.guim.co.uk/img/media/fb1c608b7c2aa6174e618a0efae26b36c2b70495/500_0_5000_4001/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=82e30b1c1812c456a7d76f7edfb9d391"
+    },
+    {
       "title": "Sri Lanka A beat Pakistan A by one wicket to clinch Rising Stars Asia Cup",
       "summary": "Sri Lanka A claim last-wicket win in a low-scoring final against Pakistan A to secure their third Asian title.",
       "url": "https://www.aljazeera.com/sports/2026/11/29/pakistan-a-vs-sri-lanka-a-rising-stars-asia-cup-final-match-result?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-11-29T17:49:25+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/PXL_20261129_154617166.NIGHT-1795967293.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Democrats to question Jensen Huang on what information he gave Alice Huang",
-      "summary": "Nvidia CEO to appear before House intelligence committee amid concerns China gained access to best US chips US lawmakers will demand that Nvidia CEO Jensen Huang tell them what he told Alice Huang during their alleged affair amid concerns China gained access to the best US chips. Speaking to CNN host Jake Tapper on Sunday, incoming Democratic House intelligence committee chairman Jim Himes said: “What we can ask Jensen Huang next week is what information did you give her. That will help us develop a sense for how much of a risk he really was.” Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang",
-      "source": "The Guardian",
-      "published": "2026-11-29T17:48:30+00:00",
-      "image": "https://i.guim.co.uk/img/media/4b07115cf38d4d9f8abda8d52c00247747f5cd97/391_0_2975_2380/master/2975.jpg?width=140&quality=85&auto=format&fit=max&s=e28de572efbc12a1713d82c9501be509"
     },
     {
       "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5ba/live/2acf5a20-ec10-11f1-91ad-8d4d8e136525.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
