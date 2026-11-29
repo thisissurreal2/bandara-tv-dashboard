@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-11-29T14:00:46.405351+00:00",
+  "updated_at": "2026-11-29T14:15:30.247952+00:00",
   "national": [
+    {
+      "title": "Isyana/Rinjani juara Syed Modi India 2026",
+      "summary": "Ganda putri Indonesia Isyana Syahira Meida/Rinjani Kwinnara Nastine menjuarai Syed Modi India International 2026 ...",
+      "url": "https://www.antaranews.com/berita/5886807/isyana-rinjani-juara-syed-modi-india-2026",
+      "source": "ANTARA",
+      "published": "2026-11-29T14:00:44+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/11/29/badminton.png"
+    },
     {
       "title": "Kapolda Jatim Ganti Kapolresta Malang Kota",
       "summary": "Kapolda Jatim mengganti Kapolresta Malang Kota dari Kombes Danang ke Kombes Lukman. Sertijab berlangsung di Mapolda Jatim.",
@@ -16,17 +24,25 @@
       "source": "CNN Indonesia",
       "published": "2026-11-29T13:35:26+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/11/29/anggota-polres-malang-jadi-tersangka-tabrak-warga-malang-saat-bentrok-di-rumah-pembully-1795950284662_169.png?w=360&q=90"
-    },
-    {
-      "title": "Prabowo hadiri puncak HUT Ke-62 Golkar di Sentul",
-      "summary": "Presiden Prabowo Subianto menghadiri puncak perayaan Hari Ulang Tahun (HUT) Ke-62 Partai Golkar di Sentul International ...",
-      "url": "https://www.antaranews.com/berita/5886727/prabowo-hadiri-puncak-hut-ke-62-golkar-di-sentul",
-      "source": "ANTARA",
-      "published": "2026-11-29T13:02:52+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/11/29/1000045722.jpg"
     }
   ],
   "international": [
+    {
+      "title": "Switzerland votes to ease strict arms export rules, exit polls suggest",
+      "summary": "The move would allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
+      "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-11-29T14:09:46+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5727/live/c53470b0-ebf1-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
+      "title": "Almost 25% of Tory voters will back Labour to block Reform, survey finds",
+      "summary": "Compass report argues Burnham can unite a highly volatile electorate with ‘shared progressive vision’ Nearly a quarter of Conservative voters are willing to switch to Labour to block Reform UK, according to a study that shows how important tactical voting is expected to be at the next election. The survey by the leftwing group Compass shows 22% of Tory voters say they would vote Labour in a two-way marginal seat against Nigel Farage’s party, potentially providing a decisive advantage to the present government at the next election. Continue reading...",
+      "url": "https://www.theguardian.com/politics/2026/nov/29/tory-voters-will-back-labour-to-block-reform-survey-finds",
+      "source": "The Guardian",
+      "published": "2026-11-29T14:03:55+00:00",
+      "image": "https://i.guim.co.uk/img/media/7521773ba2d633a233b9bfa25ed3e56ef67d746e/0_265_2077_1661/master/2077.jpg?width=140&quality=85&auto=format&fit=max&s=7807b58eb37fc3ace600bf14651c5ac2"
+    },
     {
       "title": "Iran’s currency hits grim new milestone of 3 million rials to the dollar",
       "summary": "The Iranian government has printed money to plug budget holes, amid economic crisis.",
@@ -34,23 +50,11 @@
       "source": "Al Jazeera",
       "published": "2026-11-29T13:45:06+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2022/06/000_1AJ432.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Economic boost of UK-EU reset may be half the figure forecast, Deutsche Bank says",
-      "summary": "Bank analysis suggests two elements of Andy Burnham’s deal will add 0.16% to GDP by 2040 compared with government claim of 0.34% Andy Burnham’s EU reset deal is likely to generate about half the economic benefit the government claims, according to a leading City bank. After a landmark agreement with Brussels this month, the prime minister said the reset would cut costs for businesses, keep prices down for households and create opportunities for young people worth as much as £17bn a year. Continue reading...",
-      "url": "https://www.theguardian.com/politics/2026/nov/29/uk-eu-reset-half-economic-benefit-claimed-deutsche-bank",
-      "source": "The Guardian",
-      "published": "2026-11-29T13:16:20+00:00",
-      "image": "https://i.guim.co.uk/img/media/0ae78da3f33c6ccfb2b214f6b786ad036a929db0/1241_0_6544_5235/master/6544.jpg?width=140&quality=85&auto=format&fit=max&s=7156a1e83fb105d1ae51147546fb30b1"
-    },
-    {
-      "title": "Israeli leadership rivals seek to 'bridge substantial differences' in talks",
-      "summary": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot have met after the former proposed a unity government.",
-      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-11-29T12:51:56+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
