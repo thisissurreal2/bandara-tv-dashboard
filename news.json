@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-11-29T09:30:40.205717+00:00",
+  "updated_at": "2026-11-29T09:45:33.413713+00:00",
   "national": [
+    {
+      "title": "Kronologi Suami di Jakbar Emosi Tega Tendang Istri hingga Tersungkur dari Motor",
+      "summary": "Seorang suami di Tambora, Jakarta Barat, ditangkap setelah menendang istrinya hingga jatuh dari motor. Korban mengalami luka memar dan melapor ke polisi.",
+      "url": "https://news.detik.com/berita/d-8775352/kronologi-suami-di-jakbar-emosi-tega-tendang-istri-hingga-tersungkur-dari-motor",
+      "source": "Detik",
+      "published": "2026-11-29T09:33:11+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/29/seorang-suami-di-tambora-jakarta-barat-ditangkap-setelah-menendang-istrinya-dokistimewa-1795944747328_34.jpeg?w=360&q=90"
+    },
     {
       "title": "Banjir dan Longsor di Sukabumi, Tak Ada Korban Jiwa",
       "summary": "Banjir dan longsor melanda Kabupaten Sukabumi, Jawa Barat, akibat hujan lebat. Kerusakan fasilitas umum terjadi, namun tidak ada korban jiwa.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-11-29T09:27:03+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/01/11/longsor-di-sukabumi-petugas-bantu-pengendara-yang-terjebak-1768124551268_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "8 Negara Eropa Desak Otoritas Palestina Gelar Pemilu Paling Lambat 2027",
-      "summary": "Delapan negara mendesak Otoritas Palestina untuk mengadakan pemilihan umum pada 2027. Mereka menyesalkan penundaan pemilu oleh Presiden Mahmoud Abbas.",
-      "url": "https://news.detik.com/internasional/d-8775321/8-negara-eropa-desak-otoritas-palestina-gelar-pemilu-paling-lambat-2027",
-      "source": "Detik",
-      "published": "2026-11-29T09:08:51+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2021/05/15/ilustrasi-bendera-palestina_169.jpeg?w=360&q=90"
     },
     {
       "title": "Basarnas: 20 ABK selamat dalam kebakaran KM LBN 1 di Laut Jawa",
@@ -52,9 +52,5 @@
       "image": "https://i.guim.co.uk/img/media/b9a77ff0acafa5113462214754989b05ee5eaa94/654_0_4700_3760/master/4700.jpg?width=140&quality=85&auto=format&fit=max&s=5aa95d7f3c0f3a35c0aa42658d5cf634"
     }
   ],
-  "feed_warnings": [
-    "Detik: TimeoutError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
