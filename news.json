@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T08:45:37.998430+00:00",
+  "updated_at": "2026-11-29T09:00:38.016157+00:00",
   "national": [
     {
       "title": "Polisi Pantau 2 Titik Lubang Tambang Emas Ilegal di Nanggung Bogor",
@@ -36,21 +36,25 @@
       "image": "https://i.guim.co.uk/img/media/b9a77ff0acafa5113462214754989b05ee5eaa94/654_0_4700_3760/master/4700.jpg?width=140&quality=85&auto=format&fit=max&s=5aa95d7f3c0f3a35c0aa42658d5cf634"
     },
     {
+      "title": "Zelenskyy says Ukraine respects Libya’s sovereignty after Russian ships hit",
+      "summary": "Speaking to Al Jazeera, Ukraine's president says recent attacks did not target Libya's people or ports.",
+      "url": "https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-11-29T08:30:03+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-25T135230Z_791261096_RC2D8OAE0FPC_RTRMADP_3_UKRAINE-CRISIS-RUSSIA-AIRFIELD-JETS-1795940702.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "Spaniards vote in general election with PM Sanchez in tight race",
       "summary": "The prime minister called a snap election after MPs rejected planned changes to the country's housing laws.",
       "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-11-29T08:04:28+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a68/live/2f187fb0-ebc7-11f1-9e29-3b663044d5ea.jpg"
-    },
-    {
-      "title": "Spain votes in snap election dominated by housing and immigration issues",
-      "summary": "Polls open in high-stakes general election that could bring the far right into the national government.",
-      "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-11-29T08:01:46+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-29T081016Z_2141965864_RC2KXOABTGT8_RTRMADP_3_SPAIN-ELECTION-1795939941.jpg?resize=1920%2C1440"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23db/live/6b57bb80-ebd1-11f1-b921-a7cc20e8a9fa.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
