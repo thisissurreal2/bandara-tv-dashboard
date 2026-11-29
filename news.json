@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-11-29T16:15:26.785748+00:00",
+  "updated_at": "2026-11-29T16:21:44.759185+00:00",
   "national": [
+    {
+      "title": "Prabowo mengungkap ada rencana menjatuhkannya sebelum dilantik",
+      "summary": "Presiden Prabowo Subianto mengungkapkan adanya pihak-pihak yang diduga merencanakan upaya menjatuhkan dirinya sebelum ...",
+      "url": "https://www.antaranews.com/berita/5886947/prabowo-mengungkap-ada-rencana-menjatuhkannya-sebelum-dilantik",
+      "source": "ANTARA",
+      "published": "2026-11-29T16:08:27+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/11/29/IMG_4670.jpeg"
+    },
     {
       "title": "Prabowo Sindir Profesor yang Ramal Rupiah Hancur: Kau Ingin Indonesia Kacau",
       "summary": "Presiden Prabowo Subianto menyindir profesor yang meramalkan hancurnya rupiah, menilai mereka mendoakan kesulitan bagi rakyat.",
@@ -16,17 +24,17 @@
       "source": "CNN Indonesia",
       "published": "2026-11-29T15:50:27+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/11/29/presiden-prabowo-subianto-hadiri-hut-ke-62-partai-golkar-1795961627534_169.png?w=360&q=90"
-    },
-    {
-      "title": "Isyana/Rinjani juara Syed Modi India 2026",
-      "summary": "Ganda putri Indonesia Isyana Syahira Meida/Rinjani Kwinnara Nastine menjuarai Syed Modi India International 2026 ...",
-      "url": "https://www.antaranews.com/berita/5886807/isyana-rinjani-juara-syed-modi-india-2026",
-      "source": "ANTARA",
-      "published": "2026-11-29T14:00:44+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/11/29/badminton.png"
     }
   ],
   "international": [
+    {
+      "title": "Canadian FM: We’re entering this new world in a position of strength",
+      "summary": "Canada's finance minister says his country is building bridges abroad, as US trade war drags on",
+      "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/29/canadian-fm-were-entering-this-new-world-in-a-position-of-strength?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-11-29T16:04:53+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795968275.jpg?resize=1920%2C1080&quality=80"
+    },
     {
       "title": "Sánchez’s political future hangs in balance as Spain votes in high-stakes election – Europe live",
       "summary": "The snap general election could put a far-right party in government for the first time since the country’s return to democracy in Madrid ¡Hola! Continue reading...",
@@ -34,14 +42,6 @@
       "source": "The Guardian",
       "published": "2026-11-29T16:00:12+00:00",
       "image": "https://i.guim.co.uk/img/media/fb1c608b7c2aa6174e618a0efae26b36c2b70495/500_0_5000_4001/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=82e30b1c1812c456a7d76f7edfb9d391"
-    },
-    {
-      "title": "Israeli settlers assault Spanish journalist as troops stand by",
-      "summary": "Video published by Telecinco shows a reporter pushed into a wall by a settler in Jericho as Israeli soldiers look on.",
-      "url": "https://www.aljazeera.com/news/2026/11/29/israeli-settlers-assault-spanish-journalist-as-troops-stand-by?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-11-29T15:58:52+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0c3d65-1795964261.jpg?resize=1920%2C1440"
     },
     {
       "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
