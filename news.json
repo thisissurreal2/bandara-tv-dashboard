@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T07:00:38.334482+00:00",
+  "updated_at": "2026-11-29T07:07:41.846710+00:00",
   "national": [
     {
       "title": "Panitia Ad Hoc MPR: Pernyataan Berhenti Wapres Harus Termuat dalam TAP",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db77/live/eabc95a0-eb98-11f1-bdd0-e527ae0222ff.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
