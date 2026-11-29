@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-29T17:30:34.273409+00:00",
+  "updated_at": "2026-11-29T17:45:27.015804+00:00",
   "national": [
     {
-      "title": "Polisi Amankan 172 Orang Terkait Perusakan Fasilitas di Kota Malang",
-      "summary": "Polisi amankan 172 orang terkait kerusuhan di Malang, termasuk 63 anak. Penindakan dilakukan tegas terhadap pelanggaran hukum dan perusakan fasilitas.",
-      "url": "https://news.detik.com/berita/d-8775786/polisi-amankan-172-orang-terkait-perusakan-fasilitas-di-kota-malang",
+      "title": "Legislator Gerindra Pastikan 12 Delegasi ULMWP Sudah Terbang ke Vanuatu",
+      "summary": "Anggota DPR Yan Mandenas konfirmasi 12 delegasi ULMWP terbang ke Vanuatu. Dia berharap insiden di Bandara Ngurah Rai tidak lagi diperdebatkan.",
+      "url": "https://news.detik.com/berita/d-8775791/legislator-gerindra-pastikan-12-delegasi-ulmwp-sudah-terbang-ke-vanuatu",
       "source": "Detik",
-      "published": "2026-11-29T16:45:36+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/29/kabid-humas-polda-jawa-timur-jatim-kombes-jules-abraham-abast-1795970706602_169.jpeg?w=360&q=90"
+      "published": "2026-11-29T17:01:33+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/29/anggota-dpr-ri-dapil-papua-yan-mandenas-1795929452217.jpeg?w=360&q=90"
     },
     {
       "title": "Prabowo: Kasus keracunan MBG merosot usai dugaan konspirasi terungkap",
@@ -28,33 +28,29 @@
   ],
   "international": [
     {
+      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+      "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
+      "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-11-29T17:36:28+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5ba/live/2acf5a20-ec10-11f1-91ad-8d4d8e136525.jpg"
+    },
+    {
+      "title": "Rescuers save over 1,000 refugees and migrants off Greece’s Crete",
+      "summary": "Two die in a shipwreck as hundreds shelter outdoors ahead of heavy rain and gale-force winds.",
+      "url": "https://www.aljazeera.com/news/2026/11/29/rescuers-save-over-1000-refugees-and-migrants-off-greeces-crete?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-11-29T17:35:01+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-29T162411Z_1681176072_RC2QXOAOV4ZO_RTRMADP_3_MIGRATION-GREECE-1795970242.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "Sánchez’s political future hangs in balance as Spain votes in high-stakes election – Europe live",
       "summary": "The snap general election could put a far-right party in government for the first time since the country’s return to democracy in Madrid Meanwhile, our Spain correspondent Sam Jones and I spent our day talking to voters ahead of today’s vote. Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-11-29T17:24:10+00:00",
+      "published": "2026-11-29T17:34:04+00:00",
       "image": "https://i.guim.co.uk/img/media/fb1c608b7c2aa6174e618a0efae26b36c2b70495/500_0_5000_4001/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=82e30b1c1812c456a7d76f7edfb9d391"
-    },
-    {
-      "title": "What voters in Madrid say they want from Spain’s election",
-      "summary": "Voters in Madrid are queuing to cast their ballots in Spain’s general election.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/what-voters-in-madrid-say-they-want-from-spains-election?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-11-29T16:51:23+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795970994.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-      "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
-      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-11-29T14:47:03+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
