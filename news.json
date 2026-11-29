@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T07:45:28.879097+00:00",
+  "updated_at": "2026-11-29T08:00:40.885362+00:00",
   "national": [
     {
       "title": "Kasus Ojol yang Lawan Arah 'Tanduk' Petugas Dishub di Jaktim Berakhir Damai",
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/a53ac149c39c41c998fa98053ccaacf5a4725460/681_0_6830_5464/master/6830.jpg?width=140&quality=85&auto=format&fit=max&s=0f6659e9129ff5d3702d82c211931446"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
