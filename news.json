@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-11-29T11:30:33.974326+00:00",
+  "updated_at": "2026-11-29T11:45:25.036937+00:00",
   "national": [
+    {
+      "title": "Satu Warga Tewas Ditabrak Polisi saat Ricuh di Rumah Penganiaya Silva",
+      "summary": "Anggota Polres Malang berinisial RAA jadi tersangka dalam kasus kecelakaan maut saat ratusan orang menggeruduk rumah CAN (16), pelaku penganiaya Silva.",
+      "url": "https://www.cnnindonesia.com/nasional/20261129180500-12-1432964/satu-warga-tewas-ditabrak-polisi-saat-ricuh-di-rumah-penganiaya-silva",
+      "source": "CNN Indonesia",
+      "published": "2026-11-29T11:38:35+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/29/anggota-polres-malang-jadi-tersangka-tabrak-warga-malang-saat-bentrok-di-rumah-pembully-1795950284662_169.png?w=360&q=90"
+    },
     {
       "title": "Mardani PKS Sebut Mufakat Pemilihan Cawapres Bagus, Ungkit Saran Pakar",
       "summary": "Mardani Ali Sera menilai musyawarah untuk mufakat dalam pemilihan wapres di MPR merupakan opsi yang bagus. Keputusan mekanisme pemilihan akan diambil pekan ini.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-11-29T11:16:22+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2025/01/21/mardani-ali-sera_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Pramono Sebut Kepastian Hukum Jadi Fondasi Jakarta Kota Global",
-      "summary": "Snergi antara Pemprov DKI Jakarta dan Kejaksaan penting untuk memastikan penyelenggaraan pemerintahan serta pembangunan berjalan sesuai ketentuan hukum.",
-      "url": "https://www.cnnindonesia.com/nasional/20261129172327-25-1432956/pramono-sebut-kepastian-hukum-jadi-fondasi-jakarta-kota-global",
-      "source": "CNN Indonesia",
-      "published": "2026-11-29T11:15:27+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/11/29/pemprov-dki-1795948020026_169.png?w=360&q=90"
     },
     {
       "title": "Tim pencari susur Sungai Serayu cari dua korban longsor Banjarnegara",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
