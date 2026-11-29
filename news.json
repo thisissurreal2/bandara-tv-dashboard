@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T17:00:37.357172+00:00",
+  "updated_at": "2026-11-29T17:15:28.002885+00:00",
   "national": [
     {
       "title": "Polisi Amankan 172 Orang Terkait Perusakan Fasilitas di Kota Malang",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Sánchez’s political future hangs in balance as Spain votes in high-stakes election – Europe live",
+      "summary": "The snap general election could put a far-right party in government for the first time since the country’s return to democracy Spain correspondent So, let’s do a bit of electoral maths. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
+      "source": "The Guardian",
+      "published": "2026-11-29T17:05:27+00:00",
+      "image": "https://i.guim.co.uk/img/media/fb1c608b7c2aa6174e618a0efae26b36c2b70495/500_0_5000_4001/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=82e30b1c1812c456a7d76f7edfb9d391"
+    },
+    {
       "title": "What voters in Madrid say they want from Spain’s election",
       "summary": "Voters in Madrid are queuing to cast their ballots in Spain’s general election.",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/what-voters-in-madrid-say-they-want-from-spains-election?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-11-29T16:51:23+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795970994.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "US travelers face busy airports and foul weather as Thanksgiving weekend ends",
-      "summary": "Officials estimate more than 17 million passengers will have been screened over holiday period affected by the weather The chaotic Thanksgiving travel weekend headed toward a close on Sunday as US travelers faced possible foul weather and lingering worries about recent technology failures while they headed home after the national holiday. Threatening weather awaited some. A low pressure system was expected to bring rainfall and thunderstorms across the eastern US into Monday, with heavy rainfall possible by Monday along the west coast and parts of the south, the National Weather Service warned. Rain, gusty winds, possible snow and scattered thunderstorms were forecast across the midwest. East coast travelers who got a late start on Sunday risked heading home in steady rain and snarled traffic. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/nov/29/thanksgiving-travel-weekend",
-      "source": "The Guardian",
-      "published": "2026-11-29T16:39:45+00:00",
-      "image": "https://i.guim.co.uk/img/media/a279bacb0acba91b9799d336d4e55cc473e6a803/317_0_2858_2287/master/2858.jpg?width=140&quality=85&auto=format&fit=max&s=f320372b632fc69af3f97c49ebba55c5"
     },
     {
       "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
