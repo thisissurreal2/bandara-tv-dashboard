@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T20:30:35.011182+00:00",
+  "updated_at": "2026-11-29T20:45:30.477073+00:00",
   "national": [
     {
       "title": "Bocah di Labusel Ditemukan Tewas Terkubur, Diduga Dibunuh Ortu",
@@ -29,10 +29,10 @@
   "international": [
     {
       "title": "Voting closes in Spain as poll puts rightwing parties on course for potential majority – Europe live",
-      "summary": "The snap general election could put a far-right party in government for the first time since the country’s return to democracy in Madrid Meanwhile, our Spain correspondent Sam Jones and I spent our day talking to voters ahead of today’s vote. Continue reading...",
+      "summary": "The snap general election could put a far-right party in government for the first time since the country’s return to democracy Follow official results on our interactive tool in Madrid Meanwhile, our Spain correspondent Sam Jones and I spent our day talking to voters ahead of today’s vote. Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-11-29T20:19:22+00:00",
+      "published": "2026-11-29T20:37:27+00:00",
       "image": "https://i.guim.co.uk/img/media/fb1c608b7c2aa6174e618a0efae26b36c2b70495/500_0_5000_4001/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=82e30b1c1812c456a7d76f7edfb9d391"
     },
     {
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5ba/live/2acf5a20-ec10-11f1-91ad-8d4d8e136525.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
