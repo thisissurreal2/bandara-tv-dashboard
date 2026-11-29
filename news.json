@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T21:00:38.245309+00:00",
+  "updated_at": "2026-11-29T21:15:36.915351+00:00",
   "national": [
     {
       "title": "Bocah di Labusel Ditemukan Tewas Terkubur, Diduga Dibunuh Ortu",
@@ -28,32 +28,32 @@
   ],
   "international": [
     {
-      "title": "Spanish general election 2026: live results",
-      "summary": "Voters in Spain went to the polls on Sunday for a snap general election called by the Socialist prime minister, Pedro Sánchez. Latest reaction and analysis Elections were held on Sunday for both houses of parliament: the senate and the congress of deputies. Congress, the lower house, is the more powerful of the two. After an election, a prime minister and government are chosen by means of an investiture debate in the 350-seat congress. If a prime ministerial candidate fails to secure an absolute majority in the first round – 176 votes or more – a second round is held 48 hours later in which only a simple majority (more yes votes than no votes) is needed. Continue reading...",
-      "url": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
+      "title": "Spain’s rightwing parties closing on parliamentary majority, partial results show – Europe live",
+      "summary": "With 50% of votes counted, PP and Vox expected to clear 176 seats required for majority, ending Sánchez’s eight-year rule as Socialist prime minister Follow official results on our interactive tool in Madrid Meanwhile, our Spain correspondent Sam Jones and I spent our day talking to voters ahead of today’s vote. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-11-29T20:49:00+00:00",
-      "image": "https://i.guim.co.uk/img/media/7758e7119b60e238dddc8ffffcb7c444a0365a32/625_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=062b518bf8984d93d71b9e3d9d8ab65a"
+      "published": "2026-11-29T21:07:14+00:00",
+      "image": "https://i.guim.co.uk/img/media/fb1c608b7c2aa6174e618a0efae26b36c2b70495/500_0_5000_4001/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=82e30b1c1812c456a7d76f7edfb9d391"
     },
     {
-      "title": "Gunmen kill 11 coal miners in southwestern Pakistan",
-      "summary": "The killings in Balochistan province come amid a wave of violence against workers in the resource-rich region.",
-      "url": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-11-29T20:17:47+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/09/14164043-1788908160.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
-      "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
-      "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+      "title": "Harry Styles fan injured after falling from balcony at concert",
+      "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
+      "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-11-29T17:36:28+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5ba/live/2acf5a20-ec10-11f1-91ad-8d4d8e136525.jpg"
+      "published": "2026-11-29T21:00:57+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee43/live/e511b200-ec35-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
+      "title": "Can new champion Kimi Antonelli overtake F1 legend Lewis Hamilton?",
+      "summary": "Formula One’s youngest world champion, Kimi Antonelli, won Sunday’s Qatar Grand Prix.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/can-new-champion-kimi-antonelli-overtake-f1-legend-lewis-hamilton?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-11-29T20:55:32+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795985711.jpg?resize=1200%2C675"
     }
   ],
   "feed_warnings": [
-    "Detik: URLError",
+    "Detik: TimeoutError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
