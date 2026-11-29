@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T11:00:38.022942+00:00",
+  "updated_at": "2026-11-29T11:15:29.516604+00:00",
   "national": [
     {
       "title": "Anggota Polres Malang Tersangka Kecelakaan, Polda Jatim: Tak Ada Impunitas",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Bondi Beach attack hero receives Australia’s highest bravery award",
-      "summary": "Governor-General Sam Mostyn says Ahmed al-Ahmed awarded Cross of Valour for displaying 'the most conspicuous courage'.",
-      "url": "https://www.aljazeera.com/news/2026/11/29/bondi-beach-attack-hero-receives-australias-highest-bravery-award?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-11-29T10:38:29+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2025/12/AFP__20251216__889N8ZU__v2__HighRes__TopshotAustraliaAttackBondi-1765865758.jpg?resize=1920%2C1440"
+      "title": "Labour consider charging licence fee to Netflix viewers, reports say – UK politics live",
+      "summary": "Subscribers to streaming services may have to pay £180 annual fee in Labour bid to boost BBC finances Powell acknowledged that while the marked academic testing scores of British schools over the past decade had gone up, “the disadvantage gaps has not narrowed at all”. She highlights the one million NEETs, (not in education, employment or training) educated in the decade since Michael Gove’s reforms which shifted schooling focus towards traditional subject knowledge and stricter assessments. And that’s why we want to reconnect our young people, make school admissible, and give them a chance to really find their passions, get hands on, as well as develop that knowledge and skills. I meet young people all the time, who say to me, that coming to school, to do something like engineering, or construction, gives them a real sense of achievement, and then they go on to engage with their maths and English alongside that, because they’re coming to school motivated and engaged. This is about raising standards, in more subjects, and giving young people more pathways and more options to success. There will be more focus on vocational subjects and creative subjects like drama and design Those subjects will be elevated back into a higher status in the curriculum on par with academic subjects “School’s academic ratings are going to be judged also on when they’re teaching non-academic subjects” Some content and topics will be removed from science and geography courses “It’s the view of the experts that we have got an overcrowded curriculum, and so we have taken some difficult decisions in some subjects, science, geography, particularly GCSE, where they are very overcrowded” New curriculum is “more coherent” “It’s better sequenced with better progression throughout and we have reduced the content so that teachers aren’t having to rush through” Continue reading...",
+      "url": "https://www.theguardian.com/politics/live/2026/nov/29/labour-bbc-iplayer-licence-fee-netflix-disney-amazon-prime-education-misinformation-curriculum-latest-news-updates",
+      "source": "The Guardian",
+      "published": "2026-11-29T11:02:34+00:00",
+      "image": "https://i.guim.co.uk/img/media/3a8dc8b18745c4dea36521fcb73d02b8f957bd98/334_0_2662_2129/master/2662.jpg?width=140&quality=85&auto=format&fit=max&s=85d398cf981e02ecdacb2f0fce199d3b"
     },
     {
-      "title": "Spain voting in election that could put far right in power for first time since Franco",
-      "summary": "Socialist PM Pedro Sánchez’s high-stakes gamble could end in defeat to a coalition including the far-right Vox Spaniards are voting in a high-stakes snap general election that could put a far-right party in government for the first time since the country’s return to democracy after the death of Gen Francisco Franco in 1975. Although the next election was not due until summer next year, Spain’s socialist prime minister, Pedro Sánchez, called the vote in October after three rightwing and far-right parties voted down the emergency legislation that his government had proposed to address the country’s housing crisis . Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
-      "source": "The Guardian",
-      "published": "2026-11-29T10:34:59+00:00",
-      "image": "https://i.guim.co.uk/img/media/b9a77ff0acafa5113462214754989b05ee5eaa94/654_0_4700_3760/master/4700.jpg?width=140&quality=85&auto=format&fit=max&s=5aa95d7f3c0f3a35c0aa42658d5cf634"
+      "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
+      "summary": "A woman was killed when Russian aerial bombs hit Zaporizhzhia's city centre, says local governor.",
+      "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-11-29T10:50:38+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0bf6f7-1795946231.jpg?resize=1920%2C1440"
     },
     {
       "title": "Israeli leadership rivals hold talks to break election deadlock",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
