@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-11-29T12:15:28.995953+00:00",
+  "updated_at": "2026-11-29T12:30:40.100319+00:00",
   "national": [
+    {
+      "title": "Pohon Tumbang Timpa Kafe di Sempur Bogor, 3 Pengunjung Terluka",
+      "summary": "Hujan deras di Bogor menyebabkan pohon tumbang menimpa kafe, melukai tiga pengunjung. Beberapa pohon tumbang juga dilaporkan di lokasi lain.",
+      "url": "https://news.detik.com/berita/d-8775546/pohon-tumbang-timpa-kafe-di-sempur-bogor-3-pengunjung-terluka",
+      "source": "Detik",
+      "published": "2026-11-29T12:26:06+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/29/pohon-tumbang-di-sempur-bogor-1795955131220_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Polda Lampung Siagakan 1.672 Personel Buat Amankan Kongres HMI",
       "summary": "Polda Lampung menyiagakan 1.672 personel untuk mengamankan rangkaian Kongres Himpunan Mahasiswa Islam ke-33 dan Musyawarah Nasional Korps HMI-Wati ke-26.",
@@ -10,25 +18,17 @@
       "image": "https://akcdn.detik.net.id/visual/2026/11/10/ilustrasi-polisi-1794309378340_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Identitas Wanita Tewas Terbungkus Sarung di Bogor Pelajar Asal Bekasi",
-      "summary": "Polres Bogor mengungkap identitas wanita tewas terbungkus sarung di Bogor. Korban merupakan pelajar asal Bekasi.",
-      "url": "https://news.detik.com/berita/d-8775523/identitas-wanita-tewas-terbungkus-sarung-di-bogor-pelajar-asal-bekasi",
-      "source": "Detik",
-      "published": "2026-11-29T11:56:40+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/25/penemuan-mayat-wanita-di-gunung-putri-bogor-dokistimewa-1795617397444_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Indonesia tutup Prakualifikasi Piala Asia dengan kalahkan Fiji 73-72",
-      "summary": "Tim nasional bola basket Indonesia menutup Putaran Kedua Prakualifikasi Piala Asia 2029 FIBA di MBank Arena, ...",
-      "url": "https://www.antaranews.com/berita/5886591/indonesia-tutup-prakualifikasi-piala-asia-dengan-kalahkan-fiji-73-72",
+      "title": "Tekuk Persib 2-1, Persita ke peringkat kedua Super League 2026/2027",
+      "summary": "Persita Tangerang naik ke peringkat dua klasemen sementara Super League 2026/2027 setelah menekuk Persib 2-1 ...",
+      "url": "https://www.antaranews.com/berita/5886639/tekuk-persib-2-1-persita-ke-peringkat-kedua-super-league-2026-2027",
       "source": "ANTARA",
-      "published": "2026-11-29T11:30:39+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/11/29/1000613957.jpg"
+      "published": "2026-11-29T12:03:10+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/11/29/hok.jpg"
     }
   ],
   "international": [
     {
-      "title": "Labour consider charging licence fee to Netflix viewers, reports say – UK politics live",
+      "title": "Labour consider charging licence fee to Netflix viewers, reports say – as it happened",
       "summary": "Subscribers to streaming services may have to pay £180 annual fee in Labour bid to boost BBC finances I’ll wrap up the blog there for now: Users of streaming services like Netflix, Amazon Prime and Disney+ may have to pay for the BBC licence fee – even if they don’t use the public broadcaster – according to reports saying the government is considering the funding model change to help secure the BBC’s future Education Secretary Lucy Powell was not drawn on the reports but said Culture Secretary Lisa Nandy was looking at several options for BBC funding The change will be announced before Christmas, and could apply as early as 2028, reports The Times About 23% of British households failed to pay the £180 licence fee last year The BBC however is still the most-used media organisation in the UK, reaching over 93% of British households Continue reading...",
       "url": "https://www.theguardian.com/politics/live/2026/nov/29/labour-bbc-iplayer-licence-fee-netflix-disney-amazon-prime-education-misinformation-curriculum-latest-news-updates",
       "source": "The Guardian",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
