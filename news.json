@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-11-29T23:00:43.606559+00:00",
+  "updated_at": "2026-11-29T23:15:28.514360+00:00",
   "national": [
+    {
+      "title": "Prabowo Sebut Listyo Sigit Rancang Makar Sebelum Pelantikan Presiden",
+      "summary": "Presiden Prabowo menuduh Listyo Sigit merancang strategi untuk menjatuhkannya sebelum pelantikan. Ia menyebut adanya dugaan makar dan penyadapan.",
+      "url": "https://www.cnnindonesia.com/nasional/20261130060142-32-1433022/prabowo-sebut-listyo-sigit-rancang-makar-sebelum-pelantikan-presiden",
+      "source": "CNN Indonesia",
+      "published": "2026-11-29T23:12:57+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/02/13/presiden-prabowo-subianto-bersama-kapolri-listyo-sigit-prabowo-dan-kepala-bgn-dadan-hindayana-membuka-groundbreaking-satuan-pe-1770956215345_169.png?w=360&q=90"
+    },
     {
       "title": "Pemotor di Muaro Jambi Tewas Usai Tabrak Truk Berhenti, Sopir Kabur",
       "summary": "Seorang pemotor bernama Alhusaini tewas setelah menabrak truk yang berhenti di Muaro Jambi. Sopir truk melarikan diri usai kecelakaan.",
@@ -16,14 +24,6 @@
       "source": "ANTARA",
       "published": "2026-11-29T21:19:15+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/11/30/1002209017.jpg"
-    },
-    {
-      "title": "Prabowo Bongkar Listyo Sigit: Ingin Bunuh Dirinya-Jatuhkan Pemerintah",
-      "summary": "Presiden Prabowo Subianto mengungkap sejumlah dugaan terhadap Listyo Sigit Prabowo (LSP) dalam pidatonya di puncak HUT ke-62 Partai Golkar.",
-      "url": "https://www.cnnindonesia.com/nasional/20261129223953-32-1433011/prabowo-bongkar-listyo-sigit-ingin-bunuh-dirinya-jatuhkan-pemerintah",
-      "source": "CNN Indonesia",
-      "published": "2026-11-29T15:50:27+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/11/29/presiden-prabowo-subianto-hadiri-hut-ke-62-partai-golkar-1795961627534_169.png?w=360&q=90"
     }
   ],
   "international": [
@@ -32,16 +32,16 @@
       "summary": "PP and Vox clear 176 seats required for majority, ending Sánchez’s eight-year rule as Socialist prime minister Follow official results on our interactive tool in Madrid Meanwhile, our Spain correspondent Sam Jones and I spent our day talking to voters ahead of today’s vote. Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-11-29T22:49:28+00:00",
+      "published": "2026-11-29T23:08:59+00:00",
       "image": "https://i.guim.co.uk/img/media/fffe6eab3eccfbdab3d574466379db1bccc15700/370_0_3703_2963/master/3703.jpg?width=140&quality=85&auto=format&fit=max&s=6dc6158340b011a3ac5d606ad8423f5a"
     },
     {
-      "title": "Bukele threatens Haitian gang members if they do not surrender",
-      "summary": "The Salvadoran president warns gangs to disarm and return missing technicians, or 'what comes next won't be pretty'.",
-      "url": "https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender?traffic_source=rss",
+      "title": "Formula 1 fans say it’s ‘worthwhile spending the money’",
+      "summary": "Formula 1 fans told Al Jazeera the cost of attending this year’s Qatar Grand Prix was ‘reasonable.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/formula-1-fans-say-its-worthwhile-spending-the?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-11-29T22:18:21+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0c8927e929d-1795983655.jpg?resize=1920%2C1440"
+      "published": "2026-11-29T23:08:20+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795993692.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/383d/live/c25c24c0-ec30-11f1-8af5-9744093ca9e9.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
