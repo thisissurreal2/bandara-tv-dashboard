@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T22:15:29.029150+00:00",
+  "updated_at": "2026-11-30T22:30:43.396821+00:00",
   "national": [
     {
       "title": "Berbekal Proposal Ormas, Pemuda Peras Pemilik Toko di Balikpapan",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Powell takes aim at Gove’s legacy with sweeping changes to education in England",
+      "summary": "The education secretary’s proposals have garnered criticism amid fears they will reverse some recent successes in the Pisa international rankings In proposing the biggest changes to the English curriculum in over a decade, Lucy Powell has one particular predecessor in her sights. “Michael Gove was the future once,” she told MPs on Monday, referring to a man who left the office she now occupies over a decade ago. “Now he wants us to rest on our laurels.” Continue reading...",
+      "url": "https://www.theguardian.com/education/2026/nov/30/powell-education-curriculum-analysis-gove-legacy",
+      "source": "The Guardian",
+      "published": "2026-11-30T22:23:38+00:00",
+      "image": "https://i.guim.co.uk/img/media/dc1312c0d0a5bd49e96d9b385c7115513f1dae41/212_0_2501_2001/master/2501.jpg?width=140&quality=85&auto=format&fit=max&s=93bcc4b9d69ea1f8d71371456ffc2eaf"
+    },
+    {
       "title": "Kim Jong Un to visit China, says state media",
       "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
       "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-11-30T22:11:04+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg"
-    },
-    {
-      "title": "Top Democrat accuses House Republicans of ‘trying to bury’ Jensen Huang ‘scandal’ – US politics live",
-      "summary": "Hakeem Jeffries comment comes on eve of closed-door questioning of reinstalled Nvidia CEO whose affair with alleged Chinese spy caused uproar Sign up for the Breaking News US email Ahead of Melania Trump’s event welcoming children adopted from foster care and military children later today, the press pool today got a preview of the first lady’s Christmas decorations. This includes the customary gingerbread house, modelled as the White House. This time, however, it is also a tribute to the bee hive the first lady unveiled earlier this year. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
-      "source": "The Guardian",
-      "published": "2026-11-30T22:04:31+00:00",
-      "image": "https://i.guim.co.uk/img/media/64ba8040e817c66db39566be7cfba8bd01500879/203_0_2828_2262/master/2828.jpg?width=140&quality=85&auto=format&fit=max&s=936c2a1b58ad1248c4ca5f41e865e25f"
     },
     {
       "title": "Nine nations sign charter for world’s first global defence bank",
@@ -53,8 +53,11 @@
     }
   ],
   "feed_warnings": [
-    "ANTARA: URLError",
+    "ANTARA: TimeoutError",
     "ANTARA: no fresh stories",
-    "ANTARA: keeping previous story"
+    "Detik: TimeoutError",
+    "Detik: no fresh stories",
+    "ANTARA: keeping previous story",
+    "Detik: keeping previous story"
   ]
 }
