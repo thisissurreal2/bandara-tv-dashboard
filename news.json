@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-11-30T15:45:27.862140+00:00",
+  "updated_at": "2026-11-30T16:00:42.828880+00:00",
   "national": [
+    {
+      "title": "KPK Tahan 3 Tersangka Korupsi Pengadaan Fiktif di BUMN",
+      "summary": "KPK menahan tiga tersangka kasus dugaan korupsi pengadaan barang dan jasa fiktif di lingkungan Telkom Group tahun 2017-2018.",
+      "url": "https://www.cnnindonesia.com/nasional/20261130215725-12-1433441/kpk-tahan-3-tersangka-korupsi-pengadaan-fiktif-di-bumn",
+      "source": "CNN Indonesia",
+      "published": "2026-11-30T15:50:00+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/06/12/pengungkapan-suap-audit-laporan-keuangan-di-kabupaten-muara-enim-1781244746815_169.jpeg?w=360&q=90"
+    },
     {
       "title": "MenPPPA Ingin Revisi UU Perlindungan Anak Segera Dibahas: Harus Ada Penyesuaian",
       "summary": "Menteri PPPA Arifah Fauzi dukung revisi UU Perlindungan Anak dan SPPA. Ia menekankan pentingnya penyesuaian regulasi dengan kondisi saat ini.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-11-30T15:27:24+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/08/08/menteri-pemberdayaan-perempuan-dan-perlindungan-anak-pppa-arifah-fauzi-dokistimewa-1786189553904_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Yusril: Rutan Mako Brimob Tempat yang Tepat untuk Menahan Listyo",
-      "summary": "Menko Kumham Imipas, Yusril Ihza Mahendra, merespons isu ancaman ke Listyo Sigit dan menyatakan Rutan Mako Brimob adalah tempat yang tepat untuk menahan Listyo.",
-      "url": "https://www.cnnindonesia.com/nasional/20261130213833-12-1433435/yusril-rutan-mako-brimob-tempat-yang-tepat-untuk-menahan-listyo",
-      "source": "CNN Indonesia",
-      "published": "2026-11-30T15:15:00+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/11/30/menko-kumham-imipas-sebut-kasus-dugaan-makar-terindikasi-terkait-penindakan-pembalakan-dan-tambang-liar-1796042222241_169.jpeg?w=360&q=90"
     },
     {
       "title": "Yusril sebut dugaan makar terhadap Prabowo terkait tambang ilegal",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
-      "title": "Rihanna opens up about ‘terrifying’ shooting at LA home",
-      "summary": "The singer said she and her children were ‘lucky to still be here’ after March shooting at their Beverly Hills mansion Rihanna has spoken out for the first time about the March shooting at her Los Angeles home, describing the incident as “traumatic”. In a conversation with the Barbados prime minister, Mia Amor Mottley, to mark 60 years of the country’s independence, the singer recalled a “terrifying” ordeal with bullets flying inches from her face. Continue reading...",
-      "url": "https://www.theguardian.com/music/2026/nov/30/rihanna-shooting-los-angeles-home",
+      "title": "ICE agent dragged man from California grocery store like ‘a dog’, witness says",
+      "summary": "Witnesses say ICE agent sprayed them with a chemical substance as they tried to stop arrest of a grocery store worker A masked federal immigration officer dragged a worker from inside a California grocery store like “a dog” and sprayed two people clinging on to him in an effort to stop the arrest with a chemical substance, witnesses said. The Sunday morning incident at Fiesta Market, a Mexican grocery store in Lamont, near Bakersfield, was captured on video and posted on social media by the activist group StopIceNet. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/ice-dragged-man-california",
       "source": "The Guardian",
-      "published": "2026-11-30T15:39:07+00:00",
-      "image": "https://i.guim.co.uk/img/media/9a9d27f705b18605faed620977d9eaf82e6db23b/476_0_4287_3429/master/4287.jpg?width=140&quality=85&auto=format&fit=max&s=11c48f277d68ec9cbbbe10ba80801ad5"
+      "published": "2026-11-30T15:54:36+00:00",
+      "image": "https://i.guim.co.uk/img/media/cfd5e84091274f4ab5297cb47037cf8cb109d0da/161_0_2044_1636/master/2044.jpg?width=140&quality=85&auto=format&fit=max&s=5d39a8fded14e6c4bd80d60ea9f682e7"
     },
     {
-      "title": "Security shake-up in Iran hints at consolidation of power by supreme leader",
-      "summary": "New positions are created within the security council, while the Ministry of Intelligence is heading for an overhaul.",
-      "url": "https://www.aljazeera.com/news/2026/11/30/security-shake-up-in-iran-hint-at-consolidation-of-power-by-supreme-leader?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-11-30T15:22:27+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/reuters_6ae2f0b7-1793257655.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
-      "summary": "Banning reports about the impact of attacks on critical infrastructure was unlikely to be effective, critics say.",
-      "url": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss",
+      "title": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss",
+      "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
+      "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-11-30T14:28:39+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e4e/live/42f9ab40-eccf-11f1-99b6-a35a62fa4264.jpg"
+      "published": "2026-11-30T15:46:43+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba17/live/1999d790-ecbe-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "title": "Lebanon detains Syrian general wanted over 2013 Ghouta chemical attacks",
+      "summary": "Bassam al-Hassan faces a French arrest warrant for war crimes charges over his alleged role in 2013 attacks.",
+      "url": "https://www.aljazeera.com/news/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-11-30T15:35:47+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/getty_6b0d96229f-1796052514.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
