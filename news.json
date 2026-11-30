@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-11-30T13:00:42.017544+00:00",
+  "updated_at": "2026-11-30T13:15:30.250793+00:00",
   "national": [
     {
-      "title": "Kondisi Terkini Listyo Sigit di Rutan Mako Brimob",
-      "summary": "Listyo Sigit Prabowo mendekam di Rumah Tahanan Mako Brimob.",
-      "url": "https://www.cnnindonesia.com/nasional/20261130184543-16-1433396/kondisi-terkini-listyo-sigit-di-rutan-mako-brimob",
+      "title": "Yusril Sebut Dugaan Makar Terkait Penertiban Tambang dan Hutan Liar",
+      "summary": "Menkopolhukam Yusril Ihza Mahendra ungkap dugaan makar terkait penegakan hukum pembalakan dan tambang liar.",
+      "url": "https://www.cnnindonesia.com/nasional/20261130195141-32-1433420/yusril-sebut-dugaan-makar-terkait-penertiban-tambang-dan-hutan-liar",
       "source": "CNN Indonesia",
-      "published": "2026-11-30T12:53:54+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/11/30/thumbnail-video-1796039410274_169.jpeg?w=360&q=90"
+      "published": "2026-11-30T13:13:28+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/30/menko-kumham-imipas-sebut-kasus-dugaan-makar-terindikasi-terkait-penindakan-pembalakan-dan-tambang-liar-1796042222241_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Polri Ungkap Perkembangan Penyidikan Pidana Kasus Makar Usai Listyo Dipecat",
-      "summary": "Polri memecat mantan Kapolri Listyo Sigit Prabowo melalui sidang etik. Proses penyidikan dugaan makar juga terus berjalan.",
-      "url": "https://news.detik.com/berita/d-8777126/polri-ungkap-perkembangan-penyidikan-pidana-kasus-makar-usai-listyo-dipecat",
+      "title": "Pasha Ungu Usul Ada 'Penjara Sekolah' untuk Cegah Bullying",
+      "summary": "Anggota DPR Pasha Ungu usulkan penjara sekolah untuk cegah kekerasan. Edukasi rutin dan penyuluhan diharapkan bangun kesadaran anak terhadap perundungan.",
+      "url": "https://news.detik.com/berita/d-8777172/pasha-ungu-usul-ada-penjara-sekolah-untuk-cegah-bullying",
       "source": "Detik",
-      "published": "2026-11-30T12:21:26+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/25/sidang-etik-polri-tersangka-su-kasus-penyadapan-dan-makar-ditunda-1795588790891_169.jpeg?w=360&q=90"
+      "published": "2026-11-30T13:07:45+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/02/03/pasha-ungu-saat-rapat-komisi-viii-dpr-1770128078473_169.jpeg?w=360&q=90"
     },
     {
       "title": "Polri pecat Jenderal LSP diduga perintahkan penyadapan",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Burnham to face liaison committee as report says tactical voting could deliver 300-seat progressive majority – UK politics live",
-      "summary": "PM has not talked about electoral reform since party conference speech, when he said he would set up commission on PR Andy Burnham will use his debut appearance before the Commons liaison committee this afternoon to raise concerns about the speed at which advanced artificial intelligence technology is moving, Downing Street said. At the morning lobby briefing, the PM’s spokesperson said: The prime minister will address the liaison committee this afternoon on how fast frontier AI is advancing and what that means for safety. He’ll set out the path towards our G20 presidency, where AI will be one of the main focuses. It’s not that we don’t care about the environment. I’ve always been an environmentalist. I really do care about clean rivers. I really do care about habitat protection in the countryside. I really, genuinely do care about these things. Continue reading...",
-      "url": "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates",
+      "title": "Pedro Sánchez resigns as leader of Spain’s Socialist party after election defeat – Europe live",
+      "summary": "Sánchez lost majority to rightwing parties in snap election after eight years in office Spain’s rightwing parties win majority, ending Sánchez era Sánchez also repeated his upbeat message of hope at the end of his address there: “ I know that Spain will once again find the path toward progress. I will no longer be at the helm, but I will be present for every just cause, for every struggle for equality. Because this ending is also a beginning – and today is the first day of that new start. That is all.” Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
       "source": "The Guardian",
-      "published": "2026-11-30T12:51:54+00:00",
-      "image": "https://i.guim.co.uk/img/media/3997e4185036c6620eb0e6f8a6b2c73d3e89dda8/249_0_4449_3560/master/4449.jpg?width=140&quality=85&auto=format&fit=max&s=c6f91e5cdb6593aa7a9605ea5d99040d"
+      "published": "2026-11-30T13:05:31+00:00",
+      "image": "https://i.guim.co.uk/img/media/35ff105f6dfce863d01926f8f889e0fd9b517786/793_204_2754_2203/master/2754.jpg?width=140&quality=85&auto=format&fit=max&s=1f36cda9e05b361965fb33cddc5a8e2b"
     },
     {
       "title": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1796040515.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
