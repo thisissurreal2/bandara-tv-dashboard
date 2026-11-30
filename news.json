@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-11-30T04:00:35.742164+00:00",
+  "updated_at": "2026-11-30T04:15:28.214811+00:00",
   "national": [
+    {
+      "title": "Komisi VII DPR dorong penguatan keamanan siber industri nasional",
+      "summary": "Wakil Ketua Komisi VII DPR RI Chusnunia mendorong penguatan infrastruktur keamanan siber, kemandirian teknologi, dan ...",
+      "url": "https://www.antaranews.com/berita/5887455/komisi-vii-dpr-dorong-penguatan-keamanan-siber-industri-nasional",
+      "source": "ANTARA",
+      "published": "2026-11-30T03:59:29+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/11/26/1001395201.jpg"
+    },
     {
       "title": "8 Saksi Dihadirkan dalam Sidang Etik Listyo Sigit Hari Ini",
       "summary": "Sidang etik Polri berlanjut meski mantan Kapolri Listyo Sigit kembali tidak hadir. Delapan saksi dari Polri dihadirkan untuk pemeriksaan.",
@@ -16,14 +24,6 @@
       "source": "CNN Indonesia",
       "published": "2026-11-30T03:54:35+00:00",
       "image": "https://akcdn.detik.net.id/visual/2019/10/05/41541552-0922-4275-bac7-f8d2cdb6a842_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Tiga truk kontainer terlibat kecelakaan beruntun di Cakung Jaktim",
-      "summary": "Kecelakaan beruntun yang melibatkan tiga truk kontainer dan satu dump truck terjadi di perempatan Cakung, Jalan Raya ...",
-      "url": "https://www.antaranews.com/berita/5887367/tiga-truk-kontainer-terlibat-kecelakaan-beruntun-di-cakung-jaktim",
-      "source": "ANTARA",
-      "published": "2026-11-30T03:04:59+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/11/30/InShot_20261130_094113226.jpg"
     }
   ],
   "international": [
@@ -44,7 +44,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg"
     },
     {
-      "title": "Right-wing figures hail Spain election as Le Pen celebrates ‘patriotic wave’ sweeping Europe",
+      "title": "Rightwing figures hail Spain election as Le Pen celebrates ‘patriotic wave’ sweeping Europe",
       "summary": "French presidential frontrunner among the loudest voices proclaiming the triumph of the People’s party and Vox as sign of the right’s rise across the EU Spain’s rightwing parties win majority, ending Sánchez era Rightwing leaders across Europe have leapt on the victory of the People’s party (PP) and Vox in Spain’s general election as a signal of a “patriotic wave” set to sweep across the continent, as they look ahead to major elections in some of the EU’s largest countries over the next 12 months. Marine Le Pen, the frontrunner in next year’s French presidential election, said that through working with Vox – a fellow member of the Patriots for Europe group in the European parliament – her National Rally party would promote an EU that “protects its borders, its workers and its identity”. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/nov/30/right-wing-figures-hail-spain-election-results-pp-vox-win-europe",
       "source": "The Guardian",
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/2f55a3e6ff30b0869de54184ae7374fcb0084438/960_0_4800_3840/master/4800.jpg?width=140&quality=85&auto=format&fit=max&s=901b5e0ba0100cb3c689a55e12952dbc"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
