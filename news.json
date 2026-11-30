@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-11-30T03:45:27.603200+00:00",
+  "updated_at": "2026-11-30T04:00:35.742164+00:00",
   "national": [
     {
-      "title": "Banjir Terjang 11 Desa di Cilacap, Ribuan Warga Terdampak",
-      "summary": "Banjir di Cilacap melanda 11 desa di enam kecamatan, mempengaruhi ribuan KK. Ketinggian air mencapai 1,5 meter.",
-      "url": "https://www.cnnindonesia.com/nasional/20261130102550-20-1433110/banjir-terjang-11-desa-di-cilacap-ribuan-warga-terdampak",
-      "source": "CNN Indonesia",
-      "published": "2026-11-30T03:41:05+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2021/07/21/banjir-cilacap-1_169.jpeg?w=360&q=90"
+      "title": "8 Saksi Dihadirkan dalam Sidang Etik Listyo Sigit Hari Ini",
+      "summary": "Sidang etik Polri berlanjut meski mantan Kapolri Listyo Sigit kembali tidak hadir. Delapan saksi dari Polri dihadirkan untuk pemeriksaan.",
+      "url": "https://news.detik.com/berita/d-8776141/8-saksi-dihadirkan-dalam-sidang-etik-listyo-sigit-hari-ini",
+      "source": "Detik",
+      "published": "2026-11-30T03:56:14+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/25/sidang-etik-polri-tersangka-su-kasus-penyadapan-dan-makar-ditunda-1795588790891_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Ini Aturan yang Bikin Sidang Etik Tetap Digelar Usai Listyo Sigit Mangkir",
-      "summary": "Polri menyatakan sidang etik tetap digelar meski Jenderal Listyo Sigit Prabowo tidak hadir. Sidang etik secara in absentia itu dilakukan sesuai aturan terbaru.",
-      "url": "https://news.detik.com/berita/d-8776080/ini-aturan-yang-bikin-sidang-etik-tetap-digelar-usai-listyo-sigit-mangkir",
-      "source": "Detik",
-      "published": "2026-11-30T03:23:25+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/10/02/serah-terima-jabatan-kapolri-dari-jenderal-listyo-sigit-prabowo-ke-jenderal-suyudi-ario-seto-di-mabes-polrim-jumat-292026-1790941403906_169.jpeg?w=360&q=90"
+      "title": "Kawah Ijen Pakai Sistem Digital, Pengunjung Wajib Daftar-Bayar Online",
+      "summary": "Taman Wisata Alam Kawah Ijen kini menerapkan sistem digital penuh untuk pendaftaran dan tiket. Pengunjung wajib online dan cashless .",
+      "url": "https://www.cnnindonesia.com/nasional/20261130101013-20-1433099/kawah-ijen-pakai-sistem-digital-pengunjung-wajib-daftar-bayar-online",
+      "source": "CNN Indonesia",
+      "published": "2026-11-30T03:54:35+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2019/10/05/41541552-0922-4275-bac7-f8d2cdb6a842_169.jpeg?w=360&q=90"
     },
     {
       "title": "Tiga truk kontainer terlibat kecelakaan beruntun di Cakung Jaktim",
@@ -27,6 +27,14 @@
     }
   ],
   "international": [
+    {
+      "title": "Robot dogs join the fight against Haitian gangs",
+      "summary": "A robot dog was seen taking part in a raid by El Salvador’s forces in Haiti.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/robot-dogs-join-the-fight-against-haitian-gangs?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-11-30T03:42:48+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1796010122.jpg?resize=1920%2C1080&quality=80"
+    },
     {
       "title": "Kim Jong Un to visit China, says state media",
       "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
@@ -42,19 +50,7 @@
       "source": "The Guardian",
       "published": "2026-11-30T03:17:40+00:00",
       "image": "https://i.guim.co.uk/img/media/2f55a3e6ff30b0869de54184ae7374fcb0084438/960_0_4800_3840/master/4800.jpg?width=140&quality=85&auto=format&fit=max&s=901b5e0ba0100cb3c689a55e12952dbc"
-    },
-    {
-      "title": "Israel to seek death penalty for Palestinian in first case under new law",
-      "summary": "Israel military intends to indict Qadri Samara, accused of killing a settler in occupied West Bank, under amended law.",
-      "url": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-11-30T02:04:11+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/getty_6b0cc4c1ba-1795998913.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
