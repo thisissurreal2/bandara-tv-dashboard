@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T21:30:39.213228+00:00",
+  "updated_at": "2026-11-30T21:45:31.445708+00:00",
   "national": [
     {
       "title": "Zelenskiy: Rusia Rencanakan Serang Jembatan dan Logistik Ukraina",
@@ -29,7 +29,7 @@
   "international": [
     {
       "title": "Trump officials warn US companies of China risks amid Nvidia scandal",
-      "summary": "Government warns of ‘elevated risks’ and says all companies doing business in China ‘should be concerned’ The United States on Monday issued a dire new warning to American companies operating in China, saying that recent moves by Beijing have led to a deteriorating business environment that makes it increasingly risky for firms to comply with US laws and may cause them to rethink their relationships there. In a joint notice issued by the state department and the homeland security department, along with the US trade representative, the Trump administration said American and other foreign companies are at risk for the confiscation of proprietary information and products, punishment for complying with US export laws, and travel disruptions in and out of China for Chinese and foreign executives and workers. Continue reading...",
+      "summary": "Government warns of ‘elevated risks’ and says all companies doing business in China ‘should be concerned’ The United States on Monday issued a dire new warning to American companies operating in China, saying that recent moves by Beijing have led to a deteriorating business environment that makes it increasingly risky for firms to comply with US laws and may cause them to rethink their relationships there. In a joint notice issued by the state department and the homeland security department, along with the US trade representative, the Trump administration said American and other foreign companies were at risk for the confiscation of proprietary information and products, punishment for complying with US export laws, and travel disruptions in and out of China for Chinese and foreign executives and workers. Continue reading...",
       "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks",
       "source": "The Guardian",
       "published": "2026-11-30T21:23:57+00:00",
@@ -53,7 +53,7 @@
     }
   ],
   "feed_warnings": [
-    "Detik: URLError",
+    "Detik: TimeoutError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
