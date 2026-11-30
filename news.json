@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T14:00:43.210286+00:00",
+  "updated_at": "2026-11-30T14:15:33.298667+00:00",
   "national": [
     {
       "title": "Menteri PPPA soal 4 Anak Pengeroyok Silva: Korban Pola Asuh Tak Berkualitas",
@@ -23,25 +23,25 @@
       "url": "https://www.antaranews.com/berita/5889095/yaqut-cholil-dituntut-75-tahun-penjara-di-kasus-korupsi-kuota-haji",
       "source": "ANTARA",
       "published": "2026-11-30T13:44:13+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/11/19/sidang-pemeriksaan-saksi-mahkota-bagi-yaqut-cholil-qoumas-2909887.jpg"
+      "image": "https://img.antaranews.com/cache/800x533/2026/11/30/Tuntutan-Jaksa-Yaqut-301126-Adm-2.jpg"
     }
   ],
   "international": [
     {
-      "title": "Sánchez’s defeat is latest stage of centre left’s vertiginous fall across EU",
-      "summary": "Movement that built Europe’s postwar welfare states can now muster PM’s in just three of bloc’s 27 member states Spanish general election: full results Europe live – latest updates The defeat of Pedro Sánchez, the great survivor of European social democracy, by Alberto Núñez Feijóo’s conservative People’s party and the far-right Vox has reduced the EU’s once-mighty centre left to a fractured minority on the margins of power. The loss of Spain means the Party of European Socialists (PES) – which unites national social democratic, socialist and labour parties across Europe – can now muster prime ministers in just three of the EU’s 27 member states: Denmark, Lithuania and Malta. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/nov/30/sanchez-defeat-latest-stage-of-centre-left-vertiginous-fall-across-eu",
+      "title": "Pedro Sánchez resigns as leader of Spain’s Socialist party after election defeat – Europe live",
+      "summary": "Sánchez lost majority to rightwing parties in snap election after eight years in office Spain’s rightwing parties win majority, ending Sánchez era Sánchez also repeated his upbeat message of hope at the end of his address there: “ I know that Spain will once again find the path toward progress. I will no longer be at the helm, but I will be present for every just cause, for every struggle for equality. Because this ending is also a beginning – and today is the first day of that new start. That is all.” Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
       "source": "The Guardian",
-      "published": "2026-11-30T13:53:03+00:00",
-      "image": "https://i.guim.co.uk/img/media/b971ab5ef1cc9393df31f454944afcdb3027188d/502_0_3200_2560/master/3200.jpg?width=140&quality=85&auto=format&fit=max&s=c1cc2a1c41f8cd1838a980b878e7f103"
+      "published": "2026-11-30T14:01:29+00:00",
+      "image": "https://i.guim.co.uk/img/media/35ff105f6dfce863d01926f8f889e0fd9b517786/793_204_2754_2203/master/2754.jpg?width=140&quality=85&auto=format&fit=max&s=1f36cda9e05b361965fb33cddc5a8e2b"
     },
     {
-      "title": "French court rejects Sarkozy’s appeal in Libya financing case",
-      "summary": "This is a breaking news story.",
-      "url": "https://www.aljazeera.com/news/2026/11/30/french-court-rejects-sarkozys-appeal-in-libya-financing-case?traffic_source=rss",
+      "title": "Who is Santiago Abascal, Vox leader who holds the key to Spain’s government",
+      "summary": "Abascal espouses an 'ethnic, exclusionary vision' of Spain directed at both internal and external enemies.",
+      "url": "https://www.aljazeera.com/news/2026/11/30/who-is-santiago-abascal-vox-leader-who-holds-the-key-to-spains-government?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-11-30T13:32:07+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2025/11/afp_6927118c113e-1764168076.jpg?resize=1920%2C1440"
+      "published": "2026-11-30T13:57:58+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0d6846c937-1796040774.jpg?resize=1920%2C1440"
     },
     {
       "title": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/57ce/live/85a76860-ecb6-11f1-a8c7-b773761fc200.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
