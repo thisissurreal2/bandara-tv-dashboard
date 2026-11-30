@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-11-30T05:00:37.011411+00:00",
+  "updated_at": "2026-11-30T05:15:38.978985+00:00",
   "national": [
+    {
+      "title": "Devid Mantan Ajudan Jokowi Datangi Bareskrim, Diperiksa Terkait Makar",
+      "summary": "Mantan ajudan Presiden Jokowi, Devid Agus Yunanto, diperiksa Bareskrim Polri sebagai saksi dalam kasus dugaan makar terhadap Prabowo Subianto.",
+      "url": "https://www.cnnindonesia.com/nasional/20261130115655-12-1433159/devid-mantan-ajudan-jokowi-datangi-bareskrim-diperiksa-terkait-makar",
+      "source": "CNN Indonesia",
+      "published": "2026-11-30T05:11:50+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2019/11/21/ab0e34f0-e844-4969-a1f7-80c24613d7e5_169.mpo?w=360&q=90"
+    },
     {
       "title": "Memutus Rantai Bullying dan Kekerasan di Antara Remaja",
       "summary": "Tidak ada pendidikan yang dapat disebut berhasil ketika anak-anak tumbuh tanpa rasa aman.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-11-30T04:54:49+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2024/09/21/ilustrasi-stop-bullying-1_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Ulta Levenia Dikabarkan Ditangkap di Bandara Soetta",
-      "summary": "Mantan tenaga profesional Bakom RI, Ulta Levenia Nababan, dikabarkan ditangkap di Bandara Soekarno-Hatta.",
-      "url": "https://www.cnnindonesia.com/nasional/20261130113339-12-1433148/ulta-levenia-dikabarkan-ditangkap-di-bandara-soetta",
-      "source": "CNN Indonesia",
-      "published": "2026-11-30T04:49:46+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/09/11/ulta-levenia-1789121300049_169.jpeg?w=360&q=90"
     },
     {
       "title": "Polri gelar sidang etik Jenderal LSP secara \"in absentia\"",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Beau Lamarre-Condon’s mother visited son in jail more than 80 times and spoke with him ‘in code’, court hears",
-      "summary": "Coleen Lamarre allegedly told witness in son’s murder trial ‘let’s get my son a shorter sentence’, court hears Get our breaking news email , free app or daily news podcast Beau Lamarre-Condon’s mother visited him in jail more than 80 times, speaking with him “in code” as they allegedly planned to get a witness in his double murder trial to change their evidence. Former police officer Coleen Lamarre, 63, is accused of attempting to persuade a witness in Lamarre-Condon’s double murder trial to retract his evidence and has been charged with perverting the course of justice. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/30/beau-lamarre-condon-mother-coleen-lamarre-spoke-code-court-hears-ntwnfb",
+      "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
+      "summary": "Guardian investigation reveals undeclared UAE strikes targeting Islamic State from an airbase shared with the US, which appear to have caused the deaths of innocent people The US and the United Arab Emirates (UAE) appear to be coordinating an intensive campaign of drone “ ghost strikes ” in Africa that is killing civilians with impunity. US Africa command (Africom) is working alongside its Gulf ally to conduct an expansive deadly airstrikes campaign so covert that neither side is willing to share details. A Guardian investigation, however, revealed undeclared UAE strikes from an airbase in northern Somalia, which it shares with the US, have apparently killed civilians . Continue reading...",
+      "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
       "source": "The Guardian",
-      "published": "2026-11-30T04:51:01+00:00",
-      "image": "https://i.guim.co.uk/img/media/0f31e1c4a2f4d59f563f537b72ac2b938720525c/792_0_7851_6282/master/7851.jpg?width=140&quality=85&auto=format&fit=max&s=57493f50ab1117497dda50483e2bfe67"
+      "published": "2026-11-30T05:00:30+00:00",
+      "image": "https://i.guim.co.uk/img/media/15b758e981809618e91cf62f9e1d189ac6dc395f/593_0_1455_1163/master/1455.jpg?width=140&quality=85&auto=format&fit=max&s=9035ddb25ab6eaa2afc594a24c7271cc"
     },
     {
       "title": "Spain swings right as Vox comes within reach of power",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
