@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-11-30T05:15:38.978985+00:00",
+  "updated_at": "2026-11-30T05:30:33.638021+00:00",
   "national": [
     {
-      "title": "Devid Mantan Ajudan Jokowi Datangi Bareskrim, Diperiksa Terkait Makar",
-      "summary": "Mantan ajudan Presiden Jokowi, Devid Agus Yunanto, diperiksa Bareskrim Polri sebagai saksi dalam kasus dugaan makar terhadap Prabowo Subianto.",
-      "url": "https://www.cnnindonesia.com/nasional/20261130115655-12-1433159/devid-mantan-ajudan-jokowi-datangi-bareskrim-diperiksa-terkait-makar",
+      "title": "Kapolresta Bandara Soetta: Ulta Levenia Ditangkap Sejak Jumat",
+      "summary": "Kapolresta Bandara Soetta mengonfirmasi penangkapan Ulta Levenia, mantan tenaga profesional Bakom RI, di Bandara Soetta. Kasusnya masih dalam penyelidikan.",
+      "url": "https://www.cnnindonesia.com/nasional/20261130121255-12-1433169/kapolresta-bandara-soetta-ulta-levenia-ditangkap-sejak-jumat",
       "source": "CNN Indonesia",
-      "published": "2026-11-30T05:11:50+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2019/11/21/ab0e34f0-e844-4969-a1f7-80c24613d7e5_169.mpo?w=360&q=90"
+      "published": "2026-11-30T05:24:18+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/09/11/ulta-levenia-1789121089227_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Memutus Rantai Bullying dan Kekerasan di Antara Remaja",
-      "summary": "Tidak ada pendidikan yang dapat disebut berhasil ketika anak-anak tumbuh tanpa rasa aman.",
-      "url": "https://news.detik.com/kolom/d-8776239/memutus-rantai-bullying-dan-kekerasan-di-antara-remaja",
+      "title": "Monumen Marinir 90 Didirikan, Majalengka Punya Daya Tarik Wisata Baru",
+      "summary": "Monumen Marinir 90 di Majalengka diresmikan sebagai simbol kebanggaan dan nasionalisme. Diharapkan menjadi daya tarik wisata dan edukasi bagi generasi muda.",
+      "url": "https://news.detik.com/berita/d-8776270/monumen-marinir-90-didirikan-majalengka-punya-daya-tarik-wisata-baru",
       "source": "Detik",
-      "published": "2026-11-30T04:54:49+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2024/09/21/ilustrasi-stop-bullying-1_169.jpeg?w=360&q=90"
+      "published": "2026-11-30T05:17:20+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/28/monumen-marinir-di-majalengka-1795849195145_169.jpeg?w=360&q=90"
     },
     {
       "title": "Polri gelar sidang etik Jenderal LSP secara \"in absentia\"",
@@ -36,12 +36,12 @@
       "image": "https://i.guim.co.uk/img/media/15b758e981809618e91cf62f9e1d189ac6dc395f/593_0_1455_1163/master/1455.jpg?width=140&quality=85&auto=format&fit=max&s=9035ddb25ab6eaa2afc594a24c7271cc"
     },
     {
-      "title": "Spain swings right as Vox comes within reach of power",
-      "summary": "The far-right party could enter national government for the first time since Spain returned to democracy in 1975.",
-      "url": "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power?traffic_source=rss",
+      "title": "PNG leader says he closed Taiwan office to win China’s UN backing",
+      "summary": "James Marape also ties the move to Bougainville’s push for independence, ahead of a parliamentary vote on Wednesday.",
+      "url": "https://www.aljazeera.com/news/2026/11/30/png-leader-says-he-closed-taiwan-office-to-win-chinas-un-backing?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-11-30T04:34:32+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0cd850-1796003920.jpg?resize=1200%2C675"
+      "published": "2026-11-30T04:47:46+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0ce40bc8f6-1796006923.jpg?resize=1920%2C1440"
     },
     {
       "title": "Kim Jong Un to visit China, says state media",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
