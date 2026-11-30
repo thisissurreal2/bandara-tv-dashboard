@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-30T03:30:43.383076+00:00",
+  "updated_at": "2026-11-30T03:45:27.603200+00:00",
   "national": [
     {
-      "title": "Mantan Menag Yaqut Jalani Sidang Tuntutan Kasus Kuota Haji Hari Ini",
-      "summary": "Mantan Menteri Agama Yaqut Cholil Qoumas akan menjalani sidang dengan agenda tuntutan dalam kasus dugaan korupsi kuota haji.",
-      "url": "https://www.cnnindonesia.com/nasional/20261130102425-12-1433106/mantan-menag-yaqut-jalani-sidang-tuntutan-kasus-kuota-haji-hari-ini",
+      "title": "Banjir Terjang 11 Desa di Cilacap, Ribuan Warga Terdampak",
+      "summary": "Banjir di Cilacap melanda 11 desa di enam kecamatan, mempengaruhi ribuan KK. Ketinggian air mencapai 1,5 meter.",
+      "url": "https://www.cnnindonesia.com/nasional/20261130102550-20-1433110/banjir-terjang-11-desa-di-cilacap-ribuan-warga-terdampak",
       "source": "CNN Indonesia",
-      "published": "2026-11-30T03:28:20+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/10/29/sidang-lanjutan-yaqut-cholil-qoumas-1793257687124_169.jpeg?w=360&q=90"
+      "published": "2026-11-30T03:41:05+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2021/07/21/banjir-cilacap-1_169.jpeg?w=360&q=90"
     },
     {
       "title": "Ini Aturan yang Bikin Sidang Etik Tetap Digelar Usai Listyo Sigit Mangkir",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Kim Jong Un to visit China, says state media",
+      "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-11-30T03:37:32+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg"
+    },
+    {
       "title": "Right-wing figures hail Spain election as Le Pen celebrates ‘patriotic wave’ sweeping Europe",
       "summary": "French presidential frontrunner among the loudest voices proclaiming the triumph of the People’s party and Vox as sign of the right’s rise across the EU Spain’s rightwing parties win majority, ending Sánchez era Rightwing leaders across Europe have leapt on the victory of the People’s party (PP) and Vox in Spain’s general election as a signal of a “patriotic wave” set to sweep across the continent, as they look ahead to major elections in some of the EU’s largest countries over the next 12 months. Marine Le Pen, the frontrunner in next year’s French presidential election, said that through working with Vox – a fellow member of the Patriots for Europe group in the European parliament – her National Rally party would promote an EU that “protects its borders, its workers and its identity”. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/nov/30/right-wing-figures-hail-spain-election-results-pp-vox-win-europe",
       "source": "The Guardian",
       "published": "2026-11-30T03:17:40+00:00",
       "image": "https://i.guim.co.uk/img/media/2f55a3e6ff30b0869de54184ae7374fcb0084438/960_0_4800_3840/master/4800.jpg?width=140&quality=85&auto=format&fit=max&s=901b5e0ba0100cb3c689a55e12952dbc"
-    },
-    {
-      "title": "Kim Jong Un to visit China, says state media",
-      "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-11-30T02:41:45+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg"
     },
     {
       "title": "Israel to seek death penalty for Palestinian in first case under new law",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/getty_6b0cc4c1ba-1795998913.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
