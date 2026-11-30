@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-11-30T08:15:28.531670+00:00",
+  "updated_at": "2026-11-30T08:30:34.322811+00:00",
   "national": [
+    {
+      "title": "Pemerintah Dorong SDM Produktif Beri Dampak Nyata bagi Ekonomi",
+      "summary": "Pemerintah optimalkan potensi penduduk produktif untuk dorong pertumbuhan ekonomi, Fokus pengembangan SDM dan kolaborasi lintas sektor untuk Indonesia Emas 2045.",
+      "url": "https://www.cnnindonesia.com/nasional/20261130143308-25-1433242/pemerintah-dorong-sdm-produktif-beri-dampak-nyata-bagi-ekonomi",
+      "source": "CNN Indonesia",
+      "published": "2026-11-30T08:26:39+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/30/mendukbangga-wihaji-1796023455144_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Pertamina Patra Niaga Salurkan Bantuan ke Warga Terdampak Banjir Klungkung",
       "summary": "Hujan deras di Klungkung menyebabkan banjir. Pertamina salurkan bantuan sembako untuk warga terdampak, mendukung pemulihan pascabencana.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-11-30T08:10:20+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/30/pertamina-patra-niaga-1796026192193_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Pimpinan Ponpes di Jaksel Jadi Tersangka Pelecehan 8 Santri",
-      "summary": "Polisi menetapkan pimpinan pondok pesantren di Petukangan Utara, Jakarta Selatan berinisial MF (43) tersangka kasus dugaan pelecehan seksual terhadap 8 santri.",
-      "url": "https://www.cnnindonesia.com/nasional/20261130145353-12-1433256/pimpinan-ponpes-di-jaksel-jadi-tersangka-pelecehan-8-santri",
-      "source": "CNN Indonesia",
-      "published": "2026-11-30T08:01:58+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2015/07/24/0676200f-0af8-4c87-a754-bff6467e55d7_169.jpg?w=360&q=90"
     },
     {
       "title": "Kemenkeu yakin pertumbuhan ekonomi sepanjang 2026 bisa 5,6 persen",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Chancellor to write to households advising them to fix energy bills",
+      "summary": "Millions of people face jump in costs when price cap Great Britain rises by 26% in January Energy bills jump: how to switch providers and is it worth it? Stick or switch? UK billpayers weigh up how to beat January energy jump The chancellor is to write to millions of UK households for the first time to advise them to consider fixing their energy bills before a 26% jump in the price cap in January. A typical annual dual-fuel bill for gas and electricity will rise to £2,166 from January for about 22 million households covered by the quarterly price cap set by the energy regulator for Great Britain, Ofgem. Wholesale gas prices have soared since the US and Israel began their war on Iran in late February. Continue reading...",
+      "url": "https://www.theguardian.com/money/2026/nov/30/chancellor-fix-energy-bills-price-cap-great-britain",
+      "source": "The Guardian",
+      "published": "2026-11-30T08:22:22+00:00",
+      "image": "https://i.guim.co.uk/img/media/dfcddaef1fd008f51fcf6bb82943f25fbdd90140/278_0_2444_1957/master/2444.jpg?width=140&quality=85&auto=format&fit=max&s=f461c7123af291fab873c5a56655c09d"
+    },
+    {
       "title": "Duterte victims who run Philippine cafe hope for justice",
       "summary": "Duterte victims who run Philippine cafe hope for justice",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/duterte-victims-who-run-philippine-cafe-hope-for-justice?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-11-30T08:07:58+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1796026039.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Train delays and cancellations expected as heavy rain warnings issued across UK",
-      "summary": "Disruption expected in parts of England and Scotland, with up to 150mm of rain possible on higher ground Travellers will face train delays and cancellations on Monday as weather warnings for “persistent and heavy rain” come into force across parts of the UK. The Met Office has issued yellow weather warnings for heavy rain across south-west England and Wales, as well as north-west England and Scotland. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/nov/30/train-delays-cancellations-heavy-rain-warning-uk-england-scotland-wales",
-      "source": "The Guardian",
-      "published": "2026-11-30T08:06:24+00:00",
-      "image": "https://i.guim.co.uk/img/media/e7ec70256a6be64caf7e15b6277843b1138c3a17/0_128_3164_2532/master/3164.jpg?width=140&quality=85&auto=format&fit=max&s=b426d410b133907dc8d98e4130a97284"
     },
     {
       "title": "Kim Jong Un to visit China, says state media",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
