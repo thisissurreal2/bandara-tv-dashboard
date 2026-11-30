@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T22:00:47.631118+00:00",
+  "updated_at": "2026-11-30T22:15:29.029150+00:00",
   "national": [
     {
       "title": "Berbekal Proposal Ormas, Pemuda Peras Pemilik Toko di Balikpapan",
@@ -28,11 +28,19 @@
   ],
   "international": [
     {
+      "title": "Kim Jong Un to visit China, says state media",
+      "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-11-30T22:11:04+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg"
+    },
+    {
       "title": "Top Democrat accuses House Republicans of ‘trying to bury’ Jensen Huang ‘scandal’ – US politics live",
       "summary": "Hakeem Jeffries comment comes on eve of closed-door questioning of reinstalled Nvidia CEO whose affair with alleged Chinese spy caused uproar Sign up for the Breaking News US email Ahead of Melania Trump’s event welcoming children adopted from foster care and military children later today, the press pool today got a preview of the first lady’s Christmas decorations. This includes the customary gingerbread house, modelled as the White House. This time, however, it is also a tribute to the bee hive the first lady unveiled earlier this year. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-11-30T21:45:41+00:00",
+      "published": "2026-11-30T22:04:31+00:00",
       "image": "https://i.guim.co.uk/img/media/64ba8040e817c66db39566be7cfba8bd01500879/203_0_2828_2262/master/2828.jpg?width=140&quality=85&auto=format&fit=max&s=936c2a1b58ad1248c4ca5f41e865e25f"
     },
     {
@@ -42,15 +50,11 @@
       "source": "Al Jazeera",
       "published": "2026-11-30T21:07:11+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/cxc-1796067251.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
-      "summary": "A 36-year-old woman has been charged with attempted murder for the shooting in March.",
-      "url": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-11-30T20:25:07+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "ANTARA: URLError",
+    "ANTARA: no fresh stories",
+    "ANTARA: keeping previous story"
+  ]
 }
