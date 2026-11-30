@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T17:00:47.028971+00:00",
+  "updated_at": "2026-11-30T17:15:29.567856+00:00",
   "national": [
     {
       "title": "KSAL Minta Komandan Satuan Perkuat Pengawasan Cegah Penyelundupan",
@@ -32,16 +32,16 @@
       "summary": "PM is answering committee questions on domestic and global challenges for first time Andy Burnham will use his debut appearance before the Commons liaison committee this afternoon to raise concerns about the speed at which advanced artificial intelligence technology is moving, Downing Street said. At the morning lobby briefing, the PM’s spokesperson said: The prime minister will address the liaison committee this afternoon on how fast frontier AI is advancing and what that means for safety. He’ll set out the path towards our G20 presidency, where AI will be one of the main focuses. It’s not that we don’t care about the environment. I’ve always been an environmentalist. I really do care about clean rivers. I really do care about habitat protection in the countryside. I really, genuinely do care about these things. Continue reading...",
       "url": "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-11-30T16:54:37+00:00",
+      "published": "2026-11-30T17:05:17+00:00",
       "image": "https://i.guim.co.uk/img/media/f759063bb994a73d19d0d75247471dbcc3b72c83/293_0_1349_1080/master/1349.jpg?width=140&quality=85&auto=format&fit=max&s=9d07da905aac86913f5ab027c7a77aa4"
     },
     {
-      "title": "Will Pakistan’s troops be drawn into Saudi Arabia’s conflict in Yemen?",
-      "summary": "Pakistan says its troops will defend Saudi territory, but questions remain over their role and mandate.",
-      "url": "https://www.aljazeera.com/news-analysis/2026/11/30/will-pakistans-troops-be-drawn-into-saudi-arabias-conflict-in-yemen?traffic_source=rss",
+      "title": "Lebanon detains Syrian general wanted over 2013 Ghouta chemical attacks",
+      "summary": "Lebanon says it has arrested former Syrian military commander Bassam al-Hassan following a French judicial request.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks-2?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-11-30T16:23:48+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/36608a10-1f12-4d2f-aa5d-45a91d258f52-1796040274.jpg?resize=1200%2C630"
+      "published": "2026-11-30T16:49:35+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1796057268.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss",
@@ -53,7 +53,7 @@
     }
   ],
   "feed_warnings": [
-    "Detik: URLError",
+    "Detik: TimeoutError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
