@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-11-30T19:00:38.840476+00:00",
+  "updated_at": "2026-11-30T19:15:30.926788+00:00",
   "national": [
+    {
+      "title": "Komjak Soroti Tuntutan 9 Bulan Penjara Kasus Senpi Ilegal di Solo",
+      "summary": "Komisi Kejaksaan RI menyoroti tuntutan sembilan bulan penjara terhadap terdakwa kasus kepemilikan senjata api ilegal di Solo.",
+      "url": "https://www.cnnindonesia.com/nasional/20261130150215-12-1433259/komjak-soroti-tuntutan-9-bulan-penjara-kasus-senpi-ilegal-di-solo",
+      "source": "CNN Indonesia",
+      "published": "2026-11-30T19:05:00+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2022/02/02/ilustrasi-mafia_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Polda Banten Ungkap Prostitusi Online Via MiChat di Kota Serang",
       "summary": "Tersangka AA alias Bodak ditangkap Polda Banten karena menjalankan bisnis prostitusi via MiChat, menawarkan dua perempuan sebagai korban TPPO.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-11-30T17:54:16+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2023/10/21/ilustrasi-prostitusi-online_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "KSAL Minta Komandan Satuan Perkuat Pengawasan Cegah Penyelundupan",
-      "summary": "KSAL Laksamana Muhammad Ali memerintahkan seluruh Komandan Satuan TNI Angkatan Laut memperkuat pengawasan dan penindakan terhadap berbagai bentuk penyelundupan.",
-      "url": "https://www.cnnindonesia.com/nasional/20261130223138-20-1433444/ksal-minta-komandan-satuan-perkuat-pengawasan-cegah-penyelundupan",
-      "source": "CNN Indonesia",
-      "published": "2026-11-30T16:15:00+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2025/02/06/thumbnail-7_169.jpeg?w=360&q=90"
     },
     {
       "title": "Yusril sebut dugaan makar terhadap Prabowo terkait tambang ilegal",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "‘New settings, new stakes’: Ryan Gosling stars in first trailer for Star Wars: Starfighter",
-      "summary": "Latest expansion in George Lucas’s franchise sees Gosling as a rogue pilot alongside Amy Adams and Matt Smith Moviegoers are headed back to a galaxy far, far away – Disney has released the first look at Star Wars: Starfighter, the latest feature film in the never-ending expansion of the Star Wars universe, starring Ryan Gosling as a rogue pilot. The first trailer for director Shawn Levy’s Starfighter, slated for release next summer, finds Gosling’s jaded Kade Auberon beaming across the galaxy in a variety of hyper-speed aircraft. Disney has touted the film as featuring “all-new characters and locations”, including a Force-sensitive young boy (Flynn Gray) who Kade is tasked with protecting from mysterious pursuers. The film, written by Jonathan Tropper, also stars Amy Adams as the boy’s mother, along with Mia Goth, Matt Smith and Aaron Pierre in as-yet undisclosed roles. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/nov/30/star-wars-starfighter-ryan-gosling",
+      "title": "Congress returns ahead of Nvidia hearings and Democrats’ vote for Senate leader – US politics live",
+      "summary": "Lawmakers set for a busy week in Washington with Jensen Huang set for grillings in House and Senate Sign up for the Breaking News US email Ahead of Melania Trump’s event welcoming children adopted from foster care and military children later today, the press pool today got a preview of the first lady’s Christmas decorations. This includes the customary gingerbread house, modelled as the White House. This time, however, it is also a tribute to the bee hive the first lady unveiled earlier this year. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-11-30T18:43:33+00:00",
-      "image": "https://i.guim.co.uk/img/media/eb5cd0610885c9eba34a99e1fd0e55f6c09c8de8/338_0_1670_1336/master/1670.jpg?width=140&quality=85&auto=format&fit=max&s=02c021970e8241ed56b699ed78e08294"
+      "published": "2026-11-30T19:07:22+00:00",
+      "image": "https://i.guim.co.uk/img/media/64ba8040e817c66db39566be7cfba8bd01500879/203_0_2828_2262/master/2828.jpg?width=140&quality=85&auto=format&fit=max&s=936c2a1b58ad1248c4ca5f41e865e25f"
     },
     {
       "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0dac0e-1796058126.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
