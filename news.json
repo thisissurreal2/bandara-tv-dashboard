@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-11-30T19:30:36.748133+00:00",
+  "updated_at": "2026-11-30T19:45:34.445872+00:00",
   "national": [
+    {
+      "title": "Polda Banten Tangkap 3 Petugas Keamanan Pasar Banjarsari Pungli Pedagang",
+      "summary": "Polda Banten menangkap tiga petugas keamanan Pasar Banjarsari karena diduga memalak pedagang. Mereka menarik pungutan liar di luar biaya sewa resmi.",
+      "url": "https://news.detik.com/berita/d-8777422/polda-banten-tangkap-3-petugas-keamanan-pasar-banjarsari-pungli-pedagang",
+      "source": "Detik",
+      "published": "2026-11-30T19:30:30+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2018/11/30/ad121815-fda6-43a5-aca3-a20123088ca6_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Komjak Soroti Tuntutan 9 Bulan Penjara Kasus Senpi Ilegal di Solo",
       "summary": "Komisi Kejaksaan RI menyoroti tuntutan sembilan bulan penjara terhadap terdakwa kasus kepemilikan senjata api ilegal di Solo.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-11-30T19:05:00+00:00",
       "image": "https://akcdn.detik.net.id/visual/2022/02/02/ilustrasi-mafia_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Polda Banten Ungkap Prostitusi Online Via MiChat di Kota Serang",
-      "summary": "Tersangka AA alias Bodak ditangkap Polda Banten karena menjalankan bisnis prostitusi via MiChat, menawarkan dua perempuan sebagai korban TPPO.",
-      "url": "https://news.detik.com/berita/d-8777411/polda-banten-ungkap-prostitusi-online-via-michat-di-kota-serang",
-      "source": "Detik",
-      "published": "2026-11-30T17:54:16+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2023/10/21/ilustrasi-prostitusi-online_169.jpeg?w=360&q=90"
     },
     {
       "title": "Yusril sebut dugaan makar terhadap Prabowo terkait tambang ilegal",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "What Spain's election means for Europe",
-      "summary": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
-      "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+      "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+      "summary": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad.",
+      "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-11-30T19:23:04+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb79/live/42e241f0-eceb-11f1-bea7-dbdff43ac2cf.jpg"
+      "published": "2026-11-30T19:37:09+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f58/live/1f2919a0-ece1-11f1-bea7-dbdff43ac2cf.jpg"
     },
     {
-      "title": "House Democrats plan to ban US officials from prediction market betting",
-      "summary": "The proposed legislation comes after multiple cases of political candidates or federal staffers placing bets on platforms like Kalshi and Polymarket Two congressional Democrats are pushing for a ban on US leaders from using prediction markets and limit other officials from placing wagers on events related to their line of work . A bill set to be introduced on Monday is designed to address concerns about the lack of regulation around prediction markets , which have become a popular way for people to place bets on anything from sports to elections. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/nov/30/democrats-propose-prediction-market-ban-on-officials",
+      "title": "Nvidia announces new export controls before lawmakers grill reinstated CEO on Capitol Hill – live",
+      "summary": "Jensen Huang, who was reinstalled as Nvidia CEO after he was ousted for a relationship with an alleged Chinese spy, will face House lawmakers tomorrow Sign up for the Breaking News US email Ahead of Melania Trump’s event welcoming children adopted from foster care and military children later today, the press pool today got a preview of the first lady’s Christmas decorations. This includes the customary gingerbread house, modelled as the White House. This time, however, it is also a tribute to the bee hive the first lady unveiled earlier this year. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-11-30T19:21:58+00:00",
-      "image": "https://i.guim.co.uk/img/media/83511516c20f56ea8426763b924287ba618567ad/763_0_6829_5464/master/6829.jpg?width=140&quality=85&auto=format&fit=max&s=2f4bcb10d30ac4ede6856eb49f3ee040"
+      "published": "2026-11-30T19:36:54+00:00",
+      "image": "https://i.guim.co.uk/img/media/64ba8040e817c66db39566be7cfba8bd01500879/203_0_2828_2262/master/2828.jpg?width=140&quality=85&auto=format&fit=max&s=936c2a1b58ad1248c4ca5f41e865e25f"
     },
     {
       "title": "Bolivia deploys army nationwide amid strike over diesel price hike",
@@ -53,8 +53,8 @@
     }
   ],
   "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
+    "ANTARA: URLError",
+    "ANTARA: no fresh stories",
+    "ANTARA: keeping previous story"
   ]
 }
