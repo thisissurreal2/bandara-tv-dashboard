@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-11-30T07:00:39.312563+00:00",
+  "updated_at": "2026-11-30T07:15:32.665829+00:00",
   "national": [
+    {
+      "title": "Eri Cahyadi Raih detikJatim Awards 2026 Berkat Program Pengelolaan Sampah",
+      "summary": "Wali Kota Surabaya Eri Cahyadi raih penghargaan detikJatim Awards 2026 atas kepemimpinan dalam pengelolaan sampah berbasis partisipasi masyarakat.",
+      "url": "https://news.detik.com/berita/d-8776480/eri-cahyadi-raih-detikjatim-awards-2026-berkat-program-pengelolaan-sampah",
+      "source": "Detik",
+      "published": "2026-11-30T07:09:57+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/10/28/wali-kota-surabaya-eri-cahyadi-1793181878830_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Komnas HAM Temukan Dugaan Peluru Tajam TNI di Kasus Penembakan Pidie",
       "summary": "Komnas HAM menemukan peluru tajam dalam kasus penembakan massa oleh TNI di Pidie, Aceh, yang menewaskan satu warga sipil.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-11-30T06:48:42+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/11/30/komnas-ham-desak-prabowo-putuskan-sengketa-aturan-bendera-buntut-tragedi-pidie-aceh-1796019319921_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "HUT ke-55 Korpri, Gus Ipul Tekankan ASN Kemensos Kerja Nyata untuk Rakyat",
-      "summary": "Mensos Gus Ipul mengingatkan pegawai Kemensos untuk menjaga integritas, menjauhi korupsi, dan memanfaatkan data dalam pelayanan publik yang berdampak nyata.",
-      "url": "https://news.detik.com/berita/d-8776416/hut-ke-55-korpri-gus-ipul-tekankan-asn-kemensos-kerja-nyata-untuk-rakyat",
-      "source": "Detik",
-      "published": "2026-11-30T06:31:12+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/30/hut-ke-55-korpri-gus-ipul-tekankan-asn-kemensos-kerja-nyata-untuk-rakyat-1796020230355.png?w=360&q=90"
     },
     {
       "title": "Bakom usul gunakan menara PLN atasi \"blank spot\" di daerah bencana",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Jess Wilson sworn in as Victoria’s 51st premier after historic election victory",
-      "summary": "Liberal leader becomes state’s first popularly elected female premier, with the Nationals’ Danny O’Brien sworn in as deputy Victorian election results: live votes tracker, map and seat counts Get our daily political email , free app or daily news podcast Jess Wilson has been officially sworn in as Victoria’s 51st premier at a ceremony at Government House. The swearing-in ceremony, conducted by the governor, Margaret Gardner, on Monday morning, follows the Coalition’s emphatic victory at Saturday’s state election. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/30/jess-wilson-sworn-in-premier-victoria-state-election-historic-victory-politics",
+      "title": "Patients in England could get blood test to identify their ‘mystery’ cancers",
+      "summary": "NHS says England is first country to offer routine genomic liquid biopsy testing for about 4,000 patients a year Thousands of patients in England with “mystery” cancers could be offered a genetic blood test that identifies which primary cancer they have, under what health bosses said was the world’s first national programme. NHS bosses say England is the first country to introduce routine genomic liquid biopsy testing for about 4,000 patients a year with cancer of unknown primary (CUP) through a nationally commissioned programme. Continue reading...",
+      "url": "https://www.theguardian.com/society/2026/nov/30/gene-test-mystery-cancers",
       "source": "The Guardian",
-      "published": "2026-11-30T06:40:57+00:00",
-      "image": "https://i.guim.co.uk/img/media/285d94394335eec95720bda03fb4019c904bb1a2/587_0_4521_3616/master/4521.jpg?width=140&quality=85&auto=format&fit=max&s=862794178feb83c92caf8b78afdc34d3"
+      "published": "2026-11-30T07:00:32+00:00",
+      "image": "https://i.guim.co.uk/img/media/b40bf9095656c0a872d6012b58c8265ad34d3f98/429_0_6532_5225/master/6532.jpg?width=140&quality=85&auto=format&fit=max&s=73d458039bd8d0fbb60b4df762c7d80b"
     },
     {
       "title": "Kim Jong Un to visit China, says state media",
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-18T074321Z_1622664540_RC27QOAAFU7J_RTRMADP_3_BANGLADESH-POLITICS-1796019624.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
