@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-11-30T17:15:29.567856+00:00",
+  "updated_at": "2026-11-30T17:30:44.933982+00:00",
   "national": [
+    {
+      "title": "Cerita Nyeker saat Sekolah, Menteri Agus ke Siswa Sekolah Rakyat: Jangan Rendah Diri",
+      "summary": "Menteri Imigrasi Agus Andrianto berbagi cerita masa kecilnya di SRMA 18 Blora, menginspirasi siswa untuk percaya diri dan tidak membatasi cita-cita.",
+      "url": "https://news.detik.com/berita/d-8777401/cerita-nyeker-saat-sekolah-menteri-agus-ke-siswa-sekolah-rakyat-jangan-rendah-diri",
+      "source": "Detik",
+      "published": "2026-11-30T17:20:07+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/01/menteri-imigrasi-dan-pemasyarakatan-imipas-agus-andrianto-berkunjung-ke-sekolah-rakyat-menengah-atas-srma-18-blora-jawa-tengah-1796059164779_169.jpeg?w=360&q=90"
+    },
     {
       "title": "KSAL Minta Komandan Satuan Perkuat Pengawasan Cegah Penyelundupan",
       "summary": "KSAL Laksamana Muhammad Ali memerintahkan seluruh Komandan Satuan TNI Angkatan Laut memperkuat pengawasan dan penindakan terhadap berbagai bentuk penyelundupan.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-11-30T16:15:00+00:00",
       "image": "https://akcdn.detik.net.id/visual/2025/02/06/thumbnail-7_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "MenPPPA Ingin Revisi UU Perlindungan Anak Segera Dibahas: Harus Ada Penyesuaian",
-      "summary": "Menteri PPPA Arifah Fauzi dukung revisi UU Perlindungan Anak dan SPPA. Ia menekankan pentingnya penyesuaian regulasi dengan kondisi saat ini.",
-      "url": "https://news.detik.com/berita/d-8777334/menpppa-ingin-revisi-uu-perlindungan-anak-segera-dibahas-harus-ada-penyesuaian",
-      "source": "Detik",
-      "published": "2026-11-30T15:27:24+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/08/08/menteri-pemberdayaan-perempuan-dan-perlindungan-anak-pppa-arifah-fauzi-dokistimewa-1786189553904_169.jpeg?w=360&q=90"
     },
     {
       "title": "Yusril sebut dugaan makar terhadap Prabowo terkait tambang ilegal",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Burnham says he wants global agreement on AI controls – UK politics live",
-      "summary": "PM is answering committee questions on domestic and global challenges for first time Andy Burnham will use his debut appearance before the Commons liaison committee this afternoon to raise concerns about the speed at which advanced artificial intelligence technology is moving, Downing Street said. At the morning lobby briefing, the PM’s spokesperson said: The prime minister will address the liaison committee this afternoon on how fast frontier AI is advancing and what that means for safety. He’ll set out the path towards our G20 presidency, where AI will be one of the main focuses. It’s not that we don’t care about the environment. I’ve always been an environmentalist. I really do care about clean rivers. I really do care about habitat protection in the countryside. I really, genuinely do care about these things. Continue reading...",
-      "url": "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates",
+      "title": "Congress returns ahead of Nvidia hearings and Democrats’ vote for Senate leader – US politics live",
+      "summary": "Lawmakers set for a busy week in Washington with Jensen Huang set for grillings in House and Senate Sign up for the Breaking News US email Ahead of Melania Trump’s event welcoming children adopted from foster care and military children later today, the press pool today got a preview of the first lady’s Christmas decorations. This includes the customary gingerbread house, modelled as the White House. This time, however, it is also a tribute to the bee hive the first lady unveiled earlier this year. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-11-30T17:05:17+00:00",
-      "image": "https://i.guim.co.uk/img/media/f759063bb994a73d19d0d75247471dbcc3b72c83/293_0_1349_1080/master/1349.jpg?width=140&quality=85&auto=format&fit=max&s=9d07da905aac86913f5ab027c7a77aa4"
+      "published": "2026-11-30T17:22:43+00:00",
+      "image": "https://i.guim.co.uk/img/media/64ba8040e817c66db39566be7cfba8bd01500879/203_0_2828_2262/master/2828.jpg?width=140&quality=85&auto=format&fit=max&s=936c2a1b58ad1248c4ca5f41e865e25f"
     },
     {
       "title": "Lebanon detains Syrian general wanted over 2013 Ghouta chemical attacks",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba17/live/1999d790-ecbe-11f1-99a1-253766e7ad8b.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: TimeoutError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
