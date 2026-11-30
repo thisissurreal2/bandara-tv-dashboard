@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T17:30:44.933982+00:00",
+  "updated_at": "2026-11-30T17:45:29.623639+00:00",
   "national": [
     {
       "title": "Cerita Nyeker saat Sekolah, Menteri Agus ke Siswa Sekolah Rakyat: Jangan Rendah Diri",
@@ -32,19 +32,19 @@
       "summary": "Lawmakers set for a busy week in Washington with Jensen Huang set for grillings in House and Senate Sign up for the Breaking News US email Ahead of Melania Trump’s event welcoming children adopted from foster care and military children later today, the press pool today got a preview of the first lady’s Christmas decorations. This includes the customary gingerbread house, modelled as the White House. This time, however, it is also a tribute to the bee hive the first lady unveiled earlier this year. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-11-30T17:22:43+00:00",
+      "published": "2026-11-30T17:39:02+00:00",
       "image": "https://i.guim.co.uk/img/media/64ba8040e817c66db39566be7cfba8bd01500879/203_0_2828_2262/master/2828.jpg?width=140&quality=85&auto=format&fit=max&s=936c2a1b58ad1248c4ca5f41e865e25f"
     },
     {
-      "title": "Lebanon detains Syrian general wanted over 2013 Ghouta chemical attacks",
-      "summary": "Lebanon says it has arrested former Syrian military commander Bassam al-Hassan following a French judicial request.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks-2?traffic_source=rss",
+      "title": "MEP Rima Hassan convicted of glorifying ‘terrorism’ in social media post",
+      "summary": "French-Palestinian MEP Rima Hassan has received a six-month suspended sentence",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/mep-rima-hassan-convicted-of-glorifying-terrorism-in-social-media-post?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-11-30T16:49:35+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1796057268.jpg?resize=1920%2C1080&quality=80"
+      "published": "2026-11-30T17:32:01+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1796059915.jpg?resize=1920%2C1080&quality=80"
     },
     {
-      "title": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss",
+      "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
       "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
       "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba17/live/1999d790-ecbe-11f1-99a1-253766e7ad8b.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
