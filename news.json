@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-11-30T12:45:28.304682+00:00",
+  "updated_at": "2026-11-30T13:00:42.017544+00:00",
   "national": [
+    {
+      "title": "Kondisi Terkini Listyo Sigit di Rutan Mako Brimob",
+      "summary": "Listyo Sigit Prabowo mendekam di Rumah Tahanan Mako Brimob.",
+      "url": "https://www.cnnindonesia.com/nasional/20261130184543-16-1433396/kondisi-terkini-listyo-sigit-di-rutan-mako-brimob",
+      "source": "CNN Indonesia",
+      "published": "2026-11-30T12:53:54+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/30/thumbnail-video-1796039410274_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Polri Ungkap Perkembangan Penyidikan Pidana Kasus Makar Usai Listyo Dipecat",
       "summary": "Polri memecat mantan Kapolri Listyo Sigit Prabowo melalui sidang etik. Proses penyidikan dugaan makar juga terus berjalan.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-11-30T12:21:26+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/25/sidang-etik-polri-tersangka-su-kasus-penyadapan-dan-makar-ditunda-1795588790891_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Sempat Ditunda, Sidang Etik Irjen Slamet Uliandi Digelar 2 Desember",
-      "summary": "Sidang kode etik dan profesi Polri terhadap Irjen Slamet Uliandi dijadwalkan digelar pada Rabu, 2 Desember 2026. Sidang sempat ditunda karena Slamet sakit.",
-      "url": "https://www.cnnindonesia.com/nasional/20261130183528-12-1433392/sempat-ditunda-sidang-etik-irjen-slamet-uliandi-digelar-2-desember",
-      "source": "CNN Indonesia",
-      "published": "2026-11-30T12:18:48+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/11/05/irjen-pol-slamet-uliandi-1793886576900_169.jpeg?w=360&q=90"
     },
     {
       "title": "Polri pecat Jenderal LSP diduga perintahkan penyadapan",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Pedro Sánchez resigns as leader of Spain’s Socialist party after election defeat – Europe live",
-      "summary": "Sánchez lost majority to rightwing parties in snap election after eight years in office Spain’s rightwing parties win majority, ending Sánchez era Sánchez also repeated his upbeat message of hope at the end of his address there: “ I know that Spain will once again find the path toward progress. I will no longer be at the helm, but I will be present for every just cause, for every struggle for equality. Because this ending is also a beginning – and today is the first day of that new start. That is all.” Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
+      "title": "Burnham to face liaison committee as report says tactical voting could deliver 300-seat progressive majority – UK politics live",
+      "summary": "PM has not talked about electoral reform since party conference speech, when he said he would set up commission on PR Andy Burnham will use his debut appearance before the Commons liaison committee this afternoon to raise concerns about the speed at which advanced artificial intelligence technology is moving, Downing Street said. At the morning lobby briefing, the PM’s spokesperson said: The prime minister will address the liaison committee this afternoon on how fast frontier AI is advancing and what that means for safety. He’ll set out the path towards our G20 presidency, where AI will be one of the main focuses. It’s not that we don’t care about the environment. I’ve always been an environmentalist. I really do care about clean rivers. I really do care about habitat protection in the countryside. I really, genuinely do care about these things. Continue reading...",
+      "url": "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-11-30T12:33:20+00:00",
-      "image": "https://i.guim.co.uk/img/media/35ff105f6dfce863d01926f8f889e0fd9b517786/793_204_2754_2203/master/2754.jpg?width=140&quality=85&auto=format&fit=max&s=1f36cda9e05b361965fb33cddc5a8e2b"
+      "published": "2026-11-30T12:51:54+00:00",
+      "image": "https://i.guim.co.uk/img/media/3997e4185036c6620eb0e6f8a6b2c73d3e89dda8/249_0_4449_3560/master/4449.jpg?width=140&quality=85&auto=format&fit=max&s=c6f91e5cdb6593aa7a9605ea5d99040d"
+    },
+    {
+      "title": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
+      "summary": "The move follows days of disruption to digital payments through banks and payment platforms.",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-11-30T12:45:13+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/57ce/live/85a76860-ecb6-11f1-a8c7-b773761fc200.jpg"
     },
     {
       "title": "New trend in climate policy: Every country for itself?",
@@ -42,14 +50,6 @@
       "source": "Al Jazeera",
       "published": "2026-11-30T12:08:41+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1796040515.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Why Senegal's president is threatening to dissolve parliament",
-      "summary": "Senegal's proposed $2.2bn IMF loan remains pending amid disputes over its budget and debt plans",
-      "url": "https://www.bbc.co.uk/news/articles/ckge3rzjv0wvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-11-30T11:35:34+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d97/live/9d0e5cd0-ea30-11f1-b33b-b39c81e690e4.jpg"
     }
   ],
   "feed_warnings": [
