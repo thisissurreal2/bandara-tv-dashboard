@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T02:15:29.098417+00:00",
+  "updated_at": "2026-11-30T02:30:35.614458+00:00",
   "national": [
     {
       "title": "Ngaku Polisi dan Ancam Pengendara, Empat Pria di Bekasi Ditangkap",
@@ -29,19 +29,19 @@
   "international": [
     {
       "title": "Jess Wilson sworn in as Victoria’s 51st premier after historic election victory",
-      "summary": "Liberal leader becomes state’s first popularly elected female premier, with the Nationals’ Danny O’Brien sworn in as deputy Live votes tracker, map and seat counts Get our daily political email , free app or daily news podcast Jess Wilson has been officially sworn in as Victoria’s 51st premier at a ceremony at Government House The swearing-in ceremony, conducted by the governor, Margaret Gardner, on Monday morning, follows the Coalition’s emphatic victory at Saturday’s state election. Continue reading...",
+      "summary": "Liberal leader becomes state’s first popularly elected female premier, with the Nationals’ Danny O’Brien sworn in as deputy Live votes tracker, map and seat counts Get our daily political email , free app or daily news podcast Jess Wilson has been officially sworn in as Victoria’s 51st premier at a ceremony at Government House. The swearing-in ceremony, conducted by the governor, Margaret Gardner, on Monday morning, follows the Coalition’s emphatic victory at Saturday’s state election. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/nov/30/jess-wilson-sworn-in-premier-victoria-state-election-historic-victory-politics",
       "source": "The Guardian",
       "published": "2026-11-30T02:06:10+00:00",
       "image": "https://i.guim.co.uk/img/media/285d94394335eec95720bda03fb4019c904bb1a2/587_0_4521_3616/master/4521.jpg?width=140&quality=85&auto=format&fit=max&s=862794178feb83c92caf8b78afdc34d3"
     },
     {
-      "title": "ICE agent drags man out of shop, sprays people trying to intervene",
-      "summary": "A federal immigration agent was filmed violently dragging a man out of a grocery store in Lamont, California.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/ice-agent-drags-man-out-of-shop-sprays-people-trying-to-intervene?traffic_source=rss",
+      "title": "Israel to seek death penalty for Palestinian in first case under new law",
+      "summary": "Israel military intends to indict Qadri Samara, accused of killing a settler in occupied West Bank, under amended law.",
+      "url": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-11-30T01:55:24+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1796003700.jpg?resize=1920%2C1080&quality=80"
+      "published": "2026-11-30T02:04:11+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/getty_6b0cc4c1ba-1795998913.jpg?resize=1920%2C1440"
     },
     {
       "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de0c/live/e16a33d0-e711-11f1-8eab-2f1116919fa3.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
