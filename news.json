@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-11-30T09:45:29.390804+00:00",
+  "updated_at": "2026-11-30T10:00:41.979664+00:00",
   "national": [
+    {
+      "title": "Karding Instruksikan Perkuat Pengawasan Karantina Hadapi Libur Nataru",
+      "summary": "Barantin siapkan tim khusus untuk antisipasi pelanggaran karantina menjelang Natal 2026 dan Tahun Baru 2027. Pengawasan komoditas hewan dan tumbuhan diperkuat.",
+      "url": "https://www.cnnindonesia.com/nasional/20261130162519-25-1433323/karding-instruksikan-perkuat-pengawasan-karantina-hadapi-libur-nataru",
+      "source": "CNN Indonesia",
+      "published": "2026-11-30T09:45:41+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/30/barantin-1796030390453_169.jpeg?w=360&q=90"
+    },
     {
       "title": "KKP Ajak Masyarakat Makan Ikan Dua Kali dalam Seminggu",
       "summary": "Kementerian Kelautan dan Perikanan mengajak masyarakat konsumsi ikan dua kali seminggu. Dukungan program Gemarikan untuk stabilitas pasokan dan harga ikan.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-11-30T09:38:20+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/30/kkp-ajak-masyarakat-makan-ikan-dua-kali-dalam-seminggu-1796031459887.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Komnas HAM: Kasus Penembakan Maut Pidie Pelanggaran HAM",
-      "summary": "Komnas HAM menyatakan pembubaran massa di Pidie, Aceh, yang mengakibatkan satu kematian, masuk kategori pelanggaran HAM.",
-      "url": "https://www.cnnindonesia.com/nasional/20261130160610-12-1433313/komnas-ham-kasus-penembakan-maut-pidie-pelanggaran-ham",
-      "source": "CNN Indonesia",
-      "published": "2026-11-30T09:28:48+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/11/30/komnas-ham-desak-prabowo-putuskan-sengketa-aturan-bendera-buntut-tragedi-pidie-aceh-1796019319921_169.jpeg?w=360&q=90"
     },
     {
       "title": "Kemenag buka seleksi 5.840 formasi CPNS dosen PTKN",
@@ -28,19 +28,19 @@
   ],
   "international": [
     {
-      "title": "Did Jensen Huang threaten national security? Questions Nvidia's boss must answer",
-      "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
-      "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+      "title": "Kim Jong Un to visit China, says state media",
+      "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-11-30T09:38:19+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1bac/live/df97e5f0-ea60-11f1-ad88-915444d789fa.jpg"
+      "published": "2026-11-30T09:53:36+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg"
     },
     {
       "title": "Spain faces government backed by far right for first time since Franco era – Europe live",
-      "summary": "Conservative People’s party led by Alberto Núñez Feijóo will likely enter in coalition with anti-immigrant far-right Vox in Madrid Spain is waking up to the prospect of a new rightwing government backed by a far-right party for the first time since the country’s return to democracy in the 1970s. Continue reading...",
+      "summary": "Conservative People’s party led by Alberto Núñez Feijóo will likely enter in coalition with anti-immigrant far-right Vox Spain’s rightwing parties win majority, ending Sánchez era Madrid correspondent The far right looks set to enter a Spanish government for the first time since the end of the Franco dictatorship after Pedro Sánchez’s gamble on calling a snap election backfired, delivering a majority to the conservative People’s party and its allies in the far-right Vox party. Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
       "source": "The Guardian",
-      "published": "2026-11-30T09:32:53+00:00",
+      "published": "2026-11-30T09:47:42+00:00",
       "image": "https://i.guim.co.uk/img/media/8efd5dfcd03a3f161109e8d47e0f63ae8855dc07/486_0_4863_3890/master/4863.jpg?width=140&quality=85&auto=format&fit=max&s=97497801b0b0d387dac8ef8514b39a44"
     },
     {
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-29T183819Z_621818457_UP1EMBT1FRTTV_RTRMADP_3_SOCCER-ENGLAND-ARS-MCI-1796027049.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
