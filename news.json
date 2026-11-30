@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-11-30T10:00:41.979664+00:00",
+  "updated_at": "2026-11-30T10:15:27.089706+00:00",
   "national": [
     {
-      "title": "Karding Instruksikan Perkuat Pengawasan Karantina Hadapi Libur Nataru",
-      "summary": "Barantin siapkan tim khusus untuk antisipasi pelanggaran karantina menjelang Natal 2026 dan Tahun Baru 2027. Pengawasan komoditas hewan dan tumbuhan diperkuat.",
-      "url": "https://www.cnnindonesia.com/nasional/20261130162519-25-1433323/karding-instruksikan-perkuat-pengawasan-karantina-hadapi-libur-nataru",
-      "source": "CNN Indonesia",
-      "published": "2026-11-30T09:45:41+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/11/30/barantin-1796030390453_169.jpeg?w=360&q=90"
+      "title": "Usul Inisiatif DPR, RUU Masyarakat Adat Atur Pengakuan hingga Perlindungan",
+      "summary": "Baleg DPR sepakat RUU Masyarakat Adat jadi usul inisiatif DPR, terdiri dari 16 bab dan 62 pasal, mengatur hak hingga perlindungan masyarakat adat di Indonesia.",
+      "url": "https://news.detik.com/berita/d-8776904/usul-inisiatif-dpr-ruu-masyarakat-adat-atur-pengakuan-hingga-perlindungan",
+      "source": "Detik",
+      "published": "2026-11-30T10:07:14+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2025/12/18/wakil-ketua-badan-legislasi-baleg-dpr-ri-martin-manurung-dokistimewa-1766055607688_169.jpeg?w=360&q=90"
     },
     {
-      "title": "KKP Ajak Masyarakat Makan Ikan Dua Kali dalam Seminggu",
-      "summary": "Kementerian Kelautan dan Perikanan mengajak masyarakat konsumsi ikan dua kali seminggu. Dukungan program Gemarikan untuk stabilitas pasokan dan harga ikan.",
-      "url": "https://news.detik.com/berita/d-8776852/kkp-ajak-masyarakat-makan-ikan-dua-kali-dalam-seminggu",
-      "source": "Detik",
-      "published": "2026-11-30T09:38:20+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/30/kkp-ajak-masyarakat-makan-ikan-dua-kali-dalam-seminggu-1796031459887.jpeg?w=360&q=90"
+      "title": "Kadis Pendidikan Ungkap Kronologi Cekcok Siswi SMP di Makassar",
+      "summary": "Kadis Pendidikan Makassar mengungkapkan kronologi dugaan kekerasan yang diduga melibatkan siswi SMPN 23 Makassar, Sulawesi Selatan, yang viral di media sosial.",
+      "url": "https://www.cnnindonesia.com/nasional/20261130163623-20-1433327/kadis-pendidikan-ungkap-kronologi-cekcok-siswi-smp-di-makassar",
+      "source": "CNN Indonesia",
+      "published": "2026-11-30T10:00:16+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2025/11/11/ilustrasi-bully-anak-1762825147464_169.jpeg?w=360&q=90"
     },
     {
       "title": "Kemenag buka seleksi 5.840 formasi CPNS dosen PTKN",
@@ -27,6 +27,14 @@
     }
   ],
   "international": [
+    {
+      "title": "Ex-Philippine leader Duterte pleads not guilty at ICC trial",
+      "summary": "The former president is accused of orchestrating years-long 'war on drugs' that rights groups say killed 30,000 people.",
+      "url": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-11-30T09:54:06+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0d447d2a232-1796031613.jpg?resize=1920%2C1440"
+    },
     {
       "title": "Kim Jong Un to visit China, says state media",
       "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
@@ -42,19 +50,7 @@
       "source": "The Guardian",
       "published": "2026-11-30T09:47:42+00:00",
       "image": "https://i.guim.co.uk/img/media/8efd5dfcd03a3f161109e8d47e0f63ae8855dc07/486_0_4863_3890/master/4863.jpg?width=140&quality=85&auto=format&fit=max&s=97497801b0b0d387dac8ef8514b39a44"
-    },
-    {
-      "title": "What was the Arsenal vs Man City handball controversy in the Premier League?",
-      "summary": "Man City demand an apology and answers after VAR rejected their handball appeal during their draw against Arsenal.",
-      "url": "https://www.aljazeera.com/sports/2026/11/30/what-was-the-arsenal-vs-man-city-handball-controversy-in-the-premier-league?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-11-30T09:23:59+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-29T183819Z_621818457_UP1EMBT1FRTTV_RTRMADP_3_SOCCER-ENGLAND-ARS-MCI-1796027049.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
