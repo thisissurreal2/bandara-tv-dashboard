@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-01T04:00:42.329578+00:00",
+  "updated_at": "2026-12-01T04:15:28.434311+00:00",
   "national": [
+    {
+      "title": "Amran Bantah Isu Gabung ke Golkar",
+      "summary": "Menteri Pertanian Andi Amran Sulaiman membantah isu dirinya bergabung dengan Partai Golkar.",
+      "url": "https://www.cnnindonesia.com/nasional/20261201110759-32-1433559/amran-bantah-isu-gabung-ke-golkar",
+      "source": "CNN Indonesia",
+      "published": "2026-12-01T04:11:19+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/27/andi-amran-sulaiman-1795758222809_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Ketika Gen Z Ikut Rindu Guns N' Roses",
       "summary": "Mengapa Gen Z ikut rindu lagu Guns N' Roses yang lebih tua dari usia mereka, dan apa artinya bagi pariwisata musik Indonesia?",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-01T03:50:08+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2018/11/06/dd031858-7789-4216-9053-0db319480778_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Satu Peserta Diklat Kopdes Merah Putih Meninggal di Sidoarjo",
-      "summary": "Seorang peserta didik Diklat SPPI Kopdes Merah Putih di Sidoarjo, Jawa Timur, meninggal dunia diduga karena gagal jantung.",
-      "url": "https://www.cnnindonesia.com/nasional/20261201101124-20-1433541/satu-peserta-diklat-kopdes-merah-putih-meninggal-di-sidoarjo",
-      "source": "CNN Indonesia",
-      "published": "2026-12-01T03:26:16+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2021/07/07/ilustrasi-kematian-2_169.jpeg?w=360&q=90"
     },
     {
       "title": "Kalah pemilu, PM Spanyol Pedro Sanchez nyatakan mundur",
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/093d1b73f6a8d1a2e74ebecf217b4962d16a5c1e/115_0_5270_4214/master/5270.jpg?width=140&quality=85&auto=format&fit=max&s=d4b1b5a97a326105426b4807476d032f"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
