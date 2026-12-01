@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-01T03:30:35.435236+00:00",
+  "updated_at": "2026-12-01T03:45:35.416340+00:00",
   "national": [
+    {
+      "title": "Walkot Tangerang Raih Penghargaan Lifetime Achievement KORPRI Award 2026",
+      "summary": "Wali Kota Tangerang terima penghargaan Lifetime Achievement di KORPRI Award 2026. Penghargaan ini menghargai dedikasi dan kontribusinya dalam pelayanan publik.",
+      "url": "https://news.detik.com/berita/d-8777649/walkot-tangerang-raih-penghargaan-lifetime-achievement-korpri-award-2026",
+      "source": "Detik",
+      "published": "2026-12-01T03:32:26+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/01/walkot-tangerang-raih-penghargaan-lifetime-achievement-korpri-award-2026-1796095803007_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Satu Peserta Diklat Kopdes Merah Putih Meninggal di Sidoarjo",
       "summary": "Seorang peserta didik Diklat SPPI Kopdes Merah Putih di Sidoarjo, Jawa Timur, meninggal dunia diduga karena gagal jantung.",
@@ -10,23 +18,23 @@
       "image": "https://akcdn.detik.net.id/visual/2021/07/07/ilustrasi-kematian-2_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Mendag optimistis perdagangan RI-Uni Eropa capai 50 miliar AS",
-      "summary": "Menteri Perdagangan (Mendag) Budi Santoso optimistis nilai perdagangan Indonesia dengan Uni Eropa (UE) dapat mencapai ...",
-      "url": "https://www.antaranews.com/berita/5889771/mendag-optimistis-perdagangan-ri-uni-eropa-capai-50-miliar-as",
+      "title": "Kalah pemilu, PM Spanyol Pedro Sanchez nyatakan mundur",
+      "summary": "Pelaksana Tugas Perdana Menteri Spanyol Pedro Sanchez mengundurkan diri sebagai ketua Partai Pekerja Sosialis ...",
+      "url": "https://www.antaranews.com/berita/5889787/kalah-pemilu-pm-spanyol-pedro-sanchez-nyatakan-mundur",
       "source": "ANTARA",
-      "published": "2026-12-01T03:09:48+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/01/IMG_4681.jpeg"
-    },
-    {
-      "title": "Polisi Selidiki Dugaan Wanita ODGJ Diperkosa Pria di Tangerang",
-      "summary": "Polsek Kronjo selidiki dugaan percobaan pemerkosaan wanita dengan gangguan jiwa di Tangerang. Video viral jadi bukti awal. Polisi minta keterangan saksi.",
-      "url": "https://news.detik.com/berita/d-8777610/polisi-selidiki-dugaan-wanita-odgj-diperkosa-pria-di-tangerang",
-      "source": "Detik",
-      "published": "2026-12-01T03:05:42+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2021/12/09/1195205515_169.jpeg?w=360&q=90"
+      "published": "2026-12-01T03:21:31+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/08/02/thumbs_b_c_01835536217d6887b1cd0e1653f4fb07.jpg"
     }
   ],
   "international": [
+    {
+      "title": "Pregnant inmate who took police vehicle recaptured in New Mexico",
+      "summary": "Rebecca Taylor made her escape last week while being taken back to prison from a prenatal appointment.",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-01T03:34:54+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a82/live/12edd180-ecb4-11f1-a094-5fdc692f3e33.jpg"
+    },
     {
       "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
       "summary": "Intrusion into the country’s digital networks was found over the past several weeks and comes amid a surge in AI-driven hacking disclosures The Canadian government has said it has detected unauthorised activity in its digital networks, apparently involving AI tools, and warned that some public websites and services may temporarily go offline. The Office of the Chief Information Officer said the activity was detected over the past several weeks, adding that any shutdowns would be precautionary while security patches are installed, it said. Continue reading...",
@@ -42,19 +50,7 @@
       "source": "Al Jazeera",
       "published": "2026-12-01T02:23:35+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796091771.jpg?resize=1618%2C1080&quality=80"
-    },
-    {
-      "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
-      "summary": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
-      "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-01T02:05:08+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4493/live/d4b509d0-ed10-11f1-a32f-214c4e6a6a34.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
