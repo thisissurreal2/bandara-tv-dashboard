@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-01T18:00:43.090200+00:00",
+  "updated_at": "2026-12-01T18:15:29.556463+00:00",
   "national": [
+    {
+      "title": "Kapolri Suyudi Resmikan 198 Ruang Pelayanan Khusus Disabilitas",
+      "summary": "Kapolri meresmikan 198 Ruang Pelayanan Khusus untuk penyandang disabilitas di Polda dan Polres. Ini langkah nyata Polri dalam menjamin akses layanan setara.",
+      "url": "https://www.cnnindonesia.com/nasional/20261201155243-12-1433724/kapolri-suyudi-resmikan-198-ruang-pelayanan-khusus-disabilitas",
+      "source": "CNN Indonesia",
+      "published": "2026-12-01T18:02:02+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/01/kapolri-resmikan-198-ruang-pelayanan-khusus-untuk-disabilitas-di-polda-polres-1796109701158_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Muhammadiyah Masih Kaji Sistem Pemilu: Kecenderungan Pilkada Via DPRD",
       "summary": "Komisi II DPR RI menggelar RDPU dengan Muhammadiyah terkait RUU Pemilu. Muhammadiyah masih mengkaji mekanisme Pilkada dan desain pemilu ke depan.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-01T17:35:01+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/01/ketua-lembaga-hikmah-dan-kebijakan-publik-pp-muhammadiyah-ridho-al-hamdi-1796136098641_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Antisipasi Macet Nataru, Korlantas Siapkan One Way hingga Contraflow",
-      "summary": "Korlantas Polri siapkan skema rekayasa lalu lintas, termasuk contraflow dan one way, untuk antisipasi lonjakan kendaraan saat libur Nataru 2026-2027.",
-      "url": "https://www.cnnindonesia.com/nasional/20261201134046-12-1433642/antisipasi-macet-nataru-korlantas-siapkan-one-way-hingga-contraflow",
-      "source": "CNN Indonesia",
-      "published": "2026-12-01T17:06:45+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/01/antisipasi-macet-nataru-korlantas-siapkan-one-way-hingga-contraflow-1796107455895_169.jpeg?w=360&q=90"
     },
     {
       "title": "Yusril pastikan sidang kasus makar digelar terbuka, bukti ditampilkan",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "California braces for ‘life-threatening’ flash flooding as storm pummels Los Angeles area – live updates",
-      "summary": "Parts of southern California already seeing at least one inch of rain an hour as US weather agencies warn of dangerous flash flooding Powerful storm threatens ‘significant flooding’ across southern California The Los Angeles Unified Schools district said in a statement on Monday that that its schools would remain open today, but that “out of an abundance of caution, the District will temporarily relocate” four schools. “These proactive measures are intended to ensure safety while minimizing disruptions to instruction and essential services” they said. Universal Studios Hollywood announced that it will be closed today, “due to extreme weather conditions expected.” The park said that it would reopen on Wednesday. The Los Angeles Zoo said it would be closed to the public on Tuesday “due to the excessive rain forecasted. The Los Angeles County Museum of Art (LACMA) said it would be closed to the public on Tuesday due to the storm. Six Flags Magic Mountain in Valencia so announced it will be closed Tuesday because of the forecast. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/01/california-los-angeles-storm-weather-updates",
+      "title": "OpenAI frontier model cracks UK’s most sophisticated cyber-test in five hours",
+      "summary": "Expert taken aback by speed at which challenge, which took humans five months to compile, was overcome OpenAI’s frontier model has cracked the most difficult cyber-challenge ever set by the UK’s AI Security Institute (AISI), taking just over five hours to solve a problem that took a team of human experts five months to set. In the latest leap forward in AIs’ capacity to mount sophisticated attacks, GPT-6.2 Astra solved the problem by coming up with original and experimental hacking tactics in a way never seen before in the government body’s testing. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours",
       "source": "The Guardian",
-      "published": "2026-12-01T17:52:22+00:00",
-      "image": "https://i.guim.co.uk/img/media/9cf0395a17fc09339868cbc861b62c6ea80144ab/444_0_5420_4336/master/5420.jpg?width=140&quality=85&auto=format&fit=max&s=facd77a6a5d10f561ba6ea6d3da5a5d4"
+      "published": "2026-12-01T18:07:21+00:00",
+      "image": "https://i.guim.co.uk/img/media/c7c7de55f0bcead7dde301d5c19330ea16bf1760/335_0_3335_2668/master/3335.jpg?width=140&quality=85&auto=format&fit=max&s=68647175eac1b8e3e7f94b0dbd27faa2"
+    },
+    {
+      "title": "Can Duterte’s ICC trial set precedent for international justice?",
+      "summary": "Former Philippine president faces crimes against humanity charges at The Hague.",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/1/can-dutertes-icc-trial-set-a-precedent-for-international-justice?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-01T17:51:00+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b0f01db-1796145627.jpg?resize=1920%2C1440"
     },
     {
       "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
@@ -42,18 +50,10 @@
       "source": "BBC",
       "published": "2026-12-01T17:47:29+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e1e/live/9ff28f20-eda0-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "title": "Al Jazeera visits Tehran market as currency hits record low",
-      "summary": "Iran's currency has hit a record low of 3 million against the US dollar.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/al-jazeera-visits-tehran-market-as-currency-hits-record-low?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-01T17:30:11+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796146197.jpg?resize=1920%2C1080&quality=80"
     }
   ],
   "feed_warnings": [
-    "Detik: TimeoutError",
+    "Detik: URLError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
