@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-01T16:30:36.549892+00:00",
+  "updated_at": "2026-12-01T16:45:30.165744+00:00",
   "national": [
+    {
+      "title": "Fahd Arafiq Direhabilitasi di BNN, KPK: Ada Gejala Ditemukan Dokter",
+      "summary": "Fahd Arafiq, tersangka suap HGB, kini menjalani rehabilitasi di BNN setelah terdeteksi gejala oleh dokter. KPK pastikan tidak ada narkoba selama penahanan.",
+      "url": "https://news.detik.com/berita/d-8779026/fahd-arafiq-direhabilitasi-di-bnn-kpk-ada-gejala-ditemukan-dokter",
+      "source": "Detik",
+      "published": "2026-12-01T16:37:29+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/06/jubir-kpk-budi-prasetyo-fadildetikcom-1793964570280_169.jpeg?w=360&q=90"
+    },
     {
       "title": "DPR Bahas RUU Pidana Mati, Metode Eksekusi Jadi Pembicaraan Sengit",
       "summary": "DPR dan pemerintah bahas RUU Pidana Mati, salah satu pembicaraan sengit adalah soal metode eksekusi mati. Disepakati tetap lewat 'tembak atau dengan cara lain'.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-01T16:13:38+00:00",
       "image": "https://akcdn.detik.net.id/visual/2021/10/16/ilustrasi-hukum_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Mabes Polri Benarkan Surat 'Pecatan Polisi' Dibuat Listyo Sigit, Ini Isinya",
-      "summary": "Surat tulisan tangan eks Kapolri Listyo Sigit Prabowo beredar setelah dipecat. Ini isi suratnya.",
-      "url": "https://news.detik.com/berita/d-8779004/mabes-polri-benarkan-surat-pecatan-polisi-dibuat-listyo-sigit-ini-isinya",
-      "source": "Detik",
-      "published": "2026-12-01T15:45:50+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/30/listyo-sigit-prabowo-1796037165643_169.jpeg?w=360&q=90"
     },
     {
       "title": "Yusril pastikan sidang kasus makar digelar terbuka, bukti ditampilkan",
@@ -32,7 +32,7 @@
       "summary": "The Nvidia CEO will face questions from members of two congressional committees on Capitol Hill today.",
       "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-01T16:29:02+00:00",
+      "published": "2026-12-01T16:39:34+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc9f/live/72c2ae60-ed94-11f1-99b6-a35a62fa4264.jpg"
     },
     {
@@ -40,21 +40,17 @@
       "summary": "Storm set to batter LA region and bring heavy rain and significant flooding to southern California Powerful storm threatens ‘significant flooding’ across southern California The Los Angeles Unified Schools district said in a statement on Monday that that its schools would remain open today, but that “out of an abundance of caution, the District will temporarily relocate” four schools. “These proactive measures are intended to ensure safety while minimizing disruptions to instruction and essential services” they said. Universal Studios Hollywood announced that it will be closed today, “due to extreme weather conditions expected.” The park said that it would reopen on Wednesday. The Los Angeles Zoo said it would be closed to the public on Tuesday “due to the excessive rain forecasted. The Los Angeles County Museum of Art (LACMA) said it would be closed to the public on Tuesday due to the storm. Six Flags Magic Mountain in Valencia so announced it will be closed Tuesday because of the forecast. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/01/california-los-angeles-storm-weather-updates",
       "source": "The Guardian",
-      "published": "2026-12-01T16:23:34+00:00",
+      "published": "2026-12-01T16:38:49+00:00",
       "image": "https://i.guim.co.uk/img/media/39af505211072dab3bd03577005efde49c7d7211/0_0_3528_2824/master/3528.jpg?width=140&quality=85&auto=format&fit=max&s=432a496acc92d2dfeea6be6642ac6b4e"
     },
     {
-      "title": "Jensen Huang arrives on Capitol Hill for closed-door hearing",
-      "summary": "Nvidia CEO Jensen Huang has arrived to testify in a closed-door interview with US lawmakers.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/jensen-huang-arrives-on-capitol-hill-for-closed-door-hearing?traffic_source=rss",
+      "title": "Nvidia CEO faces congressional grilling after affair with alleged spy",
+      "summary": "Jensen Huang faces congressional scrutiny over alleged ties to Alice Huang, a suspected Chinese spy.",
+      "url": "https://www.aljazeera.com/economy/2026/12/1/nvidia-ceo-faces-congressional-grilling-after-affair-with-alleged-spy?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-01T16:19:16+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796141946.jpg?resize=1920%2C1080&quality=80"
+      "published": "2026-12-01T16:08:25+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b0ee0e43f54-1796137188.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
