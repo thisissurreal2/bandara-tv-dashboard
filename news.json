@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-01T20:45:26.200896+00:00",
+  "updated_at": "2026-12-01T21:00:49.110563+00:00",
   "national": [
+    {
+      "title": "Pria China Sengaja Dorong Wanita ke Rel hingga Tertabrak Kereta di Jepang",
+      "summary": "Seorang mahasiswa China ditangkap setelah mendorong wanita dari peron di Stasiun Bakurocho, Tokyo, menyebabkan kematian. Polisi menyelidiki dugaan pembunuhan.",
+      "url": "https://news.detik.com/internasional/d-8779049/pria-china-sengaja-dorong-wanita-ke-rel-hingga-tertabrak-kereta-di-jepang",
+      "source": "Detik",
+      "published": "2026-12-01T20:11:27+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/09/12/ilustrasi-garis-polisi-1789204756287_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Pramono Rombak Total Kampung Bahari, Ada RTH hingga Sarana Olahraga",
       "summary": "Gubernur DKI Jakarta Pramono Anung mengungkapkan penataan Kampung Bahari hampir selesai, dengan fokus pada penghijauan dan fasilitas umum untuk masyarakat.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-01T20:01:32+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/11/04/kai-tertibkan-bangunan-liar-di-bantaran-rel-kampung-bahari-cegah-peredaran-narkoba-1793778377904_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Juru Parkir di Bandung Ditusuk Pemotor yang Tak Sabar Antre di Kemacetan",
-      "summary": "Seorang juru parkir di Bandung ditusuk pemotor setelah terjadi percekcokan. Korban dilarikan ke rumah sakit dengan luka serius akibat penusukan.",
-      "url": "https://news.detik.com/berita/d-8779044/juru-parkir-di-bandung-ditusuk-pemotor-yang-tak-sabar-antre-di-kemacetan",
-      "source": "Detik",
-      "published": "2026-12-01T19:22:22+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2015/10/21/c0ddb45e-7ff8-4194-9c58-696ea92b53bc_169.jpg?w=360&q=90"
     },
     {
       "title": "Yusril pastikan sidang kasus makar digelar terbuka, bukti ditampilkan",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "At least two people reportedly stranded amid floodwaters as storms pummel southern California – live",
-      "summary": "Parts of southern California already seeing at least one inch of rain an hour as US weather agencies warn of dangerous flash flooding Powerful storm threatens ‘significant flooding’ across southern California The Los Angeles Unified Schools district said in a statement on Monday that that its schools would remain open today, but that “out of an abundance of caution, the District will temporarily relocate” four schools. “These proactive measures are intended to ensure safety while minimizing disruptions to instruction and essential services” they said. Universal Studios Hollywood announced that it will be closed today, “due to extreme weather conditions expected.” The park said that it would reopen on Wednesday. The Los Angeles Zoo said it would be closed to the public on Tuesday “due to the excessive rain forecasted. The Los Angeles County Museum of Art (LACMA) said it would be closed to the public on Tuesday due to the storm. Six Flags Magic Mountain in Valencia so announced it will be closed Tuesday because of the forecast. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/01/california-los-angeles-storm-weather-updates",
+      "title": "Florida officials identify victim in 44-year-old cold case of missing teen found in rock pit",
+      "summary": "Authorities are seeking help finding a suspect after using DNA technology and a clay reconstruction to find the victim Detectives in Florida have made key progress in a decades-old cold case by identifying the remains of a 16-year-old girl who went missing in 1982 and was found dumped in a rock pit. Dawn Celeste Steele vanished from her home near Fort Lauderdale in the spring of that year when she failed to return from a shopping trip. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/01/florida-missing-teen-rock-pit",
       "source": "The Guardian",
-      "published": "2026-12-01T20:39:13+00:00",
-      "image": "https://i.guim.co.uk/img/media/1ac26c82afbf60baabc2062bfc76da6158de42a1/575_0_4429_3543/master/4429.jpg?width=140&quality=85&auto=format&fit=max&s=684891c2321f729d2639f0ddad7da860"
+      "published": "2026-12-01T20:54:39+00:00",
+      "image": "https://i.guim.co.uk/img/media/c981a0e2e928f317d13f0dc9ccb158683f63c2c3/558_196_1068_855/master/1068.jpg?width=140&quality=85&auto=format&fit=max&s=5f715887c0141650a8609bfca3b340d0"
     },
     {
       "title": "Trump says Turkiye will give up Russian defence systems and get F-35s",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9a64/live/e9eb9860-edb9-11f1-841d-a532edfc37e5.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
