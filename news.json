@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-01T12:30:34.015611+00:00",
+  "updated_at": "2026-12-01T12:45:27.807219+00:00",
   "national": [
+    {
+      "title": "PBNU Usul Pilkada Lewat DPRD, Muhammadiyah Masih Kaji",
+      "summary": "PBNU usulkan pilkada lewat DPRD untuk tekan politik uang. Muhammadiyah masih kaji opsi ini, meski di lingkup internal kecenderungan mendukung Pilkada lewat DPRD",
+      "url": "https://www.cnnindonesia.com/nasional/20261201192656-32-1433834/pbnu-usul-pilkada-lewat-dprd-muhammadiyah-masih-kaji",
+      "source": "CNN Indonesia",
+      "published": "2026-12-01T12:42:12+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2015/08/03/a4109e96-6b03-403c-9a08-2ed82e91e563_169.jpg?w=360&q=90"
+    },
     {
       "title": "PKB Minta Video Bullying Tak Disebar di Medsos, Minta Komdigi Awasi Ketat",
       "summary": "Sekjen PKB, Cak Udin, mengingatkan agar video perundungan tidak disebarluaskan di media sosial. Ia menyerukan edukasi dan pengawasan konten kekerasan.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-01T12:22:52+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2023/09/16/sekjen-pkb-hasanudin-wahid_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "80 Kambing dari Banyuwangi Ditolak Masuk Bali",
-      "summary": "Sebanyak 80 kambing dari Banyuwangi ditolak masuk Bali karena tidak dilengkapi sertifikat kesehatan hewan dan dokumen persyaratan karantina.",
-      "url": "https://www.cnnindonesia.com/nasional/20261201153838-20-1433715/80-kambing-dari-banyuwangi-ditolak-masuk-bali",
-      "source": "CNN Indonesia",
-      "published": "2026-12-01T12:22:03+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/01/tanpa-sertifikat-kesehatan-80-kambing-dari-banyuwangi-ditolak-masuk-ke-bali-1796114651713_169.jpeg?w=360&q=90"
     },
     {
       "title": "Ulta Levenia tidak ditahan dan dikenakan wajib lapor",
@@ -29,28 +29,32 @@
   "international": [
     {
       "title": "Nvidia’s Jensen Huang to appear on Capitol Hill as hearings begin – US politics live",
-      "summary": "Boss of chipmaker will be grilled during closed-door sessions with House committees today Sign up for the Breaking News US email French oresident Emmanuel Macron has said that Donald Trump should not “interfere” in his country’s presidential election, in which far-right candidate Marine Le Pen – hailed by the US leader – is a frontrunner. “I never interfered in US politics, and I think it’s part of the respect we owe to each other and to people,” Macron told US news outlet Politico in an interview. Continue reading...",
+      "summary": "Boss of chipmaker will be grilled during closed-door sessions with House committees today Sign up for the Breaking News US email President Donald Trump has held a telephone conversation with Gadi Eisenkot, who has been entrusted with forming Israel’s next government. The two spoke for the first time after Trump had endorsed prime minister Benjamin Netanyahu multiple times before Israel’s October elections, AP reported. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-01T12:18:59+00:00",
+      "published": "2026-12-01T12:38:35+00:00",
       "image": "https://i.guim.co.uk/img/media/ceb80f0c98ca568192f20919fd57e8bd01d8d1da/0_0_4640_3712/master/4640.jpg?width=140&quality=85&auto=format&fit=max&s=939ad66dfdd24817212c20683824f6f8"
     },
     {
-      "title": "Greta Thunberg warns fascism rising ‘everywhere’ as Swedish far right rally",
-      "summary": "Al Jazeera interviews renowned activist in Stockholm as far-right- and counter-protesters gather.",
-      "url": "https://www.aljazeera.com/news/2026/12/1/greta-thunberg-warns-fascism-rising?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-01T12:17:40+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/DSCF5326-1796077537.jpg?resize=1920%2C1440"
+      "title": "Haiti's security forces raid notorious gang stronghold",
+      "summary": "The Grand Ravine neighbourhood is controlled by a gang infamous for kidnapping for ransom.",
+      "url": "https://www.bbc.co.uk/news/articles/cm3eg0j8v9xzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-01T12:30:16+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f2c/live/cc0e3800-ed70-11f1-99a1-253766e7ad8b.png"
     },
     {
-      "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
-      "summary": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
-      "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-01T12:13:15+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9abf/live/6727fe60-eceb-11f1-bea7-dbdff43ac2cf.jpg"
+      "title": "Israel’s Eisenkot reaches coalition deal with Naftali Bennett, Yair Lapid",
+      "summary": "This is a breaking news story.",
+      "url": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-01T12:25:28+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0b27065605-1795892998.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
