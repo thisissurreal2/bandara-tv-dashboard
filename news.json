@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T07:45:37.048141+00:00",
+  "updated_at": "2026-12-01T08:00:40.157958+00:00",
   "national": [
     {
       "title": "Dudung Perketat Pengamanan Presiden Usai Prabowo Dapat Ancaman Dibunuh",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
-      "title": "Pakistan asks Netflix to block Indian content in tit-for-tat move",
-      "summary": "The move comes days after a controversy in India over Netflix's first Pakistani original series Jo Bachay Hain Sang Samait Lo.",
-      "url": "https://www.bbc.co.uk/news/articles/c9n70e4g3r7yo?at_medium=RSS&at_campaign=rss",
+      "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+      "summary": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
+      "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-01T07:33:52+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab0f/live/27105c30-ed56-11f1-9331-5f10f19f68d9.jpg"
+      "published": "2026-12-01T07:59:30+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9abf/live/6727fe60-eceb-11f1-bea7-dbdff43ac2cf.jpg"
     },
     {
-      "title": "India’s annual pollution season is a public health crisis. Will it ever be tackled?",
-      "summary": "An acrid haze has enveloped Delhi and for those who can afford it, there are ways to mitigate its effects. But this is an emergency that authorities have repeatedly failed to address Every year, pollution season arrives in Delhi like clockwork, just before Diwali. An acrid haze envelops the city, as if a Mordor-esque filter has been laid over the sky. Emergency measures (the Graded Response Action Plan, or Grap in technocratic-speak) are imposed: construction sites are shut, coal-based tandoors are banned, the use of diesel generators is curbed, schools move online. Those who can escape the dystopian smog leave until visibility improves. The rest have no choice but to carry on. What is in reality a public health emergency for the nation’s capital has somehow become a fait accompli – its 23 million residents have simply adjusted to it as the new normal. Tackling the problem requires sustained long-term interventions across sectors and jurisdictions, and the benefits are unlikely to be felt immediately. Perhaps that is why it does not appear to be a priority for authorities, which have found it easier to manage the annual crisis than undertake the unglamorous work of cleaning up the air for good. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/nov/30/india-annual-pollution-season-public-health-crisis-delhi",
-      "source": "The Guardian",
-      "published": "2026-12-01T07:30:16+00:00",
-      "image": "https://i.guim.co.uk/img/media/a5bfa206190fd60915d1264fe88fd91047c29d7c/204_0_2054_1643/master/2054.jpg?width=140&quality=85&auto=format&fit=max&s=5240fe1a3848e44e6fb610e2deebb494"
-    },
-    {
-      "title": "An Iran-US deal is still possible",
-      "summary": "But it needs concerted international effort and persuasion to materialise.",
-      "url": "https://www.aljazeera.com/opinions/2026/12/1/an-iran-us-deal-is-still-possible?traffic_source=rss",
+      "title": "US kills six people in strike on suspected ‘narco-vessel’ in Caribbean",
+      "summary": "The US military says it killed six people in a strike on a suspected drug trafficking boat in the Caribbean Sea.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/us-kills-six-people-in-strike-on-suspected-narco-vessel-in-caribbean?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-01T06:44:31+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-08-27T182855Z_1439821261_RC267NA1BZVW_RTRMADP_3_IRAN-CRISIS-QATAR-1796107365.jpg?resize=1200%2C630"
+      "published": "2026-12-01T07:53:19+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796111435.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
+      "title": "UK annual house price growth flatlines in weakest performance in nearly three years",
+      "summary": "Prices down 0.2% month on month in November amid higher living costs and mortgage rates, says Nationwide ‘The key is pricing realistically’: how to sell your home in a falling market UK house prices forecast to hit 25-year low relative to incomes Business live – latest updates UK house prices fell for a third consecutive month in November, as the annual rate of growth flatlined in the weakest performance in almost three years. The average price of a property in the UK stood at £273,104 in November, a 0.2% fall compared with the previous month, according to lender Nationwide. Continue reading...",
+      "url": "https://www.theguardian.com/money/2026/dec/01/uk-house-price-growth-mortgage-rates-nationwide",
+      "source": "The Guardian",
+      "published": "2026-12-01T07:47:40+00:00",
+      "image": "https://i.guim.co.uk/img/media/ce09845c4f4af61540fc6541989af6d462365428/218_0_4217_3373/master/4217.jpg?width=140&quality=85&auto=format&fit=max&s=9cd60e3f4b446c77549d7bc366ae2339"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
