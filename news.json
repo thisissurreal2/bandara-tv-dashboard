@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-01T07:00:36.678987+00:00",
+  "updated_at": "2026-12-01T07:15:27.178532+00:00",
   "national": [
     {
-      "title": "Legislator PAN, PKS hingga PDIP Doakan Amran Jadi Wapres di Rapat DPR",
-      "summary": "Pimpinan dan sejumlah anggota Komisi IV DPR mendoakan Mentan Amran Sulaiman terpilih sebagai wakil presiden pada Paripurna MPR 11 Desember mendatang.",
-      "url": "https://www.cnnindonesia.com/nasional/20261201133901-32-1433643/legislator-pan-pks-hingga-pdip-doakan-amran-jadi-wapres-di-rapat-dpr",
+      "title": "Menko Polkam Usul WFH saat Nataru: 21-22 Desember dan 4 Januari",
+      "summary": "Menko Polkam Dudung usulkan WFH tiga hari selama Natal dan Tahun Baru 2027 untuk mengurangi pergerakan masyarakat. Keputusan masih menunggu Presiden.",
+      "url": "https://www.cnnindonesia.com/nasional/20261201140150-20-1433654/menko-polkam-usul-wfh-saat-nataru-21-22-desember-dan-4-januari",
       "source": "CNN Indonesia",
-      "published": "2026-12-01T06:57:15+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2016/04/14/34653f61-4419-4d74-96e2-9727ce383bac_169.jpg?w=360&q=90"
+      "published": "2026-12-01T07:09:46+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/10/14/rakor-penanganan-karhutla-di-sumatera-selatan-1791985093446_169.jpeg?w=360&q=90"
     },
     {
       "title": "Menhub: 127,78 juta orang berpotensi lakukan perjalanan Nataru",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Kim Jong-un arrives in Beijing on armoured train for first state visit to China",
-      "summary": "The trip underscores the importance of the Beijing-Pyongyang relationship, with Kim set to hold talks with Xi Jinping on ‘issues of common concern’ North Korean leader Kim Jong-un arrived in Beijing on Tuesday in a surprise trip that reflects his deepening relationship with China. Kim arrived in Beijing on his bulletproof train at around 2pm local time, having departed from Pyongyang on Monday evening. An image released by North Korea’s official news agency KCNA on Tuesday showed Kim, accompanied by his wife, Ri Sol Ju, apparently chatting to foreign minister Choe Son Hui in front of his train. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
+      "title": "TG Jones owner suggests 100 more stores may need to close",
+      "summary": "Modella Capital tells potential buyers that former WH Smith high street chain may need to shrink to 200 stores The owner of TG Jones has suggested the chain should close more than 100 more stores in order to build a profitable business, in documents sent to prospective bidders set to post their first offers on Monday. It is understood that Modella Capital has suggested a buyer of TG Jones should reduce the chain to about 200 stores, down from about 350 at present. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/01/tg-jones-owner-suggests-100-more-stores-may-need-to-close-modella-capital",
       "source": "The Guardian",
-      "published": "2026-12-01T06:46:14+00:00",
-      "image": "https://i.guim.co.uk/img/media/5c1087289d3fccaa1104e492a8b50216a8973aa5/75_0_4186_3353/master/4186.jpg?width=140&quality=85&auto=format&fit=max&s=fd0563689217ff5dc48f2ef4b8cf7cb9"
+      "published": "2026-12-01T07:00:17+00:00",
+      "image": "https://i.guim.co.uk/img/media/a4ae0618c9f4f964ff67231068efdb11208c70d2/669_91_3822_3059/master/3822.jpg?width=140&quality=85&auto=format&fit=max&s=209e4d1129e9f48cdf74e8ce1342337c"
     },
     {
       "title": "An Iran-US deal is still possible",
@@ -53,7 +53,7 @@
     }
   ],
   "feed_warnings": [
-    "Detik: TimeoutError",
+    "Detik: URLError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
