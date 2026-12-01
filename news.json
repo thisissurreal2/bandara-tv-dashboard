@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T21:45:27.220692+00:00",
+  "updated_at": "2026-12-01T22:00:42.314273+00:00",
   "national": [
     {
       "title": "Kebakaran Pabrik Permen, Pemkab Serang Akui Fasilitas Damkar Minim",
@@ -18,22 +18,30 @@
       "image": "https://akcdn.detik.net.id/community/media/visual/2021/04/01/ilustrasi-garis-polisi_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Yusril pastikan sidang kasus makar digelar terbuka, bukti ditampilkan",
-      "summary": "Menteri Koordinator Bidang Hukum, HAM, Imigrasi, dan Pemasyarakatan Yusril Ihza Mahendra memastikan persidangan kasus ...",
-      "url": "https://www.antaranews.com/berita/5891915/yusril-pastikan-sidang-kasus-makar-digelar-terbuka-bukti-ditampilkan",
+      "title": "Menteri Arab Saudi kunjungi Indonesia, perkuat kemitraan investasi",
+      "summary": "Menteri Investasi Arab Saudi Fahad Al-Saif tiba di Bali, Selasa, untuk memulai kunjungan resmi ke Indonesia dalam upaya ...",
+      "url": "https://www.antaranews.com/berita/5892099/menteri-arab-saudi-kunjungi-indonesia-perkuat-kemitraan-investasi",
       "source": "ANTARA",
-      "published": "2026-12-01T14:57:13+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/01/1000045954.jpg"
+      "published": "2026-12-01T16:01:51+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/01/1000023021.jpg"
     }
   ],
   "international": [
     {
-      "title": "Sandra Bullock, Anthony Hopkins and more pay tribute to Michael Caine: ‘He was a god in my house’",
-      "summary": "Andrew Lloyd Webber, Mia Farrow and the Muppets remember celebrated British actor, who has died aged 93 Peter Bradshaw on how Caine turned his charisma into an unmistakable movie brand Michael Caine – A life in pictures Michael Caine obituary Tributes have poured in for Michael Caine , the legendary British actor who has died at the age of 93. News of his death was confirmed by his family to Deadline, who wrote: “It is with great sadness we share the news that Sir Michael Caine died peacefully this morning; at home, surrounded by his family – his beloved wife, Shakira, his children and grandchildren, all of whom he loved so very much.” Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/01/michael-caine-tributes",
+      "title": "California officials vote to drop John Wayne’s name from Orange county airport",
+      "summary": "Late actor’s racist, bigoted remarks caused push to change name, weeks after county rejected hall of fame nomination Officials in California’s Orange county voted on Tuesday to drop the name of late film legend John Wayne from the county’s airport because of his racist and bigoted comments . The 3-2 vote came weeks after the county’s elected board of supervisors rejected Wayne’s nomination for the Orange County Hall of Fame. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/01/john-wayne-airport-name-change-orange-county",
       "source": "The Guardian",
-      "published": "2026-12-01T21:38:42+00:00",
-      "image": "https://i.guim.co.uk/img/media/493cc500e6dc8f00f9731c0b0a1c791c76769b82/78_32_1821_1457/master/1821.jpg?width=140&quality=85&auto=format&fit=max&s=3191d30c5aafb4c13a79689ae51519bb"
+      "published": "2026-12-01T21:54:35+00:00",
+      "image": "https://i.guim.co.uk/img/media/c72e8d5120ce7ccde48c2f2ffd6c7effc933ade4/894_802_4153_3322/master/4153.jpg?width=140&quality=85&auto=format&fit=max&s=846dc122b10e170a5a2af31169f456c6"
+    },
+    {
+      "title": "US advocacy group refers Trump and Rubio to ICC over Gaza, sanctions",
+      "summary": "Washington, DC-based group submits evidence to ICC it says shows US aided war crimes, sought to subvert justice.",
+      "url": "https://www.aljazeera.com/news/2026/12/1/us-advocacy-group-refers-trump-and-rubio-to-icc-over-gaza-sanctions?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-01T21:13:49+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b0f25099b63-1796154633.jpg?resize=1920%2C1440"
     },
     {
       "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
@@ -42,15 +50,11 @@
       "source": "BBC",
       "published": "2026-12-01T21:10:26+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7abe/live/8f4db840-eda8-11f1-99b6-a35a62fa4264.png"
-    },
-    {
-      "title": "Nvidia CEO tells Congress he did nothing wrong",
-      "summary": "Reinstated Nvidia CEO Jensen Huang denies wrongdoing amid national security breach allegations.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/nvidia-ceo-tells-congress-he-did-nothing-wrong?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-01T21:08:37+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796159221.jpg?resize=1200%2C675"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
