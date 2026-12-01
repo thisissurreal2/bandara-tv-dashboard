@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T21:15:27.760359+00:00",
+  "updated_at": "2026-12-01T21:30:38.888290+00:00",
   "national": [
     {
       "title": "Kebakaran Pabrik Permen, Pemkab Serang Akui Fasilitas Damkar Minim",
@@ -10,12 +10,12 @@
       "image": "https://akcdn.detik.net.id/visual/2026/11/23/ancaman-penjara-6-tahun-intai-pabrik-permen-cikande-1795440161927_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Pria China Sengaja Dorong Wanita ke Rel hingga Tertabrak Kereta di Jepang",
-      "summary": "Seorang mahasiswa China ditangkap setelah mendorong wanita dari peron di Stasiun Bakurocho, Tokyo, menyebabkan kematian. Polisi menyelidiki dugaan pembunuhan.",
-      "url": "https://news.detik.com/internasional/d-8779049/pria-china-sengaja-dorong-wanita-ke-rel-hingga-tertabrak-kereta-di-jepang",
+      "title": "40 Orang Tewas dalam Serangan Bandit di Nigeria, Rumah Dibakar",
+      "summary": "Serangan bandit bersenjata di Niger menewaskan lebih dari 40 orang dan ratusan hilang. Insiden ini menjadi yang paling mematikan tahun ini, memicu kepanikan.",
+      "url": "https://news.detik.com/internasional/d-8779051/40-orang-tewas-dalam-serangan-bandit-di-nigeria-rumah-dibakar",
       "source": "Detik",
-      "published": "2026-12-01T20:11:27+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/09/12/ilustrasi-garis-polisi-1789204756287_169.jpeg?w=360&q=90"
+      "published": "2026-12-01T21:00:57+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2021/04/01/ilustrasi-garis-polisi_169.jpeg?w=360&q=90"
     },
     {
       "title": "Yusril pastikan sidang kasus makar digelar terbuka, bukti ditampilkan",
@@ -36,25 +36,21 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7abe/live/8f4db840-eda8-11f1-99b6-a35a62fa4264.png"
     },
     {
+      "title": "Nvidia CEO tells Congress he did nothing wrong",
+      "summary": "Reinstated Nvidia CEO Jensen Huang denies wrongdoing amid national security breach allegations.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/nvidia-ceo-tells-congress-he-did-nothing-wrong?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-01T21:08:37+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796159221.jpg?resize=1200%2C675"
+    },
+    {
       "title": "Sandra Bullock, Anthony Hopkins and more pay tribute to Michael Caine: ‘He was a god in my house’",
       "summary": "Andrew Lloyd Webber, Mia Farrow and the Muppets remember celebrated British actor, who has died aged 93 Peter Bradshaw on how Caine turned his charisma into an unmistakable movie brand Michael Caine – A life in pictures Michael Caine obituary Tributes have poured in for Michael Caine , the legendary British actor who has died at the age of 93. News of his death was confirmed by his family to Deadline, who wrote: “It is with great sadness we share the news that Sir Michael Caine died peacefully this morning; at home, surrounded by his family – his beloved wife, Shakira, his children and grandchildren, all of whom he loved so very much.” Continue reading...",
       "url": "https://www.theguardian.com/film/2026/dec/01/michael-caine-tributes",
       "source": "The Guardian",
       "published": "2026-12-01T21:01:18+00:00",
       "image": "https://i.guim.co.uk/img/media/493cc500e6dc8f00f9731c0b0a1c791c76769b82/78_32_1821_1457/master/1821.jpg?width=140&quality=85&auto=format&fit=max&s=3191d30c5aafb4c13a79689ae51519bb"
-    },
-    {
-      "title": "Paraguay’s former first lady arrested over Ueno Bank scandal",
-      "summary": "Leticia Ocampos Villate, the wife of former President Santiago Pena, is among dozens of people arrested in case.",
-      "url": "https://www.aljazeera.com/news/2026/12/1/paraguays-former-first-lady-arrested-over-ueno-bank-scandal?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-01T20:54:35+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b0f23f38de76-1796154355.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: TimeoutError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
