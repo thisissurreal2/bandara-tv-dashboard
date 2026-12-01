@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-01T03:15:31.017646+00:00",
+  "updated_at": "2026-12-01T03:30:35.435236+00:00",
   "national": [
+    {
+      "title": "Satu Peserta Diklat Kopdes Merah Putih Meninggal di Sidoarjo",
+      "summary": "Seorang peserta didik Diklat SPPI Kopdes Merah Putih di Sidoarjo, Jawa Timur, meninggal dunia diduga karena gagal jantung.",
+      "url": "https://www.cnnindonesia.com/nasional/20261201101124-20-1433541/satu-peserta-diklat-kopdes-merah-putih-meninggal-di-sidoarjo",
+      "source": "CNN Indonesia",
+      "published": "2026-12-01T03:26:16+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2021/07/07/ilustrasi-kematian-2_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Mendag optimistis perdagangan RI-Uni Eropa capai 50 miliar AS",
       "summary": "Menteri Perdagangan (Mendag) Budi Santoso optimistis nilai perdagangan Indonesia dengan Uni Eropa (UE) dapat mencapai ...",
@@ -16,24 +24,16 @@
       "source": "Detik",
       "published": "2026-12-01T03:05:42+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2021/12/09/1195205515_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "FOTO: Amarah Arek Malang Buntut Kasus Perundungan Siswi SMA",
-      "summary": "Warga Malang marah buntut kasus perundungan yang berujung pada kematian Siswa SMA bernama Silva Nur Intania.",
-      "url": "https://www.cnnindonesia.com/nasional/20261201090722-22-1433514/foto-amarah-arek-malang-buntut-kasus-perundungan-siswi-sma",
-      "source": "CNN Indonesia",
-      "published": "2026-12-01T02:59:18+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/01/amarah-arek-malang-buntut-kasus-perundungan-di-malang-1796090589482_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
     {
-      "title": "Van Hollen says he wants to reform ‘anti-democratic’ filibuster as Senate Democrats prepare to elect majority leader – as it happened",
-      "summary": "This live blog is now closed. Sign up for the Breaking News US email Ahead of Melania Trump’s event welcoming children adopted from foster care and military children later today, the press pool today got a preview of the first lady’s Christmas decorations. This includes the customary gingerbread house, modelled as the White House. This time, however, it is also a tribute to the bee hive the first lady unveiled earlier this year. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
+      "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+      "summary": "Intrusion into the country’s digital networks was found over the past several weeks and comes amid a surge in AI-driven hacking disclosures The Canadian government has said it has detected unauthorised activity in its digital networks, apparently involving AI tools, and warned that some public websites and services may temporarily go offline. The Office of the Chief Information Officer said the activity was detected over the past several weeks, adding that any shutdowns would be precautionary while security patches are installed, it said. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
       "source": "The Guardian",
-      "published": "2026-12-01T03:03:56+00:00",
-      "image": "https://i.guim.co.uk/img/media/e90b668e71cdbbfc68890fe897dd62dce5726ee8/844_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=ce12e518a8cfd25e946522c02fca1fbd"
+      "published": "2026-12-01T03:19:08+00:00",
+      "image": "https://i.guim.co.uk/img/media/093d1b73f6a8d1a2e74ebecf217b4962d16a5c1e/115_0_5270_4214/master/5270.jpg?width=140&quality=85&auto=format&fit=max&s=d4b1b5a97a326105426b4807476d032f"
     },
     {
       "title": "Estonia shuts its border with Russia",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4493/live/d4b509d0-ed10-11f1-a32f-214c4e6a6a34.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
