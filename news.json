@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-01T00:00:51.325381+00:00",
+  "updated_at": "2026-12-01T00:15:32.213608+00:00",
   "national": [
     {
-      "title": "Kasus Makar dan Penyadapan: Listyo Sigit Dipecat, Penahanan Diperpanjang",
-      "summary": "Mantan Kapolri Listyo Sigit Prabowo dipecat akibat kasus penyadapan ilegal dan makar terhadap Prabowo Subianto. Penahanan diperpanjang hingga 2027.",
-      "url": "https://www.cnnindonesia.com/nasional/20261201063423-12-1433456/kasus-makar-penyadapan-listyo-sigit-dipecat-penahanan-diperpanjang",
+      "title": "Eks Kapolri Listyo Sigit Dipecat Tidak Hormat, Tak Dapat Hak Pensiun",
+      "summary": "Mantan Kapolri Listyo Sigit Prabowo dipecat tidak hormat (PTDH) dan kehilangan hak pensiun terkait dugaan penyadapan ilegal dan makar.",
+      "url": "https://www.cnnindonesia.com/nasional/20261201065500-12-1433471/eks-kapolri-listyo-sigit-dipecat-tidak-hormat-tak-dapat-hak-pensiun",
       "source": "CNN Indonesia",
-      "published": "2026-11-30T23:53:42+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/11/30/listyo-sigit-prabowo-di-tahanan-1796036217280_169.jpeg?w=360&q=90"
+      "published": "2026-12-01T00:13:11+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/30/listyo-sigit-prabowo-di-tahanan-1796036217138_169.jpeg?w=360&q=90"
     },
     {
       "title": "Tabrakan Beruntun di Tol Dalkot Cawang, Lalin Padat",
@@ -32,7 +32,7 @@
       "summary": "Progressive senator from Maryland is running for Senate majority leader against Chuck Schumer Sign up for the Breaking News US email Ahead of Melania Trump’s event welcoming children adopted from foster care and military children later today, the press pool today got a preview of the first lady’s Christmas decorations. This includes the customary gingerbread house, modelled as the White House. This time, however, it is also a tribute to the bee hive the first lady unveiled earlier this year. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-11-30T23:42:39+00:00",
+      "published": "2026-12-01T00:02:39+00:00",
       "image": "https://i.guim.co.uk/img/media/e90b668e71cdbbfc68890fe897dd62dce5726ee8/844_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=ce12e518a8cfd25e946522c02fca1fbd"
     },
     {
@@ -55,6 +55,9 @@
   "feed_warnings": [
     "ANTARA: TimeoutError",
     "ANTARA: no fresh stories",
-    "ANTARA: keeping previous story"
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "ANTARA: keeping previous story",
+    "Detik: keeping previous story"
   ]
 }
