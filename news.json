@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-01T06:15:30.864317+00:00",
+  "updated_at": "2026-12-01T06:30:37.589859+00:00",
   "national": [
     {
-      "title": "Update Kasus Silva, Polres Malang Tetapkan 4 Tersangka Baru",
-      "summary": "Polda Jatim menetapkan empat tersangka baru dalam kasus perundungan yang menewaskan siswi SMAN 7 Malang, Silva Nur Intania Putri.",
-      "url": "https://www.cnnindonesia.com/nasional/20261201123528-12-1433616/update-kasus-silva-polres-malang-tetapkan-4-tersangka-baru",
+      "title": "153 Narapidana Kabur dari Lapas Merauke, 70 Masih Buron",
+      "summary": "Polres Merauke melaporkan 153 narapidana kabur dari Lapas Kelas IIB. Sebanyak 83 sudah ditangkap, 70 masih dicari.",
+      "url": "https://www.cnnindonesia.com/nasional/20261201131457-12-1433633/153-narapidana-kabur-dari-lapas-merauke-70-masih-buron",
       "source": "CNN Indonesia",
-      "published": "2026-12-01T06:08:41+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/01/amarah-arek-malang-buntut-kasus-perundungan-silva-1796090588982_169.jpeg?w=360&q=90"
+      "published": "2026-12-01T06:27:01+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2022/11/25/ilustrasi-penjara_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Misi Solidaritas EZLN, Temui Keluarga yang Mencari Kerabat Hilang di Meksiko",
-      "summary": "Anggota EZLN bertolak ke Meksiko untuk menemui dan menunjukkan solidaritas kepada keluarga yang masih mencari kerabat mereka yang hilang.",
-      "url": "https://news.detik.com/foto-news/d-8777580/misi-solidaritas-ezln-temui-keluarga-yang-mencari-kerabat-hilang-di-meksiko",
+      "title": "Senator Usul Pemilihan Cawapres Tetap Voting, Singgung Kendala Waktu",
+      "summary": "Anggota DPD RI Ibnu Halil menyampaikan pandangannya mengenai metode pemilihan calon wakil presiden (cawapres).",
+      "url": "https://news.detik.com/berita/d-8777931/senator-usul-pemilihan-cawapres-tetap-voting-singgung-kendala-waktu",
       "source": "Detik",
-      "published": "2026-12-01T06:00:06+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/01/misi-solidaritas-ezln-temui-keluarga-yang-mencari-kerabat-hilang-di-meksiko-1796093089611_169.jpeg?w=360&q=90"
+      "published": "2026-12-01T06:17:29+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/01/anggota-dpd-ri-ibnu-halil-1796105156844_169.jpeg?w=360&q=90"
     },
     {
       "title": "Presiden Prabowo dijadwalkan buka Muktamar VIII ICMI di Istana",
@@ -27,6 +27,14 @@
     }
   ],
   "international": [
+    {
+      "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
+      "summary": "They are trying to prevent attacks on Palestinians harvesting olives after a surge in settler violence this year.",
+      "url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-01T06:12:20+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18fb/live/36cfa290-ece1-11f1-bea7-dbdff43ac2cf.jpg"
+    },
     {
       "title": "Update to NHS guidelines aims to identify more victims of domestic abuse",
       "summary": "Doctors, nurses and social care workers urged to raise topic with men, older women and people from ethnic minorities Doctors, nurses and social care workers are being urged to ask men, older women and people from ethnic minorities about domestic abuse in the first update to NHS guidelines in more than a decade. Almost 5 million people in England and Wales have experienced domestic abuse in the last year, according to official estimates from the Office for National Statistics published last week . In the UK, call the national domestic abuse helpline on 0808 2000 247, or visit Women’s Aid or the Men’s Advice Line . In the US, the domestic violence hotline is 1-800-799-SAFE (7233). In Australia, the national family violence counselling service is on 1800 737 732. Other international helplines may be found via www.befrienders.org Continue reading...",
@@ -42,19 +50,7 @@
       "source": "Al Jazeera",
       "published": "2026-12-01T05:15:15+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-30T213823Z_658158370_RC2LYOAWH3UH_RTRMADP_3_CHINA-NORTHKOREA-1796088624.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Greens become official opposition in Australian state for first time",
-      "summary": "The Greens' milestone in Victoria came as support for the Labor Party collapsed in state elections.",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy07zjwkkro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-01T05:03:43+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbd4/live/2b98d3e0-ed3d-11f1-8158-3d5de1193667.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
