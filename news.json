@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-01T01:30:40.770274+00:00",
+  "updated_at": "2026-12-01T01:45:27.146582+00:00",
   "national": [
     {
-      "title": "RUU Sistem Perbukuan Dibahas, Anggota DPR Dorong Literasi RI Bangkit",
-      "summary": "Baleg DPR membahas revisi UU Sistem Perbukuan, usulkan Dewan Buku Nasional dan perlindungan hak cipta.",
-      "url": "https://www.cnnindonesia.com/nasional/20261201081406-12-1433496/ruu-sistem-perbukuan-dibahas-anggota-dpr-dorong-literasi-ri-bangkit",
-      "source": "CNN Indonesia",
-      "published": "2026-12-01T01:29:13+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/11/19/dpr-setujui-ruu-perampasan-aset-menjadi-undang-undang-1795070083598_169.jpeg?w=360&q=90"
+      "title": "Hari Pertama Jadwal Baru KRL, Stasiun Bogor Dipadati Penumpang",
+      "summary": "PT KAI mulai terapkan GAPEKA 2026 untuk KRL Jabodetabek. Pada hari pertama penerapan jadwal baru tersebut, suasana Stasiun Bogor padat oleh penumpang.",
+      "url": "https://news.detik.com/berita/d-8777508/hari-pertama-jadwal-baru-krl-stasiun-bogor-dipadati-penumpang",
+      "source": "Detik",
+      "published": "2026-12-01T01:32:21+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/01/suasana-stasiun-bogor-padat-penumpang-di-hari-pertama-penerapan-jadwal-baru-krl-1796088700351_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Listyo Ingin Bunuh Prabowo, Paspampres Pastikan Pengamanan Ketat dan Melekat",
-      "summary": "Presiden Prabowo Subianto menyebut eks Kapolri Listyo Sigit ingin membunuhnya. Paspampres memastikan pengamanan ketat dan responsif terhadap situasi.",
-      "url": "https://news.detik.com/berita/d-8777502/listyo-ingin-bunuh-prabowo-paspampres-pastikan-pengamanan-ketat-dan-melekat",
-      "source": "Detik",
-      "published": "2026-12-01T01:23:43+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/10/21/sidang-kabinet-paripurna-di-istana-kepresidenan-1792580318994_169.jpeg?w=360&q=90"
+      "title": "Momen Warga Malang Nyalakan Lilin untuk Kenang Korban Bullying",
+      "summary": "Para pelajar dan warga berkumpul menyalakan lilin di depan Balai Kota Malang untuk menuntut keadilan bagi Silva pada Senin (30/11).",
+      "url": "https://www.cnnindonesia.com/nasional/20261201081234-24-1433495/momen-warga-malang-nyalakan-lilin-untuk-kenang-korban-bullying",
+      "source": "CNN Indonesia",
+      "published": "2026-12-01T01:30:16+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/01/momen-warga-malang-nyalakan-lilin-untuk-kenang-korban-bullying-1796087867786_169.jpeg?w=360&q=90"
     },
     {
       "title": "Gunung Dukono erupsi Selasa pagi, lontarkan abu setinggi 800 meter",
@@ -32,7 +32,7 @@
       "summary": "Progressive senator from Maryland is running for Senate majority leader against Chuck Schumer Sign up for the Breaking News US email Ahead of Melania Trump’s event welcoming children adopted from foster care and military children later today, the press pool today got a preview of the first lady’s Christmas decorations. This includes the customary gingerbread house, modelled as the White House. This time, however, it is also a tribute to the bee hive the first lady unveiled earlier this year. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-01T01:14:28+00:00",
+      "published": "2026-12-01T01:34:51+00:00",
       "image": "https://i.guim.co.uk/img/media/e90b668e71cdbbfc68890fe897dd62dce5726ee8/844_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=ce12e518a8cfd25e946522c02fca1fbd"
     },
     {
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0e019b1ffe-1796080027.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "ANTARA: TimeoutError",
-    "ANTARA: no fresh stories",
-    "ANTARA: keeping previous story"
-  ]
+  "feed_warnings": []
 }
