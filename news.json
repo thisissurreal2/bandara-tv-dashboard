@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-01T00:45:26.238649+00:00",
+  "updated_at": "2026-12-01T01:00:42.749516+00:00",
   "national": [
     {
-      "title": "Menteri Pendidikan: Pelaku Bullying Tak Bisa Naik Kelas",
-      "summary": "Mendikdasmen Abdul Mu'ti menegaskan siswa pelaku perundungan tidak bisa naik kelas. Kenaikan kelas ditentukan oleh 3 aspek.",
-      "url": "https://www.cnnindonesia.com/nasional/20261201071817-12-1433477/menteri-pendidikan-pelaku-bullying-tak-bisa-naik-kelas",
+      "title": "1 dari 4 Anak di Indonesia Alami Fatherless",
+      "summary": "Kementerian Pemberdayaan Perempuan dan Perlindungan Anak menyebut satu dari empat anak di Indonesia mengalami kondisi fatherless .",
+      "url": "https://www.cnnindonesia.com/nasional/20261130224419-20-1433446/1-dari-4-anak-di-indonesia-alami-fatherless",
       "source": "CNN Indonesia",
-      "published": "2026-12-01T00:45:30+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2023/11/23/ilustrasi-perundungan-anak-2_169.jpeg?w=360&q=90"
+      "published": "2026-12-01T00:47:41+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/09/04/menteri-pppa-sebut-santri-di-sidoarjo-alami-trauma-usai-keracunan-mbg-1788525412675_169.jpeg?w=360&q=90"
     },
     {
       "title": "Kejati Jambi Selidiki Dugaan Kajari Bungo Lecehkan Sejumlah Bawahan",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Van Hollen says he wants to reform ‘anti-democratic’ filibuster as Senate Democrats prepare to elect majority leader – live",
-      "summary": "Progressive senator from Maryland is running for Senate majority leader against Chuck Schumer Sign up for the Breaking News US email Ahead of Melania Trump’s event welcoming children adopted from foster care and military children later today, the press pool today got a preview of the first lady’s Christmas decorations. This includes the customary gingerbread house, modelled as the White House. This time, however, it is also a tribute to the bee hive the first lady unveiled earlier this year. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
+      "title": "Lawmakers in Chile vote down impeachment bid against justice minister",
+      "summary": "Minister Fernando Rabat has been accused of violating a 2022 law that bars sentence reductions for child sexual abuse.",
+      "url": "https://www.aljazeera.com/news/2026/12/1/lawmakers-in-chile-vote-down-impeachment-bid-against-justice-minister?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-01T00:48:30+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0e019b1ffe-1796080027.jpg?resize=1920%2C1440"
+    },
+    {
+      "title": "Two children die hours after father drowns in Sydney, with mother later pulled from water",
+      "summary": "Discovery of woman’s body in water near Wedding Cake Rock led to police finding two children dead in a south-Sydney unit Get our breaking news email , free app or daily news podcast Police are investigating the deaths of a family of four after a woman and two children were found dead in Sydney on Monday and a fisherman drowned off a popular beach on Sunday. Emergency services were called to Wedding Cake Rock in the Royal national park about 2.30pm Monday after reports of a woman’s body floating in the water, about 25 metres down from the sandstone rock formation. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/01/woman-dead-sydney-wedding-cake-rock-two-children-deceased-riverwood-ntwnfb",
       "source": "The Guardian",
-      "published": "2026-12-01T00:39:55+00:00",
-      "image": "https://i.guim.co.uk/img/media/e90b668e71cdbbfc68890fe897dd62dce5726ee8/844_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=ce12e518a8cfd25e946522c02fca1fbd"
+      "published": "2026-12-01T00:45:18+00:00",
+      "image": "https://i.guim.co.uk/img/media/5d111f5e2dc3076e77a02444dcc4a66c8dd5f7d8/480_0_4800_3840/master/4800.jpg?width=140&quality=85&auto=format&fit=max&s=f6da041b0a7843f628340f4ba53d4c40"
     },
     {
       "title": "North Korea's Kim Jong Un heads to China for state visit",
@@ -42,19 +50,14 @@
       "source": "BBC",
       "published": "2026-12-01T00:16:30+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3235/live/ea1accb0-ed1f-11f1-a95c-0f040ec5e70c.jpg"
-    },
-    {
-      "title": "Iran war live: Gas facility hit in Saudi Arabia, Houthis claim attack",
-      "summary": "Yemen's Houthis claim responsibility for a drone attack that hits a private gas facility in southern Saudi Arabia.",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-01T00:00:00+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20261130__D93J3KF__v1__HighRes__YemenSaudiIranUsIsraelWarDemo-1796076742.jpg?resize=1920%2C1440"
     }
   ],
   "feed_warnings": [
     "ANTARA: TimeoutError",
     "ANTARA: no fresh stories",
-    "ANTARA: keeping previous story"
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "ANTARA: keeping previous story",
+    "Detik: keeping previous story"
   ]
 }
