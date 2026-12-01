@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-01T19:45:30.099372+00:00",
+  "updated_at": "2026-12-01T20:00:45.437880+00:00",
   "national": [
+    {
+      "title": "Aparat Habisi 71 Lubang Tambang Emas Ilegal di Gunung Halimun Salak",
+      "summary": "Taman Nasional Gunung Halimun Salak menertibkan 71 lubang tambang ilegal untuk mencegah bencana alam. Penertiban melibatkan berbagai instansi dan masyarakat.",
+      "url": "https://www.cnnindonesia.com/nasional/20261201173857-20-1433780/aparat-habisi-71-lubang-tambang-emas-ilegal-di-gunung-halimun-salak",
+      "source": "CNN Indonesia",
+      "published": "2026-12-01T19:48:54+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2025/12/04/penertiban-tambang-emas-ilegal-di-tn-gunung-halimun-salak-1764816089605_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Juru Parkir di Bandung Ditusuk Pemotor yang Tak Sabar Antre di Kemacetan",
       "summary": "Seorang juru parkir di Bandung ditusuk pemotor setelah terjadi percekcokan. Korban dilarikan ke rumah sakit dengan luka serius akibat penusukan.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-01T19:22:22+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2015/10/21/c0ddb45e-7ff8-4194-9c58-696ea92b53bc_169.jpg?w=360&q=90"
-    },
-    {
-      "title": "Silmy Karim Sebut Molina Putus Pungli di Layanan Imigrasi",
-      "summary": "Tim advokat Silmy Karim menyebut aplikasi Molina mampu memutus praktik pungutan liar (pungli) dalam layanan keimigrasian.",
-      "url": "https://www.cnnindonesia.com/nasional/20261201203043-12-1433859/silmy-karim-sebut-molina-putus-pungli-di-layanan-imigrasi",
-      "source": "CNN Indonesia",
-      "published": "2026-12-01T19:10:29+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/10/29/silmy-karim-jalani-sidang-perdana-kasus-pemerasan-wna-1793261930001_169.jpeg?w=360&q=90"
     },
     {
       "title": "Yusril pastikan sidang kasus makar digelar terbuka, bukti ditampilkan",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "‘A heavy responsibility’: Chuck Schumer vows to fight ‘dark cloud of Trump’ after winning Senate majority leader — live",
-      "summary": "Democratic senator from New York fends off challenge from progressive Chris Van Hollen to serve as majority leader for second time Democrats pick Schumer for Senate leader despite progressive challenge Sign up for the Breaking News US email As Chuck Schumer and Chris Van Hollen vie for the top position in the Senate, ahead of Democrats taking the majority in the new year, here’s a reminder of how the process unfolds today. A secret, closed-door election: Unlike the public Speaker of the House vote, where lawmakers cast ballots on the chamber floor, the Senate leadership contest takes place behind closed doors. Senators vote by secret ballot, and individual votes are not disclosed. The winner only needs a caucus majority: The Democratic leadership race is decided solely by members of the party’s Senate caucus. With Democrats holding 56 seats, a candidate needs 29 votes to win. The vote is scheduled for Tuesday, though the exact time is unclear . Both incumbent senators and incoming Democratic members will participate, while retiring and outgoing senators will not vote, despite many having publicly weighed in on the race. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
+      "title": "At least two people reportedly stranded amid floodwaters as storms pummel southern California – live",
+      "summary": "Parts of southern California already seeing at least one inch of rain an hour as US weather agencies warn of dangerous flash flooding Powerful storm threatens ‘significant flooding’ across southern California The Los Angeles Unified Schools district said in a statement on Monday that that its schools would remain open today, but that “out of an abundance of caution, the District will temporarily relocate” four schools. “These proactive measures are intended to ensure safety while minimizing disruptions to instruction and essential services” they said. Universal Studios Hollywood announced that it will be closed today, “due to extreme weather conditions expected.” The park said that it would reopen on Wednesday. The Los Angeles Zoo said it would be closed to the public on Tuesday “due to the excessive rain forecasted. The Los Angeles County Museum of Art (LACMA) said it would be closed to the public on Tuesday due to the storm. Six Flags Magic Mountain in Valencia so announced it will be closed Tuesday because of the forecast. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/01/california-los-angeles-storm-weather-updates",
       "source": "The Guardian",
-      "published": "2026-12-01T19:38:08+00:00",
-      "image": "https://i.guim.co.uk/img/media/6a01b071e0633f7c3eadfe37a8c5fbeeef98aaa4/950_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=a0abdb60e672fff311359f1e29cbf37b"
+      "published": "2026-12-01T19:49:04+00:00",
+      "image": "https://i.guim.co.uk/img/media/1ac26c82afbf60baabc2062bfc76da6158de42a1/575_0_4429_3543/master/4429.jpg?width=140&quality=85&auto=format&fit=max&s=684891c2321f729d2639f0ddad7da860"
+    },
+    {
+      "title": "US Supreme Court split over Alaska’s seizure of plane for smuggled beers",
+      "summary": "Dispute involves the Excessive Fines Clause provision in the Constitution prohibiting unduly harsh financial penalties.",
+      "url": "https://www.aljazeera.com/economy/2026/12/1/us-supreme-court-split-over-alaskas-seizure-of-plane-for-smuggled-beers?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-01T19:25:01+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b0f17a1-1796151201.jpg?resize=1920%2C1440"
     },
     {
       "title": "UN tells BBC it's ending support for third country migrants deported from US to Cameroon",
@@ -42,14 +50,6 @@
       "source": "BBC",
       "published": "2026-12-01T19:24:34+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9a64/live/e9eb9860-edb9-11f1-841d-a532edfc37e5.jpg"
-    },
-    {
-      "title": "14 years after Sandy Hook, could US assault weapons bans be overturned?",
-      "summary": "The US Supreme Court is hearing new challenges to assault weapons bans.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/14-years-after-sandy-hook-could-us-assault-weapons-bans-be-overturned?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-01T19:08:48+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796152103.jpg?resize=1920%2C1080&quality=80"
     }
   ],
   "feed_warnings": []
