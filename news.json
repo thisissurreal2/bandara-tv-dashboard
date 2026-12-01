@@ -1,32 +1,40 @@
 {
-  "updated_at": "2026-12-01T05:15:29.176397+00:00",
+  "updated_at": "2026-12-01T05:30:37.412432+00:00",
   "national": [
     {
-      "title": "Ada 2 Bibit Siklon di Dekat Pulau Sumatera, Waspada Cuaca Ekstrem",
-      "summary": "BMKG mendeteksi dua bibit siklon tropis di perairan dekat Pulau Sumatera. Sejumlah wilayah di Sumatera diprediksi akan mengalami cuaca ekstrem.",
-      "url": "https://news.detik.com/berita/d-8777805/ada-2-bibit-siklon-di-dekat-pulau-sumatera-waspada-cuaca-ekstrem",
+      "title": "4 Polisi Luka Kena Panah dan Batu saat Amankan Aksi 1 Desember di Sorong",
+      "summary": "Aksi pemalangan jalan di Sorong berujung ricuh, empat polisi terluka akibat busur panah dan lemparan batu.",
+      "url": "https://news.detik.com/berita/d-8777835/4-polisi-luka-kena-panah-dan-batu-saat-amankan-aksi-1-desember-di-sorong",
       "source": "Detik",
-      "published": "2026-12-01T05:12:32+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/01/tangkapan-layar-dari-situs-bmkg-dok-bmkg-1796101906972.png?w=360&q=90"
+      "published": "2026-12-01T05:30:06+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/01/aksi-pemalangan-jalan-di-kota-sorong-berujung-ricuh-melukai-empat-polisi-1796096051221_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Menhan Sjafrie Ingatkan Prajurit TNI Tak Jadi Pengkhianat",
-      "summary": "Menteri Pertahanan Sjafrie Sjamsoeddin mengingatkan prajurit TNI untuk setia pada bangsa dan negara.",
-      "url": "https://www.cnnindonesia.com/nasional/20261201111350-12-1433562/menhan-sjafrie-ingatkan-prajurit-tni-tak-jadi-pengkhianat",
+      "title": "Syarief Ajudan Jokowi Diperiksa Bareskrim di Kasus Makar",
+      "summary": "Bareskrim Polri mengaku telah memeriksa ajudan dari Presiden ke-7 RI, Joko Widodo, AKBP Syarief Muhammad di kasus dugaan makar.",
+      "url": "https://www.cnnindonesia.com/nasional/20261201121616-12-1433595/syarief-ajudan-jokowi-diperiksa-bareskrim-di-kasus-makar",
       "source": "CNN Indonesia",
-      "published": "2026-12-01T04:56:30+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/10/05/prabowo-anugerahkan-tanda-kehormatan-ke-djamari-sjafrie-hingga-3-kepala-staf-tni-1791168215656_169.png?w=360&q=90"
+      "published": "2026-12-01T05:22:34+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2019/11/21/2b73a846-7f00-4ee3-bd47-8d3054c4f539_169.mpo?w=360&q=90"
     },
     {
-      "title": "Menbud: Pekan Seni Media Rupakala wujud praktik pemajuan kebudayaan",
-      "summary": "Menteri Kebudayaan RI Fadli Zon menyatakan Pekan Seni Media (PSM) Rupakala 2026 di Kota Padang, Sumatera Barat ...",
-      "url": "https://www.antaranews.com/berita/5889947/menbud-pekan-seni-media-rupakala-wujud-praktik-pemajuan-kebudayaan",
+      "title": "Presiden Prabowo dijadwalkan buka Muktamar VIII ICMI di Istana",
+      "summary": "Presiden Prabowo Subianto dijadwalkan membuka Muktamar VIII Ikatan Cendekiawan Muslim se-Indonesia (ICMI) di halaman ...",
+      "url": "https://www.antaranews.com/berita/5890003/presiden-prabowo-dijadwalkan-buka-muktamar-viii-icmi-di-istana",
       "source": "ANTARA",
-      "published": "2026-12-01T04:39:07+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/01/52010.jpg"
+      "published": "2026-12-01T05:15:56+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/11/30/1348091.jpg"
     }
   ],
   "international": [
+    {
+      "title": "North Korea’s Kim Jong Un travels to China for first state visit",
+      "summary": "Kim and Xi expected to discuss bilateral relations, regional issues and strategic trust during talks in Beijing.",
+      "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-01T05:15:15+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-30T213823Z_658158370_RC2LYOAWH3UH_RTRMADP_3_CHINA-NORTHKOREA-1796088624.jpg?resize=1920%2C1440"
+    },
     {
       "title": "Greens become official opposition in Australian state for first time",
       "summary": "The Greens' milestone in Victoria came as support for the Labor Party collapsed in state elections.",
@@ -42,14 +50,6 @@
       "source": "The Guardian",
       "published": "2026-12-01T05:01:13+00:00",
       "image": "https://i.guim.co.uk/img/media/7d3a7f52cfce683ecdcfd39193c1e815bb45fcb2/676_0_4640_3712/master/4640.jpg?width=140&quality=85&auto=format&fit=max&s=2f96ef9ae4011fa909e08ddb3ce489cc"
-    },
-    {
-      "title": "Court rejects Sarkozy appeal in Libya financing case",
-      "summary": "A French appeals court has upheld former President Nicolas Sarkozy’s five-year prison sentence.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/court-rejects-sarkozy-appeal-in-libya-financing-case?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-01T04:47:22+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796100318.jpg?resize=1620%2C1080&quality=80"
     }
   ],
   "feed_warnings": []
