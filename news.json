@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-01T00:15:32.213608+00:00",
+  "updated_at": "2026-12-01T00:30:34.403760+00:00",
   "national": [
     {
-      "title": "Eks Kapolri Listyo Sigit Dipecat Tidak Hormat, Tak Dapat Hak Pensiun",
-      "summary": "Mantan Kapolri Listyo Sigit Prabowo dipecat tidak hormat (PTDH) dan kehilangan hak pensiun terkait dugaan penyadapan ilegal dan makar.",
-      "url": "https://www.cnnindonesia.com/nasional/20261201065500-12-1433471/eks-kapolri-listyo-sigit-dipecat-tidak-hormat-tak-dapat-hak-pensiun",
+      "title": "Warga Gugat Hak Pensiun Presiden hingga Wapres, Ungkit Kasus Gibran",
+      "summary": "Sejumlah warga menggugat UU Hak Keuangan Presiden dan Wakil Presiden ke Mahkamah Konstitusi, menyoroti status Gibran Rakabuming Raka.",
+      "url": "https://www.cnnindonesia.com/nasional/20261201070531-12-1433476/warga-gugat-hak-pensiun-presiden-hingga-wapres-ungkit-kasus-gibran",
       "source": "CNN Indonesia",
-      "published": "2026-12-01T00:13:11+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/11/30/listyo-sigit-prabowo-di-tahanan-1796036217138_169.jpeg?w=360&q=90"
+      "published": "2026-12-01T00:28:09+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/17/penurunan-foto-eks-wapres-ri-gibran-serentak-di-jakarta-1794898123461_169.jpeg?w=360&q=90"
     },
     {
       "title": "Tabrakan Beruntun di Tol Dalkot Cawang, Lalin Padat",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "North Korea's Kim Jong Un heads to China for state visit",
+      "summary": "This would mark Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June.",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-01T00:16:30+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/10bc/live/b9062c20-ed1d-11f1-bc2e-d12cfccb0c38.jpg"
+    },
+    {
       "title": "Van Hollen says he wants to reform ‘anti-democratic’ filibuster as Senate Democrats prepare to elect majority leader – live",
       "summary": "Progressive senator from Maryland is running for Senate majority leader against Chuck Schumer Sign up for the Breaking News US email Ahead of Melania Trump’s event welcoming children adopted from foster care and military children later today, the press pool today got a preview of the first lady’s Christmas decorations. This includes the customary gingerbread house, modelled as the White House. This time, however, it is also a tribute to the bee hive the first lady unveiled earlier this year. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
@@ -36,20 +44,12 @@
       "image": "https://i.guim.co.uk/img/media/e90b668e71cdbbfc68890fe897dd62dce5726ee8/844_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=ce12e518a8cfd25e946522c02fca1fbd"
     },
     {
-      "title": "Did Palestine just lose its staunchest supporter in Europe?",
-      "summary": "Spain’s Pedro Sanchez has been defeated in Sunday’s election and the People’s Party and far-right Vox won a majority.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/did-palestine-just-lose-its-staunchest-supporter-in-europe?traffic_source=rss",
+      "title": "Iran war live: Gas facility hit in Saudi Arabia, Houthis claim attack",
+      "summary": "Yemen's Houthis claim responsibility for a drone attack that hits a private gas facility in southern Saudi Arabia.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-11-30T22:22:05+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1796077168.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Kim Jong Un to visit China, says state media",
-      "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-11-30T22:11:04+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg"
+      "published": "2026-12-01T00:00:00+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20261130__D93J3KF__v1__HighRes__YemenSaudiIranUsIsraelWarDemo-1796076742.jpg?resize=1920%2C1440"
     }
   ],
   "feed_warnings": [
