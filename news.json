@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-01T19:30:42.365497+00:00",
+  "updated_at": "2026-12-01T19:45:30.099372+00:00",
   "national": [
+    {
+      "title": "Juru Parkir di Bandung Ditusuk Pemotor yang Tak Sabar Antre di Kemacetan",
+      "summary": "Seorang juru parkir di Bandung ditusuk pemotor setelah terjadi percekcokan. Korban dilarikan ke rumah sakit dengan luka serius akibat penusukan.",
+      "url": "https://news.detik.com/berita/d-8779044/juru-parkir-di-bandung-ditusuk-pemotor-yang-tak-sabar-antre-di-kemacetan",
+      "source": "Detik",
+      "published": "2026-12-01T19:22:22+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2015/10/21/c0ddb45e-7ff8-4194-9c58-696ea92b53bc_169.jpg?w=360&q=90"
+    },
     {
       "title": "Silmy Karim Sebut Molina Putus Pungli di Layanan Imigrasi",
       "summary": "Tim advokat Silmy Karim menyebut aplikasi Molina mampu memutus praktik pungutan liar (pungli) dalam layanan keimigrasian.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-01T19:10:29+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/10/29/silmy-karim-jalani-sidang-perdana-kasus-pemerasan-wna-1793261930001_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "PDIP soal Metode Pemilihan Cawapres: Diupayakan Musyawarah Mufakat",
-      "summary": "Yasonna Laoly menyatakan metode pemilihan cawapres RI masih dinamis. Voting atau musyawarah mufakat jadi opsi.",
-      "url": "https://news.detik.com/berita/d-8779040/pdip-soal-metode-pemilihan-cawapres-diupayakan-musyawarah-mufakat",
-      "source": "Detik",
-      "published": "2026-12-01T18:28:45+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/01/27/ketua-bp-mpr-ri-yasonna-laoly-1769495314910_169.jpeg?w=360&q=90"
     },
     {
       "title": "Yusril pastikan sidang kasus makar digelar terbuka, bukti ditampilkan",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Young disabled people could lose hundreds a month under benefits overhaul",
-      "summary": "Charities warn Milburn proposals to scrap disability benefits for most under-25s risk deepening poverty and harming job prospects Young disabled people could lose hundreds of pounds a month, plunging them into poverty and reducing their job prospects, if proposals to scrap disability benefits for under-25s go ahead, according to new estimates. The Milburn review of youth employment last month urged ministers to scrap personal independence payments (Pip) and universal credit health benefits for most young people, and reinvest the £3.6bn in savings in a massive jobs and skills programme. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/01/young-disabled-people-lose-hundreds-benefits-overhaul",
+      "title": "‘A heavy responsibility’: Chuck Schumer vows to fight ‘dark cloud of Trump’ after winning Senate majority leader — live",
+      "summary": "Democratic senator from New York fends off challenge from progressive Chris Van Hollen to serve as majority leader for second time Democrats pick Schumer for Senate leader despite progressive challenge Sign up for the Breaking News US email As Chuck Schumer and Chris Van Hollen vie for the top position in the Senate, ahead of Democrats taking the majority in the new year, here’s a reminder of how the process unfolds today. A secret, closed-door election: Unlike the public Speaker of the House vote, where lawmakers cast ballots on the chamber floor, the Senate leadership contest takes place behind closed doors. Senators vote by secret ballot, and individual votes are not disclosed. The winner only needs a caucus majority: The Democratic leadership race is decided solely by members of the party’s Senate caucus. With Democrats holding 56 seats, a candidate needs 29 votes to win. The vote is scheduled for Tuesday, though the exact time is unclear . Both incumbent senators and incoming Democratic members will participate, while retiring and outgoing senators will not vote, despite many having publicly weighed in on the race. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-01T19:24:11+00:00",
-      "image": "https://i.guim.co.uk/img/media/8d6a70f62bcd0eb75bc061ce40a3898fe7c628ff/1430_337_3054_2443/master/3054.jpg?width=140&quality=85&auto=format&fit=max&s=caea3a37062b1c1135326c9509a05b4d"
+      "published": "2026-12-01T19:38:08+00:00",
+      "image": "https://i.guim.co.uk/img/media/6a01b071e0633f7c3eadfe37a8c5fbeeef98aaa4/950_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=a0abdb60e672fff311359f1e29cbf37b"
+    },
+    {
+      "title": "UN tells BBC it's ending support for third country migrants deported from US to Cameroon",
+      "summary": "The International Organization for Migration says the move comes after Cameroon refused to improve the conditions of migrants deported there.",
+      "url": "https://www.bbc.co.uk/news/articles/crgqxz05zz1jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-01T19:24:34+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9a64/live/e9eb9860-edb9-11f1-841d-a532edfc37e5.jpg"
     },
     {
       "title": "14 years after Sandy Hook, could US assault weapons bans be overturned?",
@@ -42,19 +50,7 @@
       "source": "Al Jazeera",
       "published": "2026-12-01T19:08:48+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796152103.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-      "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-01T19:04:12+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7abe/live/8f4db840-eda8-11f1-99b6-a35a62fa4264.png"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
