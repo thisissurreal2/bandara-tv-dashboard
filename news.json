@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-01T12:00:45.365595+00:00",
+  "updated_at": "2026-12-01T12:15:28.737609+00:00",
   "national": [
     {
-      "title": "Polda Metro Siapkan Pengamanan Reuni Akbar 212 di Monas",
-      "summary": "Polda Metro Jaya siapkan pengamanan untuk Reuni Akbar 212 di Monas. Diperkirakan dihadiri 6.000 orang, masyarakat diimbau gunakan jalur alternatif.",
-      "url": "https://www.cnnindonesia.com/nasional/20261201171349-12-1433777/polda-metro-siapkan-pengamanan-reuni-akbar-212-di-monas",
+      "title": "Putusan MA: Ibam Tetap Dihukum 5 Tahun Penjara, Lolos Uang Pengganti",
+      "summary": "MA tetap menghukum Ibrahim Arief alias Ibam dengan pidana 5 tahun penjara dalam kasus korupsi Chromebook . Namun, Ibam lolos dari hukuman uang pengganti.",
+      "url": "https://www.cnnindonesia.com/nasional/20261201184909-12-1433818/putusan-ma-ibam-tetap-dihukum-5-tahun-penjara-lolos-uang-pengganti",
       "source": "CNN Indonesia",
-      "published": "2026-12-01T11:49:45+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2024/12/02/reuni-212-di-silang-monas-1_169.jpeg?w=360&q=90"
+      "published": "2026-12-01T12:12:59+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/05/12/tok-ibam-dijatuhkan-4-tahun-penjara-imbas-kasus-chromebook-1778591024548_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Pramono harap reuni 212 di Monas berlangsung aman dan tertib",
-      "summary": "Gubernur DKI Jakarta Pramono Anung Wibowo berharap kegiatan reuni 212 yang digelar di kawasan Monumen Nasional ...",
-      "url": "https://www.antaranews.com/berita/5891283/pramono-harap-reuni-212-di-monas-berlangsung-aman-dan-tertib",
+      "title": "Yusril sebut gagasan pembentukan Mahkamah Etik Nasional perlu dibahas",
+      "summary": "Menteri Koordinator Bidang Hukum, HAM, Imigrasi, dan Pemasyarakatan Yusril Ihza Mahendra menyebutkan gagasan ...",
+      "url": "https://www.antaranews.com/berita/5891323/yusril-sebut-gagasan-pembentukan-mahkamah-etik-nasional-perlu-dibahas",
       "source": "ANTARA",
-      "published": "2026-12-01T11:33:52+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2024/12/02/Reuni-212-di-Silang-Monas-21224-Ada-6.jpg"
+      "published": "2026-12-01T11:50:49+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/11/30/konferensi-pers-kasus-penyadapan-dan-dugaan-makar-2918535.jpeg"
     },
     {
       "title": "MPR Bantah Biaya Pemilihan Cawapres Rp 54 M: Tak Pakai Anggaran Sama Sekali",
@@ -28,28 +28,28 @@
   ],
   "international": [
     {
-      "title": "Anthropic delays AI development for six weeks after encryption breakthrough | First Thing",
-      "summary": "Company says it has developed algorithm that can crack encryption designed to be secure against future quantum computers. Plus a first look at Ryan Gosling in the Star Wars universe Good morning. Anthropic has said it is delaying development of its next AI model by at least six weeks in order to reduce the safety threat, after it said it has discovered a way to break a powerful form of encryption designed to be secure against future quantum computers. The finding will mean time and cost for the cloud providers, VPNs and messaging apps that use the ML-KEM and ML-DSA standards of encryption – from Signal to Amazon to the US’s National Security Agency. They will have to find a different way to keep the world’s information safe amid rapid advances in both quantum computing and the capabilities of artificial intelligence. What is Anthropic’s encryption breakthrough and how will it affect data security? While the breakthrough does not appear to pose an immediate risk to encryption and data security on the internet, Anthropic appears to have developed an algorithm that can break two widely used standards for post-quantum cryptography, called ML-KEM and ML-DSA. This is a branch of cryptography that focuses on ways to keep information secure on the powerful new quantum computers of the future. What is the warning the US has issued to companies over dealing with China? A dire new warning to American companies operating in China said that recent moves by Beijing have led to a deteriorating business environment that makes it increasingly risky for firms to comply with US laws and may cause them to rethink their relationships there. The US commerce department has also implemented new measures to restrict remote access to advanced US computing chips and servers, to limit China’s abilities to use US technology to train its AI models. Where else is the threat of AI making headlines internationally? The Canadian government has said it has detected unauthorised activity in its digital networks, apparently involving AI tools, and warned that some public websites and services may temporarily go offline. Meanwhile, in the wake of disruption to systems that pay pensions, the UK prime minister, Andy Burnham, has called for global action on AI to avoid “significant harm”. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/01/first-thing-anthropic-delays-ai-development-for-six-weeks-after-encryption-breakthrough",
-      "source": "The Guardian",
-      "published": "2026-12-01T11:54:33+00:00",
-      "image": "https://i.guim.co.uk/img/media/c8d250cd561ebdaf6c344195748c25ec86a89e46/333_229_2620_2095/master/2620.jpg?width=140&quality=85&auto=format&fit=max&s=06409dafb21b5b72d02a85ef164c2ee3"
-    },
-    {
-      "title": "Israeli extremists set fire to churches in West Bank, drawing outrage",
-      "summary": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
-      "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+      "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+      "summary": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
+      "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-01T11:36:02+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d75b/live/21dcfb50-ed6b-11f1-a094-5fdc692f3e33.jpg"
+      "published": "2026-12-01T12:13:15+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9abf/live/6727fe60-eceb-11f1-bea7-dbdff43ac2cf.jpg"
     },
     {
-      "title": "Who is Bassam al-Hassan, the Syrian general arrested in Lebanon?",
-      "summary": "Former adviser to Bashar al-Assad wanted by France over alleged role in chemical weapons attacks in Syria in 2013.",
-      "url": "https://www.aljazeera.com/news/2026/12/1/who-is-bassam-al-hassan-the-syrian-general-arrested-in-lebanon?traffic_source=rss",
+      "title": "Estonia closes land border with Russia; four dead in Kyiv after attacks on Ukrainian cities – Europe live",
+      "summary": "Kremlin promises ‘political and diplomatic measures’ against Estonia as border closes for six months Rutte claims that Russia is “not doing well” in its war against Ukraine, saying the Russian president, Vladimir Putin, is “sacrificing” about 50,000 soldiers a month who are killed or seriously injured in the conflict. He said Ukraine is “holding the frontline” and even pushing back in some areas. The Nato secretary general, Mark Rutte , has begun his address to journalists ahead of a meeting with foreign ministers. He said Nato is constantly responding to the escalating Russian threat, which includes drone incidents and airspace violations. We have moved from air policing to air defence. Allies are exposing Russian malign activities, calling them out, catching and convicting Russian backed sabouters. And Nato allies are disrupting Russia’s abiltiy to fund its war machine with sanctions. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
+      "source": "The Guardian",
+      "published": "2026-12-01T12:07:57+00:00",
+      "image": "https://i.guim.co.uk/img/media/869afcd562f1df92f7a58ce66f1f8be1fbc3e1a9/617_0_5370_4299/master/5370.jpg?width=140&quality=85&auto=format&fit=max&s=28ecc14d2cf36e3e4b3e8f0a7f625c7a"
+    },
+    {
+      "title": "Israeli settlers set fire to three churches in West Bank",
+      "summary": "Israeli settlers have attacked a church pastor and set fire to three churches and a mosque in the occupied West Bank.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/israeli-settlers-set-fire-to-three-churches-in-west-bank?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-01T11:28:32+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2013-08-21T120000Z_1286853095_GM1E98L15RH01_RTRMADP_3_SYRIA-CRISIS-GAS-1-1796124755.jpg?resize=1920%2C1440"
+      "published": "2026-12-01T12:00:20+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796126412.jpg?resize=1920%2C1080&quality=80"
     }
   ],
   "feed_warnings": [
