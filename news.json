@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-01T06:00:36.364419+00:00",
+  "updated_at": "2026-12-01T06:15:30.864317+00:00",
   "national": [
+    {
+      "title": "Update Kasus Silva, Polres Malang Tetapkan 4 Tersangka Baru",
+      "summary": "Polda Jatim menetapkan empat tersangka baru dalam kasus perundungan yang menewaskan siswi SMAN 7 Malang, Silva Nur Intania Putri.",
+      "url": "https://www.cnnindonesia.com/nasional/20261201123528-12-1433616/update-kasus-silva-polres-malang-tetapkan-4-tersangka-baru",
+      "source": "CNN Indonesia",
+      "published": "2026-12-01T06:08:41+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/01/amarah-arek-malang-buntut-kasus-perundungan-silva-1796090588982_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Misi Solidaritas EZLN, Temui Keluarga yang Mencari Kerabat Hilang di Meksiko",
       "summary": "Anggota EZLN bertolak ke Meksiko untuk menemui dan menunjukkan solidaritas kepada keluarga yang masih mencari kerabat mereka yang hilang.",
@@ -10,30 +18,22 @@
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/01/misi-solidaritas-ezln-temui-keluarga-yang-mencari-kerabat-hilang-di-meksiko-1796093089611_169.jpeg?w=360&q=90"
     },
     {
-      "title": "6 Fakta dari KNKT di Baik Tabrakan Kereta di Bekasi Timur",
-      "summary": "Kecelakaan KA 4B Argo Bromo Anggrek dan KRL di Bekasi Timur mengungkap enam faktor keselamatan, direkomendasikan perbaikan sistem untuk mencegah insiden serupa.",
-      "url": "https://www.cnnindonesia.com/nasional/20261201121712-25-1433597/6-fakta-dari-knkt-di-baik-tabrakan-kereta-di-bekasi-timur",
-      "source": "CNN Indonesia",
-      "published": "2026-12-01T05:33:20+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/04/28/evakuasi-gerbong-krl-commuterline-pascakecelakaan-di-stasiun-bekasi-timur-1777358167979_169.jpeg?w=360&q=90"
-    },
-    {
       "title": "Presiden Prabowo dijadwalkan buka Muktamar VIII ICMI di Istana",
       "summary": "Presiden Prabowo Subianto dijadwalkan membuka Muktamar VIII Ikatan Cendekiawan Muslim se-Indonesia (ICMI) di halaman ...",
       "url": "https://www.antaranews.com/berita/5890003/presiden-prabowo-dijadwalkan-buka-muktamar-viii-icmi-di-istana",
       "source": "ANTARA",
       "published": "2026-12-01T05:15:56+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/11/30/1348091.jpg"
+      "image": "https://img.antaranews.com/cache/800x533/2026/11/29/1000045727_3.jpg"
     }
   ],
   "international": [
     {
-      "title": "Greens set to be Victorian opposition after securing more seats than Labor",
-      "summary": "Multiple Labor sources concede they will not win more seats than the minor party after losing government Victorian election results: live votes tracker, map and seat counts Get our daily political email , free app or daily news podcast The Victorian Greens are set to become the state’s new opposition after securing the historically Labor-held seat of Williamstown on Tuesday. The Greens are projected to have won eight seats in Victoria’s lower house, after the Coalition’s thumping victory on Saturday. On Tuesday afternoon, Labor had secured just four seats. Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/01/greens-set-to-be-victorian-opposition-after-securing-more-seats-than-labor",
+      "title": "Update to NHS guidelines aims to identify more victims of domestic abuse",
+      "summary": "Doctors, nurses and social care workers urged to raise topic with men, older women and people from ethnic minorities Doctors, nurses and social care workers are being urged to ask men, older women and people from ethnic minorities about domestic abuse in the first update to NHS guidelines in more than a decade. Almost 5 million people in England and Wales have experienced domestic abuse in the last year, according to official estimates from the Office for National Statistics published last week . In the UK, call the national domestic abuse helpline on 0808 2000 247, or visit Women’s Aid or the Men’s Advice Line . In the US, the domestic violence hotline is 1-800-799-SAFE (7233). In Australia, the national family violence counselling service is on 1800 737 732. Other international helplines may be found via www.befrienders.org Continue reading...",
+      "url": "https://www.theguardian.com/society/2026/dec/01/update-nhs-guidelines-domestic-abuse",
       "source": "The Guardian",
-      "published": "2026-12-01T05:41:13+00:00",
-      "image": "https://i.guim.co.uk/img/media/020ce7b4e3ca9f49f799a2e45cb4b44ff31f5854/604_0_4828_3863/master/4828.jpg?width=140&quality=85&auto=format&fit=max&s=86b7a44c8eb2dc467f2411c2c166eb49"
+      "published": "2026-12-01T06:00:16+00:00",
+      "image": "https://i.guim.co.uk/img/media/ef3dce22168f31b2b868993429115e893660dc30/0_667_5869_4695/master/5869.jpg?width=140&quality=85&auto=format&fit=max&s=d0a695238da668cdb1d318cca83505d3"
     },
     {
       "title": "North Korea’s Kim Jong Un travels to China for first state visit",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbd4/live/2b98d3e0-ed3d-11f1-8158-3d5de1193667.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
