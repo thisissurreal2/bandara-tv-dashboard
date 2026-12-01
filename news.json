@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-01T22:45:32.940408+00:00",
+  "updated_at": "2026-12-01T23:00:41.073923+00:00",
   "national": [
+    {
+      "title": "Ketua DPD Cenderung ke Mekanisme Aklamasi untuk Pilih Wapres Baru",
+      "summary": "Ketua DPD RI Sultan Najamudin mendukung musyawarah mufakat dalam pemilihan wapres, namun terbuka untuk voting. Sidang MPR dijadwalkan 11 Desember 2026.",
+      "url": "https://www.cnnindonesia.com/nasional/20261201193947-32-1433838/ketua-dpd-cenderung-ke-mekanisme-aklamasi-untuk-pilih-wapres-baru",
+      "source": "CNN Indonesia",
+      "published": "2026-12-01T22:45:05+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/01/ketua-dewan-perwakilan-daerah-dpd-ri-sultan-baktiar-najamudin-1793526216845_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Trump Tak Ingin Cari Kesepakatan dengan Iran untuk Akhiri Perang",
       "summary": "Presiden Trump menegaskan AS tidak mencari kesepakatan dengan Iran.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-01T22:23:58+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/21/presiden-as-donald-trump-1795229365310_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Penjaga Rumah Sebut Eks Jampidsus Febrie Tak Tinggal di Sentul",
-      "summary": "Pengacara Febrie Adriansyah sebut kliennya tidak pernah tinggal di rumah yang beralamat di Sentul, Jawa Barat.",
-      "url": "https://www.cnnindonesia.com/nasional/20261201191839-12-1433825/penjaga-rumah-sebut-eks-jampidsus-febrie-tak-tinggal-di-sentul",
-      "source": "CNN Indonesia",
-      "published": "2026-12-01T22:15:04+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/10/07/sidang-dakwaan-mantan-jampidsus-kejagung-1791375511774_169.jpeg?w=360&q=90"
     },
     {
       "title": "Menteri Arab Saudi kunjungi Indonesia, perkuat kemitraan investasi",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "‘A heavy responsibility’: Chuck Schumer vows to fight ‘dark cloud of Trump’ after winning Senate majority leader — live",
-      "summary": "Democratic senator from New York fends off challenge from progressive Chris Van Hollen to serve as majority leader for second time Democrats pick Schumer for Senate leader despite progressive challenge Sign up for the Breaking News US email As Chuck Schumer and Chris Van Hollen vie for the top position in the Senate, ahead of Democrats taking the majority in the new year, here’s a reminder of how the process unfolds today. A secret, closed-door election: Unlike the public Speaker of the House vote, where lawmakers cast ballots on the chamber floor, the Senate leadership contest takes place behind closed doors. Senators vote by secret ballot, and individual votes are not disclosed. The winner only needs a caucus majority: The Democratic leadership race is decided solely by members of the party’s Senate caucus. With Democrats holding 56 seats, a candidate needs 29 votes to win. The vote is scheduled for Tuesday, though the exact time is unclear . Both incumbent senators and incoming Democratic members will participate, while retiring and outgoing senators will not vote, despite many having publicly weighed in on the race. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
+      "title": "Storm battering Los Angeles threatens tens of thousands of unhoused people",
+      "summary": "Advocates urge county to do more to protect the 49,000 people live in tents and encampments amid storm hazards The powerful winter storm battering Los Angeles has threatened tens of thousands of unhoused people living outdoors, with advocates urging officials to do more to get people off the streets and into shelters. Karen Bass, the city’s mayor, advised residents to stay at home due to the heavy rains, strong winds and risks of dangerous flooding. But across Los Angeles county, an estimated 49,000 homeless people live outdoors in tents, encampments, makeshift structures and vehicles, and advocates said there weren’t enough beds and government outreach efforts to help people escape the rain and the potentially life-threatening hazards. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/01/los-angeles-storm-california-unhoused",
       "source": "The Guardian",
-      "published": "2026-12-01T22:35:25+00:00",
-      "image": "https://i.guim.co.uk/img/media/6a01b071e0633f7c3eadfe37a8c5fbeeef98aaa4/950_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=a0abdb60e672fff311359f1e29cbf37b"
+      "published": "2026-12-01T22:54:36+00:00",
+      "image": "https://i.guim.co.uk/img/media/a2f6e21e303cd20d1e251349e665bc4fdbbc2e53/250_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=e9131d6e5ade8836512071b89c7c7075"
     },
     {
       "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-30T154252Z_1349125243_RC24XOA8LDEV_RTRMADP_3_SOCCER-ENGLAND-NEW-MUN-PREVIEW-1796154179.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
