@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-01T02:15:33.727646+00:00",
+  "updated_at": "2026-12-01T02:30:37.745893+00:00",
   "national": [
+    {
+      "title": "KCIC terapkan sistem keselamatan berlapis untuk Whoosh di musim hujan",
+      "summary": "KCIC menerapkan sistem keselamatan berlapis untuk menjaga keselamatan dan keandalan perjalanan Kereta Cepat Whoosh ...",
+      "url": "https://www.antaranews.com/berita/5889715/kcic-terapkan-sistem-keselamatan-berlapis-untuk-whoosh-di-musim-hujan",
+      "source": "ANTARA",
+      "published": "2026-12-01T02:19:11+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/01/WhatsApp-Image-2026-12-01-at-08.54.10_edited.jpg"
+    },
     {
       "title": "Kim Jong Un dan Putrinya Kunjungi Pangkalan Udara Militer Korut",
       "summary": "Kim Jong Un bersama putrinya, Kim Ju Ae, mengunjungi pangkalan udara Korut dalam peringatan 81 tahun berdirinya angkatan udara.",
@@ -16,24 +24,16 @@
       "source": "CNN Indonesia",
       "published": "2026-12-01T01:53:57+00:00",
       "image": "https://akcdn.detik.net.id/visual/2021/09/08/ilustrasi-tindakan-kriminal-3_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Gunung Dukono erupsi Selasa pagi, lontarkan abu setinggi 800 meter",
-      "summary": "Aktivitas vulkanik Gunung Dukono di Kabupaten Halmahera Utara, Maluku Utara, masih berlangsung dengan teramati kolom ...",
-      "url": "https://www.antaranews.com/berita/5889627/gunung-dukono-erupsi-selasa-pagi-lontarkan-abu-setinggi-800-meter",
-      "source": "ANTARA",
-      "published": "2026-12-01T01:08:00+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/01/35f21146-429b-45f0-a53a-5015719ec64a.jpeg"
     }
   ],
   "international": [
     {
-      "title": "French athletes face charges for trespassing on Chilean geoglyph site",
-      "summary": "Video posted online shows the group atop a hill near the 600-year-old Giant of Tarapaca geoglyph.",
-      "url": "https://www.aljazeera.com/news/2026/12/1/french-athletes-face-charges-over-trespassing-on-chilean-geoglyph-site?traffic_source=rss",
+      "title": "First Palestinian to face death penalty under new law",
+      "summary": "Israel is seeking the death penalty for Palestinian Qadri Samara, accused of killing an Israeli settler.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/first-palestinian-to-face-death-penalty-under-new-law?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-01T02:01:25+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261129__D8YV4NQ__v1__HighRes__ChileFranceArcheologyIncident-1796079257-1796089413.jpg?resize=1200%2C630&quality=80"
+      "published": "2026-12-01T02:09:22+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796090874.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "US driver pleads guilty to killing NHL star Johnny Gaudreau and brother",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3235/live/ea1accb0-ed1f-11f1-a95c-0f040ec5e70c.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
