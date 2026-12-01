@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-01T04:15:28.434311+00:00",
+  "updated_at": "2026-12-01T04:30:37.042157+00:00",
   "national": [
     {
-      "title": "Amran Bantah Isu Gabung ke Golkar",
-      "summary": "Menteri Pertanian Andi Amran Sulaiman membantah isu dirinya bergabung dengan Partai Golkar.",
-      "url": "https://www.cnnindonesia.com/nasional/20261201110759-32-1433559/amran-bantah-isu-gabung-ke-golkar",
+      "title": "Amran Buka Suara soal Opsi Musyawarah atau Voting Pemilihan Wapres",
+      "summary": "Amran Sulaiman, calon wakil presiden, merespons pembahasan alot pemilihan cawapres pengganti Gibran.",
+      "url": "https://www.cnnindonesia.com/nasional/20261201110937-32-1433565/amran-buka-suara-soal-opsi-musyawarah-atau-voting-pemilihan-wapres",
       "source": "CNN Indonesia",
-      "published": "2026-12-01T04:11:19+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/11/27/andi-amran-sulaiman-1795758222809_169.jpeg?w=360&q=90"
+      "published": "2026-12-01T04:29:05+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/26/andi-amran-sulaiman-tiba-jelang-pemeriksaan-kesehatan-di-rumah-sakit-angkatan-darat-rspad-gatot-subroto-jakarta-1795655285628_169.jpeg?w=360&q=90"
     },
     {
       "title": "Ketika Gen Z Ikut Rindu Guns N' Roses",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
-      "summary": "Drone attack on Khamis Mushait comes as displaced families in Yemen's Taiz face worsening food shortages.",
-      "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
+      "title": "Celebrity-backed protesters march to protect Adelaide parklands as MotoGP tree felling begins",
+      "summary": "‘Stop the Chop’ protestors march through city, with Cate Blanchett, Sia and Paul Kelly among those opposing loss of 288 trees Protesters have mobilised in central Adelaide to oppose the Malinauskas government’s felling of hundreds of trees in the city’s historic parklands to make way for an international motorcycle race. Trees came down overnight amid strong community opposition, with “Stop the Chop” protestors marching through the CBD on Tuesday morning, temporarily blocking traffic, the ABC reported . Continue reading...",
+      "url": "https://www.theguardian.com/environment/2026/dec/01/cate-blanchett-sia-paul-kelly-celebs-march-adelaide-motogp-tree-felling",
+      "source": "The Guardian",
+      "published": "2026-12-01T04:22:29+00:00",
+      "image": "https://i.guim.co.uk/img/media/405e9375bd1dde0b92787afc8633159f2f6aa116/113_0_1125_900/master/1125.jpg?width=140&quality=85&auto=format&fit=max&s=9f9f605a87722f63995dcf70176fadd7"
+    },
+    {
+      "title": "Anthropic unveils method to theoretically break post-quantum encryption",
+      "summary": "AI company says its discovery poses no practical threat to the security of encrypted information.",
+      "url": "https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-01T03:47:08+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-30T155926Z_1779417948_RC2DYOAAZ3M2_RTRMADP_3_IRAN-CRISIS-YEMEN-HOUTHIS-1796097072_450f47-1796097121.jpg?resize=1200%2C630&quality=80"
+      "published": "2026-12-01T04:02:53+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26323662108468-1796085133_4d9aa1-1796094181.jpg?resize=1200%2C630&quality=80"
     },
     {
       "title": "Pregnant inmate who took police vehicle recaptured in New Mexico",
@@ -42,14 +50,6 @@
       "source": "BBC",
       "published": "2026-12-01T03:34:54+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a82/live/12edd180-ecb4-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
-      "summary": "Intrusion into the country’s digital networks was found over the past several weeks and comes amid a surge in AI-driven hacking disclosures The Canadian government has said it has detected unauthorised activity in its digital networks, apparently involving AI tools, and warned that some public websites and services may temporarily go offline. The Office of the Chief Information Officer said the activity was detected over the past several weeks, adding that any shutdowns would be precautionary while security patches are installed, it said. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
-      "source": "The Guardian",
-      "published": "2026-12-01T03:19:08+00:00",
-      "image": "https://i.guim.co.uk/img/media/093d1b73f6a8d1a2e74ebecf217b4962d16a5c1e/115_0_5270_4214/master/5270.jpg?width=140&quality=85&auto=format&fit=max&s=d4b1b5a97a326105426b4807476d032f"
     }
   ],
   "feed_warnings": [
