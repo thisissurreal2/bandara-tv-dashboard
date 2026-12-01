@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-01T18:45:28.880475+00:00",
+  "updated_at": "2026-12-01T19:00:42.569689+00:00",
   "national": [
+    {
+      "title": "Kemenham Kritisi Ketimpangan Hak Disabilitas di Daerah",
+      "summary": "Kemenham soroti akses disabilitas yang belum merata jelang Hari Disabilitas Internasional. Regulasi ada, namun implementasi di daerah masih kurang.",
+      "url": "https://www.cnnindonesia.com/nasional/20261201194941-20-1433842/kemenham-kritisi-ketimpangan-hak-disabilitas-di-daerah",
+      "source": "CNN Indonesia",
+      "published": "2026-12-01T18:50:18+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/08/30/langkah-mandiri-umkm-disabilitas-1788083913943_169.jpeg?w=360&q=90"
+    },
     {
       "title": "PDIP soal Metode Pemilihan Cawapres: Diupayakan Musyawarah Mufakat",
       "summary": "Yasonna Laoly menyatakan metode pemilihan cawapres RI masih dinamis. Voting atau musyawarah mufakat jadi opsi.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-01T18:28:45+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/01/27/ketua-bp-mpr-ri-yasonna-laoly-1769495314910_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Blokir Akses Tambang-Minta Kompensasi Rp3,2 M, Pria di Banten Dibekuk",
-      "summary": "Polda Banten menangkap AS, tersangka pemerasan sebuah perusahaan tambang pasir. AS meminta ganti rugi hingga Rp3,2 miliar setelah memblokir akses tambang.",
-      "url": "https://www.cnnindonesia.com/nasional/20261201163403-12-1433746/blokir-akses-tambang-minta-kompensasi-rp32-m-pria-di-banten-dibekuk",
-      "source": "CNN Indonesia",
-      "published": "2026-12-01T18:16:40+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2023/05/30/ilustrasi-penangkapan-2_169.jpeg?w=360&q=90"
     },
     {
       "title": "Yusril pastikan sidang kasus makar digelar terbuka, bukti ditampilkan",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "At least six people reportedly stranded amid floodwaters as storms pummel southern California – live",
+      "title": "At least two people reportedly stranded amid floodwaters as storms pummel southern California – live",
       "summary": "Parts of southern California already seeing at least one inch of rain an hour as US weather agencies warn of dangerous flash flooding Powerful storm threatens ‘significant flooding’ across southern California The Los Angeles Unified Schools district said in a statement on Monday that that its schools would remain open today, but that “out of an abundance of caution, the District will temporarily relocate” four schools. “These proactive measures are intended to ensure safety while minimizing disruptions to instruction and essential services” they said. Universal Studios Hollywood announced that it will be closed today, “due to extreme weather conditions expected.” The park said that it would reopen on Wednesday. The Los Angeles Zoo said it would be closed to the public on Tuesday “due to the excessive rain forecasted. The Los Angeles County Museum of Art (LACMA) said it would be closed to the public on Tuesday due to the storm. Six Flags Magic Mountain in Valencia so announced it will be closed Tuesday because of the forecast. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/01/california-los-angeles-storm-weather-updates",
       "source": "The Guardian",
-      "published": "2026-12-01T18:38:18+00:00",
+      "published": "2026-12-01T18:53:59+00:00",
       "image": "https://i.guim.co.uk/img/media/1ac26c82afbf60baabc2062bfc76da6158de42a1/575_0_4429_3543/master/4429.jpg?width=140&quality=85&auto=format&fit=max&s=684891c2321f729d2639f0ddad7da860"
     },
     {
-      "title": "Manchester United: Can protests and relegation threat lead to more change?",
-      "summary": "With football director Jason Wilcox's departure and arrival of manager Mauricio Pochettino, what's next for crisis club?",
-      "url": "https://www.aljazeera.com/sports/2026/12/1/manchester-united-can-protests-and-relegation-threat-lead-to-more-change?traffic_source=rss",
+      "title": "Chile arrests French athletes for desecrating archaeological site",
+      "summary": "Chile has arrested 14 French runners for allegedly trespassing at a protected archaeological site.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/chile-arrests-french-athletes-for-desecrating-archaeological-site?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-01T18:31:13+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2025-12-08T200317Z_1859785958_UP1ELC81JPG2E_RTRMADP_3_SOCCER-ENGLAND-WOL-MUN-1796144662.jpg?resize=1920%2C1440"
+      "published": "2026-12-01T18:47:17+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-thumb-chile-0112-1796150798.png?resize=1920%2C1080&quality=80"
     },
     {
       "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e1e/live/9ff28f20-eda0-11f1-a094-5fdc692f3e33.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
