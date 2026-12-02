@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T17:45:30.932430+00:00",
+  "updated_at": "2026-12-02T18:00:46.154521+00:00",
   "national": [
     {
       "title": "Mata Elang Berulah di Tangerang, Rampas Motor-Cekcok dengan Polisi",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Lead azide detonation in Iowa left no toxic dust, says independent testing team",
+      "summary": "University of Iowa researchers found no elevated levels of lead in expected path of toxic plume after army detonation The detonation of 5 tons (4.54 metric tons) of dangerous lead azide did not spread a toxic plume of lead dust across south-eastern Iowa as many had feared, according to the first set of findings released by a team outside of the federal government. University of Iowa researchers found that lead levels in air and water and on surfaces didn’t increase after the US army blew up its stockpile of lead azide, which is used to make explosives. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/02/iowa-lead-detonation-toxicity-testing",
+      "source": "The Guardian",
+      "published": "2026-12-02T17:54:07+00:00",
+      "image": "https://i.guim.co.uk/img/media/1124fdad3c96a4c5bba8a2b26b2e715c8c85e46b/610_0_2856_2287/master/2856.jpg?width=140&quality=85&auto=format&fit=max&s=3af8ae4f5fba16cf7e8c2a44679bb985"
+    },
+    {
       "title": "Rubio warns Ukraine war risks spreading into other countries",
       "summary": "The US Secretary of State was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
       "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-02T17:43:20+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f88b/live/f0f79ee0-ee6a-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
-      "title": "Supreme court hears oral arguments in key assault weapons case – US politics live",
-      "summary": "Case centers around a challenge to state and local laws banning semiautomatic weapons such as AR-15-style rifles Sign up for the Breaking News US email Howard Lutnick, the US commerce secretary, has agreed to sit before lawmakers on the Senate banking committee, after he pulled out of an appearance before the panel set for 10 December. A White House officialsaid that Lutnick “will agree to a rescheduled hearing” . Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates",
-      "source": "The Guardian",
-      "published": "2026-12-02T17:39:08+00:00",
-      "image": "https://i.guim.co.uk/img/media/4d2dd385aad4b18b79b5359568b8530b0831be3e/576_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=b27c9be6bb4aca7e1f4d4d054fd104a8"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79a5/live/689335c0-ee6d-11f1-b90e-97940d1d4fba.jpg"
     },
     {
       "title": "Who is Naftali Bennett, and why is he key to Eisenkot’s bid to lead Israel?",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/06/wide-thumb-copy-1782218199.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: TimeoutError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
