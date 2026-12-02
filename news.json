@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-02T00:00:43.400568+00:00",
+  "updated_at": "2026-12-02T00:15:28.760705+00:00",
   "national": [
+    {
+      "title": "Update Kasus Makar: Ajudan Jokowi Diperiksa, Listyo Tulis Surat",
+      "summary": "Bareskrim Polri terus menyelidiki dugaan makar terhadap Presiden Prabowo Subianto. Enam anggota polisi telah ditetapkan tersangka.",
+      "url": "https://www.cnnindonesia.com/nasional/20261202063950-12-1433914/update-kasus-makar-ajudan-jokowi-diperiksa-listyo-tulis-surat",
+      "source": "CNN Indonesia",
+      "published": "2026-12-02T00:10:16+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2024/10/14/presiden-jokowi-dianugerahi-medali-kehormatan-loka-praja-samrakshana-polri-5_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Komisi VIII DPR Desak Kementerian PPPA Perkuat Pencegahan Kekerasan Anak",
       "summary": "Ketua Komisi VIII DPR Marwan Dasopang mendesak Kementerian PPPA untuk menelusuri akar masalah kekerasan anak dan memperkuat upaya pencegahan.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-01T23:49:11+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/29/ketua-komisi-viii-dpr-ri-marwan-dasopang-1795931223506_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Surat Pecatan Polisi Listyo Sigit: Saya Bukan Pengkhianat",
-      "summary": "Mantan Kapolri Listyo Sigit Prabowo mengklaim bukan pengkhianat dalam surat dari rutan. Ia memilih PTDH dan meminta maaf terkait kasus makar.",
-      "url": "https://www.cnnindonesia.com/nasional/20261202063523-12-1433912/surat-pecatan-polisi-listyo-sigit-saya-bukan-pengkhianat",
-      "source": "CNN Indonesia",
-      "published": "2026-12-01T23:42:18+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/10/01/kapolri-jenderal-listyo-sigit-prabowo-didampingi-istri-tiba-di-istana-negara-1790837005403_169.jpeg?w=360&q=90"
     },
     {
       "title": "Jelang lawan Newcastle, Pochettino puji ketajaman MU",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Republican House speaker hails passage of landmark permitting bill; Trump expected to sign it into law – live",
-      "summary": "Mike Johnson says bill, championed by Donald Trump, will fix ‘broken’ federal permitting; vote passes 249 to 176, including 46 Democrats who voted with Republicans US House votes to pass sweeping reforms of federal permitting rules Sign up for the Breaking News US email As Chuck Schumer and Chris Van Hollen vie for the top position in the Senate, ahead of Democrats taking the majority in the new year, here’s a reminder of how the process unfolds today. A secret, closed-door election: Unlike the public Speaker of the House vote, where lawmakers cast ballots on the chamber floor, the Senate leadership contest takes place behind closed doors. Senators vote by secret ballot, and individual votes are not disclosed. The winner only needs a caucus majority: The Democratic leadership race is decided solely by members of the party’s Senate caucus. With Democrats holding 56 seats, a candidate needs 29 votes to win. The vote is scheduled for Tuesday, though the exact time is unclear . Both incumbent senators and incoming Democratic members will participate, while retiring and outgoing senators will not vote, despite many having publicly weighed in on the race. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
+      "title": "Warren Buffett, famed investor and philanthropist, dies aged 96",
+      "summary": "‘Oracle of Omaha’, who led Berkshire Hathaway investment firm for over 50 years, died ‘peacefully’, son Howard says Warren Buffett, the famed investor and philanthropist, died Tuesday aged 96, Berkshire Hathaway announced in a statement. He died “peacefully”, the statement said. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies",
       "source": "The Guardian",
-      "published": "2026-12-01T23:53:02+00:00",
-      "image": "https://i.guim.co.uk/img/media/774a91fed52aa1de851222329de0bcf965f37052/1198_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=667d4a90323cc2ccd990877209fa7fb6"
+      "published": "2026-12-02T00:06:02+00:00",
+      "image": "https://i.guim.co.uk/img/media/0d36b8cfa143239a52335a0f1b8340eea65082eb/0_15_2500_2001/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=ec04e09bc993836021862f47be24c96a"
     },
     {
-      "title": "Two Texas mosques hit by fires in suspected arson",
-      "summary": "Fires at two mosques in Texas are under investigation by authorities after mosque officials raised suspicions of arson.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/1-12-sv-texas-mosques-suspected-arson-fires?traffic_source=rss",
+      "title": "Can Germany’s skills programme offer Namibia’s young people a way forward?",
+      "summary": "A German training initiative offers Namibian youth jobs abroad but raises brain drain concerns.",
+      "url": "https://www.aljazeera.com/news/2026/12/2/can-germanys-skills-programme-offer-namibias-young-people-a-way-forward?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-01T23:34:20+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796168029.jpg?resize=1440%2C1080&quality=80"
+      "published": "2026-12-02T00:03:10+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/TalentsBridge-Opening-3-1796130110.jpg?resize=1920%2C1440"
     },
     {
       "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d63c/live/9012aec0-edd0-11f1-99a1-253766e7ad8b.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
