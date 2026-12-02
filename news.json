@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-02T22:45:30.382371+00:00",
+  "updated_at": "2026-12-02T23:00:43.394725+00:00",
   "national": [
     {
-      "title": "Casis TNI Wafat Usai Lathan di Maluku, Keluarga Curigai Kekerasan",
-      "summary": "Prada Sarif Albaar, calon siswa TNI AD, meninggal dunia tersengat arus listrik setelah latihan menembak di Maluku. Keluarga curigai kekerasan. Apa kata Rindam?",
-      "url": "https://www.cnnindonesia.com/nasional/20261203045708-12-1434366/casis-tni-wafat-usai-lathan-di-maluku-keluarga-curigai-kekerasan",
+      "title": "FOTO: Penampakan Senjata Api Kasus Penyadapan Jadi Barbuk Makar",
+      "summary": "Bareskrim menyita senjata dan amunisi terkait kasus penyadapan ilegal terhadap Presiden Prabowo Subianto sebagai barang bukti kasus makar.",
+      "url": "https://www.cnnindonesia.com/nasional/20261202202304-14-1434325/foto-penampakan-senjata-api-kasus-penyadapan-jadi-barbuk-makar",
       "source": "CNN Indonesia",
-      "published": "2026-12-02T22:23:07+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2022/04/12/ilustrasi-meninggal-dunia_169.jpeg?w=360&q=90"
+      "published": "2026-12-02T22:58:07+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/02/penyerahan-barang-bukti-senjata-api-kasus-makar-1796214279158_169.jpeg?w=360&q=90"
     },
     {
-      "title": "4 ABH Jalani Rekonstruksi Kasus Kematian Silva, Peragakan 50 Adegan",
-      "summary": "Rekonstruksi kasus perundungan yang menewaskan Silva Nur Intania Putri digelar di Lapas Perempuan Malang. Empat ABH terlibat dalam 50 adegan peristiwa.",
-      "url": "https://news.detik.com/berita/d-8780813/4-abh-jalani-rekonstruksi-kasus-kematian-silva-peragakan-50-adegan",
+      "title": "Jaksa Yakin Aliran Suap di Kasus Bea Cukai Telah Sampai ke Djaka Budhi Utama",
+      "summary": "Jaksa KPK yakini aliran suap Rp 61,7 M ke Dirjen Bea Cukai Djaka Budhi Utama. Sidang vonis Budiman Bayu Prasojo menjelaskan peran Djaka dalam kasus ini.",
+      "url": "https://news.detik.com/berita/d-8780817/jaksa-yakin-aliran-suap-di-kasus-bea-cukai-telah-sampai-ke-djaka-budhi-utama",
       "source": "Detik",
-      "published": "2026-12-02T21:51:43+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/02/siswi-sma-malang-1796212885893_169.jpeg?w=360&q=90"
+      "published": "2026-12-02T22:32:26+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/03/jaksa-kpk-m-takdir-suhan-1796250660816_169.jpeg?w=360&q=90"
     },
     {
       "title": "KBRI pulangkan 49 WNI korban perdagangan orang dari Malaysia",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Ministers announce CCTV camera trial in nurseries in England",
-      "summary": "Exclusive: Pilot surveillance scheme comes as early years sector has been under scrutiny over child safety Ministers have announced a trial of CCTV cameras in nurseries in England after a series of high-profile abuse scandals. The pilot will see video surveillance in up to 90 early years settings after an expert review found compelling evidence they made nurseries safer. Continue reading...",
-      "url": "https://www.theguardian.com/education/2026/dec/02/ministers-announce-cctv-camera-trial-surveillance-nurseries-england",
+      "title": "Trump’s attorney general calls Nvidia a ‘good corporate citizen’ before Jensen Huang’s public hearing – live",
+      "summary": "Todd Blanche tells Fox News Nvidia not investigated for illegal sale of chips; Jensen Huang will publicly testify about his affair with an alleged Chinese spy Sign up for the Breaking News US email Howard Lutnick, the US commerce secretary, has agreed to sit before lawmakers on the Senate banking committee, after he pulled out of an appearance before the panel set for 10 December. A White House officialsaid that Lutnick “will agree to a rescheduled hearing” . Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates",
       "source": "The Guardian",
-      "published": "2026-12-02T22:30:33+00:00",
-      "image": "https://i.guim.co.uk/img/media/b0f3ab1381a627d55ca6537846a1b841901a685f/444_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=278c0af694b25ddcca78a0119fc9c58d"
+      "published": "2026-12-02T22:53:43+00:00",
+      "image": "https://i.guim.co.uk/img/media/669df37266e65b6503af33afca00f4904ee72442/204_0_3179_2543/master/3179.jpg?width=140&quality=85&auto=format&fit=max&s=029e4430924aa6a31a25e3d136f6b17f"
     },
     {
       "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/2026-09-17T164658Z_2059624612_RC25ZHAXZGHC_RTRMADP_3_USA-SAUDI-NUCLEARPOWER-1791408904.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
