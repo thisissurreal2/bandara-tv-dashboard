@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-12-02T04:00:39.562282+00:00",
+  "updated_at": "2026-12-02T04:15:27.180666+00:00",
   "national": [
     {
-      "title": "Kericuhan Jayapura Tewaskan 6 Orang Termasuk 1 Polisi",
-      "summary": "Kericuhan di Jayapura menyebabkan enam orang tewas, termasuk satu polisi dan tiga anggota keluarga. Polda Papua menyelidiki penyebab dan situasi terkini.",
-      "url": "https://www.cnnindonesia.com/nasional/20261202103548-12-1434008/kericuhan-jayapura-tewaskan-6-orang-termasuk-1-polisi",
-      "source": "CNN Indonesia",
-      "published": "2026-12-02T03:54:34+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2020/04/05/7681bedb-dbfa-4cbc-aa13-656b9b263e5f_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Senator Kaltim Minta Amran atau Sugiono Divoting: Musyawarah Bukan Memilih",
-      "summary": "Senator Andi Sofyan mendukung pemilihan cawapres Amran dan Sugiono melalui voting, menekankan pentingnya taat konstitusi dalam proses pemilihan.",
-      "url": "https://news.detik.com/berita/d-8779345/senator-kaltim-minta-amran-atau-sugiono-divoting-musyawarah-bukan-memilih",
+      "title": "Ricuh Demo Mahasiswa Papua di Kendari: 1 Tewas, 29 Luka, 72 Dievakuasi ke Polda",
+      "summary": "Demo berujung bentrokan antarkelompok pemuda dan mahasiswa Papua terjadi di Kota Kendari, Sultra. Satu orang tewas dan 29 orang luka-luka dalam peristiwa itu.",
+      "url": "https://news.detik.com/berita/d-8779405/ricuh-demo-mahasiswa-papua-di-kendari-1-tewas-29-luka-72-dievakuasi-ke-polda",
       "source": "Detik",
-      "published": "2026-12-02T03:35:26+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/30/ilustrasi-amran-dan-sugiono-1796036739385_169.jpeg?w=360&q=90"
+      "published": "2026-12-02T04:09:29+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/02/kapolda-sultra-irjen-langgeng-purnomo-memberikan-keterangan-terkait-bentrokan-antarkelompok-pemuda-dan-mahasiswa-papua-di-kend-1796183064108_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Warren Buffett, investor kawakan AS, meninggal dunia",
-      "summary": "Warren Buffett, investor kawakan Amerika Serikat dan pemimpin kehormatan Berkshire Hathaway, meninggal dunia pada usia ...",
-      "url": "https://www.antaranews.com/berita/5892483/warren-buffett-investor-kawakan-as-meninggal-dunia",
+      "title": "Update Bentrok Aksi 1 Desember di Kendari : Satu Tewas, 29 Terluka",
+      "summary": "Sebanyak 72 mahasiswa Papua dievakuasi ke Polda Sultra setelah bentrokan aksi 1 Desember di Kendari. 29 orang luka-luka, satu tewas.",
+      "url": "https://www.cnnindonesia.com/nasional/20261202105041-12-1434011/update-bentrok-aksi-1-desember-di-kendari-satu-tewas-29-terluka",
+      "source": "CNN Indonesia",
+      "published": "2026-12-02T04:03:32+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/01/peringatan-1-desember-di-makassar-berakhir-bentrok-1796097080587_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Presiden tiba di Lombok Timur untuk panen raya 1.935 ton bawang putih",
+      "summary": "Presiden Prabowo Subianto tiba di Desa Sembalun Bumbung, Kabupaten Lombok Timur, Nusa Tenggara Barat untuk menghadiri ...",
+      "url": "https://www.antaranews.com/berita/5892639/presiden-tiba-di-lombok-timur-untuk-panen-raya-1935-ton-bawang-putih",
       "source": "ANTARA",
-      "published": "2026-12-02T01:51:11+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/02/thumbs_b_c_300cfdbbcc99ec9043dd9079df5fefb4_1.jpg"
+      "published": "2026-12-02T03:31:07+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/02/IMG_7500.jpeg"
     }
   ],
   "international": [
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d63c/live/9012aec0-edd0-11f1-99a1-253766e7ad8b.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
