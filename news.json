@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-02T03:15:27.731251+00:00",
+  "updated_at": "2026-12-02T03:30:38.054629+00:00",
   "national": [
+    {
+      "title": "Tetangga yang Paksa Bocah Makan Kotoran Hewan di Ciputat Ditangkap!",
+      "summary": "Polisi menyelidiki kasus dugaan kekerasan terhadap bocah RH (7) di Ciputat. Pelaku, tetangga korban, telah diamankan setelah viral di media sosial.",
+      "url": "https://news.detik.com/berita/d-8779317/tetangga-yang-paksa-bocah-makan-kotoran-hewan-di-ciputat-ditangkap",
+      "source": "Detik",
+      "published": "2026-12-02T03:15:24+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2023/12/21/ilustrasi-kekerasan-pada-anak_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Prabowo Bertolak ke NTB, Hadiri Panen Raya Bawang Putih",
       "summary": "Presiden Prabowo Subianto kunjungi NTB untuk Panen Raya Bawang Putih. Kegiatan ini mendukung penguatan sektor pertanian dan swasembada pangan nasional.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-02T02:58:12+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/02/presiden-prabowo-bertolak-ke-ntb-hadiri-panen-raya-bawang-putih-untuk-perkuat-swasembada-pangan-1796180007145_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Pria Perkosa Wanita ODGJ di Tangerang Ditangkap, Diduga Gangguan Jiwa Juga",
-      "summary": "Polisi menangkap pria diduga memperkosa wanita ODGJ di Tangerang. Pelaku juga diduga mengalami gangguan jiwa dan tengah menjalani observasi.",
-      "url": "https://news.detik.com/berita/d-8779259/pria-perkosa-wanita-odgj-di-tangerang-ditangkap-diduga-gangguan-jiwa-juga",
-      "source": "Detik",
-      "published": "2026-12-02T02:40:11+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2019/08/14/b7a3a680-6d15-4a4d-93ad-bf041225d9ca_169.jpeg?w=360&q=90"
     },
     {
       "title": "Warren Buffett, investor kawakan AS, meninggal dunia",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Powerful storm pummels southern California with extreme rainfall and flooding– as it happened",
+      "summary": "This live blog is now closed. One person missing and many others rescued as powerful storm hits southern California The Los Angeles Unified Schools district said in a statement on Monday that that its schools would remain open today, but that “out of an abundance of caution, the District will temporarily relocate” four schools. “These proactive measures are intended to ensure safety while minimizing disruptions to instruction and essential services” they said. Universal Studios Hollywood announced that it will be closed today, “due to extreme weather conditions expected.” The park said that it would reopen on Wednesday. The Los Angeles Zoo said it would be closed to the public on Tuesday “due to the excessive rain forecasted. The Los Angeles County Museum of Art (LACMA) said it would be closed to the public on Tuesday due to the storm. Six Flags Magic Mountain in Valencia so announced it will be closed Tuesday because of the forecast. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/01/california-los-angeles-storm-weather-updates",
+      "source": "The Guardian",
+      "published": "2026-12-02T03:19:35+00:00",
+      "image": "https://i.guim.co.uk/img/media/094bd28ae58f49c2a3b6766881f6118829dc39cf/131_0_4845_3876/master/4845.jpg?width=140&quality=85&auto=format&fit=max&s=62ca1e6ad21430e23087b42d0ebe5cb8"
+    },
+    {
       "title": "Trump praises Azerbaijani rug featuring his face",
       "summary": "Donald Trump praised a portrait rug gifted by Azerbaijan, calling it a ‘magnificent masterpiece’.",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/2-12-clip-trump-praises-portrait-rug-from-azerbaijan?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-02T03:09:44+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796180689.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Heatwave descends on Australia, with mainland state temperatures to climb as high as 40s",
-      "summary": "Paramedics urge people to stay indoors as summer brings brutally hot weather across the nation The first days of summer in Australia are bringing the season’s first heatwave, with all mainland states forecast to have maximum temperatures in the 40s and millions expected to swelter. The east coast of New South Wales, and adjacent inland areas, could see temperatures spike into 40s in the coming days, with Thursday and Friday expected to be hottest, according to the Bureau of Meteorology. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/02/heatwave-australia-temperatures-40c-100f-warning",
-      "source": "The Guardian",
-      "published": "2026-12-02T03:04:48+00:00",
-      "image": "https://i.guim.co.uk/img/media/b1b249462498568ba2c00a98641bac56418ddfd0/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=78e275297c722c0cf1eb2200b21967fa"
     },
     {
       "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d63c/live/9012aec0-edd0-11f1-99a1-253766e7ad8b.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
