@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-02T05:30:42.185678+00:00",
+  "updated_at": "2026-12-02T05:45:27.474956+00:00",
   "national": [
     {
-      "title": "Gubernur Ajak KADIN DKI Perluas Kolaborasi Ciptakan Lapangan Kerja",
-      "summary": "Pramono berharap KADIN dapat melanjutkan peran dalam memperluas kesempatan kerja, meningkatkan daya saing dunia usaha, serta mendukung UMKM.",
-      "url": "https://www.cnnindonesia.com/nasional/20261202120528-25-1434043/gubernur-ajak-kadin-dki-perluas-kolaborasi-ciptakan-lapangan-kerja",
+      "title": "Listyo Tulis Surat, Syahganda Sindir Lagi Rencana Pembunuhan Prabowo",
+      "summary": "Syahganda Nainggolan menanggapi surat klarifikasi Listyo Sigit dari Rutan Mako Brimob, menegaskan proses hukum tetap berjalan.",
+      "url": "https://www.cnnindonesia.com/nasional/20261202122933-32-1434061/listyo-tulis-surat-syahganda-sindir-lagi-rencana-pembunuhan-prabowo",
       "source": "CNN Indonesia",
-      "published": "2026-12-02T05:28:10+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/02/pemprov-dki-1796188105628_169.png?w=360&q=90"
+      "published": "2026-12-02T05:44:04+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/02/syahganda-nainggolan-1796189800534_169.jpeg?w=360&q=90"
     },
     {
       "title": "Bea Cukai Denpasar Musnahkan Barang Kena Cukai Ilegal Senilai Rp2,42 M",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7abe/live/8f4db840-eda8-11f1-99b6-a35a62fa4264.png"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
