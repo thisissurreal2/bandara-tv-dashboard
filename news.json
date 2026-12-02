@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-12-02T16:15:28.925532+00:00",
+  "updated_at": "2026-12-02T16:30:35.147484+00:00",
   "national": [
     {
-      "title": "Di Reuni 212, Habiburohkman Janji Tampung Aspirasi Buka Kasus KM 50",
-      "summary": "Ketua Komisi III DPR Habiburokhman berjanji menampung aspirasi peserta reuni 212, termasuk tuntutan untuk membongkar tragedi KM 50 dan mengadili Jokowi.",
-      "url": "https://www.cnnindonesia.com/nasional/20261202222647-32-1434357/di-reuni-212-habiburohkman-janji-tampung-aspirasi-buka-kasus-km-50",
+      "title": "Kasus Siswi Malang: 4 Tersangka Dijerat Pasal Pembunuhan Berencana",
+      "summary": "Polda Jatim resmi menjerat empat remaja sebagai tersangka pembunuhan berencana dalam kasus tewasnya siswi SMAN 7 Malang. Empat tersangka lagi pasal pembiaran.",
+      "url": "https://www.cnnindonesia.com/nasional/20261202231528-12-1434360/kasus-siswi-malang-4-tersangka-dijerat-pasal-pembunuhan-berencana",
       "source": "CNN Indonesia",
-      "published": "2026-12-02T15:59:37+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/02/reuni-1-dekade-212-1796219114561_169.jpeg?w=360&q=90"
+      "published": "2026-12-02T16:22:48+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/02/empat-tersangka-baru-perundungan-maut-silva-malang-digelandang-ke-polda-jatim-1796208391324_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Mensesneg Ungkap Pesan Prabowo Jaga Persatuan: Papua Bagian dari RI",
+      "summary": "Prasetyo Hadi menyampaikan pesan Prabowo untuk menjaga persatuan pasca kericuhan di Kendari. Pras menegaskan masyarakat Papua bagian RI yang harus dilindungi.",
+      "url": "https://news.detik.com/berita/d-8780768/mensesneg-ungkap-pesan-prabowo-jaga-persatuan-papua-bagian-dari-ri",
+      "source": "Detik",
+      "published": "2026-12-02T16:09:44+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/10/mensesneg-prasetyo-hadi-1794308189374_169.jpeg?w=360&q=90"
     },
     {
       "title": "KBRI pulangkan 49 WNI korban perdagangan orang dari Malaysia",
@@ -16,17 +24,17 @@
       "source": "ANTARA",
       "published": "2026-12-02T15:34:26+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/02/WhatsApp-Image-2026-12-02-at-11.06.47-PM.jpeg"
-    },
-    {
-      "title": "Aksi Janggal Pria Dorong Wanita di Jepang hingga Tertabrak Kereta",
-      "summary": "Mahasiswa China, Zhang Yuxuan, ditangkap setelah mendorong wanita Jepang ke rel kereta hingga tewas. Zhang memiliki motif aneh yang kini masih didalami polisi.",
-      "url": "https://news.detik.com/internasional/d-8780711/aksi-janggal-pria-dorong-wanita-di-jepang-hingga-tertabrak-kereta",
-      "source": "Detik",
-      "published": "2026-12-02T15:20:39+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/01/16/penumpang-yang-dievakuasi-dari-kereta-yang-terhenti-di-jalur-keihin-tohoku-berdiri-di-atas-rel-kereta-api-saat-mereka-menuju-s-1768580787597_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
+    {
+      "title": "Russian drone strikes near Kyiv’s German embassy as eight killed in attacks on Ukraine’s capital – Europe live",
+      "summary": "Zelenskyy says Russia is ‘terrorising’ city with daytime attacks Oh – interesting. US secretary of state Marco Rubio is now speaking again in Brussels, and he offers some support – or at least understanding – for Poland’s push to shoot down any Russian missiles flying towards Nato airspace over Ukraine. “Any country in the world that’s being attacked has the right to defend itself. And if someone shoots a missile at a country, and the country has the capability to shoot it down, it will. I f they want to shoot it over down over Ukrainian airspace, I’d imagine they’d have to coordinate that with Ukraine, but I don’t know why that would be controversial. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates",
+      "source": "The Guardian",
+      "published": "2026-12-02T16:23:17+00:00",
+      "image": "https://i.guim.co.uk/img/media/755601fd4fe60da55e4a7ff7742b775db37248c9/453_0_4530_3624/master/4530.jpg?width=140&quality=85&auto=format&fit=max&s=0464178ab856450235bd99570937e42c"
+    },
     {
       "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
       "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours and is meeting with the House Intelligence panel on Wednesday.",
@@ -36,25 +44,13 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fb9/live/6cba1a30-ee0c-11f1-b760-c51fdbdff9e2.jpg"
     },
     {
-      "title": "Burnham accuses Badenoch of ranting, after she claims Labour’s education reforms ‘evil’ – UK politics live",
-      "summary": "PM accuses the Conservatives of building a system ‘for some schools and some children, not all’ Ed Miliband , the foreign secretary, has announced that Britain will be the first Nato country to sanction Russia’s answer to the Starlink satellite system. Arriving at the meeting of Nato foreign ministers in Brussels, Miliband said: Today, the United Kingdom is announcing a new package of sanctions against Russia, including against Rassvet, their attempt at an answer to Starlink, and this sends a very clear message: a clear message that Russia will not deter us from standing shoulder to shoulder with the people of Ukraine. Our solidarity is clear. Our resolve is unshakable, and if we think about where Putin thought he would be four-and-a-half years ago when he began this war of aggression against the people of Ukraine, he is not prevailing. The designations include five companies developing Rassvet, a satellite system intended to enhance Russian military communications, long-range strikes and drone operations. If operational, Russia could use Rassvet to make its drones harder to jam and improve targeting by enabling real-time intelligence sharing and in-flight course corrections, increasing the effectiveness of drone strikes in Ukraine. The UK is acting to check the Kremlin’s ambitions in space and put further pressure on Russia’s war machine. [The HJC] will be responsible for defending military bases and other defence sites in the UK from a range of possible threats; from state-sponsored terrorism and cyber-attacks, to sabotage against Critical National Infrastructure. The HJC will also coordinate and command the Armed Forces’ contribution to joint government efforts to deal with civil emergencies such as floods and wildfires. More than 19,000 military and civilian personnel, with a range of capabilities from specialist counter-drone equipment to cyber and surveillance technology come under HJC’s command. Continue reading...",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/02/kemi-badenoch-conservatives-andy-burnham-labour-ai-pmqs-uk-politics-latest-updates",
-      "source": "The Guardian",
-      "published": "2026-12-02T16:09:44+00:00",
-      "image": "https://i.guim.co.uk/img/media/c175c8f6b36b4ca4b8d116250d95d52fcf0d3a38/1032_0_6110_4891/master/6110.jpg?width=140&quality=85&auto=format&fit=max&s=25dee397917587800258c3921a493bcb"
-    },
-    {
-      "title": "What’s behind Netanyahu’s call for protests against Eisenkot’s coalition?",
-      "summary": "Netanyahu calls for 'Zionist unity' as opponents warn against violence.",
-      "url": "https://www.aljazeera.com/news/2026/12/2/whats-behind-netanyahus-call-for-protests-against-eisenkots-coalition?traffic_source=rss",
+      "title": "17 killed in Indonesia’s Papua region in independence anniversary unrest",
+      "summary": "Police say buildings and vehicles destroyed by mobs as separatists say attacks are retaliation for military operations.",
+      "url": "https://www.aljazeera.com/news/2026/12/2/17-killed-in-indonesias-papua-region-in-independence-anniversary-unrest?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-02T15:26:09+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b100dc7e2b5-1796214215.jpg?resize=1920%2C1440"
+      "published": "2026-12-02T16:08:12+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b102d17cbe4-1796222231.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
