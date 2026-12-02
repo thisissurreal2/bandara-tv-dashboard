@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-02T18:30:39.371686+00:00",
+  "updated_at": "2026-12-02T18:35:33.688655+00:00",
   "national": [
+    {
+      "title": "Reuni Akbar 212 Selesai Kamis Dini Hari, Peserta Bubarkan Diri",
+      "summary": "Reuni Akbar 212 di Monas, Jakarta, selesai pada Kamis dini hari. Acara berakhir setelah pidato Habib Rizieq.",
+      "url": "https://news.detik.com/berita/d-8780797/reuni-akbar-212-selesai-kamis-dini-hari-peserta-bubarkan-diri",
+      "source": "Detik",
+      "published": "2026-12-02T18:21:08+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/03/peserta-reuni-akbar-212-bubar-setelah-pidato-habib-rizieq-shihab-di-monas-jakarta-pusat-1796235323302_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Kubu Febrie Adriansyah Klaim 42 Saksi Tak Bisa Buktikan Pemerasan",
       "summary": "Tim kuasa hukum Febrie Adriansyah mengatakan 42 saksi tidak membuktikan dakwaan pemerasan dan pencucian uang.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-02T18:02:09+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/10/07/momen-febrie-salami-jaksa-usai-didakwa-peras-tan-kian-rp55-m-hingga-tppu-rp350-m-1791377856484_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "HRS Ungkap Alasan Reuni 212 Serukan Adili Jokowi, Ungkit Rezim Otoriter",
-      "summary": "Reuni Akbar 212 di Monas menyerukan agar Jokowi dan Gibran diadili. Habib Rizieq menuduh pemerintahan Jokowi otoriter dan penuh pelanggaran HAM.",
-      "url": "https://news.detik.com/berita/d-8780795/hrs-ungkap-alasan-reuni-212-serukan-adili-jokowi-ungkit-rezim-otoriter",
-      "source": "Detik",
-      "published": "2026-12-02T17:57:02+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/03/imam-besar-fpi-habib-muhammad-rizieq-shihab-hrs-1796234202593_169.jpeg?w=360&q=90"
     },
     {
       "title": "KBRI pulangkan 49 WNI korban perdagangan orang dari Malaysia",
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b10537edb93-1796232062.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
