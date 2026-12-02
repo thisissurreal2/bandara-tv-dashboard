@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-02T02:45:25.761598+00:00",
+  "updated_at": "2026-12-02T03:00:41.307951+00:00",
   "national": [
     {
-      "title": "Pagi Jelang Reuni Akbar 212 Arus Lalu Lintas Monas Terpantau Lancar",
-      "summary": "Lalu lintas di Monas lancar menjelang Reuni Akbar 212. Dishub DKI Jakarta siapkan rekayasa lalu lintas dan 20 titik parkir untuk acara tersebut.",
-      "url": "https://www.cnnindonesia.com/nasional/20261202092855-20-1433986/pagi-jelang-reuni-akbar-212-arus-lalu-lintas-monas-terpantau-lancar",
+      "title": "Prabowo Bertolak ke NTB, Hadiri Panen Raya Bawang Putih",
+      "summary": "Presiden Prabowo Subianto kunjungi NTB untuk Panen Raya Bawang Putih. Kegiatan ini mendukung penguatan sektor pertanian dan swasembada pangan nasional.",
+      "url": "https://www.cnnindonesia.com/nasional/20261202095529-20-1433991/prabowo-bertolak-ke-ntb-hadiri-panen-raya-bawang-putih",
       "source": "CNN Indonesia",
-      "published": "2026-12-02T02:41:48+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/02/pagi-jelang-reuni-akbar-212-arus-lalu-lintas-monas-terpantau-lancar-1796177999467_169.jpeg?w=360&q=90"
+      "published": "2026-12-02T02:58:12+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/02/presiden-prabowo-bertolak-ke-ntb-hadiri-panen-raya-bawang-putih-untuk-perkuat-swasembada-pangan-1796180007145_169.jpeg?w=360&q=90"
     },
     {
       "title": "Pria Perkosa Wanita ODGJ di Tangerang Ditangkap, Diduga Gangguan Jiwa Juga",
@@ -32,7 +32,7 @@
       "summary": "Mike Johnson says bill, championed by Donald Trump, will fix ‘broken’ federal permitting; vote passes 249 to 176, including 46 Democrats who voted with Republicans US House votes to pass sweeping reforms of federal permitting rules Sign up for the Breaking News US email As Chuck Schumer and Chris Van Hollen vie for the top position in the Senate, ahead of Democrats taking the majority in the new year, here’s a reminder of how the process unfolds today. A secret, closed-door election: Unlike the public Speaker of the House vote, where lawmakers cast ballots on the chamber floor, the Senate leadership contest takes place behind closed doors. Senators vote by secret ballot, and individual votes are not disclosed. The winner only needs a caucus majority: The Democratic leadership race is decided solely by members of the party’s Senate caucus. With Democrats holding 56 seats, a candidate needs 29 votes to win. The vote is scheduled for Tuesday, though the exact time is unclear . Both incumbent senators and incoming Democratic members will participate, while retiring and outgoing senators will not vote, despite many having publicly weighed in on the race. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-02T02:39:56+00:00",
+      "published": "2026-12-02T02:40:29+00:00",
       "image": "https://i.guim.co.uk/img/media/774a91fed52aa1de851222329de0bcf965f37052/1198_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=667d4a90323cc2ccd990877209fa7fb6"
     },
     {
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d63c/live/9012aec0-edd0-11f1-99a1-253766e7ad8b.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
