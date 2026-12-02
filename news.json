@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T19:45:29.046915+00:00",
+  "updated_at": "2026-12-02T20:00:44.689505+00:00",
   "national": [
     {
       "title": "AKBP Syarif: Saya dan Pak Jokowi Tak Tahu soal Dugaan Penyadapan dan Makar",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Bernie Sanders declares AI ‘national emergency’ in US Senate speech",
-      "summary": "Independent senator urges pause on advanced AI systems as the industry’s own leaders call for safeguards on development Bernie Sanders declared AI to be a “national emergency” on the floor of the US Senate on Wednesday amid mounting fears over the potential effect of the technology’s rapid development. The independent senator – one of the country’s most prominent progressive leaders – called for a pause on advanced AI systems as the industry’s own leaders call for safeguards on development. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/02/ai-national-emergency-bernie-sanders-senate-speech",
+      "title": "US Senate unanimously passes Epstein-related bill and sends it to Trump",
+      "summary": "Epstein Files Transparency Act II would compel release of additional records and allow lawsuits against justice department US politics live – latest updates The Senate on Wednesday unanimously passed a bill intended to compel the justice department to release more files related to its investigation into the late sex offender Jeffrey Epstein , sending the legislation to Donald Trump ’s desk for his signature. Passage of the Epstein Files Transparency Act II comes one day after House members voted in favor of the bill and were hoping the Senate would take up the bill without any pushback, much like the first bill that was signed into law last year. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/02/senate-pass-epstein-files-transparency-act-ii",
       "source": "The Guardian",
-      "published": "2026-12-02T19:37:59+00:00",
-      "image": "https://i.guim.co.uk/img/media/6d4bb22d83481e325aa37ab0909635e3cf785a82/0_229_3872_3097/master/3872.jpg?width=140&quality=85&auto=format&fit=max&s=7d71606bf8a7f063794fc11716a89d17"
+      "published": "2026-12-02T19:43:21+00:00",
+      "image": "https://i.guim.co.uk/img/media/56503d4a741f44d7c4cf6126b5073d3797f8de8d/1170_902_3448_2758/master/3448.jpg?width=140&quality=85&auto=format&fit=max&s=d99298e9fb7f6d24c88b1642aeef2dbb"
     },
     {
-      "title": "Ex-first lady of Paraguay charged over alleged money laundering scheme",
-      "summary": "Prosecutors have accused Leticia Ocampos and her husband, Santiago Pena, of directing $350,000 towards summer home.",
-      "url": "https://www.aljazeera.com/news/2026/12/2/ex-first-lady-of-paraguay-charged-over-alleged-money-laundering-scheme?traffic_source=rss",
+      "title": "UNESCO recognises Jerusalem bread as Palestinian cultural heritage",
+      "summary": "UNESCO has recognised Jerusalem's traditional sesame bread as part of Palestinian intangible cultural heritage",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/unesco-recognises-jerusalem-bread-as-palestinian-cultural-heritage?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-02T19:10:02+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b0f23f38de76-1796154355.jpg?resize=1920%2C1440"
+      "published": "2026-12-02T19:35:59+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796240151.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
