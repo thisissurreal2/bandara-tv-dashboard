@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-12-02T08:30:32.473679+00:00",
+  "updated_at": "2026-12-02T08:45:32.914321+00:00",
   "national": [
     {
-      "title": "Sidang: Pasal Gibran Muncul saat Zoom Meeting Sabtu 16 September 2023",
-      "summary": "Dalam sidang DKPP, Dewi Mayangsari dari KPU RI menjelaskan asal-usul Pasal 18 Ayat (3) PKPU 2023, yang diduga memudahkan Gibran jadi cawapres tanpa ijazah SMA.",
-      "url": "https://www.cnnindonesia.com/nasional/20261202144634-32-1434160/sidang-pasal-gibran-muncul-saat-zoom-meeting-sabtu-16-september-2023",
+      "title": "Amran dan Sugiono Tiba di MPR Teken Pakta Integritas",
+      "summary": "Dua cawapres, Sugiono dan Amran Sulaiman, hadir di MPR/DPR untuk menandatangani pakta integritas dan menerima surat penetapan menjelang pemilihan 11 Desember.",
+      "url": "https://www.cnnindonesia.com/nasional/20261202145131-32-1434133/amran-dan-sugiono-tiba-di-mpr-teken-pakta-integritas",
       "source": "CNN Indonesia",
-      "published": "2026-12-02T08:25:38+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2016/12/27/0a65c539-801e-42f3-9b24-8e1acdae98e1_169.jpg?w=360&q=90"
+      "published": "2026-12-02T08:44:13+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/26/calon-wakil-presiden-andi-amran-dan-sugiono-berjabat-tangan-jelang-pemeriksaan-kesehatan-di-rumah-sakit-angkatan-darat-rspad-g-1795654878675_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "KKP hentikan sementara reklamasi tanpa izin di perairan Tegal",
+      "summary": "Kementerian Kelautan dan Perikanan (KKP) menghentikan sementara kegiatan reklamasi seluas 0,066 hektare di pesisir Desa ...",
+      "url": "https://www.antaranews.com/berita/5893455/kkp-hentikan-sementara-reklamasi-tanpa-izin-di-perairan-tegal",
+      "source": "ANTARA",
+      "published": "2026-12-02T08:34:19+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/02/WhatsApp-Image-2026-12-02-at-13.31.36.jpeg"
     },
     {
       "title": "Kemenhut Masih Kaji Lokasi Habitat Kedua untuk Badak Jawa",
@@ -16,24 +24,16 @@
       "source": "Detik",
       "published": "2026-12-02T08:20:17+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/02/wakil-menteri-kehutanan-wamenhut-rohmat-marzuki-azhardetikcom-1796199605701_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Kim Jong Un dan Xi Jinping sepakat kompak hadapi ketidakpastian global",
-      "summary": "Pemimpin Korea Utara Kim Jong Un dan Presiden China Xi Jinping sepakat untuk bersama-sama mempertahankan kedaulatan, ...",
-      "url": "https://www.antaranews.com/berita/5893339/kim-jong-un-dan-xi-jinping-sepakat-kompak-hadapi-ketidakpastian-global",
-      "source": "ANTARA",
-      "published": "2026-12-02T08:03:31+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/02/6b0f64f5c6d00ca5a3e32ab0.jpeg"
     }
   ],
   "international": [
     {
-      "title": "National network of ‘pseudo-law’ followers helped Dezi Freeman and spread propaganda, court told",
-      "summary": "Eight people from three states face charges related to perverting the course of justice and supporting the slain police killer Get our breaking news email , free app or daily news podcast A man who allegedly helped police killer Dezi Freeman during a period of seven months on the run was part of a national network of pseudo-law adherents spreading propaganda about the fugitive, a Victorian court has heard. Mark Anthony Mahony, 66, faced an online Victorian magistrates court hearing from custody in Wodonga on Wednesday. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/02/group-facing-court-dezi-freeman-alleged-support-ntwnfb",
+      "title": "Judges to be required to warn juries about rape myths amid Russell Brand trial fallout",
+      "summary": "Victims’ commissioner for England and Wales hails plans, after jury was told Brand complainants ‘had not resisted’ Judges in in England and Wales will be legally required to warn juries not to be misled by rape myths during trials for sexual offences under changes planned by the government. The judiciary had already strengthened its guidance on the matter after the high-profile trial of the disgraced comedian Russell Brand . Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/02/rape-myths-new-bill-uk-judges-warn-juries",
       "source": "The Guardian",
-      "published": "2026-12-02T08:10:58+00:00",
-      "image": "https://i.guim.co.uk/img/media/885cc9b9dc1f26fa21fc9f0795949a981beeaa2b/225_0_1957_1566/master/1957.jpg?width=140&quality=85&auto=format&fit=max&s=93b9e968d7f9b7b3b8c63ee772d30adb"
+      "published": "2026-12-02T08:39:09+00:00",
+      "image": "https://i.guim.co.uk/img/media/e3f13637065900db293bc8ca2e868438abe9b5e8/231_0_2750_2200/master/2750.jpg?width=140&quality=85&auto=format&fit=max&s=535dda10a6ff8932a2490dec5ad2819b"
     },
     {
       "title": "US lawmakers hit out at Jensen Huang over alleged spy links",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aab0/live/6a9a4970-edf6-11f1-a497-7300d6c09caa.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
