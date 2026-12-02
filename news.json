@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-02T03:45:27.743675+00:00",
+  "updated_at": "2026-12-02T04:00:39.562282+00:00",
   "national": [
     {
-      "title": "Polri Gelar Sidang Etik Slamet Uliandi di Kasus Penyadapan dan Makar",
-      "summary": "Mabes Polri menggelar sidang KKEP terhadap Irjen Slamet Uliandi secara daring terkait kasus dugaan penyadapan dan makar terhadap Presiden Prabowo Subianto.",
-      "url": "https://www.cnnindonesia.com/nasional/20261202103558-12-1434002/polri-gelar-sidang-etik-slamet-uliandi-di-kasus-penyadapan-dan-makar",
+      "title": "Kericuhan Jayapura Tewaskan 6 Orang Termasuk 1 Polisi",
+      "summary": "Kericuhan di Jayapura menyebabkan enam orang tewas, termasuk satu polisi dan tiga anggota keluarga. Polda Papua menyelidiki penyebab dan situasi terkini.",
+      "url": "https://www.cnnindonesia.com/nasional/20261202103548-12-1434008/kericuhan-jayapura-tewaskan-6-orang-termasuk-1-polisi",
       "source": "CNN Indonesia",
-      "published": "2026-12-02T03:40:40+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/11/05/irjen-pol-slamet-uliandi-1793886576900_169.jpeg?w=360&q=90"
+      "published": "2026-12-02T03:54:34+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2020/04/05/7681bedb-dbfa-4cbc-aa13-656b9b263e5f_169.jpeg?w=360&q=90"
     },
     {
       "title": "Senator Kaltim Minta Amran atau Sugiono Divoting: Musyawarah Bukan Memilih",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Powerful storm pummels southern California with extreme rainfall and flooding– as it happened",
-      "summary": "This live blog is now closed. One person missing and many others rescued as powerful storm hits southern California The Los Angeles Unified Schools district said in a statement on Monday that that its schools would remain open today, but that “out of an abundance of caution, the District will temporarily relocate” four schools. “These proactive measures are intended to ensure safety while minimizing disruptions to instruction and essential services” they said. Universal Studios Hollywood announced that it will be closed today, “due to extreme weather conditions expected.” The park said that it would reopen on Wednesday. The Los Angeles Zoo said it would be closed to the public on Tuesday “due to the excessive rain forecasted. The Los Angeles County Museum of Art (LACMA) said it would be closed to the public on Tuesday due to the storm. Six Flags Magic Mountain in Valencia so announced it will be closed Tuesday because of the forecast. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/01/california-los-angeles-storm-weather-updates",
+      "title": "Jim Chalmers concedes federal Labor is on notice, but rejects calls for policy reset and gas tax",
+      "summary": "Treasurer defends government reforms as national accounts figures show a slowing economy through the three months to September Get our daily political email , free app or daily news podcast Treasurer Jim Chalmers says the government has heard the message of angry voters in Victoria, but defended unpopular tax reforms and refuted charges the government is hostile to public consultation and feedback from the backbench. Labor’s national executive and the Victorian division will review the party’s drubbing in Saturday’s state election, with campaign guru and national secretary Paul Erickson tapped to lead the post mortem. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/02/australia-economy-gdp-slows-interest-rates-oil-prices-consumer-spending",
       "source": "The Guardian",
-      "published": "2026-12-02T03:19:35+00:00",
-      "image": "https://i.guim.co.uk/img/media/094bd28ae58f49c2a3b6766881f6118829dc39cf/131_0_4845_3876/master/4845.jpg?width=140&quality=85&auto=format&fit=max&s=62ca1e6ad21430e23087b42d0ebe5cb8"
+      "published": "2026-12-02T03:42:01+00:00",
+      "image": "https://i.guim.co.uk/img/media/ca52a16b37ff88c6e072902a00ee9f5b487d4d96/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=8b82586f9320f0ce8e32a01266e4cfc0"
     },
     {
       "title": "Trump praises Azerbaijani rug featuring his face",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d63c/live/9012aec0-edd0-11f1-99a1-253766e7ad8b.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
