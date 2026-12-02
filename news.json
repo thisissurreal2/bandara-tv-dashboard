@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-02T21:45:28.136417+00:00",
+  "updated_at": "2026-12-02T22:00:40.700330+00:00",
   "national": [
+    {
+      "title": "4 ABH Jalani Rekonstruksi Kasus Kematian Silva, Peragakan 50 Adegan",
+      "summary": "Rekonstruksi kasus perundungan yang menewaskan Silva Nur Intania Putri digelar di Lapas Perempuan Malang. Empat ABH terlibat dalam 50 adegan peristiwa.",
+      "url": "https://news.detik.com/berita/d-8780813/4-abh-jalani-rekonstruksi-kasus-kematian-silva-peragakan-50-adegan",
+      "source": "Detik",
+      "published": "2026-12-02T21:51:43+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/02/siswi-sma-malang-1796212885893_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Polda Metro Usut Asal-usul 13 Batita yang Dievakuasi di Cipete Jaksel",
       "summary": "Polda Metro Jaya menyelidiki asal-usul 13 batita yang ditemukan di Cipete. Penyelidikan melibatkan KPAI dan fokus pada kesehatan bayi serta dugaan TPPO.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-02T20:59:21+00:00",
       "image": "https://akcdn.detik.net.id/visual/2021/01/04/ilustrasi-bayi-kembar-1_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "49 WNI Korban TPPO Dipulangkan dari Malaysia",
-      "summary": "Sebanyak 49 pekerja migran Indonesia dipulangkan dari Malaysia setelah menjadi korban TPPO. KBRI Kuala Lumpur fasilitasi pemulangan dan perlindungan hak mereka.",
-      "url": "https://news.detik.com/berita/d-8780808/49-wni-korban-tppo-dipulangkan-dari-malaysia",
-      "source": "Detik",
-      "published": "2026-12-02T20:53:23+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/03/duta-besar-ri-untuk-malaysia-raden-dato-mohammad-iman-hascarya-kusumo-memberikan-arahan-kepada-para-pekerja-migran-korban-tind-1796244657572_169.jpeg?w=360&q=90"
     },
     {
       "title": "KBRI pulangkan 49 WNI korban perdagangan orang dari Malaysia",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Trump’s attorney general calls Nvidia a ‘good corporate citizen’ ahead of Jensen Huang’s public hearing – live",
+      "summary": "Todd Blanche tells Fox News Nvidia not investigated for illegal sale of chips; Jensen Huang will publicly testify about his affair with an alleged Chinese spy Sign up for the Breaking News US email Howard Lutnick, the US commerce secretary, has agreed to sit before lawmakers on the Senate banking committee, after he pulled out of an appearance before the panel set for 10 December. A White House officialsaid that Lutnick “will agree to a rescheduled hearing” . Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates",
+      "source": "The Guardian",
+      "published": "2026-12-02T21:45:53+00:00",
+      "image": "https://i.guim.co.uk/img/media/669df37266e65b6503af33afca00f4904ee72442/204_0_3179_2543/master/3179.jpg?width=140&quality=85&auto=format&fit=max&s=029e4430924aa6a31a25e3d136f6b17f"
+    },
+    {
       "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
       "summary": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".",
       "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-02T21:41:44+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
-      "title": "California sues Kalshi, accusing it of running ‘illegal sports gambling’ operation",
-      "summary": "State condemns controversial prediction market and accuses it of placing ‘a casino inside consumers’ pockets’ The state of California filed a lawsuit against Kalshi on Wednesday alleging the prediction market platform has illegally facilitated sports gambling and prevented the state from regulating gambling. It’s the latest test of how Kalshi and other prediction market platforms will defend and distinguish its “event contracts” – which are regulated as financial contracts – from traditional gambling and betting. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/02/california-sues-kalshi-gambling",
-      "source": "The Guardian",
-      "published": "2026-12-02T21:25:00+00:00",
-      "image": "https://i.guim.co.uk/img/media/2a841086f3bd1c004093cf74153168dbe6f1444e/513_0_6380_5106/master/6380.jpg?width=140&quality=85&auto=format&fit=max&s=84c94936db4741b6d3884cc073e1252b"
     },
     {
       "title": "Lebanon extradites Syrian general to France over 2013 chemical attacks",
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2018/04/42803dc584554322ab2fbae6be6da311_18.jpeg?resize=1200%2C675"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
