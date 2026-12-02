@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-02T22:00:40.700330+00:00",
+  "updated_at": "2026-12-02T22:15:34.081782+00:00",
   "national": [
+    {
+      "title": "Panitia Apresiasi Izin Reuni Akbar 212 Tahun Ini yang Bisa Terbit H-3",
+      "summary": "Ketua Panitia Reuni Akbar 212 mengungkapkan perizinan acara selesai H-3. Ia menyatakan ini wujud kebebasan demokrasi di Indonesia.",
+      "url": "https://www.cnnindonesia.com/nasional/20261202230256-20-1434359/panitia-apresiasi-izin-reuni-akbar-212-tahun-ini-yang-bisa-terbit-h-3",
+      "source": "CNN Indonesia",
+      "published": "2026-12-02T22:10:56+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/02/reuni-1-dekade-212-1796218129666_169.jpeg?w=360&q=90"
+    },
     {
       "title": "4 ABH Jalani Rekonstruksi Kasus Kematian Silva, Peragakan 50 Adegan",
       "summary": "Rekonstruksi kasus perundungan yang menewaskan Silva Nur Intania Putri digelar di Lapas Perempuan Malang. Empat ABH terlibat dalam 50 adegan peristiwa.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-02T21:51:43+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/02/siswi-sma-malang-1796212885893_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Polda Metro Usut Asal-usul 13 Batita yang Dievakuasi di Cipete Jaksel",
-      "summary": "Polda Metro Jaya menyelidiki asal-usul 13 batita yang ditemukan di Cipete. Penyelidikan melibatkan KPAI dan fokus pada kesehatan bayi serta dugaan TPPO.",
-      "url": "https://www.cnnindonesia.com/nasional/20261202143653-12-1434134/polda-metro-usut-asal-usul-13-batita-yang-dievakuasi-di-cipete-jaksel",
-      "source": "CNN Indonesia",
-      "published": "2026-12-02T20:59:21+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2021/01/04/ilustrasi-bayi-kembar-1_169.jpeg?w=360&q=90"
     },
     {
       "title": "KBRI pulangkan 49 WNI korban perdagangan orang dari Malaysia",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Trump’s attorney general calls Nvidia a ‘good corporate citizen’ ahead of Jensen Huang’s public hearing – live",
+      "title": "Trump’s attorney general calls Nvidia a ‘good corporate citizen’ before Jensen Huang’s public hearing – live",
       "summary": "Todd Blanche tells Fox News Nvidia not investigated for illegal sale of chips; Jensen Huang will publicly testify about his affair with an alleged Chinese spy Sign up for the Breaking News US email Howard Lutnick, the US commerce secretary, has agreed to sit before lawmakers on the Senate banking committee, after he pulled out of an appearance before the panel set for 10 December. A White House officialsaid that Lutnick “will agree to a rescheduled hearing” . Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates",
       "source": "The Guardian",
-      "published": "2026-12-02T21:45:53+00:00",
+      "published": "2026-12-02T22:09:38+00:00",
       "image": "https://i.guim.co.uk/img/media/669df37266e65b6503af33afca00f4904ee72442/204_0_3179_2543/master/3179.jpg?width=140&quality=85&auto=format&fit=max&s=029e4430924aa6a31a25e3d136f6b17f"
+    },
+    {
+      "title": "Bernie Sanders calls AI a national emergency, urges bold action",
+      "summary": "The US senator pushes for AI guardrails amid warnings of risks to humanity, employment and critical infrastructure.",
+      "url": "https://www.aljazeera.com/economy/2026/12/2/bernie-sanders-calls-ai-a-national-emergency-urges-bold-action?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-02T21:54:19+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b10849f3dc6-1796244639.jpg?resize=1920%2C1440"
     },
     {
       "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
@@ -42,14 +50,6 @@
       "source": "BBC",
       "published": "2026-12-02T21:41:44+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
-      "title": "Lebanon extradites Syrian general to France over 2013 chemical attacks",
-      "summary": "Lebanon extradited Bassam al-Hassan over alleged complicity in sarin attacks that killed 1,400 people in August 2013.",
-      "url": "https://www.aljazeera.com/news/2026/12/2/lebanon-extradites-syrian-general-to-france-over-2013-chemical-attacks?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-02T21:24:49+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2018/04/42803dc584554322ab2fbae6be6da311_18.jpeg?resize=1200%2C675"
     }
   ],
   "feed_warnings": []
