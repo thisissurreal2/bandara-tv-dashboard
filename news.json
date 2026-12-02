@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-02T06:45:34.016231+00:00",
+  "updated_at": "2026-12-02T07:00:39.111970+00:00",
   "national": [
     {
-      "title": "Prabowo: Banyak Bangsa Asing Heran Polisi di RI Ikut Tanam Jagung",
-      "summary": "Presiden Prabowo Subianto menekankan pentingnya swasembada pangan dan peran polisi dalam pertanian.",
-      "url": "https://www.cnnindonesia.com/nasional/20261202131146-20-1434078/prabowo-banyak-bangsa-asing-heran-polisi-di-ri-ikut-tanam-jagung",
+      "title": "Kabakom: Orang yang Paling Disayang Presiden Saat Ini adalah Kapolri",
+      "summary": "Kepala Bakom Syahganda Nainggolan menyebut Kapolri sebagai sosok yang disayang Prabowo dan berharap Suyudi jadi wapres di masa depan.",
+      "url": "https://www.cnnindonesia.com/nasional/20261202133631-32-1434092/kabakom-orang-yang-paling-disayang-presiden-saat-ini-adalah-kapolri",
       "source": "CNN Indonesia",
-      "published": "2026-12-02T06:39:29+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/02/presiden-panen-bawang-putih-di-lombok-1796192349129_169.jpeg?w=360&q=90"
+      "published": "2026-12-02T06:58:50+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/10/01/reshuffle-kabinet-dan-pelantikan-pejabat-1-oktober-2026-1790849502830_169.jpeg?w=360&q=90"
     },
     {
       "title": "Tarif Normal Kereta Bandara Soetta dari Bogor Rp 130 Ribu",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "‘Sleeps with the fishes’: Big Build official deleted text messages with former CFMEU organiser, inquiry hears",
+      "summary": "Victorian government bureaucrat Darren Driscoll received message from organiser Joe Myles in June 2022 A Big Build official has been grilled by a royal commission for deleting text messages with a former senior CFMEU organiser. Victorian government bureaucrat Darren Driscoll received a message from organiser Joe Myles in June 2022 celebrating the axing of a union-averse industrial relations manager, the royal commission into alleged corruption in the state’s construction sector heard on Wednesday. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/02/victoria-big-build-official-deleted-text-messages-former-cfmeu-organiser-royal-commission-hears-ntwnfb",
+      "source": "The Guardian",
+      "published": "2026-12-02T06:54:25+00:00",
+      "image": "https://i.guim.co.uk/img/media/7faf5b561bd7111289992d1be5bf4ccc251ae900/509_0_2035_1628/master/2035.jpg?width=140&quality=85&auto=format&fit=max&s=0f0d2dd98a07a4af78746780b48fadab"
+    },
+    {
       "title": "Israeli forces launch operation targeting six illegal West Bank settlements",
       "summary": "The operation targeting 'flashpoints of violence' comes a day after Israelis from illegal settlements attacked churches.",
       "url": "https://www.aljazeera.com/news/2026/12/2/israeli-forces-launch-operation-targeting-six-illegal-west-bank-settlements?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-02T06:28:31+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-01T091145Z_1288687140_RC2TYOAS7X2E_RTRMADP_3_ISRAEL-PALESTINIANS-SETTLERS-CHURCH-ATTACK-1796190827.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "NHS patients in England to be offered AI test that can predict heart attacks a decade in advance",
-      "summary": "World-first technology that detects hidden signs of inflammation in coronary arteries could help prevent thousands of deaths Thousands of patients in England are to be offered a world-first AI test that can predict the risk of heart attacks a decade in advance. Guidance published on Wednesday by the National Institute for Health and Care Excellence (Nice) recommends the use of the AI tool, CaRi-Heart, for everyone who undergoes a cardiac CT scan after experiencing chest pain. Continue reading...",
-      "url": "https://www.theguardian.com/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk",
-      "source": "The Guardian",
-      "published": "2026-12-02T06:00:25+00:00",
-      "image": "https://i.guim.co.uk/img/media/c06b060516c0fdcc85726fec881e0dedec4c66f8/907_0_6139_4912/master/6139.jpg?width=140&quality=85&auto=format&fit=max&s=a75fefb4e9151d75ffd72fc74529a216"
     },
     {
       "title": "North Korea and China pledged closer ties in Kim's first state visit",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aab0/live/6a9a4970-edf6-11f1-a497-7300d6c09caa.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
