@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T20:15:30.600705+00:00",
+  "updated_at": "2026-12-02T20:30:35.852003+00:00",
   "national": [
     {
       "title": "Alasan Prabowo Minta Penambahan 70 Ribu Polisi Kehutanan",
@@ -32,7 +32,7 @@
       "summary": "Todd Blanche tells Fox News Nvidia not investigated for illegal sale of chips; Jensen Huang will publicly testify about his affair with an alleged Chinese spy Sign up for the Breaking News US email Howard Lutnick, the US commerce secretary, has agreed to sit before lawmakers on the Senate banking committee, after he pulled out of an appearance before the panel set for 10 December. A White House officialsaid that Lutnick “will agree to a rescheduled hearing” . Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates",
       "source": "The Guardian",
-      "published": "2026-12-02T20:02:28+00:00",
+      "published": "2026-12-02T20:22:18+00:00",
       "image": "https://i.guim.co.uk/img/media/669df37266e65b6503af33afca00f4904ee72442/204_0_3179_2543/master/3179.jpg?width=140&quality=85&auto=format&fit=max&s=029e4430924aa6a31a25e3d136f6b17f"
     },
     {
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
