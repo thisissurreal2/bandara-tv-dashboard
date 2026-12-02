@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T18:15:40.829519+00:00",
+  "updated_at": "2026-12-02T18:30:39.371686+00:00",
   "national": [
     {
       "title": "Kubu Febrie Adriansyah Klaim 42 Saksi Tak Bisa Buktikan Pemerasan",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
+      "summary": "Six others have been killed in a Russian air strike on the main bus terminal in Ukraine's second largest city, Kharkiv, local officials say.",
+      "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-02T18:22:50+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
       "title": "Conservative US supreme court justices appear split over whether states can ban assault weapons – US politics live",
       "summary": "Case centers around a challenge to state and local laws banning semiautomatic weapons such as AR-15-style rifles Sign up for the Breaking News US email Howard Lutnick, the US commerce secretary, has agreed to sit before lawmakers on the Senate banking committee, after he pulled out of an appearance before the panel set for 10 December. A White House officialsaid that Lutnick “will agree to a rescheduled hearing” . Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates",
@@ -36,21 +44,17 @@
       "image": "https://i.guim.co.uk/img/media/4d2dd385aad4b18b79b5359568b8530b0831be3e/576_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=b27c9be6bb4aca7e1f4d4d054fd104a8"
     },
     {
-      "title": "Trump condemns decision to strip John Wayne's name from California airport",
-      "summary": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
-      "url": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-02T17:59:24+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cbca/live/bc645de0-ee73-11f1-b90e-97940d1d4fba.jpg"
-    },
-    {
-      "title": "Who is Naftali Bennett, and why is he key to Eisenkot’s bid to lead Israel?",
-      "summary": "Bennett, a right-winger who supports the annexation of Palestinian territory, is accused by critics of flip-flopping.",
-      "url": "https://www.aljazeera.com/news/2026/12/2/who-is-naftali-bennett-and-why-is-he-key-to-eisenkots-bid-to-lead-israel?traffic_source=rss",
+      "title": "Will condemnation of Israeli settler attacks change anything?",
+      "summary": "Three Palestinian Christian places of worship torched and vandalised in the occupied West Bank.",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/2/will-condemnation-of-israeli-settler-attacks-change-anything-2?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-02T17:21:01+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/06/wide-thumb-copy-1782218199.jpg?resize=1920%2C1440"
+      "published": "2026-12-02T17:41:56+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b10537edb93-1796232062.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
