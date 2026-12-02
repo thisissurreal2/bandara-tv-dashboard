@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-02T05:15:26.385490+00:00",
+  "updated_at": "2026-12-02T05:30:42.185678+00:00",
   "national": [
+    {
+      "title": "Gubernur Ajak KADIN DKI Perluas Kolaborasi Ciptakan Lapangan Kerja",
+      "summary": "Pramono berharap KADIN dapat melanjutkan peran dalam memperluas kesempatan kerja, meningkatkan daya saing dunia usaha, serta mendukung UMKM.",
+      "url": "https://www.cnnindonesia.com/nasional/20261202120528-25-1434043/gubernur-ajak-kadin-dki-perluas-kolaborasi-ciptakan-lapangan-kerja",
+      "source": "CNN Indonesia",
+      "published": "2026-12-02T05:28:10+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/02/pemprov-dki-1796188105628_169.png?w=360&q=90"
+    },
+    {
+      "title": "Bea Cukai Denpasar Musnahkan Barang Kena Cukai Ilegal Senilai Rp2,42 M",
+      "summary": "Bea Cukai Denpasar memusnahkan 1,4 juta batang rokok ilegal dan barang lainnya senilai Rp2,42 miliar. Ini langkah penegakan hukum untuk melindungi masyarakat.",
+      "url": "https://news.detik.com/berita/d-8779577/bea-cukai-denpasar-musnahkan-barang-kena-cukai-ilegal-senilai-rp2-42-m",
+      "source": "Detik",
+      "published": "2026-12-02T05:27:21+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/02/kepala-kantor-bea-cukai-denpasar-i-made-aryana-1796189197824_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Prabowo minta profesor hingga pakar kembangkan teknologi benih terbaik",
       "summary": "Presiden Prabowo Subianto meminta kalangan cendekiawan, profesor hingga pakar mengembangkan teknologi benih ...",
@@ -8,28 +24,12 @@
       "source": "ANTARA",
       "published": "2026-12-02T04:55:00+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/02/1000046112.jpg"
-    },
-    {
-      "title": "Panen Raya Bawang, Prabowo Sindir Kekayaan Hanya Berkumpul di Atas",
-      "summary": "Presiden Prabowo Subianto memimpin panen raya 1.935 ton bawang putih di NTB, menekankan pentingnya swasembada pangan dan pemerataan kekayaan di Indonesia.",
-      "url": "https://www.cnnindonesia.com/nasional/20261202114059-32-1434026/panen-raya-bawang-prabowo-sindir-kekayaan-hanya-berkumpul-di-atas",
-      "source": "CNN Indonesia",
-      "published": "2026-12-02T04:54:21+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/02/prabowo-pimpin-panen-raya-1935-ton-bawang-putih-dari-ntb-1796185883546_169.png?w=360&q=90"
-    },
-    {
-      "title": "Sekjen Kemendagri Tekankan Pengelolaan Ekonomi Daerah Berbasis Data",
-      "summary": "Sekjen Kemendagri Tomsi Tohir menekankan pentingnya efektivitas APBD dan kemudahan perizinan untuk mendorong investasi dan kesejahteraan masyarakat.",
-      "url": "https://news.detik.com/berita/d-8779462/sekjen-kemendagri-tekankan-pengelolaan-ekonomi-daerah-berbasis-data",
-      "source": "Detik",
-      "published": "2026-12-02T04:39:22+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/02/sekjen-kemendagri-tomsi-tohir-1796186347874.jpeg?w=360&q=90"
     }
   ],
   "international": [
     {
-      "title": "Grassroots club revolt sparked by $5 gate fees ends as Football Queensland agrees to review",
-      "summary": "Rebel clubs say governing body’s changes are ‘positive’ after months of complaints about transparency, fees and centralised control Football Queensland has agreed to commission an independent review of the way it operates, as part of a deal that has seemingly brought an end to a revolt by about 100 clubs . Representatives of 110 grassroots football clubs – acting on behalf of hundreds of thousands of players – last week chose to not sign up for next season, refusing to sign affiliation agreements with the governing body. Continue reading...",
+      "title": "Club revolt sparked by $5 gate fees ends as Football Queensland agrees to review",
+      "summary": "Rebel clubs say governing body’s changes are ‘positive’ after months of complaints about transparency, fees and centralised control Get our breaking news email , free app or daily news podcast Football Queensland has agreed to commission an independent review of the way it operates as part of a deal that has seemingly brought an end to a revolt by about 100 clubs . Representatives of 110 football clubs – acting on behalf of hundreds of thousands of players – last week chose to not sign up for next season, refusing to sign affiliation agreements with the governing body. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/02/football-queensland-kids-soccer-gate-fee-review-grassroots-clubs",
       "source": "The Guardian",
       "published": "2026-12-02T05:04:30+00:00",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7abe/live/8f4db840-eda8-11f1-99b6-a35a62fa4264.png"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
