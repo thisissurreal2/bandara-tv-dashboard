@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T04:15:27.180666+00:00",
+  "updated_at": "2026-12-02T04:30:30.303896+00:00",
   "national": [
     {
       "title": "Ricuh Demo Mahasiswa Papua di Kendari: 1 Tewas, 29 Luka, 72 Dievakuasi ke Polda",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Jim Chalmers concedes federal Labor is on notice, but rejects calls for policy reset and gas tax",
-      "summary": "Treasurer defends government reforms as national accounts figures show a slowing economy through the three months to September Get our daily political email , free app or daily news podcast Treasurer Jim Chalmers says the government has heard the message of angry voters in Victoria, but defended unpopular tax reforms and refuted charges the government is hostile to public consultation and feedback from the backbench. Labor’s national executive and the Victorian division will review the party’s drubbing in Saturday’s state election, with campaign guru and national secretary Paul Erickson tapped to lead the post mortem. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/02/australia-economy-gdp-slows-interest-rates-oil-prices-consumer-spending",
-      "source": "The Guardian",
-      "published": "2026-12-02T03:42:01+00:00",
-      "image": "https://i.guim.co.uk/img/media/ca52a16b37ff88c6e072902a00ee9f5b487d4d96/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=8b82586f9320f0ce8e32a01266e4cfc0"
+      "title": "Tributes flow for Michael Caine, dead at 93",
+      "summary": "Tributes have been flowing in for British actor Michael Caine who died at age 93.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/tributes-flow-for-michael-caine-dead-at-93?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-02T04:15:21+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-01-at-11.13.21-PM-1796184883.png?resize=1200%2C675"
     },
     {
-      "title": "Trump praises Azerbaijani rug featuring his face",
-      "summary": "Donald Trump praised a portrait rug gifted by Azerbaijan, calling it a ‘magnificent masterpiece’.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/2-12-clip-trump-praises-portrait-rug-from-azerbaijan?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-02T03:09:44+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796180689.jpg?resize=1920%2C1080&quality=80"
+      "title": "Top Republican accuses Jensen Huang of ‘wilful blindness’ after Nvidia CEO appears before House members",
+      "summary": "Revelations of romantic affair with Alice Huang raise concerns that China may have intercepted Nvidia chips A top Republican lawmaker accused Nvidia chief Jensen Huang of “wilful blindness” to national security concerns, after the CEO of Nvidia appeared before two congressional committees in closed-door sessions on Tuesday in a marathon questioning that lasted nearly 12 hours. During the testimony Huang told lawmakers he does not believe he gave confidential or sensitive information to a woman with whom he had a romantic relationship, and whom US intelligence believes acted as a spy for the Chinese government, according to prepared remarks obtained by the Guardian. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
+      "source": "The Guardian",
+      "published": "2026-12-02T04:13:24+00:00",
+      "image": "https://i.guim.co.uk/img/media/3cd51190997b33acf35f5ff4fef0e2dc2660fbb2/552_0_4723_3778/master/4723.jpg?width=140&quality=85&auto=format&fit=max&s=3b153dded54d289de30b7a79ecbcedde"
     },
     {
       "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d63c/live/9012aec0-edd0-11f1-99a1-253766e7ad8b.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
