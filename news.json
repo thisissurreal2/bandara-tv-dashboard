@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-03T20:30:37.014531+00:00",
+  "updated_at": "2026-12-03T20:45:31.541180+00:00",
   "national": [
+    {
+      "title": "Polisi Telusuri Dugaan Bullying Pelajar MTs di Kabupaten Bandung",
+      "summary": "Seorang pelajar MTs di Bandung terluka setelah terjatuh dan membentur pagar sekolah. Polisi menyelidiki kemungkinan perundungan dalam insiden ini.",
+      "url": "https://www.cnnindonesia.com/nasional/20261203233336-12-1434794/polisi-telusuri-dugaan-bullying-pelajar-mts-di-kabupaten-bandung",
+      "source": "CNN Indonesia",
+      "published": "2026-12-03T20:30:36+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2022/07/22/ilustrasi-perundungan-ilustrasi-bullying-ilustrasi-bully-7_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Rudal Rusia Hantam Mal di Ukraina, 4 Orang Tewas",
       "summary": "Rusia meluncurkan serangan rudal ke pusat perbelanjaan di Kyiv, menewaskan 4 orang dan melukai puluhan. Serangan berlanjut ke infrastruktur vital di Ukraina.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-03T19:57:35+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/23/kerusakan-akibat-serangan-rusia-di-area-dymer-kyiv-1795419878228_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Permudah Urus SIM, Layanan SINAR Korlantas Layani 2.560 Pemohon",
-      "summary": "Korlantas Polri meluncurkan layanan perpanjangan SIM online SINAR, memudahkan 2.560 pemohon dengan proses cepat dan transparan. SIM dikirim langsung ke alamat.",
-      "url": "https://www.cnnindonesia.com/nasional/20261203234100-12-1434795/permudah-urus-sim-layanan-sinar-korlantas-layani-2560-pemohon",
-      "source": "CNN Indonesia",
-      "published": "2026-12-03T17:21:21+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2019/08/26/cba08e77-157e-4d3c-a4e9-79cec9bc3890_169.jpeg?w=360&q=90"
     },
     {
       "title": "Mabes Polri kirim 300 personel tambahan ke Jayapura untuk pengamanan",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
-      "title": "Bipartisan fury as senators grill Jensen Huang over affair with alleged Chinese spy and Nvidia chip smuggling – live",
-      "summary": "Both Republican and Democratic senators attacked Nvidia CEO while he dodged questions about security risks, his affairs, and his relationship with Donald Trump US lawmakers accuse Huang of lying about affair with alleged spy Sign up for the Breaking News US email The Senate banking hearing, where Jensen Huang is facing lawmakers for the first time publicly since he was reinstated as Nvidia CEO, has begun. Huang will be questioned about his relationship with a suspected Chinese asset, how Nvidia chips have ended up in China, and whether the company fully complied with US export controls. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+      "title": "One in three Americans have skipped medical care due to costs, survey finds",
+      "summary": "Rising healthcare costs are forcing millions of people in US to choose between medical care and everyday essentials About 130 million Americans across every income bracket are cutting back on food and other basic essentials to afford healthcare costs, according to a new survey. The rising costs of healthcare are forcing millions of people to choose between getting medical care and buying everyday essentials. One in three adults – about 87 million Americans – reported that in the past three months, they or someone in their household went without healthcare that they needed because they could not afford it, according to a new West Health-Gallup poll . Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/03/americans-skipping-medical-care-costs",
       "source": "The Guardian",
-      "published": "2026-12-03T20:23:45+00:00",
-      "image": "https://i.guim.co.uk/img/media/40875d0d753d3e73a99f8b4a89eacc0a56d3257c/183_0_3446_2759/master/3446.jpg?width=140&quality=85&auto=format&fit=max&s=2c8930b862316dc119662970232dcc17"
+      "published": "2026-12-03T20:39:10+00:00",
+      "image": "https://i.guim.co.uk/img/media/13befb5fa733d322a38eb2efe0cf68f42f2ac199/500_0_4341_3472/master/4341.jpg?width=140&quality=85&auto=format&fit=max&s=d683e590838a25b5da900aa21ef6758f"
     },
     {
-      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-      "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
-      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+      "title": "Jensen Huang says AI chips likely were smuggled into China in brutal Senate hearing",
+      "summary": "The Nvidia boss faces an intense grilling from US lawmakers over AI chip smuggling, his extramarital affair with an alleged Chinese spy, and national security concerns.",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-03T20:08:37+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg"
+      "published": "2026-12-03T20:11:57+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg"
     },
     {
-      "title": "Manchester United crisis: How much would Premier League relegation cost?",
-      "summary": "Man United face Coventry on Saturday in what is seen as a must win in scrap against the financial hazard of relegation.",
-      "url": "https://www.aljazeera.com/sports/2026/12/3/manchester-united-crisis-how-much-would-premier-league-relegation-cost?traffic_source=rss",
+      "title": "Vatican finds ‘many’ nuns, friars abused by superiors in new report",
+      "summary": "Vatican commission faults Catholic Church for 'gaslighting' abuse victims, says 24,000 cases reported last year alone.",
+      "url": "https://www.aljazeera.com/news/2026/12/3/vatican-finds-many-nuns-friars-abused-by-superiors-in-new-report?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-03T20:02:09+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-01T131547Z_843588920_RC22XOAI68LH_RTRMADP_3_SOCCER-ENGLAND-MUN-BRE-1796322780.jpg?resize=1920%2C1440"
+      "published": "2026-12-03T20:09:38+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b11c078-1796325496.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
