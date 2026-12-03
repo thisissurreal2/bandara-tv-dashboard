@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-03T02:00:42.430838+00:00",
+  "updated_at": "2026-12-03T02:15:36.336596+00:00",
   "national": [
     {
-      "title": "Satire Bestari di Balik Muannas-Oiwobo Umumkan Mundur dari PSI",
-      "summary": "Muannas Alaidid dan Firdaus Oiwobo mundur dari PSI. Keputusan itu mendapat respons dari Ketua DPP PSI Bestari Barus yang menyebut mereka bukan pengurus partai.",
-      "url": "https://news.detik.com/berita/d-8780929/satire-bestari-di-balik-muannas-oiwobo-umumkan-mundur-dari-psi",
-      "source": "Detik",
-      "published": "2026-12-03T01:43:27+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/01/22/ketua-dpp-psi-bestari-barus-dok-istimewa-1769099185251_169.jpeg?w=360&q=90"
+      "title": "Rizieq Shihab: Saya Target Pembunuhan KM 50",
+      "summary": "Rizieq Shihab mengungkapkan dirinya target pembunuhan dalam kasus KM50, menuntut pengusutan ulang.",
+      "url": "https://www.cnnindonesia.com/nasional/20261203084610-12-1434403/rizieq-shihab-saya-target-pembunuhan-km-50",
+      "source": "CNN Indonesia",
+      "published": "2026-12-03T02:04:10+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2024/12/02/reuni-212-di-silang-monas-2_169.jpeg?w=360&q=90"
     },
     {
-      "title": "PDIP Curigai Motif Kekuasaan di Kasus Makar Listyo Sigit Cs",
-      "summary": "Sekjen PDIP Hasto Kristiyanto menduga ada motif politik di balik kasus makar eks Kapolri Listyo Sigit. Ia minta aparat usut tuntas aktor intelektualnya.",
-      "url": "https://www.cnnindonesia.com/nasional/20261202201231-32-1434320/pdip-curigai-motif-kekuasaan-di-kasus-makar-listyo-sigit-cs",
-      "source": "CNN Indonesia",
-      "published": "2026-12-03T01:26:46+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/11/27/tunggu-momentum-hasto-sebut-pdip-ikut-arahan-megawati-soal-pemilihan-wapres-1795771502865_169.jpeg?w=360&q=90"
+      "title": "Sejumlah Pemimpin Negara Sahabat Tiba di Bali Jelang New Asia Forum",
+      "summary": "Pemimpin negara mulai tiba di Bali untuk New Asia Forum 2026. Forum ini membahas kerja sama dan investasi di Asia dengan lebih dari 1.000 peserta.",
+      "url": "https://news.detik.com/berita/d-8780937/sejumlah-pemimpin-negara-sahabat-tiba-di-bali-jelang-new-asia-forum",
+      "source": "Detik",
+      "published": "2026-12-03T01:54:23+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/03/sejumlah-pemimpin-negara-mulai-tiba-di-bali-untuk-menghadiri-new-asia-forum-naf-2026-1796262764567_169.jpeg?w=360&q=90"
     },
     {
       "title": "Polisi terapkan pasal pembunuhan berencana kepada ABH penganiaya siswi",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
