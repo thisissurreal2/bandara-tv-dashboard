@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T18:30:36.106714+00:00",
+  "updated_at": "2026-12-03T18:45:39.903980+00:00",
   "national": [
     {
       "title": "Senator AS Cecar CEO Nvidia soal Skandal Selingkuh dengan Mata-mata China",
@@ -32,16 +32,16 @@
       "summary": "Both Republican and Democratic senators lambaste Nvidia CEO as he dodges questions about security risks, his affairs and his relationship with Donald Trump US lawmakers accuse Huang of lying about affair with alleged spy Sign up for the Breaking News US email The Senate banking hearing, where Jensen Huang is facing lawmakers for the first time publicly since he was reinstated as Nvidia CEO, has begun. Huang will be questioned about his relationship with a suspected Chinese asset, how Nvidia chips have ended up in China, and whether the company fully complied with US export controls. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-03T18:22:21+00:00",
+      "published": "2026-12-03T18:39:13+00:00",
       "image": "https://i.guim.co.uk/img/media/40875d0d753d3e73a99f8b4a89eacc0a56d3257c/183_0_3446_2759/master/3446.jpg?width=140&quality=85&auto=format&fit=max&s=2c8930b862316dc119662970232dcc17"
     },
     {
-      "title": "Is your smart TV spying on you? And who is it working for?",
-      "summary": "Al Jazeera's Hatem Salah explains how smart TVs quietly fingerprint what you watch and turn it into an ad profile.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/aje-onl-nf_is-your-smart-tv-spying-on-you-031226?traffic_source=rss",
+      "title": "‘Shchedryk’ echoes through Kyiv opera house after Russian attack",
+      "summary": "Russian attacks killed at least 10 in Kyiv, damaging the capital's National Opera House and German Embassy.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/aje-onl-nf_ukrainian-pianist-plays-shchedryk-in-kyiv-opera-031226?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-03T18:12:12+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796321525.jpg?resize=1920%2C1080&quality=80"
+      "published": "2026-12-03T18:33:18+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796322766.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4c0a/live/f7845180-ef42-11f1-99b6-a35a62fa4264.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: TimeoutError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
