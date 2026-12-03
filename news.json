@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T21:45:31.242778+00:00",
+  "updated_at": "2026-12-03T22:00:44.356487+00:00",
   "national": [
     {
       "title": "Solidaritas Sipil Desak Pengusutan Tuntas Penyerangan ke Asrama Papua",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796332931.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
