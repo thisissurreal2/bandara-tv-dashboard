@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-03T01:30:37.690480+00:00",
+  "updated_at": "2026-12-03T01:45:29.724273+00:00",
   "national": [
+    {
+      "title": "Satire Bestari di Balik Muannas-Oiwobo Umumkan Mundur dari PSI",
+      "summary": "Muannas Alaidid dan Firdaus Oiwobo mundur dari PSI. Keputusan itu mendapat respons dari Ketua DPP PSI Bestari Barus yang menyebut mereka bukan pengurus partai.",
+      "url": "https://news.detik.com/berita/d-8780929/satire-bestari-di-balik-muannas-oiwobo-umumkan-mundur-dari-psi",
+      "source": "Detik",
+      "published": "2026-12-03T01:43:27+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/01/22/ketua-dpp-psi-bestari-barus-dok-istimewa-1769099185251_169.jpeg?w=360&q=90"
+    },
     {
       "title": "PDIP Curigai Motif Kekuasaan di Kasus Makar Listyo Sigit Cs",
       "summary": "Sekjen PDIP Hasto Kristiyanto menduga ada motif politik di balik kasus makar eks Kapolri Listyo Sigit. Ia minta aparat usut tuntas aktor intelektualnya.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-03T01:26:46+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/11/27/tunggu-momentum-hasto-sebut-pdip-ikut-arahan-megawati-soal-pemilihan-wapres-1795771502865_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "3 Fakta Bareskrim Bongkar Pupuk Subsidi Dijual Lebih Mahal di Ngawi",
-      "summary": "Bareskrim Polri ungkap penyalahgunaan pupuk bersubsidi di Ngawi. Satu tersangka ditangkap karena menjual pupuk di atas HET. Penyelidikan berlanjut.",
-      "url": "https://news.detik.com/berita/d-8780890/3-fakta-bareskrim-bongkar-pupuk-subsidi-dijual-lebih-mahal-di-ngawi",
-      "source": "Detik",
-      "published": "2026-12-03T01:04:11+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/02/bareskrim-polri-mengungkap-penjualan-pupuk-subsidi-ilegal-di-ngawi-mengamankan-1-tersangka-dan-menyita-ratusan-karung-pupuk-1796180389473_169.jpeg?w=360&q=90"
     },
     {
       "title": "Polisi terapkan pasal pembunuhan berencana kepada ABH penganiaya siswi",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Albanese government approves largest coalmine expansion in NSW history",
-      "summary": "Hunter Valley Operations project, which will create more than 800m tonnes of climate pollution, will continue until 2045 The Albanese government has approved the largest coalmine expansion in New South Wales history, allowing mining to continue until 2045 at a Hunter Valley project that would create more than 800m tonnes of climate pollution. The National Environmental Protection Agency on Wednesday approved the Hunter Valley Operations (HVO) Continuation Project, which had been greenlit by NSW’s Independent Planning Commission in September. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/03/albanese-government-approves-hunter-valley-operations-singleton-largest-coalmine-expansion-nsw-history",
+      "title": "US lawmakers say Nvidia’s top lawyer ‘absolutely’ contradicted Huang in closed-door testimony",
+      "summary": "Tim Teter reportedly was forthright with answers that at times differed from Jensen Huang’s testimony a day earlier US lawmakers said Wednesday that Nvidia’s top lawyer, ⁠Tim Teter, was forthright ⁠in ​answering their questions and at some points contradicted his boss Jensen Huang’s answers from a day earlier. Teter appeared in a closed-door hearing about how Nvidia’s coveted ⁠AI chips ended up in China. Brian Mast, a Republican senator from Florida and chair of the House foreign affairs committee, told reporters that after hearing about nine hours of Teter’s testimony, the Nvidia lawyer “absolutely” contradicted Huang. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/02/nvidia-tim-teter-jenson-huang",
       "source": "The Guardian",
-      "published": "2026-12-03T01:24:16+00:00",
-      "image": "https://i.guim.co.uk/img/media/d250088cfb62e70906c7fc4bd55421ac6825831a/399_0_3979_3185/master/3979.jpg?width=140&quality=85&auto=format&fit=max&s=d256a11254a5767c96a12da22a80bd22"
+      "published": "2026-12-03T01:38:26+00:00",
+      "image": "https://i.guim.co.uk/img/media/f13d0d683105629c255ca0574b4a62a168076efa/247_0_2893_2314/master/2893.jpg?width=140&quality=85&auto=format&fit=max&s=e51a6466726d2cad8677ff618dfa5822"
     },
     {
-      "title": "As Rubio warns Ukraine war could spread, how could NATO be drawn in?",
-      "summary": "Poland urges missile interceptions over Ukraine, as Italy warns against escalation beyond NATO's southern flank.",
-      "url": "https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in?traffic_source=rss",
+      "title": "Israel’s Bennett rejects an Eisenkot government backed by Arab-led parties",
+      "summary": "Naftali Bennett's decision complicates Gadi Eisenkot's bid to remove Benjamin Netanyahu from power.",
+      "url": "https://www.aljazeera.com/news/2026/12/3/israels-bennett-rejects-an-eisenkot-government-backed-by-arab-led-parties?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-03T00:55:43+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b10b266-1796256358.jpg?resize=1920%2C1440"
+      "published": "2026-12-03T01:30:20+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b109856-1796249686.jpg?resize=1920%2C1440"
     },
     {
       "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: TimeoutError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
