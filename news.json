@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-03T02:15:36.336596+00:00",
+  "updated_at": "2026-12-03T02:30:33.228630+00:00",
   "national": [
     {
-      "title": "Rizieq Shihab: Saya Target Pembunuhan KM 50",
-      "summary": "Rizieq Shihab mengungkapkan dirinya target pembunuhan dalam kasus KM50, menuntut pengusutan ulang.",
-      "url": "https://www.cnnindonesia.com/nasional/20261203084610-12-1434403/rizieq-shihab-saya-target-pembunuhan-km-50",
+      "title": "Truk BBM Kecelakaan di Flyover Pancoran, Arus Lalu Lintas Macet",
+      "summary": "Truk pengangkut bahan bakar minyak (BBM) mengalami kecelakaan di flyover Pancoran, Jakarta Selatan. Arus lalu lintas di sekita lokasi mengalami kemacetan.",
+      "url": "https://www.cnnindonesia.com/nasional/20261203092545-12-1434416/truk-bbm-kecelakaan-di-flyover-pancoran-arus-lalu-lintas-macet",
       "source": "CNN Indonesia",
-      "published": "2026-12-03T02:04:10+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2024/12/02/reuni-212-di-silang-monas-2_169.jpeg?w=360&q=90"
+      "published": "2026-12-03T02:29:16+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2020/05/19/74322c77-2622-4077-a7c9-d5a276ab9a74_169.jpeg?w=360&q=90"
     },
     {
       "title": "Sejumlah Pemimpin Negara Sahabat Tiba di Bali Jelang New Asia Forum",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Adrienne Kennedy, influential US playwright, dies aged 95",
-      "summary": "Writer of celebrated plays Funnyhouse of a Negro and Ohio State Murders made her Broadway debut in her nineties Adrienne Kennedy, the Obie-winning US playwright whose experimental, surreal productions reckoned with racism, trauma and identity in America, has died aged 95. Kennedy died on Friday in hospital in Virginia, her son Adam confirmed to the New York Times. Continue reading...",
-      "url": "https://www.theguardian.com/stage/2026/dec/03/adrienne-kennedy-influential-us-playwright-dies-aged-95",
-      "source": "The Guardian",
-      "published": "2026-12-03T01:48:16+00:00",
-      "image": "https://i.guim.co.uk/img/media/a95b96ea29c0fa380b3007c57f3f9f99831c288b/102_0_1865_1492/master/1865.jpg?width=140&quality=85&auto=format&fit=max&s=fe15b817fa859a2d736af5f3ed363b23"
+      "title": "Moment missile hits central Kyiv",
+      "summary": "Dashcam footage captures a missile striking central Kyiv during a Russian attack.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/moment-missile-hits-central-kyiv?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-03T02:24:57+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796264662.jpg?resize=1920%2C1080&quality=80"
     },
     {
-      "title": "US appeals court clears the way for Nidal Hasan’s execution",
-      "summary": "The appeals court finds that a lower court erred in granting Hasan a stay of execution pending a habeas corpus petition.",
-      "url": "https://www.aljazeera.com/news/2026/12/3/us-appeals-court-clears-the-way-for-nidal-hasans-execution?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-03T01:45:39+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/AFP__20101115__Was3545141__v1001__HighRes__FilesUsShootingCrime-1791281952.jpg?resize=1200%2C675"
+      "title": "A hedgehog in NZ scampered a record-breaking 4km in one night ... and that’s a big worry",
+      "summary": "Female adult hedgehog named HH7 covered a huge distance, but scientist fear its sizeable range puts threatened native species in peril On a spring night in New Zealand’s north, a hedgehog set out on a mammoth journey in search of food, snuffling across farmland and picking its way through hedges until it reached a sweep of grassy dunes along the eastern coast. Its incredible four-kilometre (2.5-mile) journey set a world record for a hedgehog travelling the longest distance in one night, but its feat has scientists alarmed at how many threatened native species could be eaten by hedgehogs – which were introduced in the 19th century – across such distances. Continue reading...",
+      "url": "https://www.theguardian.com/environment/2026/dec/03/this-nz-hedgehog-scampered-a-record-breaking-4km-in-one-night-and-thats-a-big-worry",
+      "source": "The Guardian",
+      "published": "2026-12-03T02:19:42+00:00",
+      "image": "https://i.guim.co.uk/img/media/c33f2b42baf6a2643a1d59d6a3996db24a6f4f15/301_111_3741_2993/master/3741.jpg?width=140&quality=85&auto=format&fit=max&s=09f1d228fc3e88ae71686876589ecb56"
     },
     {
       "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
