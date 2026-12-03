@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-03T05:00:44.595483+00:00",
+  "updated_at": "2026-12-03T05:15:29.318617+00:00",
   "national": [
+    {
+      "title": "Kapolri dan Panglima TNI Turun ke Wamena, Cek Keamanan dan Pengungsi",
+      "summary": "Kapolri dan Panglima TNI kunjungi Wamena, provinsi Papua Pegunungan untuk memantau pemulihan keamanan dan kondisi pengungsi pasca kerusuhan.",
+      "url": "https://www.cnnindonesia.com/nasional/20261203115711-20-1434508/kapolri-dan-panglima-tni-turun-ke-wamena-cek-keamanan-dan-pengungsi",
+      "source": "CNN Indonesia",
+      "published": "2026-12-03T05:12:10+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/03/kapolri-dan-panglima-tni-turun-ke-wamena-1796272740310_169.jpeg?w=360&q=90"
+    },
     {
       "title": "4 Pengeroyok Silva Dijerat Pasal Pembunuhan Berencana",
       "summary": "Polisi dan kejaksaan sepakat menerapkan pasal pembunuhan berencana terhadap empat tersangka ABH terkait Silva Nur Intania Putri (17), siswi SMAN 7 Malang.",
@@ -16,32 +24,24 @@
       "source": "ANTARA",
       "published": "2026-12-03T04:29:48+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/03/IMG_7506.jpeg"
-    },
-    {
-      "title": "Megawati Sudah Tetapkan 1 Cawapres Pilihan PDIP di Sidang MPR",
-      "summary": "Ketua Umum PDIP Megawati Soekarnoputri disebut telah menginstruksikan kader PDIP di MPR untuk memilih satu nama cawapres.",
-      "url": "https://www.cnnindonesia.com/nasional/20261203105308-32-1434486/megawati-sudah-tetapkan-1-cawapres-pilihan-pdip-di-sidang-mpr",
-      "source": "CNN Indonesia",
-      "published": "2026-12-03T04:28:36+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/02/penetapan-nomor-urut-cawapres-di-mpr-1796211670364_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
     {
-      "title": "Chi McBride, actor in Pushing Daisies, House and Hawaii Five-O, dies aged 65",
-      "summary": "Actor who got his big break on The John Larroquette Show played memorable characters across television and films including The Terminal and I, Robot Chi McBride, the US actor best known for his 30-year career in television including in Pushing Daisies, Hawaii Five-0 and Boston Public, has died aged 65. The actor’s ex-wife, Julissa Marquez, confirmed his death to People magazine on Wednesday. No cause of death was given. Continue reading...",
-      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/03/chi-mcbride-dies-aged-65-actor-in-pushing-daisies-house-and-hawaii-five-o",
+      "title": "AI boom in Europe could create as much annual pollution as Belgium",
+      "summary": "Large-scale investigation finds planned datacentres would produce extra 116m tonnes of pollution by 2035 Europe’s planned AI boom could pollute the atmosphere with as much planet-heating gas each year as the annual emissions of Belgium, an investigation has found. Carbon pollution from datacentres could increase eightfold if developers realise plans to build almost 800 chip-filled facilities, a first-of-its-kind analysis shows, with an increase in energy demand pumping out an extra 116m tonnes of pollution each year by 2035. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/03/ai-datacentres-europe-annual-pollution",
       "source": "The Guardian",
-      "published": "2026-12-03T04:50:17+00:00",
-      "image": "https://i.guim.co.uk/img/media/77402b6fe68e4e3c6c352c69abe70571c691e50e/201_124_2005_1603/master/2005.jpg?width=140&quality=85&auto=format&fit=max&s=641f94c66c86357b061dfa7b06eb2ea6"
+      "published": "2026-12-03T05:00:44+00:00",
+      "image": "https://i.guim.co.uk/img/media/56a04f1949f47c707b65244dfd378b036a7df02c/829_0_6830_5464/master/6830.jpg?width=140&quality=85&auto=format&fit=max&s=6c9bd18005fed5773370b956bc35f881"
     },
     {
-      "title": "Congress votes to release more Epstein files",
-      "summary": "US Congress has approved the release of more Epstein files in a rare bipartisan push for transparency.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/congress-votes-to-release-more-epstein-files?traffic_source=rss",
+      "title": "How a Pakistani love song brought Indians and Pakistanis together",
+      "summary": "Pakistani song ‘Alfaaz’ has surpassed 100 million Spotify streams and topped the charts in India and Pakistan.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/how-a-pakistani-love-song-brought-indians-and-pakistanis-together?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-03T04:31:51+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796272294.jpg?resize=1920%2C1080&quality=80"
+      "published": "2026-12-03T04:58:31+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796273882.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Trump condemns decision to strip John Wayne's name from California airport",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cbca/live/bc645de0-ee73-11f1-b90e-97940d1d4fba.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
