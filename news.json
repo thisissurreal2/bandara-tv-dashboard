@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-12-03T10:30:34.457683+00:00",
+  "updated_at": "2026-12-03T10:45:27.759109+00:00",
   "national": [
     {
-      "title": "Komisi III Yakini Ada Cipta Kondisi di Balik Kerusuhan Kendari",
-      "summary": "Komisi III DPR menduga ada cipta kondisi di balik kericuhan Kendari. Tim DPR menyelidiki penyebab dan mobilisasi massa terkait insiden ini.",
-      "url": "https://www.cnnindonesia.com/nasional/20261203165608-32-1434694/komisi-iii-yakini-ada-cipta-kondisi-di-balik-kerusuhan-kendari",
+      "title": "Pengacara: Listyo Tak Punya Hubungan dengan Bos Nikel Arif Kurniawan",
+      "summary": "Pengacara mantan Kapolri Jenderal Listyo Sigit Prabowo mengklaim kliennya tidak memiliki hubungan dengan pengusaha tambang nikel Arif Kurniawan.",
+      "url": "https://www.cnnindonesia.com/nasional/20261203172302-12-1434702/pengacara-listyo-tak-punya-hubungan-dengan-bos-nikel-arif-kurniawan",
       "source": "CNN Indonesia",
-      "published": "2026-12-03T10:20:25+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/03/komisi-iii-yakini-ada-cipta-kondisi-di-balik-kerusuhan-kendari-1796291607309_169.jpeg?w=360&q=90"
+      "published": "2026-12-03T10:42:43+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/30/listyo-sigit-prabowo-di-tahanan-1796036217138_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Pengeroyok Pelajar hingga Tewas Depan Wisma Atlet Ditangkap",
+      "summary": "Polisi tangkap 18 orang diduga terlibat pengeroyokan hingga menewaskan pelajar di depan Wisma Atlet Kemayoran. Seorang pelajar ditetapkan sebagai tersangka.",
+      "url": "https://news.detik.com/berita/d-8781934/pengeroyok-pelajar-hingga-tewas-depan-wisma-atlet-ditangkap",
+      "source": "Detik",
+      "published": "2026-12-03T10:39:01+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2015/08/10/2c471680-e0fa-4a22-bab8-d32edbdff38e_169.jpg?w=360&q=90"
     },
     {
       "title": "KAI tambah perjalanan Commuter Line dan percepat pengadaan KRL baru",
@@ -16,45 +24,33 @@
       "source": "ANTARA",
       "published": "2026-12-03T10:15:38+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/03/689118.jpg"
-    },
-    {
-      "title": "Anita Tanjung Jelaskan Tujuan Rumah Inspirasi CT ARSA, Ajak Rawat Bersama",
-      "summary": "Founder CT ARSA Foundation Anita Ratnasari Tanjung meresmikan Rumah Inspirasi CT ARSA ke-12 di Pasar Minggu, Jakarta Selatan.",
-      "url": "https://news.detik.com/berita/d-8781857/anita-tanjung-jelaskan-tujuan-rumah-inspirasi-ct-arsa-ajak-rawat-bersama",
-      "source": "Detik",
-      "published": "2026-12-03T09:54:20+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/03/anita-tanjung-resmikan-rumah-inspirasi-ct-arsa-foundation-di-pasar-minggu-shonyadetikcom-1796288668017_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
     {
-      "title": "Nepal declares dead thousands of people missing after August floods",
-      "summary": "Nepal had previously listed over 5,500 missing, but the exact number after Thursday's announcement was still unclear.",
-      "url": "https://www.aljazeera.com/news/2026/12/3/nepal-declares-dead-thousands-of-people-missing-after-august-floods?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-03T10:20:11+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b112140bc-1796284736.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Hospital flu cases in England at record level for this time of year, NHS says – UK politics live",
-      "summary": "Health secretary urges every eligible person to book flu vaccination as soon as possible As Dan Milmo , Robert Booth and Aisha Down report, a coalition of major US tech companies including Anthropic, Microsoft and OpenAI has urged organisations to implement advanced encryption across their systems “as soon as possible”, with one leading cybersecurity figure warning “do not ignore this”. Heidi Alexander , the transport secretary, was doing interviews for the government his morning. Asked about this warning, she told Sky News: Nobody is underestimating this, and nobody is ignoring it … I can assure you and your listeners that sat around the cabinet table, there’s a complete understanding of the need to act with urgency on this. And the government will take all the steps necessary to make sure that that’s the case. Continue reading...",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/03/uk-politics-latest-news-updates-labour-andy-burnham-bbc-licence-fee",
-      "source": "The Guardian",
-      "published": "2026-12-03T10:17:01+00:00",
-      "image": "https://i.guim.co.uk/img/media/13bca21949e10395f7e967ff6419d260ed706e6e/524_0_6452_5163/master/6452.jpg?width=140&quality=85&auto=format&fit=max&s=c178675b75774616bd40ce4cb0a91fc8"
-    },
-    {
-      "title": "Record-breaking El Niño pushes global temperatures to new heights",
-      "summary": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
-      "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "summary": "OpenAI, Anthropic, Microsoft and Google are among a group of tech giants calling for organisations to strengthen encryption standards.",
+      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-03T09:49:12+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3a1/live/9b0528b0-eef9-11f1-99b6-a35a62fa4264.jpg"
+      "published": "2026-12-03T10:39:34+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa0e/live/f731d640-eef6-11f1-a5b4-fff2d6983830.jpg"
+    },
+    {
+      "title": "Thousands missing since Nepal flood disaster declared dead",
+      "summary": "Move by Nepali authorities brings death toll from August catastrophe to more than 5,000 Nepal has declared dead thousands of people who went missing during the catastrophic floods in August, taking the death toll from one of the worst natural disasters to hit the Himalayan country to more than 5,000. For months officials in Nepal have worked to identify the bodies of people who were killed when a towering wave of water, ice and debris swept down a valley in Nepal, triggered by the collapse of a high-altitude glacier on the Nepal-China border. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead",
+      "source": "The Guardian",
+      "published": "2026-12-03T10:29:57+00:00",
+      "image": "https://i.guim.co.uk/img/media/b585b3b975054b5ee413c41fd9233a84f222978c/179_0_5200_4160/master/5200.jpg?width=140&quality=85&auto=format&fit=max&s=348c36d9806db5efb0721cd8fe9e9caa"
+    },
+    {
+      "title": "India’s electoral overhaul: Will Muslims, marginalised groups lose out?",
+      "summary": "Modi government is expanding parliamentary seats and redrawing electoral maps. How will it impact marginalised groups?",
+      "url": "https://www.aljazeera.com/features/2026/12/3/indias-electoral-overhaul-will-muslims-marginalised-groups-lose-out?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-03T10:29:03+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-02T132246Z_1745705336_RC2MZOAYXSZ7_RTRMADP_3_INDIA-POLITICS-1796294213.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
