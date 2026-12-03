@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-03T23:15:25.626012+00:00",
+  "updated_at": "2026-12-03T23:30:34.692583+00:00",
   "national": [
     {
-      "title": "WALHI Sultra Ungkap Detik-Detik Penyerangan Asrama Mahasiswa Papua",
-      "summary": "WALHI Sulawesi Tenggara mengungkap kesaksian penyerangan asrama mahasiswa Papua di Kendari. Terdapat satu korban jiwa dan banyak luka. Desak polisi usut tuntas.",
-      "url": "https://www.cnnindonesia.com/nasional/20261203191338-20-1434757/walhi-sultra-ungkap-detik-detik-penyerangan-asrama-mahasiswa-papua",
+      "title": "Update Terbaru Gejolak di Kendari dan Papua",
+      "summary": "Gejolak pascabentrokan di Kendari meluas ke Papua, menimbulkan korban jiwa dan kerusuhan. Kapolri dan Panglima TNI turun tangan untuk pemulihan keamanan.",
+      "url": "https://www.cnnindonesia.com/nasional/20261204060709-12-1434803/update-terbaru-gejolak-di-kendari-dan-papua",
       "source": "CNN Indonesia",
-      "published": "2026-12-03T23:02:01+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/02/polisi-melakukan-penjagaan-pascabentrokan-di-kendari-1796197767401_169.jpeg?w=360&q=90"
+      "published": "2026-12-03T23:27:02+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/03/situasi-wamena-pascakericuhan-1796271067837_169.jpeg?w=360&q=90"
     },
     {
       "title": "Bola Panas Jor-joran Dokumen Epstein Dibuka Kini di Tangan Trump",
@@ -28,28 +28,28 @@
   ],
   "international": [
     {
+      "title": "Grace Tame says Murdoch nephew's resignation after rape comments is 'vindication'",
+      "summary": "Matt Handbury admitted he said Tame was \"looking to be raped again\" because of the way she was dressed.",
+      "url": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-03T23:15:32+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/53d1/live/9dc70c60-ea5a-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "title": "US Muslim groups report bomb threat against mosques in North Carolina",
+      "summary": "So far, authorities have not verified the authenticity of the threat, which prompted the closure of facilities.",
+      "url": "https://www.aljazeera.com/news/2026/12/3/us-muslim-groups-report-bomb-threat-against-mosques-in-north-carolina?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-03T23:10:25+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP25294752657065-1796338139.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "Elizabeth Warren says Jensen Huang ‘lied to Congress’ and ‘that is a felony’ after senators grill Nvidia CEO – live",
       "summary": "Chuck Schumer promises further investigations after Republican and Democratic senators attack Huang, who dodged questions about security risks, his affairs, and his relationship with Donald Trump Jensen Huang accused of having ‘sold out’ US during tense Senate hearing Sign up for the Breaking News US email The Senate banking hearing, where Jensen Huang is facing lawmakers for the first time publicly since he was reinstated as Nvidia CEO, has begun. Huang will be questioned about his relationship with a suspected Chinese asset, how Nvidia chips have ended up in China, and whether the company fully complied with US export controls. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
       "source": "The Guardian",
       "published": "2026-12-03T23:08:51+00:00",
       "image": "https://i.guim.co.uk/img/media/7d94a001b03b68bf0cb99e06e5094af986fd33cf/421_0_4165_3333/master/4165.jpg?width=140&quality=85&auto=format&fit=max&s=7543fc9a1d68b0482fa3769b04ab2935"
-    },
-    {
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-03T23:02:31+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "title": "Venezuelan opposition figure Edmundo Gonzalez returns from exile",
-      "summary": "Gonzalez ran for president against Nicolas Maduro in 2024 and was widely believed to be the legitimate winner.",
-      "url": "https://www.aljazeera.com/news/2026/12/3/venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-03T22:45:20+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b11bfc148e0-1796325313.jpg?resize=1920%2C1440"
     }
   ],
   "feed_warnings": [
