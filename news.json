@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T18:45:39.903980+00:00",
+  "updated_at": "2026-12-03T19:00:51.427344+00:00",
   "national": [
     {
       "title": "Senator AS Cecar CEO Nvidia soal Skandal Selingkuh dengan Mata-mata China",
@@ -28,11 +28,19 @@
   ],
   "international": [
     {
+      "title": "China seeks to regulate relationships between humans and robots",
+      "summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
+      "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-03T18:53:03+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/412f/live/58e4c990-ef35-11f1-a793-e34931e6e386.jpg"
+    },
+    {
       "title": "Bipartisan fury emerges as lawmakers grill Jensen Huang over affair with alleged Chinese spy and Nvidia chip smuggling – live",
       "summary": "Both Republican and Democratic senators lambaste Nvidia CEO as he dodges questions about security risks, his affairs and his relationship with Donald Trump US lawmakers accuse Huang of lying about affair with alleged spy Sign up for the Breaking News US email The Senate banking hearing, where Jensen Huang is facing lawmakers for the first time publicly since he was reinstated as Nvidia CEO, has begun. Huang will be questioned about his relationship with a suspected Chinese asset, how Nvidia chips have ended up in China, and whether the company fully complied with US export controls. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-03T18:39:13+00:00",
+      "published": "2026-12-03T18:46:55+00:00",
       "image": "https://i.guim.co.uk/img/media/40875d0d753d3e73a99f8b4a89eacc0a56d3257c/183_0_3446_2759/master/3446.jpg?width=140&quality=85&auto=format&fit=max&s=2c8930b862316dc119662970232dcc17"
     },
     {
@@ -42,18 +50,10 @@
       "source": "Al Jazeera",
       "published": "2026-12-03T18:33:18+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796322766.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
-      "summary": "US Senator Elizabeth Warren pressed Nvidia CEO Jensen Huang over reports chips were diverted to China, accusing him of misleading the public. Huang says he answered truthfully.",
-      "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-03T17:17:29+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4c0a/live/f7845180-ef42-11f1-99b6-a35a62fa4264.jpg"
     }
   ],
   "feed_warnings": [
-    "Detik: TimeoutError",
+    "Detik: URLError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
