@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-03T10:00:46.881603+00:00",
+  "updated_at": "2026-12-03T10:15:29.859915+00:00",
   "national": [
     {
-      "title": "Amran Maknai Nomor Urut 1 Cawapres: Dahulukan Rakyat",
-      "summary": "Menteri Pertanian Andi Amran Sulaiman menanggapi nomor urut 1 dalam pemilihan wapres baru. Ia menekankan pentingnya mendahulukan kepentingan rakyat.",
-      "url": "https://www.cnnindonesia.com/nasional/20261203162314-32-1434684/amran-maknai-nomor-urut-1-cawapres-dahulukan-rakyat",
+      "title": "Dua Kendaraan Taktis TNI Terkena Tembakan Saat Patroli di Nabire",
+      "summary": "Dua kendaraan taktis TNI terkena tembakan saat patroli di Nabire. Dandim mengimbau masyarakat untuk menjaga keamanan menjelang Natal.",
+      "url": "https://www.cnnindonesia.com/nasional/20261203165424-12-1434695/dua-kendaraan-taktis-tni-terkena-tembakan-saat-patroli-di-nabire",
       "source": "CNN Indonesia",
-      "published": "2026-12-03T09:56:39+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/02/pertemuan-pimpinan-mpr-dengan-calon-wakil-presiden-1796207484894_169.jpeg?w=360&q=90"
+      "published": "2026-12-03T10:06:38+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2019/11/06/dea263bc-ae2c-4129-b995-0896d65da7a5_169.jpeg?w=360&q=90"
     },
     {
       "title": "Anita Tanjung Jelaskan Tujuan Rumah Inspirasi CT ARSA, Ajak Rawat Bersama",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "UK minister says ‘nobody is underestimating’ cyber threat after US tech giants urge switch to advanced encryption – business live",
-      "summary": "Coalition of companies including Anthropic, Microsoft and OpenAI call on organisations to implement advanced encryption across their systems ‘as soon as possible’ Cryptocurrency prices slumped, sending bitcoin close to a two-year low today, after the tech firms’ joint call for organisations to switch to advanced encryption, fuelling anxiety across an industry built on encryption. The price of bitcoin, the world’s best-known cryptocurrency, dropped nearly 9% to $53,840. Continue reading...",
-      "url": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates",
+      "title": "Thames Water reports rise in serious pollution at sewage works as heatwaves hit profits",
+      "summary": "Utility firm, which is struggling to avoid being taken into government control, says extreme heat adds to costs Comment: It’s time for Burnham to choose his poison at Thames Water Business live – latest updates Thames Water has admitted that incidents of serious pollution are still rising, as the troubled utility reported a fall in profits linked to costs caused by the UK’s summer heatwaves. Britain’s largest water company reported a drop in profits after tax of nearly two-thirds to £127m between April and September compared with a year earlier, in an announcement to investors on Thursday. It came as the company and its creditors this week published a plan to avoid being taken into government control . Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/03/thames-water-pollution-heatwaves-profits",
       "source": "The Guardian",
-      "published": "2026-12-03T09:54:58+00:00",
-      "image": "https://i.guim.co.uk/img/media/b9e79a1c1cb6dd98541787bc1d832eed660d1de7/359_0_3588_2870/master/3588.jpg?width=140&quality=85&auto=format&fit=max&s=727fac13989c1540b12b3e2d517ac610"
+      "published": "2026-12-03T10:08:03+00:00",
+      "image": "https://i.guim.co.uk/img/media/83728c77ace4d0e66bf3697c63536cee73d95cbb/223_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=94f42f73374951248647c20d41bef537"
     },
     {
       "title": "Record-breaking El Niño pushes global temperatures to new heights",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2016-05-06T120000Z_1544960340_S1BETCNABUAA_RTRMADP_3_PAKISTAN-DAILYLIFE-1796273232.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
