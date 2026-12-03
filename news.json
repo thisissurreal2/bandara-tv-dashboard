@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T20:45:31.541180+00:00",
+  "updated_at": "2026-12-03T21:00:42.484195+00:00",
   "national": [
     {
       "title": "Polisi Telusuri Dugaan Bullying Pelajar MTs di Kabupaten Bandung",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "One in three Americans have skipped medical care due to costs, survey finds",
-      "summary": "Rising healthcare costs are forcing millions of people in US to choose between medical care and everyday essentials About 130 million Americans across every income bracket are cutting back on food and other basic essentials to afford healthcare costs, according to a new survey. The rising costs of healthcare are forcing millions of people to choose between getting medical care and buying everyday essentials. One in three adults – about 87 million Americans – reported that in the past three months, they or someone in their household went without healthcare that they needed because they could not afford it, according to a new West Health-Gallup poll . Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/03/americans-skipping-medical-care-costs",
+      "title": "Masked French police attack protesters outside high school",
+      "summary": "Masked French police officers violently dispersed student protesters and their parents outside a high school.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/masked-french-police-attack-protesters-outside-high-school?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-03T20:52:10+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796330898.jpg?resize=1200%2C675"
+    },
+    {
+      "title": "Bipartisan fury as senators grill Jensen Huang over affair with alleged Chinese spy and Nvidia chip smuggling – live",
+      "summary": "Both Republican and Democratic senators attacked Nvidia CEO while he dodged questions about security risks, his affairs, and his relationship with Donald Trump Jensen Huang accused of having ‘sold out’ US during tense Senate hearing Sign up for the Breaking News US email The Senate banking hearing, where Jensen Huang is facing lawmakers for the first time publicly since he was reinstated as Nvidia CEO, has begun. Huang will be questioned about his relationship with a suspected Chinese asset, how Nvidia chips have ended up in China, and whether the company fully complied with US export controls. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-03T20:39:10+00:00",
-      "image": "https://i.guim.co.uk/img/media/13befb5fa733d322a38eb2efe0cf68f42f2ac199/500_0_4341_3472/master/4341.jpg?width=140&quality=85&auto=format&fit=max&s=d683e590838a25b5da900aa21ef6758f"
+      "published": "2026-12-03T20:51:15+00:00",
+      "image": "https://i.guim.co.uk/img/media/40875d0d753d3e73a99f8b4a89eacc0a56d3257c/183_0_3446_2759/master/3446.jpg?width=140&quality=85&auto=format&fit=max&s=2c8930b862316dc119662970232dcc17"
     },
     {
       "title": "Jensen Huang says AI chips likely were smuggled into China in brutal Senate hearing",
@@ -42,14 +50,6 @@
       "source": "BBC",
       "published": "2026-12-03T20:11:57+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "title": "Vatican finds ‘many’ nuns, friars abused by superiors in new report",
-      "summary": "Vatican commission faults Catholic Church for 'gaslighting' abuse victims, says 24,000 cases reported last year alone.",
-      "url": "https://www.aljazeera.com/news/2026/12/3/vatican-finds-many-nuns-friars-abused-by-superiors-in-new-report?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-03T20:09:38+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b11c078-1796325496.jpg?resize=1920%2C1440"
     }
   ],
   "feed_warnings": [
