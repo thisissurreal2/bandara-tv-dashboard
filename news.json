@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-03T20:00:45.485898+00:00",
+  "updated_at": "2026-12-03T20:15:40.317709+00:00",
   "national": [
     {
-      "title": "2 Siswa SMPN 23 Makassar Di-DO Usai Keroyok Teman Kelas",
-      "summary": "Siswa SMP Negeri 23 Makassar dianiaya oleh dua teman sekelasnya. Kedua pelaku di-drop out dari sekolah",
-      "url": "https://news.detik.com/berita/d-8782385/2-siswa-smpn-23-makassar-di-do-usai-keroyok-teman-kelas",
+      "title": "Rudal Rusia Hantam Mal di Ukraina, 4 Orang Tewas",
+      "summary": "Rusia meluncurkan serangan rudal ke pusat perbelanjaan di Kyiv, menewaskan 4 orang dan melukai puluhan. Serangan berlanjut ke infrastruktur vital di Ukraina.",
+      "url": "https://news.detik.com/internasional/d-8782388/rudal-rusia-hantam-mal-di-ukraina-4-orang-tewas",
       "source": "Detik",
-      "published": "2026-12-03T19:01:57+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/03/siswa-smp-negeri-23-makassar-berinisial-r-dianiaya-dua-temannya-f-dan-i-yang-kini-dikeluarkan-dari-sekolah-1796304592294_169.jpeg?w=360&q=90"
+      "published": "2026-12-03T19:57:35+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/23/kerusakan-akibat-serangan-rusia-di-area-dymer-kyiv-1795419878228_169.jpeg?w=360&q=90"
     },
     {
       "title": "Permudah Urus SIM, Layanan SINAR Korlantas Layani 2.560 Pemohon",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Only Fools and Horses actor David Jason denies online claims of sexual misconduct",
-      "summary": "Jason, 86, says he is ‘not a sexual predator’ and that ‘gossip’ has left his career in tatters The Only Fools and Horses actor David Jason has responded to online claims against him, saying: “I am not a sexual predator and I’ve never been a danger to women. But I have been put on trial by internet.” The 86-year-old said he was powerless to stop gossipmongers who had dogged him for more than 35 years, and was speaking out publicly for the first time to clear his name. Continue reading...",
-      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/03/only-fools-and-horses-actor-david-jason-denies-claims",
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-03T20:08:37+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg"
+    },
+    {
+      "title": "Head of Canada’s human rights museum resigns over Palestine exhibit controversy",
+      "summary": "Isha Khan told staff of her departure after Nakba exhibition drew heavy criticism from Jewish Canadian groups The head of Canada’s human rights museum has resigned amid mounting controversy over an exhibition exploring the historical displacement of Palestinians. On Thursday, Isha Khan, a former human rights lawyer, told staff at the Winnipeg-based Canadian Museum for Human Rights that she would leave the national museum after six years as chief executive officer. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/03/canada-human-rights-museum-palestine",
       "source": "The Guardian",
-      "published": "2026-12-03T19:50:12+00:00",
-      "image": "https://i.guim.co.uk/img/media/6170696e59eefd8f460aa7d87ab1aad5cf1e3d43/0_76_2487_1987/master/2487.jpg?width=140&quality=85&auto=format&fit=max&s=c3c666d971884809966f7ce2180856a3"
+      "published": "2026-12-03T20:07:38+00:00",
+      "image": "https://i.guim.co.uk/img/media/039fcbd4d035f5baf7dae92a30dc897e9064c346/126_0_3780_3024/master/3780.jpg?width=140&quality=85&auto=format&fit=max&s=993608ec1f4ed467ea3c5b5ad749f590"
     },
     {
       "title": "Norway drops Nobel Peace Prize chair in unprecedented move",
@@ -42,19 +50,7 @@
       "source": "Al Jazeera",
       "published": "2026-12-03T19:37:42+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/CMS-WIDE-THUMB-NOBEL-PRIZE-0312-1796326617.png?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-      "summary": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-03T19:10:57+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd73/live/433764a0-ef4d-11f1-8981-7532b4bad465.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
