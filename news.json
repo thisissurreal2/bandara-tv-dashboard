@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T22:30:33.141138+00:00",
+  "updated_at": "2026-12-03T22:45:29.392805+00:00",
   "national": [
     {
       "title": "Anggota DPD: Pemilihan Wapres Jangan Kebiri Hak 732 Peserta Paripurna",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Elizabeth Warren says Jensen Huang ‘lied to Congress’ and ‘that is a felony’ after senators grill Nvidia CEO – live",
+      "summary": "Chuck Schumer promises further investigations after Republican and Democratic senators attack Huang, who dodged questions about security risks, his affairs, and his relationship with Donald Trump Jensen Huang accused of having ‘sold out’ US during tense Senate hearing Sign up for the Breaking News US email The Senate banking hearing, where Jensen Huang is facing lawmakers for the first time publicly since he was reinstated as Nvidia CEO, has begun. Huang will be questioned about his relationship with a suspected Chinese asset, how Nvidia chips have ended up in China, and whether the company fully complied with US export controls. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+      "source": "The Guardian",
+      "published": "2026-12-03T22:38:44+00:00",
+      "image": "https://i.guim.co.uk/img/media/7d94a001b03b68bf0cb99e06e5094af986fd33cf/421_0_4165_3333/master/4165.jpg?width=140&quality=85&auto=format&fit=max&s=7543fc9a1d68b0482fa3769b04ab2935"
+    },
+    {
       "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
       "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
       "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
@@ -36,21 +44,17 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg"
     },
     {
-      "title": "Trump grants pardons and commutations to more than 60 people",
-      "summary": "Move represents president’s largest single-day act of clemency since sweeping pardons for January 6 rioters Donald Trump issued dozens of pardons and commutations on Thursday, his largest act of single-day clemency since issuing sweeping pardons for January 6 rioters on the first day of his second term. The US president granted clemency to 63 individuals, including for people who were convicted on drug charges and Clean Air Act violations, a White House official confirmed to the Guardian. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/03/trump-pardons-commutations",
-      "source": "The Guardian",
-      "published": "2026-12-03T22:15:05+00:00",
-      "image": "https://i.guim.co.uk/img/media/89055b80e65a2da847182d435912cd19811ff21d/1068_427_4566_3653/master/4566.jpg?width=140&quality=85&auto=format&fit=max&s=d0062cf3274cf012e1d0d1be5634ce23"
-    },
-    {
-      "title": "Nvidia CEO apologises for affair amid Chinese chip-smuggling Senate probe",
-      "summary": "Nvidia CEO Jensen Huang faced a public Senate questioning on Thursday over his affair with an alleged Chinese spy.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/nvidia-ceo-apologises-for-affair-amid-chinese-chip-smuggling-senate-probe?traffic_source=rss",
+      "title": "John Bolton sentencing: Could Trump’s former adviser go to prison?",
+      "summary": "Trump’s former national security adviser faces up to five years in prison under a plea agreement.",
+      "url": "https://www.aljazeera.com/news/2026/12/3/john-bolton-sentencing-could-trumps-former-adviser-go-to-prison?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-03T22:12:15+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-22.02.21-1796335665.png?resize=1200%2C675"
+      "published": "2026-12-03T22:19:21+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2025-10-17T130335Z_1364818847_RC2NDHAIEDQT_RTRMADP_3_USA-TRUMP-BOLTON-1796333027_bf5b63-1796334062.jpg?resize=1200%2C630&quality=80"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
