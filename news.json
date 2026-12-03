@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T23:30:34.692583+00:00",
+  "updated_at": "2026-12-03T23:45:26.759661+00:00",
   "national": [
     {
       "title": "Update Terbaru Gejolak di Kendari dan Papua",
@@ -10,12 +10,12 @@
       "image": "https://akcdn.detik.net.id/visual/2026/12/03/situasi-wamena-pascakericuhan-1796271067837_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Bola Panas Jor-joran Dokumen Epstein Dibuka Kini di Tangan Trump",
-      "summary": "Pemerintahan AS kini memiliki undang-undang (UU) untuk lebih banyak berkas kasus kejahatan seksual mendiang Jeffrey Epstein. Kuputusan sekarang ada pada Trump.",
-      "url": "https://news.detik.com/internasional/d-8782405/bola-panas-jor-joran-dokumen-epstein-dibuka-kini-di-tangan-trump",
+      "title": "Polisi Periksa Sopir Truk Air Penabrak 14 Kendaraan di Cianjur",
+      "summary": "Kecelakaan beruntun di Cianjur melibatkan truk air dan 14 kendaraan, menewaskan dua orang, termasuk istri sopir. Penyebab diduga rem blong.",
+      "url": "https://news.detik.com/berita/d-8782416/polisi-periksa-sopir-truk-air-penabrak-14-kendaraan-di-cianjur",
       "source": "Detik",
-      "published": "2026-12-03T22:38:24+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/05/risiko-kekalahan-politik-trump-perluas-eskalasi-perang-as-iran-1793870685312_169.jpeg?w=360&q=90"
+      "published": "2026-12-03T23:11:21+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/03/kecelakaan-di-cianjur-1796281848198_169.jpeg?w=360&q=90"
     },
     {
       "title": "Sassuolo tanpa Jay Idzes disingkirkan Juventus dari Coppa Italia",
@@ -27,6 +27,14 @@
     }
   ],
   "international": [
+    {
+      "title": "Burnham revives idea of levy on all households to replace BBC licence fee",
+      "summary": "Exclusive: PM believed to have shown fresh interest in funding model previously rejected over concerns it would be seen as new tax A new household levy to fund the BBC is back on the table, after a mounting political and grassroots backlash against a plan to force users of Netflix and other streamers to pay the corporation’s licence fee. The Guardian understands Andy Burnham has expressed renewed interest in the idea of a levy paid by all households, as it could be set at a lower price than the current £180 annual fee and secure the BBC’s long-term finances. Continue reading...",
+      "url": "https://www.theguardian.com/media/2026/dec/03/household-levy-back-on-table-in-bbc-funding-talks",
+      "source": "The Guardian",
+      "published": "2026-12-03T23:15:43+00:00",
+      "image": "https://i.guim.co.uk/img/media/9d56cacb036bddf0351234d35725473f9ef35d5a/538_0_4428_3542/master/4428.jpg?width=140&quality=85&auto=format&fit=max&s=0f7e1865c0ee380f7344e773d558692b"
+    },
     {
       "title": "Grace Tame says Murdoch nephew's resignation after rape comments is 'vindication'",
       "summary": "Matt Handbury admitted he said Tame was \"looking to be raped again\" because of the way she was dressed.",
@@ -42,19 +50,7 @@
       "source": "Al Jazeera",
       "published": "2026-12-03T23:10:25+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP25294752657065-1796338139.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Elizabeth Warren says Jensen Huang ‘lied to Congress’ and ‘that is a felony’ after senators grill Nvidia CEO – live",
-      "summary": "Chuck Schumer promises further investigations after Republican and Democratic senators attack Huang, who dodged questions about security risks, his affairs, and his relationship with Donald Trump Jensen Huang accused of having ‘sold out’ US during tense Senate hearing Sign up for the Breaking News US email The Senate banking hearing, where Jensen Huang is facing lawmakers for the first time publicly since he was reinstated as Nvidia CEO, has begun. Huang will be questioned about his relationship with a suspected Chinese asset, how Nvidia chips have ended up in China, and whether the company fully complied with US export controls. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
-      "source": "The Guardian",
-      "published": "2026-12-03T23:08:51+00:00",
-      "image": "https://i.guim.co.uk/img/media/7d94a001b03b68bf0cb99e06e5094af986fd33cf/421_0_4165_3333/master/4165.jpg?width=140&quality=85&auto=format&fit=max&s=7543fc9a1d68b0482fa3769b04ab2935"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
