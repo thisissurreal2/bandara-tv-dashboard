@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-03T05:15:29.318617+00:00",
+  "updated_at": "2026-12-03T05:30:44.074200+00:00",
   "national": [
+    {
+      "title": "Bea Cukai dan Pemda Malang Amankan 9.916 Batang Rokok Ilegal",
+      "summary": "Bea Cukai Malang amankan 9.916 batang rokok ilegal dalam operasi gabungan. Penindakan ini cegah kerugian negara hingga Rp 7,4 miliar.",
+      "url": "https://news.detik.com/berita/d-8781263/bea-cukai-dan-pemda-malang-amankan-9-916-batang-rokok-ilegal",
+      "source": "Detik",
+      "published": "2026-12-03T05:25:52+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/03/bea-cukai-1796275531442_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Kapolri dan Panglima TNI Turun ke Wamena, Cek Keamanan dan Pengungsi",
       "summary": "Kapolri dan Panglima TNI kunjungi Wamena, provinsi Papua Pegunungan untuk memantau pemulihan keamanan dan kondisi pengungsi pasca kerusuhan.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-03T05:12:10+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/03/kapolri-dan-panglima-tni-turun-ke-wamena-1796272740310_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "4 Pengeroyok Silva Dijerat Pasal Pembunuhan Berencana",
-      "summary": "Polisi dan kejaksaan sepakat menerapkan pasal pembunuhan berencana terhadap empat tersangka ABH terkait Silva Nur Intania Putri (17), siswi SMAN 7 Malang.",
-      "url": "https://news.detik.com/berita/d-8781209/4-pengeroyok-silva-dijerat-pasal-pembunuhan-berencana",
-      "source": "Detik",
-      "published": "2026-12-03T04:57:39+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/03/kabid-humas-polda-jatim-kombes-jules-abraham-abast-menyampaikan-perkembangan-kasus-silva-1796264997166_43.jpeg?w=360&q=90"
     },
     {
       "title": "Presiden Prabowo resmikan digelarnya New Asia Forum 2026 di Bali",
@@ -36,12 +36,12 @@
       "image": "https://i.guim.co.uk/img/media/56a04f1949f47c707b65244dfd378b036a7df02c/829_0_6830_5464/master/6830.jpg?width=140&quality=85&auto=format&fit=max&s=6c9bd18005fed5773370b956bc35f881"
     },
     {
-      "title": "How a Pakistani love song brought Indians and Pakistanis together",
-      "summary": "Pakistani song ‘Alfaaz’ has surpassed 100 million Spotify streams and topped the charts in India and Pakistan.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/how-a-pakistani-love-song-brought-indians-and-pakistanis-together?traffic_source=rss",
+      "title": "Pochettino makes worst Man Utd start in 105 years",
+      "summary": "Mauricio Pochettino became the first Manchester United manager in 105 years to lose his opening three league games.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/pochettino-makes-worst-man-utd-start-in-105-years?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-03T04:58:31+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796273882.jpg?resize=1920%2C1080&quality=80"
+      "published": "2026-12-03T04:58:07+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796273832.jpg?resize=1516%2C1080&quality=80"
     },
     {
       "title": "Trump condemns decision to strip John Wayne's name from California airport",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cbca/live/bc645de0-ee73-11f1-b90e-97940d1d4fba.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
