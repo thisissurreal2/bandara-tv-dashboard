@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T00:45:26.798016+00:00",
+  "updated_at": "2026-12-03T01:00:40.733586+00:00",
   "national": [
     {
       "title": "Fakta-fakta Gejolak Aksi 1 Desember di Kendari dan Papua",
@@ -18,22 +18,22 @@
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/03/kecelakaan-truk-terbalik-di-tol-jorr-1796258107728_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Enzo Fernandez dan Haaland bawa Manchester City menang 2-0 atas Leeds",
-      "summary": "Manchester City meraih kemenangan 2-0 saat menjamu Leeds United dalam lanjutan pekan ke-13 Liga Inggris 2026/2027 di ...",
-      "url": "https://www.antaranews.com/berita/5895139/enzo-fernandez-dan-haaland-bawa-manchester-city-menang-2-0-atas-leeds",
+      "title": "Polisi terapkan pasal pembunuhan berencana kepada ABH penganiaya siswi",
+      "summary": "Kepolisian Daerah Jawa Timur menerapkan pasal pembunuhan berencana terhadap empat anak yang berhadapan dengan hukum ...",
+      "url": "https://www.antaranews.com/berita/5895227/polisi-terapkan-pasal-pembunuhan-berencana-kepada-abh-penganiaya-siswi",
       "source": "ANTARA",
-      "published": "2026-12-02T22:19:07+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/03/1000094789.jpg"
+      "published": "2026-12-03T00:05:16+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/03/1745270.jpg"
     }
   ],
   "international": [
     {
-      "title": "David Hore awarded Victoria Cross for entering ‘intense enemy fire’ in Afghanistan to reach wounded soldier",
-      "summary": "Just six people have received the Victoria Cross for Australia since the award was created in 1991 Get our breaking news email , free app or daily news podcast David Hore has been named the latest recipient of the Victoria Cross, Australia’s highest military honour, for “the most conspicuous acts of gallantry in action in Afghanistan” in 2010, when he helped a fellow soldier during an enemy ambush. In a ceremony at the Australian War Memorial in Canberra, the governor general, Sam Mostyn, said King Charles had approved the Victoria Cross. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/03/david-hore-awarded-victoria-cross-afghanistan-soldier",
+      "title": "Victorian upper house MP touted as potential Labor leader sends missive to supporters on party’s ‘darkest hour’",
+      "summary": "Ryan Batchelor blames ‘policy mistakes, delivery failures’ for Labor’s crushing defeat in email Get our daily political email , free app or daily news podcast Ryan Batchelor, a Victorian Labor upper house MP touted as a potential party leader in a major break with tradition, has blamed policy mistakes and a failure to deliver for workers for its devastating election defeat. In an email to supporters on Thursday, Batchelor apologised for Saturday’s election result, which he described as the party’s “darkest hour”. With 80% of the vote counted, Labor has secured just two seats in the lower house – losing its status as the state’s main opposition party to the Greens – and six seats in the upper house. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/03/ryan-batchelor-email-to-supporters-victorian-labor-election-defeat",
       "source": "The Guardian",
-      "published": "2026-12-03T00:36:28+00:00",
-      "image": "https://i.guim.co.uk/img/media/585255f4418a94ca8210d5f3c03dff8100470067/0_0_5823_4658/master/5823.jpg?width=140&quality=85&auto=format&fit=max&s=72177141c225a7000d884c2b90df59ae"
+      "published": "2026-12-03T00:52:04+00:00",
+      "image": "https://i.guim.co.uk/img/media/074da7ab19b25c422c59c7857f5bb30283005c77/0_0_4397_3518/master/4397.jpg?width=140&quality=85&auto=format&fit=max&s=9f34a07d32f709a2bbfbbb6c02f41372"
     },
     {
       "title": "Judge dismisses Trump administration transgender sports case against Maine",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
