@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-03T19:15:34.938886+00:00",
+  "updated_at": "2026-12-03T19:30:33.608703+00:00",
   "national": [
     {
-      "title": "Senator AS Cecar CEO Nvidia soal Skandal Selingkuh dengan Mata-mata China",
-      "summary": "Senator AS mencecar CEO Nvidia, Jensen Huang, terkait hubungan dengan mata-mata China. Huang mengklaim tidak membocorkan informasi sensitif.",
-      "url": "https://news.detik.com/internasional/d-8782381/senator-as-cecar-ceo-nvidia-soal-skandal-selingkuh-dengan-mata-mata-china",
+      "title": "2 Siswa SMPN 23 Makassar Di-DO Usai Keroyok Teman Kelas",
+      "summary": "Siswa SMP Negeri 23 Makassar dianiaya oleh dua teman sekelasnya. Kedua pelaku di-drop out dari sekolah",
+      "url": "https://news.detik.com/berita/d-8782385/2-siswa-smpn-23-makassar-di-do-usai-keroyok-teman-kelas",
       "source": "Detik",
-      "published": "2026-12-03T18:11:17+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/24/jensen-huang-kembali-jadi-ceo-nvidia-megaspeed-masuk-daftar-hitam-as-1795502428770_169.jpeg?w=360&q=90"
+      "published": "2026-12-03T19:01:57+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/03/siswa-smp-negeri-23-makassar-berinisial-r-dianiaya-dua-temannya-f-dan-i-yang-kini-dikeluarkan-dari-sekolah-1796304592294_169.jpeg?w=360&q=90"
     },
     {
       "title": "Permudah Urus SIM, Layanan SINAR Korlantas Layani 2.560 Pemohon",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Home Office strips university of licence to sponsor international students",
-      "summary": "Buckinghamshire New University calls decision ‘unjustified’ as hundreds of students face upheaval A public university in England has been stripped of its ability to accept international students, forcing hundreds – including nurses training to work for the NHS – to move institutions. The Home Office announced on Thursday it had revoked Buckinghamshire New University’s licence to sponsor international students, meaning that it cannot recruit any new students from overseas and that those on courses extending into the next academic year will have to go elsewhere. Continue reading...",
-      "url": "https://www.theguardian.com/education/2026/dec/03/home-office-buckinghamshire-new-university-licence-international-students",
+      "title": "Bipartisan fury as senators grill Jensen Huang over affair with alleged Chinese spy and Nvidia chip smuggling – live",
+      "summary": "Both Republican and Democratic senators attacked Nvidia CEO while he dodged questions about security risks, his affairs, and his relationship with Donald Trump US lawmakers accuse Huang of lying about affair with alleged spy Sign up for the Breaking News US email The Senate banking hearing, where Jensen Huang is facing lawmakers for the first time publicly since he was reinstated as Nvidia CEO, has begun. Huang will be questioned about his relationship with a suspected Chinese asset, how Nvidia chips have ended up in China, and whether the company fully complied with US export controls. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-03T19:06:28+00:00",
-      "image": "https://i.guim.co.uk/img/media/25c801c6e5bc761daace7e19355f6e4228103b05/435_0_5031_4024/master/5031.jpg?width=140&quality=85&auto=format&fit=max&s=bccb5b3dfecaeb4c7a232da3e100a032"
+      "published": "2026-12-03T19:24:16+00:00",
+      "image": "https://i.guim.co.uk/img/media/40875d0d753d3e73a99f8b4a89eacc0a56d3257c/183_0_3446_2759/master/3446.jpg?width=140&quality=85&auto=format&fit=max&s=2c8930b862316dc119662970232dcc17"
+    },
+    {
+      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+      "summary": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-03T19:10:57+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd73/live/433764a0-ef4d-11f1-8981-7532b4bad465.jpg"
     },
     {
       "title": "Ethiopia’s PM Abiy Ahmed to become president amid constitutional overhaul",
@@ -42,19 +50,7 @@
       "source": "Al Jazeera",
       "published": "2026-12-03T19:04:01+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b119166-1796313446.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "China seeks to regulate relationships between humans and robots",
-      "summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
-      "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-03T18:53:03+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/412f/live/58e4c990-ef35-11f1-a793-e34931e6e386.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
