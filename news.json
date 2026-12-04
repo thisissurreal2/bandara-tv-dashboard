@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-04T06:00:42.090746+00:00",
+  "updated_at": "2026-12-04T06:15:27.651032+00:00",
   "national": [
+    {
+      "title": "Daftar Nama Warga Sulsel Korban Tewas Kerusuhan Wamena Papua",
+      "summary": "Pemprov Sulsel berkoordinasi dengan TNI AU untuk memulangkan 14 jenazah korban kerusuhan Wamena. 68 anggota keluarga juga akan dipulangkan.",
+      "url": "https://www.cnnindonesia.com/nasional/20261204125457-20-1434940/15-warga-sulsel-tewas-imbas-kerusuhan-di-wamena-papua",
+      "source": "CNN Indonesia",
+      "published": "2026-12-04T06:09:22+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2024/02/04/ilustrasi-korban-tewas_169.jpeg?w=360&q=90"
+    },
     {
       "title": "KKP Perkuat Kemitraan Kampung Nelayan Merah Putih & Industri Tuna Sulawesi",
       "summary": "Kementerian Kelautan Perikanan dorong Kampung Nelayan Merah Putih di Sulawesi untuk masuk rantai pasok industri tuna ekspor, tingkatkan mutu dan akses pasar.",
@@ -10,20 +18,12 @@
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/04/kkp-perkuat-kemitraan-kampung-nelayan-merah-putih-industri-tuna-sulawesi-1796363846220.jpeg?w=360&q=90"
     },
     {
-      "title": "Mabes Polri: 62 Orang Meninggal Dunia Akibat Kerusuhan Papua",
-      "summary": "Data Mabes Polri hingga Jumat ini, 62 orang meninggal dunia akibat kerusuhan di Papua. Korban jiwa terbanyak ada di Wamena, dengan 39 korban tewas.",
-      "url": "https://www.cnnindonesia.com/nasional/20261204124403-20-1434938/mabes-polri-62-orang-meninggal-dunia-akibat-kerusuhan-papua",
-      "source": "CNN Indonesia",
-      "published": "2026-12-04T05:49:02+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/11/26/kadiv-humas-polri-irjen-pol-johnny-eddizon-isir-1795675767301_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Menko Pangan laporkan progres pembangunan PSEL kepada Presiden",
-      "summary": "Menteri Koordinator (Menko) Bidang Pangan Zulkifli Hasan (Zulhas) melaporkan kepada Presiden Prabowo Subianto ...",
-      "url": "https://www.antaranews.com/berita/5898043/menko-pangan-laporkan-progres-pembangunan-psel-kepada-presiden",
+      "title": "Luhut sebut ekonomi 8 persen tak sulit jika maksimalkan SDA-teknologi",
+      "summary": "Ketua Dewan Ekonomi Nasional (DEN) Luhut Binsar Pandjaitan menilai, Indonesia dapat mencapai pertumbuhan ekonomi hingga ...",
+      "url": "https://www.antaranews.com/berita/5898231/luhut-sebut-ekonomi-8-persen-tak-sulit-jika-maksimalkan-sda-teknologi",
       "source": "ANTARA",
-      "published": "2026-12-04T03:19:53+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/04/1000236263_1.jpg"
+      "published": "2026-12-04T05:28:04+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/04/WhatsApp-Image-2026-12-04-at-12.57.04.jpeg"
     }
   ],
   "international": [
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/11fe/live/1b067cc0-ef78-11f1-99a1-253766e7ad8b.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
