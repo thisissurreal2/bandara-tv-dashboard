@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T19:00:43.336631+00:00",
+  "updated_at": "2026-12-04T19:13:25.575826+00:00",
   "national": [
     {
       "title": "Fraksi PAN Ikut Keputusan Prabowo soal Dukungan Cawapres",
@@ -10,12 +10,12 @@
       "image": "https://akcdn.detik.net.id/visual/2014/10/07/d79d57e4-bc01-4010-aea8-55a519a24921_169.jpg?w=360&q=90"
     },
     {
-      "title": "Jerman Pastikan Tak Terdampak Risiko Radiasi Usai Pusat Nuklir Rusia Terbakar",
-      "summary": "Kementerian Lingkungan Hidup Jerman menyatakan tidak ada bahaya bagi masyarakat setelah kebakaran di pusat penelitian nuklir Rusia. Pemantauan terus dilakukan.",
-      "url": "https://news.detik.com/internasional/d-8783963/jerman-pastikan-tak-terdampak-risiko-radiasi-usai-pusat-nuklir-rusia-terbakar",
+      "title": "Gunung Marapi Erupsi, Warga Bantaran Sungai Diimbau Waspada Banjir Lahar",
+      "summary": "Gunung Marapi di Sumatera Barat erupsi pada 4 Desember 2026. Warga diimbau waspada terhadap potensi banjir lahar dalam radius 3 km dari kawah.",
+      "url": "https://news.detik.com/berita/d-8783970/gunung-marapi-erupsi-warga-bantaran-sungai-diimbau-waspada-banjir-lahar",
       "source": "Detik",
-      "published": "2026-12-04T17:16:26+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2023/08/01/ilustrasi-terbentuknya-jamur-raksasa-saat-bom-nuklir-meledak_169.jpeg?w=360&q=90"
+      "published": "2026-12-04T18:15:24+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2025/07/18/gunung-marapi-erupsi-foto-istimewa-1752843745065_169.jpeg?w=360&q=90"
     },
     {
       "title": "Menag imbau umat beragama redam ketegangan di Sultra dan Papua",
@@ -32,8 +32,16 @@
       "summary": "Trump's former national security adviser is sentenced to six months in prison.",
       "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-04T18:54:42+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e8f6/live/d2994160-f013-11f1-b798-c3540079c0bd.jpg"
+      "published": "2026-12-04T19:07:37+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c25/live/524418d0-f015-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
+      "title": "US judge says Kennedy Center can close in bump for Trump",
+      "summary": "Renovation of performing arts venue one of several efforts Trump has made to transform US capital in his likeness.",
+      "url": "https://www.aljazeera.com/news/2026/12/4/us-judge-says-kennedy-center-can-close-in-bump-for-trump?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-04T18:53:21+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b13009c-1796407452.jpg?resize=1920%2C1440"
     },
     {
       "title": "John Bolton sentenced to six months in prison for mishandling classified information",
@@ -42,19 +50,7 @@
       "source": "The Guardian",
       "published": "2026-12-04T18:51:00+00:00",
       "image": "https://i.guim.co.uk/img/media/b386d977c504dc6a8e226f4006eb4d40deaf73c1/0_52_2155_1722/master/2155.jpg?width=140&quality=85&auto=format&fit=max&s=92ce5f486b519161faf70d4ca97c03bc"
-    },
-    {
-      "title": "Trump ex-national security adviser Bolton sentenced to six months in prison",
-      "summary": "Top Trump critic, who served in president's first term, pleaded guilty to mishandling classified info in June.",
-      "url": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-04T18:31:20+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b13086e-1796409454.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
