@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-04T02:30:45.119005+00:00",
+  "updated_at": "2026-12-04T02:45:28.373658+00:00",
   "national": [
+    {
+      "title": "Pembakaran Polres Bengkayang Diduga Dipicu Penindakan Emas Ilegal",
+      "summary": "Aksi pembakaran Polres Bengkayang dipicu protes terhadap penindakan hukum perdagangan emas ilegal. Polda Kalbar berupaya memulihkan keamanan dan ketertiban.",
+      "url": "https://www.cnnindonesia.com/nasional/20261204091240-12-1434831/pembakaran-polres-bengkayang-diduga-dipicu-penindakan-emas-ilegal",
+      "source": "CNN Indonesia",
+      "published": "2026-12-04T02:34:07+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2021/07/19/ilustrasi-kebakaran-3_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Andra Soni Siapkan 1.001 Pasar Malam di Banten untuk Gerakkan Ekonomi Warga",
       "summary": "Gubernur Banten Andra Soni rencanakan program 1.001 pasar malam untuk dorong ekonomi akar rumput. Optimalkan interaksi pedagang dan konsumen.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-04T02:27:20+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/04/17/gubernur-banten-andra-soni-dok-istimewa-1776397707621_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Amran Ungkap Persiapan Khusus Jelang Pemilihan Wapres di MPR",
-      "summary": "Menteri Pertanian Andi Amran Sulaiman mempersiapkan pemilihan wapres 2026 dengan berdoa. Ia juga merencanakan pembangunan masjid dan fasilitas pendidikan.",
-      "url": "https://www.cnnindonesia.com/nasional/20261204084048-32-1434825/amran-ungkap-persiapan-khusus-jelang-pemilihan-wapres-di-mpr",
-      "source": "CNN Indonesia",
-      "published": "2026-12-04T02:14:03+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/02/pertemuan-pimpinan-mpr-dengan-calon-wakil-presiden-1796207485189_169.jpeg?w=360&q=90"
     },
     {
       "title": "Keterbukaan informasi harus sejalan dengan perlindungan hak cipta",
@@ -28,15 +28,15 @@
   ],
   "international": [
     {
-      "title": "Canada’s controversial bill to fast-track projects clears House of Commons",
-      "summary": "The vote came hours after Carney unveiled a climate plan and conceded Canada would miss its 2030 emissions target.",
-      "url": "https://www.aljazeera.com/news/2026/12/4/canadas-controversial-bill-to-fast-track-projects-clears-house-of-commons?traffic_source=rss",
+      "title": "Salvadoran troops in Haiti seize critical infrastructure from gangs",
+      "summary": "Salvadoran forces help local units to capture a power facility and coastguard headquarters in a gang-controlled area.",
+      "url": "https://www.aljazeera.com/news/2026/12/4/salvadoran-troops-in-haiti-seize-critical-infrastructure-from-gangs?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-04T02:03:44+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1203b4bc-1796342708.jpg?resize=1920%2C1440"
+      "published": "2026-12-04T02:23:24+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-03T212335Z_639820711_RC2L0PA0YMOJ_RTRMADP_3_HAITI-VIOLENCE-1796342565.jpg?resize=1920%2C1440"
     },
     {
-      "title": "Number of billionaires hits record high, report says",
+      "title": "Number of billionaires hits record high, banking giant says",
       "summary": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
       "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/7d94a001b03b68bf0cb99e06e5094af986fd33cf/421_0_4165_3333/master/4165.jpg?width=140&quality=85&auto=format&fit=max&s=7543fc9a1d68b0482fa3769b04ab2935"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
