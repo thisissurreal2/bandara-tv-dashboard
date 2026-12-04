@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-04T02:45:28.373658+00:00",
+  "updated_at": "2026-12-04T03:00:43.631822+00:00",
   "national": [
     {
-      "title": "Pembakaran Polres Bengkayang Diduga Dipicu Penindakan Emas Ilegal",
-      "summary": "Aksi pembakaran Polres Bengkayang dipicu protes terhadap penindakan hukum perdagangan emas ilegal. Polda Kalbar berupaya memulihkan keamanan dan ketertiban.",
-      "url": "https://www.cnnindonesia.com/nasional/20261204091240-12-1434831/pembakaran-polres-bengkayang-diduga-dipicu-penindakan-emas-ilegal",
-      "source": "CNN Indonesia",
-      "published": "2026-12-04T02:34:07+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2021/07/19/ilustrasi-kebakaran-3_169.jpeg?w=360&q=90"
+      "title": "Bank Banten Resmi Kelola Kas Umum Daerah Kota Cilegon",
+      "summary": "Bank Banten resmi kelola RKUD Kota Cilegon dan APBD, termasuk gaji ASN mulai 2027. Kerja sama ini diharapkan meningkatkan kesejahteraan masyarakat.",
+      "url": "https://news.detik.com/berita/d-8782623/bank-banten-resmi-kelola-kas-umum-daerah-kota-cilegon",
+      "source": "Detik",
+      "published": "2026-12-04T02:57:18+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/04/07/wali-kota-cilegon-robinsar-1775539480151_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Andra Soni Siapkan 1.001 Pasar Malam di Banten untuk Gerakkan Ekonomi Warga",
-      "summary": "Gubernur Banten Andra Soni rencanakan program 1.001 pasar malam untuk dorong ekonomi akar rumput. Optimalkan interaksi pedagang dan konsumen.",
-      "url": "https://news.detik.com/berita/d-8782600/andra-soni-siapkan-1-001-pasar-malam-di-banten-untuk-gerakkan-ekonomi-warga",
-      "source": "Detik",
-      "published": "2026-12-04T02:27:20+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/04/17/gubernur-banten-andra-soni-dok-istimewa-1776397707621_169.jpeg?w=360&q=90"
+      "title": "TP PKK Bantu Warga Riau Pulihkan Penglihatan lewat Operasi Katarak",
+      "summary": "TP PKK menggelar operasi katarak di RSUD Arifin Achmad, Riau, untuk 131 warga dalam rangka memperingati Hari Ibu dan mendukung kesehatan masyarakat.",
+      "url": "https://www.cnnindonesia.com/nasional/20261204093553-25-1434841/tp-pkk-bantu-warga-riau-pulihkan-penglihatan-lewat-operasi-katarak",
+      "source": "CNN Indonesia",
+      "published": "2026-12-04T02:46:53+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/04/kemendagri-1796351662209_169.jpeg?w=360&q=90"
     },
     {
       "title": "Keterbukaan informasi harus sejalan dengan perlindungan hak cipta",
@@ -52,9 +52,5 @@
       "image": "https://i.guim.co.uk/img/media/7d94a001b03b68bf0cb99e06e5094af986fd33cf/421_0_4165_3333/master/4165.jpg?width=140&quality=85&auto=format&fit=max&s=7543fc9a1d68b0482fa3769b04ab2935"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
