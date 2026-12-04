@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-12-04T08:15:31.260920+00:00",
+  "updated_at": "2026-12-04T08:30:37.495167+00:00",
   "national": [
     {
-      "title": "Total 64 Orang Meninggal Imbas Kerusuhan di Kendari dan Papua",
-      "summary": "Total 64 orang meninggal akibat gejolak di Papua yang berawal dari penyerangan asrama mahasiswa Nduga di Kendari dan penyebaran berita hoaks yang menyertainya.",
-      "url": "https://www.cnnindonesia.com/nasional/20261204143731-20-1435033/total-64-orang-meninggal-imbas-kerusuhan-di-kendari-dan-papua",
+      "title": "Saksi Ungkap Gaji Ma'ruf Cahyono Rp 4,8 M Selama Jadi Sekjen MPR 2016-2023",
+      "summary": "Saksi mengungkap total gaji yang diterima Ma'ruf Cahyono selama menjabat Sekjen MPR sejak 2016 sampai 2023 mencapai Rp 4,8 miliar.",
+      "url": "https://news.detik.com/berita/d-8783219/saksi-ungkap-gaji-maruf-cahyono-rp-4-8-m-selama-jadi-sekjen-mpr-2016-2023",
+      "source": "Detik",
+      "published": "2026-12-04T08:28:30+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/04/sidang-kasus-dugaan-gratifikasi-eks-sekjen-mpr-maruf-cahyono-1796367292878_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Viral Kawin Tangkap Siswi SMK di Sumba Barat Daya, 4 Pria Diringkus",
+      "summary": "Polisi menangkap empat pria terduga pelaku kawin tangkap terhadap siswi SMK di Sumba Barat Daya. Mereka kini menjalani pemeriksaan intensif.",
+      "url": "https://www.cnnindonesia.com/nasional/20261204132912-12-1434969/viral-kawin-tangkap-siswi-smk-di-sumba-barat-daya-4-pria-diringkus",
       "source": "CNN Indonesia",
-      "published": "2026-12-04T08:11:31+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/04/warga-pendatang-di-wamena-mengungsi-dikawal-aparat-1796367050718_169.jpeg?w=360&q=90"
+      "published": "2026-12-04T08:27:50+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2023/05/30/ilustrasi-penculikan-1_169.jpeg?w=360&q=90"
     },
     {
       "title": "Airlangga pastikan tak ada tambahan anggaran subsidi energi di 2026",
@@ -16,14 +24,6 @@
       "source": "ANTARA",
       "published": "2026-12-04T07:37:45+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/04/konferensi-pers-pertemuan-tingkat-menteri-cpopc-ke-14-2921619.jpg"
-    },
-    {
-      "title": "286 KK di Pandeglang Terdampak Puting Beliung, Bupati Instruksikan Beri Bantuan",
-      "summary": "Bencana angin puting beliung di Pandeglang merusak 80 rumah dan berdampak pada 286 KK. Bupati Dewi Setiyani perintahkan BPBD untuk segera memberikan bantuan.",
-      "url": "https://news.detik.com/berita/d-8783038/286-kk-di-pandeglang-terdampak-puting-beliung-bupati-instruksikan-beri-bantuan",
-      "source": "Detik",
-      "published": "2026-12-04T07:05:32+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/04/rumah-rusak-terdampak-puting-beliung-di-pandeglang-1796367911808_169.webp?w=360&q=90"
     }
   ],
   "international": [
@@ -36,12 +36,12 @@
       "image": "https://i.guim.co.uk/img/media/c87f0fba296881dab8cedfd1747b9d7f934c5248/141_0_3786_3030/master/3786.jpg?width=140&quality=85&auto=format&fit=max&s=37865ac2347b78318bda9ec1ea1dbd35"
     },
     {
-      "title": "Where Soviet tanks once rolled, Uzbekistan and Afghanistan forge new ties",
-      "summary": "Uzbekistan and the Taliban build pragmatic ties through trade and diplomacy, but water disputes could unravel.",
-      "url": "https://www.aljazeera.com/news/2026/12/4/where-soviet-tanks-once-rolled-uzbekistan-and-afghanistan-forge-new-ties?traffic_source=rss",
+      "title": "Indonesian police report at least 62 people killed in Papua unrest",
+      "summary": "Separatist violence and rioting flaring in the annexed region after independence rallies confronted by security forces.",
+      "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-04T07:36:12+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Afghans-at-a-medical-center-in-the-Airitom-free-trade-zone-in-southern-Uzbekistan-1-1796300287.jpg?resize=1920%2C1440"
+      "published": "2026-12-04T07:57:49+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b102e900cde-1796222608.jpg?resize=1920%2C1440"
     },
     {
       "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51aa/live/76e34c10-efb6-11f1-a094-5fdc692f3e33.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
