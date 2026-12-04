@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T20:30:37.107182+00:00",
+  "updated_at": "2026-12-04T20:45:26.213162+00:00",
   "national": [
     {
       "title": "Patroli di Kampung Bahari Jakut, Polisi Temukan 2 Pria Positif Sabu",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-04T20:13:49+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c25/live/524418d0-f015-11f1-99b6-a35a62fa4264.jpg"
+      "title": "Mosquitoes swarm Khartoum as authorities step up control campaigns",
+      "summary": "War-damaged infrastructure and inadequate sanitation fuel the spread of mosquito-borne diseases in Khartoum.",
+      "url": "https://www.aljazeera.com/news/2026/12/4/mosquitoes-swarm-khartoum-as-authorities-step-up-control-campaigns?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-04T20:33:25+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1313bd56e69-1796412349.jpg?resize=1920%2C1440"
     },
     {
       "title": "Trump says order allowing Kennedy Center to close for two-year renovation is ‘a big win’ – US politics live",
       "summary": "President says renovations will only begin once administration and others involved ‘are given recognition’ but judge upheld earlier injunction blocking adding Trump’s name Huang Senate hearing exposes Republicans’ growing rift with Trump Democratic voters on Schumer’s re-election as Senate majority leader: ‘We feel so betrayed’ Sign up for the Breaking News US email John Bolton, Trump’s former national security adviser in his first term, has arrived at federal court in Maryland for his sentencing after pleading guilty to mishandling classified information from his time in the administration. Bolton, 78, was accused of using a personal email address and messaging app to share more than 1,000 pages of diary-style notes containing national security information with two close relatives who did not have security clearance. The relatives were later revealed to be his wife and daughter. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-04T20:10:44+00:00",
+      "published": "2026-12-04T20:25:55+00:00",
       "image": "https://i.guim.co.uk/img/media/3da7b5df81965e5d2d2c1450d360acdb62418cda/651_0_6983_5587/master/6983.jpg?width=140&quality=85&auto=format&fit=max&s=95eb4629fa0d6ce957af37709390eabe"
     },
     {
-      "title": "Iran seeks collective cooperation as it hosts ECO summit months into war",
-      "summary": "Senior officials from 10 nations convene in Tehran amid conflict, sanctions, inflation and a naval blockade by the US.",
-      "url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-04T20:05:19+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b12c35f-1796391775.jpg?resize=1920%2C1440"
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-04T20:13:49+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c25/live/524418d0-f015-11f1-99b6-a35a62fa4264.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
