@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-04T09:00:44.938086+00:00",
+  "updated_at": "2026-12-04T09:01:12.287023+00:00",
   "national": [
     {
-      "title": "Daftar Wilayah 64 Korban Tewas Buntut Kerusuhan di Kendari dan Papua",
+      "title": "Daftar 64 Korban Tewas Buntut Kerusuhan di Kendari dan Papua",
       "summary": "Polisi merilis daftar korban meninggal terkait gejolak keamanan di wilayah Papua yang disebabkan oleh penyerangan asrama mahasiswa Nduga di Kendari.",
-      "url": "https://www.cnnindonesia.com/nasional/20261204152452-20-1435053/daftar-wilayah-64-korban-tewas-buntut-kerusuhan-di-kendari-dan-papua",
+      "url": "https://www.cnnindonesia.com/nasional/20261204152452-20-1435053/daftar-64-korban-tewas-buntut-kerusuhan-di-kendari-dan-papua",
       "source": "CNN Indonesia",
       "published": "2026-12-04T08:56:08+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/04/warga-pendatang-di-wamena-mengungsi-dikawal-aparat-1796367050853_169.jpeg?w=360&q=90"
@@ -32,7 +32,7 @@
       "summary": "A key research facility in the closed town of Sarov has reported an accident, but local officials say there is no cause for concern.",
       "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-04T08:49:43+00:00",
+      "published": "2026-12-04T09:00:43+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d797/live/d1c5b040-efbc-11f1-a716-1bf9cf1a0445.jpg"
     },
     {
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-06-12T171504Z_1584339489_RC2HSLA7SZWO_RTRMADP_3_PEOPLE-DAVID-BECKHAM-STAR-1796371795.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
