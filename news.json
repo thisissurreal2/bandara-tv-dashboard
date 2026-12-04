@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-12-04T16:15:28.867536+00:00",
+  "updated_at": "2026-12-04T16:30:36.172489+00:00",
   "national": [
     {
-      "title": "Anggota Komisi II DPR Usul Perpanjangan Masa Jabatan DPRD Hingga 2031",
-      "summary": "Anggota DPR dari Fraksi Golkar usulkan perpanjangan masa jabatan anggota DPRD hingga 2031 setelah putusan MK. Ini juga berlaku untuk kepala daerah.",
-      "url": "https://www.cnnindonesia.com/nasional/20261204180801-32-1435129/anggota-komisi-ii-dpr-usul-perpanjangan-masa-jabatan-dprd-hingga-2031",
+      "title": "Polisi Tetapkan 6 Tersangka Kasus Kerusuhan di Sorong Papua Barat Daya",
+      "summary": "Polda Papua Barat Daya menetapkan enam tersangka kerusuhan di Sorong. Kapolda menyebut hoaks sebagai pemicu dan akan tingkatkan patroli siber untuk mencegahnya.",
+      "url": "https://www.cnnindonesia.com/nasional/20261204231209-32-1435219/polisi-tetapkan-6-tersangka-kasus-kerusuhan-di-sorong-papua-barat-daya",
       "source": "CNN Indonesia",
-      "published": "2026-12-04T16:10:56+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2024/08/16/sidang-pembuktian-sengketa-pileg-2024-4_169.jpeg?w=360&q=90"
+      "published": "2026-12-04T16:16:07+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2021/09/08/ilustrasi-tindakan-kriminal-5_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "2 Penyebar Hoaks Picu Kerusuhan Papua Ditangkap di Bekasi dan Jaksel",
+      "summary": "Polisi menangkap JF dan RV, tersangka penyebar hoax yang memicu kerusuhan mahasiswa Papua. Mereka ditangkap di Bekasi dan Jakarta.",
+      "url": "https://news.detik.com/berita/d-8783939/2-penyebar-hoaks-picu-kerusuhan-papua-ditangkap-di-bekasi-dan-jaksel",
+      "source": "Detik",
+      "published": "2026-12-04T16:14:17+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/03/dikawal-tni-warga-wamena-tinggalkan-rumah-imbas-kericuhan-1796272017624_169.jpeg?w=360&q=90"
     },
     {
       "title": "Menag imbau umat beragama redam ketegangan di Sultra dan Papua",
@@ -16,17 +24,25 @@
       "source": "ANTARA",
       "published": "2026-12-04T15:45:55+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/10/12/1000185347.jpg"
-    },
-    {
-      "title": "Pria Mabuk Ditangkap Hendak Perkosa Penjaga Warung di Tangsel",
-      "summary": "Peristiwa bermula saat pelaku datang ke warung korban untuk membeli rokok. Korban mencium bau minuman keras dari mulut pelaku dan sempat mengusirnya.",
-      "url": "https://news.detik.com/berita/d-8783926/pria-mabuk-ditangkap-hendak-perkosa-penjaga-warung-di-tangsel",
-      "source": "Detik",
-      "published": "2026-12-04T15:45:23+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2022/12/02/ilustrasi-pemerkosaan-1_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
+    {
+      "title": "Trump continues to defend Jensen Huang after senators accuse Nvidia CEO of lying to Congress – US politics live",
+      "summary": "Chief executive failed to satisfy senators over affairs and chip smuggling as Democrats suggested the Trump administration turned a blind eye to issues Huang Senate hearing exposes Republicans’ growing rift with Trump Democratic voters on Schumer’s re-election as Senate majority leader: ‘We feel so betrayed’ Sign up for the Breaking News US email John Bolton, Trump’s former national security adviser in his first term, has arrived at federal court in Maryland for his sentencing after pleading guilty to mishandling classified information from his time in the administration. Bolton, 78, was accused of using a personal email address and messaging app to share more than 1,000 pages of diary-style notes containing national security information with two close relatives who did not have security clearance. The relatives were later revealed to be his wife and daughter. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
+      "source": "The Guardian",
+      "published": "2026-12-04T16:23:38+00:00",
+      "image": "https://i.guim.co.uk/img/media/257842bce227436374f326ab4e2d3a0e8229a6ac/449_0_4640_3712/master/4640.jpg?width=140&quality=85&auto=format&fit=max&s=5341baa1992c0c1a6051cb298a0c5406"
+    },
+    {
+      "title": "‘Nobody cared about him’: Trump hedges on signing new Epstein files bill",
+      "summary": "The US president says he has no ties to Epstein as he weighs signing a measure that would give victims more leverage.",
+      "url": "https://www.aljazeera.com/news/2026/12/4/nobody-cared-about-him-trump-hedges-on-signing-new-epstein-files-bill?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-04T16:13:27+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b12df64-1796398948.jpg?resize=1920%2C1440"
+    },
     {
       "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
       "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
@@ -34,27 +50,7 @@
       "source": "BBC",
       "published": "2026-12-04T16:09:39+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg"
-    },
-    {
-      "title": "Five killed in fire at Russian nuclear research centre",
-      "summary": "Facility in Nizhny Novgorod region says emergency incident poses no danger to the environment or public Five ⁠people have died ⁠in a fire at a nuclear research centre in Russia’s central Nizhny ⁠Novgorod region, emergency services have said. The emergency situations ‌ministry said there was no threat to the public or environment from the incident. The Russian ​Federal Nuclear Centre said investigators had attributed the fire to ​a powder charge at a manufacturing facility for conventional ammunition that had spontaneously detonated and that the incident had been contained. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
-      "source": "The Guardian",
-      "published": "2026-12-04T16:07:39+00:00",
-      "image": "https://i.guim.co.uk/img/media/8af18a1211c1e28872163b467da5d17ff125ba4c/519_0_4371_3497/master/4371.jpg?width=140&quality=85&auto=format&fit=max&s=da8c26ce262d66f111eec1762963af0f"
-    },
-    {
-      "title": "Eisenkot’s party insists Netanyahu must go as Israeli PM offers concessions",
-      "summary": "Yashar leader Gadi Eisenkot hints he's close to forming a gov't without Netanyahu, says he'll have 'good news' in days.",
-      "url": "https://www.aljazeera.com/news/2026/12/4/eisenkots-party-insists-netanyahu-must-go-as-israeli-pm-offers-concessions?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-04T15:55:12+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b12d26409-1796395620.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
