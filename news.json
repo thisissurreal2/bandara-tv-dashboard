@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T05:00:51.686091+00:00",
+  "updated_at": "2026-12-04T05:15:29.668224+00:00",
   "national": [
     {
       "title": "Viral 2 Siswa SMP di Polman Subar Mesum di Kelas dan Ditonton Teman",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
-      "title": "Ex-husband and in-laws of HK influencer Abby Choi found guilty of murder",
-      "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the grisly nature of her death.",
-      "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
+      "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
+      "summary": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
+      "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-04T04:38:48+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c48f/live/251f4960-eefd-11f1-a5b4-fff2d6983830.jpg"
+      "published": "2026-12-04T05:10:30+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/11fe/live/1b067cc0-ef78-11f1-99a1-253766e7ad8b.jpg"
     },
     {
-      "title": "Man shot dead at suburban Sydney pub",
-      "summary": "Man who was found with gunshot wounds at Canley hotel in Sydney’s south-west pronounced dead at the scene by paramedics Get our breaking news email , free app or daily news podcast A man has been shot dead at a suburban Sydney pub at lunchtime. Emergency services received reports of gunshots in south-west Sydney’s Canley hotel about noon on Friday. A man was discovered with gunshot wounds before paramedics pronounced him dead at the scene. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/04/sydney-pub-shooting-canley-heights-man-shot-dead-ntwnfb",
+      "title": "‘Setting the agenda’: Meloni to welcome Le Pen and Abascal at meeting of Europe’s aspiring far right",
+      "summary": "Gathering in Rome allows Italian PM to position herself as a unifying figure of various political factions ahead of series of key elections All roads lead to Rome for European far-right leaders – including France’s Marine Le Pen and Spain’s Santiago Abascal – as they gather in the Italian capital from Friday for Atreju, the annual political festival organised by Giorgia Meloni’s Brothers of Italy. Entitled Il futuro ci chiama ancora (The future still calls us), this year’s 10-day event will take place at Circo Massimo, the ancient Roman chariot-racing track, where between debates, guests will be able to ice-skate, drink mulled wine and browse stalls selling Nativity figurines. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/04/giorgia-meloni-welcomes-marine-le-pen-meeting-europe-aspiring-far-right",
       "source": "The Guardian",
-      "published": "2026-12-04T04:36:55+00:00",
-      "image": "https://i.guim.co.uk/img/media/b8762dae5231e2d59dc808bf0e1fb66f3fc8ec77/531_0_7857_6286/master/7857.jpg?width=140&quality=85&auto=format&fit=max&s=5efe417eb8dbf339b1ff91f5a0794b0d"
+      "published": "2026-12-04T05:00:37+00:00",
+      "image": "https://i.guim.co.uk/img/media/b500dde64d04449e69615e41f28f1d373bb9f820/114_0_3605_2884/master/3605.jpg?width=140&quality=85&auto=format&fit=max&s=e46e23100d88b4f30a4b2a754756e934"
     },
     {
-      "title": "AI enables mass surveillance and profiling of the public, study warns",
-      "summary": "AI agents are eroding 'practical obscurity' that made mass surveillance impractical in the past, researchers say.",
-      "url": "https://www.aljazeera.com/economy/2026/12/4/ai-enables-mass-surveillance-and-profiling-of-the-public-study-warns?traffic_source=rss",
+      "title": "Taybeh lights Christmas tree days after Israeli settlers torch church",
+      "summary": "Taybeh, the only entirely Christian village in the occupied West Bank, put on a Christmas tree-lighting event.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/taybeh-lights-christmas-tree-days-after-israeli-settlers-torch-church?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-04T04:20:32+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2307446459-1796345582_2d79cf-1796346301.jpg?resize=1200%2C630&quality=80"
+      "published": "2026-12-04T04:36:06+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796358944.jpg?resize=1620%2C1080&quality=80"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: TimeoutError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
