@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T17:15:26.857705+00:00",
+  "updated_at": "2026-12-04T17:30:35.263069+00:00",
   "national": [
     {
       "title": "Kericuhan di Papua Rusak 277 Bangunan-118 Kendaraan, Kondisi Mulai Terkendali",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Vance faces scrutiny over role in Huang’s return as Nvidia CEO",
-      "summary": "US vice-president reached out to Huang to help quell Nvidia board’s fears about CEO being national security risk What’s next for Nvidia and its beleaguered CEO Jensen Huang? JD Vance is facing growing scrutiny over the role he played in the return of Jensen Huang as Nvidia CEO after key details emerged during a bruising Senate hearing . The US vice-president reached out to Huang on behalf of the administration to help quell the Nvidia board of directors’ fears about Huang being a national security risk, Huang testified, after it was revealed the tech executive had an extramarital affair with a woman suspected of being a Chinese spy. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/04/vance-jensen-huang-nvidia-senate",
+      "title": "Jet drops leaflets over Havana that call for free elections in Cuba",
+      "summary": "President Miguel Diaz-Canal decried the incident as 'escalating aggression against Cuba'.",
+      "url": "https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-04T17:14:47+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261104__D6FY7KG__v1__HighRes__CubaEconomyPetrol-1796401238.jpg?resize=1920%2C1440"
+    },
+    {
+      "title": "Last-minute scramble to inject more AI policies into Burnham’s 10-year plan",
+      "summary": "Issue rises to top of government agenda as king calls for ‘real, responsible urgency’ at palace event with tech leaders Government officials are scrambling to update Andy Burnham’s 10-year plan to include more policy on artificial intelligence after a week in which the prime minister warned the world was at a “tipping point” on AI safety and King Charles said we had “little time to lose”. Sources have told the Guardian those close to the drafting process have been adding in last-minute changes to boost the government’s policies, particularly when it comes to building domestic AI capability in the UK. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace",
       "source": "The Guardian",
-      "published": "2026-12-04T16:57:13+00:00",
-      "image": "https://i.guim.co.uk/img/media/d9c3cbbd1a828cf005f995eed4711ef9ddffbf97/463_0_4641_3712/master/4641.jpg?width=140&quality=85&auto=format&fit=max&s=48241abd3e0085291975263a02efc381"
+      "published": "2026-12-04T17:12:59+00:00",
+      "image": "https://i.guim.co.uk/img/media/0479c38bf4febcfb1e54381c0f744217fd1635e6/377_0_3776_3020/master/3776.jpg?width=140&quality=85&auto=format&fit=max&s=7f778f65270b6d667e6d0a4ede924ef9"
     },
     {
       "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
@@ -42,18 +50,10 @@
       "source": "BBC",
       "published": "2026-12-04T16:52:39+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee7a/live/ef82a0e0-efc4-11f1-a716-1bf9cf1a0445.jpg"
-    },
-    {
-      "title": "NSA releases unprecedented alert about cyber security",
-      "summary": "The US NSA has issued a rare warning to national security-linked companies to upgrade their encryption systems NOW.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/nsa-releases-unprecedented-alert-about-cyber-security?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-04T16:44:09+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-5-1796402602.png?resize=1920%2C1080&quality=80"
     }
   ],
   "feed_warnings": [
-    "Detik: TimeoutError",
+    "Detik: URLError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
