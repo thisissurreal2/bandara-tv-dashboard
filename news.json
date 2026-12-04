@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-04T16:30:36.172489+00:00",
+  "updated_at": "2026-12-04T16:45:29.690544+00:00",
   "national": [
     {
-      "title": "Polisi Tetapkan 6 Tersangka Kasus Kerusuhan di Sorong Papua Barat Daya",
-      "summary": "Polda Papua Barat Daya menetapkan enam tersangka kerusuhan di Sorong. Kapolda menyebut hoaks sebagai pemicu dan akan tingkatkan patroli siber untuk mencegahnya.",
-      "url": "https://www.cnnindonesia.com/nasional/20261204231209-32-1435219/polisi-tetapkan-6-tersangka-kasus-kerusuhan-di-sorong-papua-barat-daya",
+      "title": "Puan Minta Masyarakat Tahan Diri Soal Kerusuhan di Kendari dan Papua",
+      "summary": "Ketua DPR Puan Maharani minta semua pihak menahan diri dan tidak percaya hoaks terkait kerusuhan di Papua. Dialog diharapkan untuk mencegah perpecahan.",
+      "url": "https://www.cnnindonesia.com/nasional/20261204153429-20-1435057/puan-minta-masyarakat-tahan-diri-soal-kerusuhan-di-kendari-dan-papua",
       "source": "CNN Indonesia",
-      "published": "2026-12-04T16:16:07+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2021/09/08/ilustrasi-tindakan-kriminal-5_169.jpeg?w=360&q=90"
+      "published": "2026-12-04T16:30:14+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/10/rapat-paripurna-pembukaan-masa-sidang-1794294204936_169.jpeg?w=360&q=90"
     },
     {
       "title": "2 Penyebar Hoaks Picu Kerusuhan Papua Ditangkap di Bekasi dan Jaksel",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Trump continues to defend Jensen Huang after senators accuse Nvidia CEO of lying to Congress – US politics live",
-      "summary": "Chief executive failed to satisfy senators over affairs and chip smuggling as Democrats suggested the Trump administration turned a blind eye to issues Huang Senate hearing exposes Republicans’ growing rift with Trump Democratic voters on Schumer’s re-election as Senate majority leader: ‘We feel so betrayed’ Sign up for the Breaking News US email John Bolton, Trump’s former national security adviser in his first term, has arrived at federal court in Maryland for his sentencing after pleading guilty to mishandling classified information from his time in the administration. Bolton, 78, was accused of using a personal email address and messaging app to share more than 1,000 pages of diary-style notes containing national security information with two close relatives who did not have security clearance. The relatives were later revealed to be his wife and daughter. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
+      "title": "Met police agree to settle legal observers’ false imprisonment and assault claims",
+      "summary": "The four were arrested while monitoring police conduct at ‘kill the bill’ demonstrations in London in 2021 The Metropolitan police have agreed to pay four legal observers tens of thousands of pounds to settle their claims for false imprisonment and assault. Zehrah Hasan, a barrister, Griff Ferris, a researcher and campaigner, MJ Kaur, a community organiser, and Parishma Patani, a trainee solicitor, were arrested while monitoring police conduct at “kill the bill” demonstrations, opposing curbs on the right to protest, in central London in 2021. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/04/metropolitan-police-met-agree-settle-legal-observers",
       "source": "The Guardian",
-      "published": "2026-12-04T16:23:38+00:00",
-      "image": "https://i.guim.co.uk/img/media/257842bce227436374f326ab4e2d3a0e8229a6ac/449_0_4640_3712/master/4640.jpg?width=140&quality=85&auto=format&fit=max&s=5341baa1992c0c1a6051cb298a0c5406"
+      "published": "2026-12-04T16:35:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/437c522501d1b84ec4364f206fa5c69dcd4fa6bc/351_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=9841a8174b9598114d35bfe4f0c81d6c"
     },
     {
-      "title": "‘Nobody cared about him’: Trump hedges on signing new Epstein files bill",
-      "summary": "The US president says he has no ties to Epstein as he weighs signing a measure that would give victims more leverage.",
-      "url": "https://www.aljazeera.com/news/2026/12/4/nobody-cared-about-him-trump-hedges-on-signing-new-epstein-files-bill?traffic_source=rss",
+      "title": "Benjamin Netanyahu, the man who finally may be leaving power in Israel",
+      "summary": "Haunted by October 7, the Gaza war and domestic division, Israel's longest-serving leader faces his toughest reckoning.",
+      "url": "https://www.aljazeera.com/news/2026/12/4/benjamin-netanyahu-the-man-who-finally-may-be-leaving-power-in-israel?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-04T16:13:27+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b12df64-1796398948.jpg?resize=1920%2C1440"
+      "published": "2026-12-04T16:16:53+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/getty_6ad22d448f-1792159044.jpg?resize=1920%2C1440"
     },
     {
       "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
