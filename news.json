@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-04T12:30:34.889094+00:00",
+  "updated_at": "2026-12-04T12:45:32.475380+00:00",
   "national": [
     {
-      "title": "Pria Depok Panik Ada Katak Nemplok di Kamar Mandi, Langsung Telepon Damkar",
-      "summary": "Warga di Depok panik melihat katak tiba-tiba muncul di kamar mandi rumahnya. Warga tersebut langsung menelepon Damkar.",
-      "url": "https://news.detik.com/berita/d-8783691/pria-depok-panik-ada-katak-nemplok-di-kamar-mandi-langsung-telepon-damkar",
+      "title": "Kapolda PBD Apresiasi Kesadaran Kolektif dalam Penanganan Kerusuhan Sorong",
+      "summary": "Kapolda Papua Barat Daya, Brigjen Hengki, apresiasi kesadaran warga dalam penanganan kerusuhan di Sorong. Enam tersangka ditahan, situasi kondusif.",
+      "url": "https://news.detik.com/berita/d-8783711/kapolda-pbd-apresiasi-kesadaran-kolektif-dalam-penanganan-kerusuhan-sorong",
       "source": "Detik",
-      "published": "2026-12-04T12:26:23+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/04/warga-depok-lapor-damkar-ada-katak-di-kamar-mandi-dok-ist-1796387164700_169.jpeg?w=360&q=90"
+      "published": "2026-12-04T12:43:18+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/04/kapolda-papua-barat-daya-brigjen-hengki-haryadi-menyampaikan-situasi-kota-sorong-mulai-kondusif-1796378610073_169.jpeg?w=360&q=90"
     },
     {
       "title": "Anggota DPR Usul Penetapan Status Konflik Imbas Kerusuhan Papua",
@@ -28,28 +28,28 @@
   ],
   "international": [
     {
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-04T12:41:08+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51aa/live/76e34c10-efb6-11f1-a094-5fdc692f3e33.jpg"
+    },
+    {
+      "title": "Student jailed for at least 25 years over ‘kill room’ murder of woman",
+      "summary": "Benjamin Day, 20, stabbed Maria Saceanu more than 70 times in West Midlands attack A forensics student who murdered a woman after becoming obsessed by Dexter, a television ⁠show about a police analyst who is also a serial killer, has been jailed for life with a minimum term of 25 years and eight months. Benjamin Day, ⁠20, ​lured Maria Saceanu, 24, to a “kill room” lined with plastic sheeting in a rented property in Tividale, in ⁠the West Midlands, last December, having collected equipment for the murder, including knives, a face mask and disposable gloves. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/04/student-jailed-for-at-least-25-years-over-kill-room-of-woman",
+      "source": "The Guardian",
+      "published": "2026-12-04T12:33:32+00:00",
+      "image": "https://i.guim.co.uk/img/media/61597e39e6f09236ba090d20f6dea47a877d9301/0_51_792_634/master/792.jpg?width=140&quality=85&auto=format&fit=max&s=2ca22b6fbe64cea61db2ed61b544450d"
+    },
+    {
       "title": "Bodies of Syrian officers killed in Saudi Arabia return to Damascus",
       "summary": "The bodies of four Syrian military officers, including the commander of the naval forces, have returned to Syria.",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/4-12-clip-syrian-officers-killed-saudi-naval-base-bodies-return?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-04T12:27:00+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796387174.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Jensen Huang Senate hearing exposes Republicans’ growing rift with Trump",
-      "summary": "Lawmakers appear to be breaking with Trump’s reign after dozens of Republican candidates lost midterm races Republican lawmakers fiercely grilled Jensen Huang, the Nvidia CEO , during Senate testimony this week, exposing a growing appetite within the party to break with Donald Trump after their midterm defeat. For more than roughly three hours , top Republicans allied with the US president pressed Huang on his affair with a suspected Chinese spy, his behavior as Nvidia’s executive and his knowledge of chip smuggling. At times, they accused Huang of being uncommunicative and feigning naivety. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-hearing-republicans-trump",
-      "source": "The Guardian",
-      "published": "2026-12-04T12:08:21+00:00",
-      "image": "https://i.guim.co.uk/img/media/63fafc538c7f6140d7bf7b5bc6a45e7add9e304d/339_0_3418_2736/master/3418.jpg?width=140&quality=85&auto=format&fit=max&s=fb2961e123235364fee6c7c5a9bffab9"
-    },
-    {
-      "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-      "summary": "There has been a backlash against extending the TV licence to cover streaming services.",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-04T12:00:42+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4dd7/live/64b2f960-efa1-11f1-b217-e5f31e8aed83.jpg"
     }
   ],
   "feed_warnings": []
