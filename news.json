@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-03T23:45:26.759661+00:00",
+  "updated_at": "2026-12-04T00:00:46.614420+00:00",
   "national": [
     {
-      "title": "Update Terbaru Gejolak di Kendari dan Papua",
-      "summary": "Gejolak pascabentrokan di Kendari meluas ke Papua, menimbulkan korban jiwa dan kerusuhan. Kapolri dan Panglima TNI turun tangan untuk pemulihan keamanan.",
-      "url": "https://www.cnnindonesia.com/nasional/20261204060709-12-1434803/update-terbaru-gejolak-di-kendari-dan-papua",
+      "title": "Perahu Tua Diperkirakan Berusia Ratusan Tahun Ditemukan di Sungai Musi",
+      "summary": "Penemuan perahu tua di Sungai Musi, Palembang, menarik perhatian. Diduga sudah berusia ratusan tahun.",
+      "url": "https://www.cnnindonesia.com/nasional/20261204062427-20-1434808/perahu-tua-diperkirakan-berusia-ratusan-tahun-ditemukan-di-sungai-musi",
       "source": "CNN Indonesia",
-      "published": "2026-12-03T23:27:02+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/03/situasi-wamena-pascakericuhan-1796271067837_169.jpeg?w=360&q=90"
+      "published": "2026-12-03T23:58:04+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/04/perahu-kuno-di-perairan-sungai-musi-1796340366653_169.jpeg?w=360&q=90"
     },
     {
       "title": "Polisi Periksa Sopir Truk Air Penabrak 14 Kendaraan di Cianjur",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Burnham revives idea of levy on all households to replace BBC licence fee",
-      "summary": "Exclusive: PM believed to have shown fresh interest in funding model previously rejected over concerns it would be seen as new tax A new household levy to fund the BBC is back on the table, after a mounting political and grassroots backlash against a plan to force users of Netflix and other streamers to pay the corporation’s licence fee. The Guardian understands Andy Burnham has expressed renewed interest in the idea of a levy paid by all households, as it could be set at a lower price than the current £180 annual fee and secure the BBC’s long-term finances. Continue reading...",
-      "url": "https://www.theguardian.com/media/2026/dec/03/household-levy-back-on-table-in-bbc-funding-talks",
+      "title": "Trump signs permitting bill for development despite environment concerns",
+      "summary": "The law seeks to reduce delays in developing key infrastructure, despite warnings from environmental groups.",
+      "url": "https://www.aljazeera.com/news/2026/12/3/trump-signs-permitting-bill-for-development-despite-environment-concerns?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-03T23:54:34+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b11e818842f-1796335640.jpg?resize=1920%2C1440"
+    },
+    {
+      "title": "One Nation’s controversial general manager Kelvin Morton resigns, ‘effective immediately’",
+      "summary": "Morton was tasked with improving party’s internal processes but tenure was marred by series of leaks and disputes Get our daily political email , free app or daily news podcast One Nation’s general manager and national treasurer, Kelvin Morton , has resigned from the party less than a year after he was hired to improve its vetting processes. Morton, who had been on leave since at least November, released a statement on Thursday announcing his resignation and thanking the party leader, Pauline Hanson, for the opportunity during a “pivotal period”. Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/03/one-nation-general-manager-kelvin-morton-resigns-effective-immediately-ntwnfb",
       "source": "The Guardian",
-      "published": "2026-12-03T23:15:43+00:00",
-      "image": "https://i.guim.co.uk/img/media/9d56cacb036bddf0351234d35725473f9ef35d5a/538_0_4428_3542/master/4428.jpg?width=140&quality=85&auto=format&fit=max&s=0f7e1865c0ee380f7344e773d558692b"
+      "published": "2026-12-03T23:53:47+00:00",
+      "image": "https://i.guim.co.uk/img/media/37a3c81f3a2f14f8b2eede1abdd8d0355da17ffa/176_0_1757_1406/master/1757.jpg?width=140&quality=85&auto=format&fit=max&s=02f1af6d7c11989f0c7077eaeeeec2fc"
     },
     {
       "title": "Grace Tame says Murdoch nephew's resignation after rape comments is 'vindication'",
@@ -42,15 +50,11 @@
       "source": "BBC",
       "published": "2026-12-03T23:15:32+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/53d1/live/9dc70c60-ea5a-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
-      "title": "US Muslim groups report bomb threat against mosques in North Carolina",
-      "summary": "So far, authorities have not verified the authenticity of the threat, which prompted the closure of facilities.",
-      "url": "https://www.aljazeera.com/news/2026/12/3/us-muslim-groups-report-bomb-threat-against-mosques-in-north-carolina?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-03T23:10:25+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP25294752657065-1796338139.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
