@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-04T16:45:29.690544+00:00",
+  "updated_at": "2026-12-04T17:00:46.959329+00:00",
   "national": [
+    {
+      "title": "Kericuhan di Papua Rusak 277 Bangunan-118 Kendaraan, Kondisi Mulai Terkendali",
+      "summary": "Kerusuhan di Papua menyebabkan 277 bangunan dan 118 kendaraan rusak. Polri dan TNI terus pendataan dan pastikan kebutuhan pengungsi terpenuhi.",
+      "url": "https://news.detik.com/berita/d-8783957/kericuhan-di-papua-rusak-277-bangunan-118-kendaraan-kondisi-mulai-terkendali",
+      "source": "Detik",
+      "published": "2026-12-04T16:51:27+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/03/pasar-sentral-kajase-tidak-luput-dari-amukan-massa-saat-kerusuhan-melanda-kabupaten-sorong-selatan-papua-barat-daya-1796281422715_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Puan Minta Masyarakat Tahan Diri Soal Kerusuhan di Kendari dan Papua",
       "summary": "Ketua DPR Puan Maharani minta semua pihak menahan diri dan tidak percaya hoaks terkait kerusuhan di Papua. Dialog diharapkan untuk mencegah perpecahan.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-04T16:30:14+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/11/10/rapat-paripurna-pembukaan-masa-sidang-1794294204936_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "2 Penyebar Hoaks Picu Kerusuhan Papua Ditangkap di Bekasi dan Jaksel",
-      "summary": "Polisi menangkap JF dan RV, tersangka penyebar hoax yang memicu kerusuhan mahasiswa Papua. Mereka ditangkap di Bekasi dan Jakarta.",
-      "url": "https://news.detik.com/berita/d-8783939/2-penyebar-hoaks-picu-kerusuhan-papua-ditangkap-di-bekasi-dan-jaksel",
-      "source": "Detik",
-      "published": "2026-12-04T16:14:17+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/03/dikawal-tni-warga-wamena-tinggalkan-rumah-imbas-kericuhan-1796272017624_169.jpeg?w=360&q=90"
     },
     {
       "title": "Menag imbau umat beragama redam ketegangan di Sultra dan Papua",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Met police agree to settle legal observers’ false imprisonment and assault claims",
-      "summary": "The four were arrested while monitoring police conduct at ‘kill the bill’ demonstrations in London in 2021 The Metropolitan police have agreed to pay four legal observers tens of thousands of pounds to settle their claims for false imprisonment and assault. Zehrah Hasan, a barrister, Griff Ferris, a researcher and campaigner, MJ Kaur, a community organiser, and Parishma Patani, a trainee solicitor, were arrested while monitoring police conduct at “kill the bill” demonstrations, opposing curbs on the right to protest, in central London in 2021. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/04/metropolitan-police-met-agree-settle-legal-observers",
+      "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
+      "summary": "The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco.",
+      "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-04T16:52:39+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee7a/live/ef82a0e0-efc4-11f1-a716-1bf9cf1a0445.jpg"
+    },
+    {
+      "title": "Jackie Kennedy’s pink suit may have been real Chanel after all, letters reveal",
+      "summary": "Correspondence going up for auction suggests first lady secretly ordered Paris couture while publicly backing US designers Jackie Kennedy’s pink suit, worn on the day of her husband’s assassination in 1963, is one of the most famous outfits of the 20th century. But its origin story has not been fully told – until now. A collection of letters for sale at Sotheby’s this month show how this suit may have been real Chanel rather than a copy made in America, as the official line maintained. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/jackie-kennedy-pink-suit-chanel-letters-auction",
       "source": "The Guardian",
-      "published": "2026-12-04T16:35:00+00:00",
-      "image": "https://i.guim.co.uk/img/media/437c522501d1b84ec4364f206fa5c69dcd4fa6bc/351_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=9841a8174b9598114d35bfe4f0c81d6c"
+      "published": "2026-12-04T16:44:48+00:00",
+      "image": "https://i.guim.co.uk/img/media/0db22d7f68f9f5c7c3f127d41a393c316e784668/864_0_4259_3408/master/4259.jpg?width=140&quality=85&auto=format&fit=max&s=241415b5e3c67063bd52686d1b569c9c"
     },
     {
       "title": "Benjamin Netanyahu, the man who finally may be leaving power in Israel",
@@ -42,19 +50,7 @@
       "source": "Al Jazeera",
       "published": "2026-12-04T16:16:53+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/getty_6ad22d448f-1792159044.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-04T16:09:39+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
