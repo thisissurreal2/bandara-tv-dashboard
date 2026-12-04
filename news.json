@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-04T13:30:38.007370+00:00",
+  "updated_at": "2026-12-04T13:45:27.103688+00:00",
   "national": [
     {
-      "title": "Alasan MPR Susun TAP Pemberhentian Gibran",
-      "summary": "Wakil Ketua Panitia MPR Sarifuddin Sudding menjelaskan alasan di balik rencana TAP MPR pemberhentian Gibran Rakabuming Raka sebagai wapres.",
-      "url": "https://www.cnnindonesia.com/nasional/20261204195901-32-1435182/alasan-mpr-susun-tap-pemberhentian-gibran",
+      "title": "Koalisi Desak Aparat Usut Rangkaian Peristiwa Kekerasan Kendari-Papua",
+      "summary": "Koalisi Masyarakat Sipil untuk Reformasi Sektor Keamanan menuntut penyelidikan independen untuk mengusut rangkaian kekerasan yang terjadi di Kendari dan Papua.",
+      "url": "https://www.cnnindonesia.com/nasional/20261204194612-12-1435178/koalisi-desak-aparat-usut-rangkaian-peristiwa-kekerasan-kendari-papua",
       "source": "CNN Indonesia",
-      "published": "2026-12-04T13:24:07+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/11/12/wapres-gibran-resmi-ajukan-pengunduran-diri-ke-mpr-1794461589401_169.jpeg?w=360&q=90"
+      "published": "2026-12-04T13:35:37+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/04/situasi-jayapura-semakin-kondusif-1796388777198_169.jpeg?w=360&q=90"
     },
     {
       "title": "PDIP Desak Travel Umrah Bermasalah Ditindak: Jangan Jadi Ladang Penipuan",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
+      "title": "Russia lost 68,000 soldiers in November to gain 20sq km of Ukraine",
+      "summary": "Ukraine has become more effective at intercepting infiltrations, but Starshield restrictions hamper its air defence.",
+      "url": "https://www.aljazeera.com/news/2026/12/4/russia-lost-68000-soldiers-in-november-to-gain-20sq-km-of-ukraine?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-04T13:32:28+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b12ae9f8b82-1796386463.jpg?resize=1920%2C1440"
+    },
+    {
+      "title": "Five killed in fire at Russian nuclear research centre",
+      "summary": "Facility in Nizhny Novgorod region says emergency incident poses no danger to the environment or public Five ⁠people have died ⁠in a fire at a nuclear research centre in Russia’s central Nizhny ⁠Novgorod region, emergency services have said. The emergency situations ‌ministry said there was no threat to the public or environment from the incident. The Russian ​Federal Nuclear Centre said investigators had attributed the fire to ​a powder charge at a manufacturing facility for conventional ammunition that had spontaneously detonated and that the incident had been contained. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
+      "source": "The Guardian",
+      "published": "2026-12-04T13:27:38+00:00",
+      "image": "https://i.guim.co.uk/img/media/8af18a1211c1e28872163b467da5d17ff125ba4c/519_0_4371_3497/master/4371.jpg?width=140&quality=85&auto=format&fit=max&s=da8c26ce262d66f111eec1762963af0f"
+    },
+    {
       "title": "Five killed in explosives accident at Russian nuclear centre, officials say",
       "summary": "Officials say there is \"no threat to people or the environment\" after the incident at a key research facility in Sarov.",
       "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-04T13:27:11+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c33a/live/3f4229a0-efd1-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "title": "Tech giants sound alarm over encryption tech: What you need to know",
-      "summary": "Tech companies warn organisations to adopt 'post-quantum cryptography' to protect against cyber threats.",
-      "url": "https://www.aljazeera.com/news/2026/12/4/tech-giants-sound-alarm-over-encryption-tech-what-you-need-to-know?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-04T13:23:17+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b12b1bdbd91-1796387261.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Man from West Yorkshire charged with 110 offences of online child sexual abuse",
-      "summary": "Alex Bean, 38, accused of crimes relating to young boys around the world after four-year investigation A man from West Yorkshire has been charged with 110 offences of online child sexual abuse after a four-year police investigation identified more than 1,000 alleged victims. Alex Bean, 38, from Bradford, is alleged to have adopted a female persona online to commit dozens of offences relating to young boys in the UK and around the world. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/04/man-west-yorkshire-charged-offences-online-child-sexual-abuse",
-      "source": "The Guardian",
-      "published": "2026-12-04T13:17:00+00:00",
-      "image": "https://i.guim.co.uk/img/media/2174d153b0739d4e0d7579881d3926d10ee8de99/526_345_4244_3395/master/4244.jpg?width=140&quality=85&auto=format&fit=max&s=29a806dd3dd3f20803b2b6f6e66f6e11"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
