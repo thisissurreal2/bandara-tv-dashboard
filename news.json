@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-04T12:00:44.319029+00:00",
+  "updated_at": "2026-12-04T12:15:29.645163+00:00",
   "national": [
     {
-      "title": "Pemerintah Minta Warga Tenang, Saling Menguatkan dan Tak Terprovokasi",
-      "summary": "Kepala Bakom RI, Syahganda Nainggolan, mengajak masyarakat tetap tenang dan tidak terprovokasi hoaks terkait gejolak di Kendari dan Papua.",
-      "url": "https://www.cnnindonesia.com/nasional/20261204184159-32-1435147/pemerintah-minta-warga-tenang-saling-menguatkan-dan-tak-terprovokasi",
+      "title": "Warga Probolinggo Tewas di Wamena, Khofifah Jamin Keamanan Warga Papua",
+      "summary": "Gubernur Jatim Khofifah jamin keamanan warga Papua yang berada di wilayahnya setelah kerusuhan di Wamena.",
+      "url": "https://www.cnnindonesia.com/nasional/20261204185504-20-1435165/warga-probolinggo-tewas-di-wamena-khofifah-jamin-keamanan-warga-papua",
       "source": "CNN Indonesia",
-      "published": "2026-12-04T11:59:12+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/02/temui-akademisi-di-unair-kabakom-luruskan-pidato-prabowo-soal-profesor-1796206385372_169.jpeg?w=360&q=90"
+      "published": "2026-12-04T12:11:03+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/10/21/khofifah-instruksikan-masyarakat-jatim-gelar-salat-istisqa-minta-hujan-1792563163309_169.jpeg?w=360&q=90"
     },
     {
       "title": "Surya Paloh Lantik Garda Pemuda NasDem, Bidik 3 Besar Pemilu 2029",
@@ -28,11 +28,19 @@
   ],
   "international": [
     {
+      "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
+      "summary": "There has been a backlash against extending the TV licence to cover streaming services.",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-04T12:00:42+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4dd7/live/64b2f960-efa1-11f1-b217-e5f31e8aed83.jpg"
+    },
+    {
       "title": "Russia’s claims over ‘fake’ Burnham-Macron call are ‘ridiculous nonsense’, says UK foreign minister – Europe live",
       "summary": "UK and France have dismissed as fake a transcript purporting to show the country’s leaders discussing plans to aid Ukraine Back to our main story and the “fake” transcript from Macron/Burnham call, it looks like we’re going to hear from Britain’s Miliband and France’s Barrot again in the next hour as they will be holding a press conference in Paris. We will bring you that when it happens. Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-04T11:51:53+00:00",
+      "published": "2026-12-04T11:59:49+00:00",
       "image": "https://i.guim.co.uk/img/media/7b9b501d9e626b963f7cc9b205c92269cfdad0e8/608_0_6361_5087/master/6361.jpg?width=140&quality=85&auto=format&fit=max&s=ab7e036e4db37a17ac7e34ce4574f4bc"
     },
     {
@@ -42,14 +50,6 @@
       "source": "Al Jazeera",
       "published": "2026-12-04T11:38:36+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796384203.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "BBC boss warns of 'real jeopardy' for UK media amid BBC funding debate",
-      "summary": "There has been a backlash against extending the TV licence to cover streaming services.",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-04T11:09:58+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4dd7/live/64b2f960-efa1-11f1-b217-e5f31e8aed83.jpg"
     }
   ],
   "feed_warnings": [
