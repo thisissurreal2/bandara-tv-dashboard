@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T19:15:40.417233+00:00",
+  "updated_at": "2026-12-04T19:30:33.525574+00:00",
   "national": [
     {
       "title": "Fraksi PAN Ikut Keputusan Prabowo soal Dukungan Cawapres",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Chinese Princeton student ordered to be released from ICE detention facility",
+      "summary": "A district judge ruled that Eva Yi Xie, who was detained in the DC airport two weeks ago, to be freed A Chinese neuroscience researcher at Princeton University has been released from an immigrant detention facility in Virginia following her arrest two weeks ago as she tried to catch a flight after a conference in Washington DC, her attorney said. US district judge Anthony Trenga ordered Eva Yi Xie to be freed, which happened around midnight Thursday after the ruling, and barred immigration officials from taking her into custody again while her asylum case is pending. Continue reading...",
+      "url": "https://www.theguardian.com/education/2026/dec/04/chinese-princeton-student-ice-release",
+      "source": "The Guardian",
+      "published": "2026-12-04T19:25:01+00:00",
+      "image": "https://i.guim.co.uk/img/media/ad14d93459ddc83320b32b34e7e9d5ae0968f250/308_0_3334_2667/master/3334.jpg?width=140&quality=85&auto=format&fit=max&s=e239303ed83eb690466073c4c7ae9428"
+    },
+    {
       "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
       "summary": "Trump's former national security adviser is sentenced to six months in prison.",
       "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-04T19:07:37+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c25/live/524418d0-f015-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
-      "title": "Immigrant detainees in Wisconsin on hunger strike to protest against harsh conditions",
-      "summary": "Detainees at six US locations are now protesting against unsanitary conditions, poor food and prolonged detention Immigrants detained in a Wisconsin facility have been on hunger strike for several days, it emerged on Friday, raising the number of Immigration and Customs Enforcement ( ICE ) detention centers experiencing such extreme protests to seven in just one week. The protesters in Wisconsin join those detained in six other ICE facilities participating in hunger strikes, across Louisiana, Texas and New Jersey, though each action has been independently announced by advocates in recent days, as reported by the Guardian. Such dissent, however, is spreading as detainees protest against prolonged detention and the harsh conditions of their confinement. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/04/ice-detention-hunger-strike-wisconsin",
-      "source": "The Guardian",
-      "published": "2026-12-04T19:07:17+00:00",
-      "image": "https://i.guim.co.uk/img/media/9f2bad4c82ce3be17e783e20fe13b61fb8ac215f/81_0_1411_1128/master/1411.jpg?width=140&quality=85&auto=format&fit=max&s=5b8bed9d7887841d4b285aef6f655d29"
     },
     {
       "title": "US judge says Kennedy Center can close in bump for Trump",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b13009c-1796407452.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
