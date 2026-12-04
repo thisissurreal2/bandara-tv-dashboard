@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-04T00:15:41.502090+00:00",
+  "updated_at": "2026-12-04T00:30:41.534004+00:00",
   "national": [
+    {
+      "title": "Sulsel Segera Pulangkan 16 Warga Termasuk 7 Korban Tewas Rusuh Wamena",
+      "summary": "Pemprov Sulsel siapkan pemulangan 16 warga terdampak kerusuhan di Wamena, termasuk jenazah. Santunan sosial juga disiapkan untuk ahli waris korban.",
+      "url": "https://www.cnnindonesia.com/nasional/20261204070129-20-1434813/sulsel-segera-pulangkan-16-warga-termasuk-7-korban-tewas-rusuh-wamena",
+      "source": "CNN Indonesia",
+      "published": "2026-12-04T00:29:07+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/21/gubernur-sulawesi-selatan-andi-sudirman-sulaiman-1795229510283_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Cerita Tangan Gemetar Auditor Serahkan Temuan Korupsi MBG ke Prabowo",
       "summary": "Auditor, kata Prabowo, bahkan sampai gemetar tangannya saat menyerahkan bukti laporan penyimpanga di BGN.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-04T00:05:46+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/03/presiden-prabowo-subianto-1796283050730_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Perahu Tua Diperkirakan Berusia Ratusan Tahun Ditemukan di Sungai Musi",
-      "summary": "Penemuan perahu tua di Sungai Musi, Palembang, menarik perhatian. Diduga sudah berusia ratusan tahun.",
-      "url": "https://www.cnnindonesia.com/nasional/20261204062427-20-1434808/perahu-tua-diperkirakan-berusia-ratusan-tahun-ditemukan-di-sungai-musi",
-      "source": "CNN Indonesia",
-      "published": "2026-12-03T23:58:04+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/04/perahu-kuno-di-perairan-sungai-musi-1796340366653_169.jpeg?w=360&q=90"
     },
     {
       "title": "Sassuolo tanpa Jay Idzes disingkirkan Juventus dari Coppa Italia",
@@ -32,7 +32,7 @@
       "summary": "Chuck Schumer promises further investigations after Republican and Democratic senators attack Huang, who dodged questions about security risks, his affairs, and his relationship with Donald Trump Jensen Huang accused of having ‘sold out’ US during tense Senate hearing Sign up for the Breaking News US email The Senate banking hearing, where Jensen Huang is facing lawmakers for the first time publicly since he was reinstated as Nvidia CEO, has begun. Huang will be questioned about his relationship with a suspected Chinese asset, how Nvidia chips have ended up in China, and whether the company fully complied with US export controls. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-04T00:06:16+00:00",
+      "published": "2026-12-04T00:14:58+00:00",
       "image": "https://i.guim.co.uk/img/media/7d94a001b03b68bf0cb99e06e5094af986fd33cf/421_0_4165_3333/master/4165.jpg?width=140&quality=85&auto=format&fit=max&s=7543fc9a1d68b0482fa3769b04ab2935"
     },
     {
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/53d1/live/9dc70c60-ea5a-11f1-99a1-253766e7ad8b.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
