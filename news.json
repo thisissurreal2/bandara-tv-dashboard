@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-04T11:45:27.638268+00:00",
+  "updated_at": "2026-12-04T12:00:44.319029+00:00",
   "national": [
+    {
+      "title": "Pemerintah Minta Warga Tenang, Saling Menguatkan dan Tak Terprovokasi",
+      "summary": "Kepala Bakom RI, Syahganda Nainggolan, mengajak masyarakat tetap tenang dan tidak terprovokasi hoaks terkait gejolak di Kendari dan Papua.",
+      "url": "https://www.cnnindonesia.com/nasional/20261204184159-32-1435147/pemerintah-minta-warga-tenang-saling-menguatkan-dan-tak-terprovokasi",
+      "source": "CNN Indonesia",
+      "published": "2026-12-04T11:59:12+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/02/temui-akademisi-di-unair-kabakom-luruskan-pidato-prabowo-soal-profesor-1796206385372_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Surya Paloh Lantik Garda Pemuda NasDem, Bidik 3 Besar Pemilu 2029",
       "summary": "Surya Paloh melantik pengurus DPP Garda Pemuda NasDem periode 2026-2031. Surya Paloh mendorong kader muda memperkuat elektabilitas partai.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-04T11:40:12+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/04/surya-paloh-lantik-garda-pemuda-nasdem-brigittadetikcom-1796384395148_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "PKB Dukung Usul Pilkada Lewat DPRD: Di Atas Kertas Jauh Lebih Hemat",
-      "summary": "Fraksi PKB dukung pilkada lewat DPRD untuk efisiensi dan pengurangan politik uang. Namun, partisipasi masyarakat dan prinsip demokrasi tetap dijaga.",
-      "url": "https://www.cnnindonesia.com/nasional/20261204181717-32-1435139/pkb-dukung-usul-pilkada-lewat-dprd-di-atas-kertas-jauh-lebih-hemat",
-      "source": "CNN Indonesia",
-      "published": "2026-12-04T11:35:41+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2024/08/25/pembukaan-muktamar-vi-partai-kebangkitan-bangsa_169.jpeg?w=360&q=90"
     },
     {
       "title": "Menperin perkuat diversifikasi produk dan pasar jaga surplus dagang",
@@ -32,8 +32,16 @@
       "summary": "UK and France have dismissed as fake a transcript purporting to show the country’s leaders discussing plans to aid Ukraine Back to our main story and the “fake” transcript from Macron/Burnham call, it looks like we’re going to hear from Britain’s Miliband and France’s Barrot again in the next hour as they will be holding a press conference in Paris. We will bring you that when it happens. Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-04T11:29:01+00:00",
+      "published": "2026-12-04T11:51:53+00:00",
       "image": "https://i.guim.co.uk/img/media/7b9b501d9e626b963f7cc9b205c92269cfdad0e8/608_0_6361_5087/master/6361.jpg?width=140&quality=85&auto=format&fit=max&s=ab7e036e4db37a17ac7e34ce4574f4bc"
+    },
+    {
+      "title": "Indian minister uses derogatory slur against Muslims in parliament",
+      "summary": "India’s Home Minister Amit Shah has caused outrage after using an Islamophobic slur during a speech in parliament.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/4-12-clip-amit-shah-derogatory-slur-muslims-parliament-india?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-04T11:38:36+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796384203.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "BBC boss warns of 'real jeopardy' for UK media amid BBC funding debate",
@@ -42,15 +50,11 @@
       "source": "BBC",
       "published": "2026-12-04T11:09:58+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4dd7/live/64b2f960-efa1-11f1-b217-e5f31e8aed83.jpg"
-    },
-    {
-      "title": "Italy’s right has made Islam itself the enemy",
-      "summary": "From 'terrorism' to ‘political Islam’ to Islam itself, the targets of Italy’s right have steadily shifted.",
-      "url": "https://www.aljazeera.com/opinions/2026/12/4/italys-right-has-made-islam-itself-the-enemy?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-04T11:09:29+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b129a0b20-1796381195.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
