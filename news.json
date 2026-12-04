@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-04T21:15:31.549109+00:00",
+  "updated_at": "2026-12-04T21:30:34.389478+00:00",
   "national": [
+    {
+      "title": "Aspri Wabup Garut Dipecat Usai Viral Terpergok 'Ngamar' Bareng Pria",
+      "summary": "Aspri Wabup Garut dipecat setelah kepergok ngamar dengan pria. Video viral memicu kecaman dari Wakil Bupati Putri Karlina. Permintaan maaf disampaikan.",
+      "url": "https://www.cnnindonesia.com/nasional/20261204190133-20-1435166/aspri-wabup-garut-dipecat-usai-viral-terpergok-ngamar-bareng-pria",
+      "source": "CNN Indonesia",
+      "published": "2026-12-04T21:30:03+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2022/01/12/ilustrasi-selingkuh-5_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Patroli di Kampung Bahari Jakut, Polisi Temukan 2 Pria Positif Sabu",
       "summary": "Polres Metro Jakarta Utara mengamankan dua pria positif narkoba saat patroli di Kampung Bahari. Mereka kini menjalani pemeriksaan lebih lanjut di Satresnarkoba.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-04T20:20:03+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2019/07/21/ccb96528-0e06-4778-86df-a9ee47f66c48_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Terdakwa Kasus Tata Kelola Minyak Minta Hakim Batalkan Dakwaan Jaksa",
-      "summary": "Terdakwa kasus dugaan korupsi tata kelola minyak mentah dan produk kilang pada Petral, Irawan Prakoso, meminta hakim membatalkan surat dakwaan Penuntut Umum.",
-      "url": "https://www.cnnindonesia.com/nasional/20261204173654-12-1435117/terdakwa-kasus-tata-kelola-minyak-minta-hakim-batalkan-dakwaan-jaksa",
-      "source": "CNN Indonesia",
-      "published": "2026-12-04T20:17:10+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/04/12/kejagung-tahan-tersangka-kasus-dugaan-korupsi-minyak-mentah-1775987208352_169.jpeg?w=360&q=90"
     },
     {
       "title": "Menag imbau umat beragama redam ketegangan di Sultra dan Papua",
@@ -36,12 +36,12 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg"
     },
     {
-      "title": "Trump says order allowing Kennedy Center to close for two-year renovation is ‘a big win’ – US politics live",
-      "summary": "President says renovations will only begin once administration and others involved ‘are given recognition’ but judge upheld earlier injunction blocking adding Trump’s name Huang Senate hearing exposes Republicans’ growing rift with Trump Democratic voters on Schumer’s re-election as Senate majority leader: ‘We feel so betrayed’ Sign up for the Breaking News US email John Bolton, Trump’s former national security adviser in his first term, has arrived at federal court in Maryland for his sentencing after pleading guilty to mishandling classified information from his time in the administration. Bolton, 78, was accused of using a personal email address and messaging app to share more than 1,000 pages of diary-style notes containing national security information with two close relatives who did not have security clearance. The relatives were later revealed to be his wife and daughter. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
+      "title": "ICE detainees in Wisconsin and Texas on hunger strike over harsh conditions",
+      "summary": "Detainees at eight US locations are now protesting against unsanitary conditions, poor food and prolonged detention Immigrants detained in two separate facilities announced a hunger strike recently, raising the number of Immigration and Customs Enforcement ( ICE ) detention centers that experienced such extreme protests to eight in just one week. Immigrants detained in a Wisconsin facility have been on hunger strike for several days – while women detained inside a Texas facility announced a hunger strike on Thursday. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/ice-detention-hunger-strike-wisconsin",
       "source": "The Guardian",
-      "published": "2026-12-04T20:54:36+00:00",
-      "image": "https://i.guim.co.uk/img/media/3da7b5df81965e5d2d2c1450d360acdb62418cda/651_0_6983_5587/master/6983.jpg?width=140&quality=85&auto=format&fit=max&s=95eb4629fa0d6ce957af37709390eabe"
+      "published": "2026-12-04T21:11:25+00:00",
+      "image": "https://i.guim.co.uk/img/media/9f2bad4c82ce3be17e783e20fe13b61fb8ac215f/81_0_1411_1128/master/1411.jpg?width=140&quality=85&auto=format&fit=max&s=5b8bed9d7887841d4b285aef6f655d29"
     },
     {
       "title": "Mosquitoes swarm Khartoum as authorities step up control campaigns",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1313bd56e69-1796412349.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
