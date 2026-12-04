@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-04T00:45:34.797119+00:00",
+  "updated_at": "2026-12-04T01:01:07.827099+00:00",
   "national": [
     {
-      "title": "Pasutri Berprofesi Sebagai Guru Jadi Korban Tewas Kerusuhan Manokwari",
-      "summary": "Kerusuhan di Manokwari mengakibatkan tewasnya pasangan guru. Bupati Hermus Indou mendesak penegakan hukum terhadap para pelaku.",
-      "url": "https://www.cnnindonesia.com/nasional/20261204071935-12-1434816/pasutri-berprofesi-sebagai-guru-jadi-korban-tewas-kerusuhan-manokwari",
+      "title": "Turbulensi PSI, Cermin Solo Sedang Terpojok",
+      "summary": "PSI menghadapi krisis setelah dugaan penyadapan eks Kapolri dan mundurnya Gibran. Kader-kader penting keluar, menandakan perubahan dinamika politik.",
+      "url": "https://www.cnnindonesia.com/nasional/20261204065328-32-1434814/suram-masa-depan-psi-dan-relasi-baru-jokowi-prabowo",
       "source": "CNN Indonesia",
-      "published": "2026-12-04T00:42:17+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2022/04/12/ilustrasi-meninggal-dunia-1_169.jpeg?w=360&q=90"
+      "published": "2026-12-04T00:58:02+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2019/10/11/3087b06c-f3f5-464d-92f8-e2e281190830_169.jpeg?w=360&q=90"
     },
     {
       "title": "Keterbukaan informasi harus sejalan dengan perlindungan hak cipta",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Woolworths misled Australian shoppers by promoting illusory discounts, federal court finds",
-      "summary": "Finding delivers blow to country’s largest supermarket chain after concluding it contravened consumer law Get our breaking news email , free app or daily news podcast Woolworths misled Australian shoppers by promoting illusory “Prices Dropped” discounts on common grocery items, the federal court has ruled in a significant rebuke of the tactics used by the supermarket sector. Justice Michael O’Bryan handed down his judgment on Friday, delivering a major blow to Australia’s largest supermarket chain, which had argued that the discounts represented genuine savings during a period of high costs. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/04/woolworths-australian-shoppers-prices-dropped-grocery-discounts-federal-court-finding",
+      "title": "More than 260 animals die at ranch in southern California amid flood waters",
+      "summary": "Grand Topham Ranch in Camarillo, which housed pigs, horses, geese and chickens, got 5in of rain in one day More than 260 animals died at a ranch in southern California this week when parts of the region were deluged by a winter storm, Ventura county officials said. The death toll could be higher due to the grim possibility that some animals were washed away or buried under mud, Ventura county animal services wrote in a statement Thursday. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/03/animals-die-southern-california-ranch-flood",
       "source": "The Guardian",
-      "published": "2026-12-04T00:38:12+00:00",
-      "image": "https://i.guim.co.uk/img/media/fe8e90921e63cd5b1b1a0c56014f33b0aebdf808/100_0_2801_2242/master/2801.jpg?width=140&quality=85&auto=format&fit=max&s=d895df385eab3472d5ced90f703c5a83"
+      "published": "2026-12-04T00:52:57+00:00",
+      "image": "https://i.guim.co.uk/img/media/b428550c5a0985f2cb7dff5755b76f775b434fa5/334_0_3331_2666/master/3331.jpg?width=140&quality=85&auto=format&fit=max&s=3031447d1582e958e6fc8e0a30a0c6bb"
     },
     {
       "title": "Clashes in Beirut as Hezbollah protests enter third day",
@@ -53,7 +53,7 @@
     }
   ],
   "feed_warnings": [
-    "Detik: URLError",
+    "Detik: TimeoutError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
