@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-04T15:30:34.327730+00:00",
+  "updated_at": "2026-12-04T15:45:28.482702+00:00",
   "national": [
     {
-      "title": "Jokowi Buka Suara soal Orang DekatnyaDiperiksa Kasus Penyadapan-Makar",
-      "summary": "Jokowi membantah keterlibatan dalam kasus penyadapan ilegal dan makar yang melibatkan eks Kapolri. Ia menegaskan tidak memberi perintah terkait isu tersebut.",
-      "url": "https://www.cnnindonesia.com/nasional/20261204220916-12-1435216/jokowi-buka-suara-soal-orang-dekatnyadiperiksa-kasus-penyadapan-makar",
+      "title": "Polres Cianjur Bekuk Pasutri Live Konten Porno di Vila Puncak Cipanas",
+      "summary": "Polres Cianjur amankan pasangan suami istri karena siaran langsung pornografi di media sosial. Mereka terancam hukuman penjara hingga 10 tahun.",
+      "url": "https://www.cnnindonesia.com/nasional/20261204175829-12-1435128/polres-cianjur-bekuk-pasutri-live-konten-porno-di-vila-puncak-cipanas",
       "source": "CNN Indonesia",
-      "published": "2026-12-04T15:25:30+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2025/07/26/jokowi-berangkat-dari-rumah-hadiri-reuni-fakultas-kehutanan-ugm-1753497328132_169.png?w=360&q=90"
+      "published": "2026-12-04T15:42:26+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2019/06/13/11516427-240a-4d62-a991-131ca7e4c12c_169.jpeg?w=360&q=90"
     },
     {
       "title": "Tentang Penggantian Ketua Komite Nobel yang Bikin Trump Riang",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Trump continues to defend Jensen Huang after senators accuse Nvidia CEO of lying to Congress – US politics live",
-      "summary": "Chief executive failed to satisfy senators over affairs and chip smuggling as Democrats suggested the Trump administration turned a blind eye to issues Huang Senate hearing exposes Republicans’ growing rift with Trump Sign up for the Breaking News US email John Bolton, Trump’s former national security adviser in his first term, has arrived at federal court in Maryland for his sentencing after pleading guilty to mishandling classified information from his time in the administration. Bolton, 78, was accused of using a personal email address and messaging app to share more than 1,000 pages of diary-style notes containing national security information with two close relatives who did not have security clearance. The relatives were later revealed to be his wife and daughter. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
+      "summary": "Emergency officials say there is \"no threat\" after the incident at a nuclear research and development facility.",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-04T15:41:38+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
+      "title": "Cable channel MS Now reaches last-minute labor deal, avoiding potential strike",
+      "summary": "Zohran Mamdani had joined with network’s biggest stars in pushing Versant Media management to come to agreement The union representing about 300 writers, producers, bookers and other editorial staffers at the cable network MS Now reached a labor agreement with management late on Thursday night, narrowly avoiding a potential employee action. The contract had been scheduled to expire at the end of the day on Thursday, and nearly 85% of members had authorized a potential strike. Continue reading...",
+      "url": "https://www.theguardian.com/media/2026/dec/04/ms-now-reaches-deal-avoiding-employee-strike-zohran-mamdani",
       "source": "The Guardian",
-      "published": "2026-12-04T15:17:57+00:00",
-      "image": "https://i.guim.co.uk/img/media/257842bce227436374f326ab4e2d3a0e8229a6ac/449_0_4640_3712/master/4640.jpg?width=140&quality=85&auto=format&fit=max&s=5341baa1992c0c1a6051cb298a0c5406"
+      "published": "2026-12-04T15:37:27+00:00",
+      "image": "https://i.guim.co.uk/img/media/9a4597406602d1ac2348669ea203fe6718bb30aa/620_943_3301_2641/master/3301.jpg?width=140&quality=85&auto=format&fit=max&s=c04fcc8a4a881acc8f0eabc73c37d6f2"
     },
     {
       "title": "Nationalist protesters in Myanmar rally against UN court’s genocide ruling",
@@ -42,15 +50,11 @@
       "source": "Al Jazeera",
       "published": "2026-12-04T15:11:15+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b12d16bd8464-1796395371.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-04T15:08:12+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
