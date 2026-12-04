@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-12-04T10:12:33.520770+00:00",
+  "updated_at": "2026-12-04T10:15:29.554878+00:00",
   "national": [
     {
-      "title": "Polda Jatim: Korban-korban Bully CAN Siswi Malang Alami Trauma",
-      "summary": "Kasus perundungan di Malang melibatkan remaja putri CAN dan teman-temannya, yang ditahan setelah menewaskan siswi. Korban lain alami trauma.",
-      "url": "https://www.cnnindonesia.com/nasional/20261203224234-12-1434791/polda-jatim-korban-korban-bully-can-siswi-malang-alami-trauma",
+      "title": "Barantin Kawal Ekspor Perdana 13.230 Kg Tuna Loin Morotai ke Vietnam",
+      "summary": "Keterlibatan Barantin dalam pengiriman ini adalah untuk memastikan produk memenuhi persyaratan kesehatan dan keamanan pangan negara tujuan.",
+      "url": "https://www.cnnindonesia.com/nasional/20261204170611-25-1435106/barantin-kawal-ekspor-perdana-13230-kg-tuna-loin-morotai-ke-vietnam",
       "source": "CNN Indonesia",
-      "published": "2026-12-04T10:07:11+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/03/kabid-humas-polda-jawa-timur-kombes-pol-jules-abraham-abast-1796313504734_169.jpeg?w=360&q=90"
+      "published": "2026-12-04T10:11:56+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/04/barantin-1796379095711_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Sorong Mulai Kondusif, Kapolda Papua Barat Daya Ajak Warga Tahan Diri",
+      "summary": "Kapolda Papua Barat Daya Brigjen Hengki Haryadi menyatakan Kota Sorong berangsur kondusif pascakerusuhan akibat hoaks. Ia mengajak masyarakat untuk tenang.",
+      "url": "https://news.detik.com/berita/d-8783450/sorong-mulai-kondusif-kapolda-papua-barat-daya-ajak-warga-tahan-diri",
+      "source": "Detik",
+      "published": "2026-12-04T10:04:01+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/04/kapolda-papua-barat-daya-brigjen-hengki-haryadi-menyampaikan-situasi-kota-sorong-mulai-kondusif-1796378610073_169.jpeg?w=360&q=90"
     },
     {
       "title": "CPOPC dukung sertifikasi sawit Indonesia dan Malaysia diakui Eropa",
@@ -16,14 +24,6 @@
       "source": "ANTARA",
       "published": "2026-12-04T09:12:51+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/04/1000275279.jpg"
-    },
-    {
-      "title": "Wanita Bantul Didorong Pria Baru Kenal di Medsos ke Jurang, Motor Dirampas",
-      "summary": "Seorang wanita di Bantul jadi korban pencurian dengan kekerasan setelah bertemu pelaku yang dikenalnya di Facebook. Polisi sedang menyelidiki kasus ini.",
-      "url": "https://news.detik.com/berita/d-8783271/wanita-bantul-didorong-pria-baru-kenal-di-medsos-ke-jurang-motor-dirampas",
-      "source": "Detik",
-      "published": "2026-12-04T08:54:27+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/04/warga-saat-mengevakuasi-perempuan-yang-menjadi-korban-pencurian-dengan-kekerasan-di-kawasan-kelok-23-kretek-bantul-1796365703995_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
@@ -32,7 +32,7 @@
       "summary": "UK and France have dismissed as fake a transcript purporting to show the country’s leaders discussing plans to aid Ukraine Meanwhile, the Kremlin said an alleged transcript of a call between the French and British leaders making the rounds on Russian state and social media, dismissed as a forgery by London and Paris, cast doubt on Europe’s participation in talks on ending the Ukraine war. “Given the content of the conversation, it is very, very problematic to speak of European participation in the negotiations, ” Kremlin spokesperson Dmitry Peskov said, adding Moscow “did not believe” the UK and France. Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-04T10:07:24+00:00",
+      "published": "2026-12-04T09:57:46+00:00",
       "image": "https://i.guim.co.uk/img/media/7b9b501d9e626b963f7cc9b205c92269cfdad0e8/608_0_6361_5087/master/6361.jpg?width=140&quality=85&auto=format&fit=max&s=ab7e036e4db37a17ac7e34ce4574f4bc"
     },
     {
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee7a/live/ef82a0e0-efc4-11f1-a716-1bf9cf1a0445.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
