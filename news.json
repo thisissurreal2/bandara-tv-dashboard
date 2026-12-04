@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-04T07:15:27.263041+00:00",
+  "updated_at": "2026-12-04T07:30:34.793758+00:00",
   "national": [
     {
-      "title": "FOTO: Ribuan Warga Pendatang di Wamena Mengungsi Dikawal Aparat",
-      "summary": "Polri mencatat 62 warga meninggal dunia dalam kerusuhan di Papua. Dari jumlah itu, korban paling banyak ada di Kota Wamena yakni sebanyak 39 orang.",
-      "url": "https://www.cnnindonesia.com/nasional/20261204135112-22-1434979/foto-ribuan-warga-pendatang-di-wamena-mengungsi-dikawal-aparat",
+      "title": "Tarif Transjakarta Rp1 hingga Gratis Tempat Wisata Sambut Nataru",
+      "summary": "Pemprov DKI Jakarta menawarkan tarif transportasi Rp1 dan akses gratis ke destinasi wisata selama Nataru 2026-2027.",
+      "url": "https://www.cnnindonesia.com/nasional/20261204135548-32-1434998/tarif-transjakarta-rp1-hingga-gratis-tempat-wisata-sambut-nataru",
       "source": "CNN Indonesia",
-      "published": "2026-12-04T07:09:52+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/04/warga-pendatang-di-wamena-mengungsi-dikawal-aparat-1796367050996_169.jpeg?w=360&q=90"
+      "published": "2026-12-04T07:27:59+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2025/01/01/perayaan-tahun-baru-di-bundaran-hi-17_169.jpeg?w=360&q=90"
     },
     {
       "title": "Perkuat pengamanan, Polri kerahkan 1.900 personel BKO di Papua",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
-      "summary": "The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-04T07:12:22+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4dd7/live/64b2f960-efa1-11f1-b217-e5f31e8aed83.jpg"
+      "published": "2026-12-04T07:16:32+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e49d/live/89358800-efb2-11f1-99b6-a35a62fa4264.jpg"
     },
     {
       "title": "Police hunt for gunman after man shot dead at Sydney pub",
@@ -44,13 +44,17 @@
       "image": "https://i.guim.co.uk/img/media/b8762dae5231e2d59dc808bf0e1fb66f3fc8ec77/531_0_7857_6286/master/7857.jpg?width=140&quality=85&auto=format&fit=max&s=5efe417eb8dbf339b1ff91f5a0794b0d"
     },
     {
-      "title": "Quail farming becoming a lifeline for families in Gaza Strip",
-      "summary": "Gaza quail breeders are rebuilding their flocks to feed their families and make a living.",
-      "url": "https://www.aljazeera.com/news/2026/12/4/quail-farming-grows-as-lifeline-for-families-in-gaza-strip?traffic_source=rss",
+      "title": "Israeli settlers want to rid the Holy Land of Christians",
+      "summary": "Backed by the Israeli state and emboldened by international inaction, settlers have turned their attention to churches.",
+      "url": "https://www.aljazeera.com/opinions/2026/12/4/israeli-settlers-want-to-rid-the-holy-land-of-christians?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-04T06:14:51+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/8-1796334989.jpeg?resize=1200%2C630"
+      "published": "2026-12-04T06:48:59+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b10537edb93-1796232062.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
