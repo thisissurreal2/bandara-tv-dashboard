@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T01:01:07.827099+00:00",
+  "updated_at": "2026-12-04T01:15:28.219843+00:00",
   "national": [
     {
       "title": "Turbulensi PSI, Cermin Solo Sedang Terpojok",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "More than 260 animals die at ranch in southern California amid flood waters",
-      "summary": "Grand Topham Ranch in Camarillo, which housed pigs, horses, geese and chickens, got 5in of rain in one day More than 260 animals died at a ranch in southern California this week when parts of the region were deluged by a winter storm, Ventura county officials said. The death toll could be higher due to the grim possibility that some animals were washed away or buried under mud, Ventura county animal services wrote in a statement Thursday. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/03/animals-die-southern-california-ranch-flood",
+      "title": "Elizabeth Warren says Jensen Huang ‘lied to Congress’ and ‘that is a felony’ after senators grill Nvidia CEO – as it happened",
+      "summary": "This live blog is now closed. Jensen Huang accused of having ‘sold out’ US during tense Senate hearing Sign up for the Breaking News US email The Senate banking hearing, where Jensen Huang is facing lawmakers for the first time publicly since he was reinstated as Nvidia CEO, has begun. Huang will be questioned about his relationship with a suspected Chinese asset, how Nvidia chips have ended up in China, and whether the company fully complied with US export controls. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-04T00:52:57+00:00",
-      "image": "https://i.guim.co.uk/img/media/b428550c5a0985f2cb7dff5755b76f775b434fa5/334_0_3331_2666/master/3331.jpg?width=140&quality=85&auto=format&fit=max&s=3031447d1582e958e6fc8e0a30a0c6bb"
+      "published": "2026-12-04T01:01:08+00:00",
+      "image": "https://i.guim.co.uk/img/media/7d94a001b03b68bf0cb99e06e5094af986fd33cf/421_0_4165_3333/master/4165.jpg?width=140&quality=85&auto=format&fit=max&s=7543fc9a1d68b0482fa3769b04ab2935"
     },
     {
-      "title": "Clashes in Beirut as Hezbollah protests enter third day",
-      "summary": "Clashes between Hezbollah supporters and Lebanese security forces continued for a third day in Beirut.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/clashes-in-beirut-as-hezbollah-protests-enter-third-day?traffic_source=rss",
+      "title": "Can Ghana turn its raw commodities into industrial wealth?",
+      "summary": "Ghana wants to process more of its cocoa, rubber and cashew at home, but who stands to benefit?",
+      "url": "https://www.aljazeera.com/news/2026/12/4/can-ghana-turn-its-raw-commodities-into-industrial-wealth?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-04T00:35:06+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796344383.jpg?resize=1619%2C1080&quality=80"
+      "published": "2026-12-04T00:48:55+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/a-cocoa-farmer-spraying-his-cocoa-farm-1796296125.png?resize=1200%2C630"
     },
     {
       "title": "Grace Tame says Murdoch nephew's resignation after rape comments is 'vindication'",
@@ -53,7 +53,7 @@
     }
   ],
   "feed_warnings": [
-    "Detik: TimeoutError",
+    "Detik: URLError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
