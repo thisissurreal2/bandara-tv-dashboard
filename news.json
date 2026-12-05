@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-05T04:30:34.062364+00:00",
+  "updated_at": "2026-12-05T04:45:29.409252+00:00",
   "national": [
+    {
+      "title": "Polisi Tetapkan 3 Tersangka Penyerangan Asrama Papua di Kendari",
+      "summary": "Polda Sulawesi Tenggara menetapkan tiga tersangka dalam kasus penyerangan asrama mahasiswa Papua. Polisi mengumpulkan bukti dan melanjutkan penyelidikan.",
+      "url": "https://www.cnnindonesia.com/nasional/20261205112407-12-1435282/polisi-tetapkan-3-tersangka-penyerangan-asrama-papua-di-kendari",
+      "source": "CNN Indonesia",
+      "published": "2026-12-05T04:39:40+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/11/2-pelempar-molotov-saat-demo-10-november-di-yogya-jadi-tersangka-1794400692622_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Kemenkes perkuat layanan inklusif lewat CKG bagi anak disabilitas",
+      "summary": "Kementerian Kesehatan (Kemenkes) memperkuat layanan kesehatan yang inklusif dan merata melalui penyelenggaraan program ...",
+      "url": "https://www.antaranews.com/berita/5900447/kemenkes-perkuat-layanan-inklusif-lewat-ckg-bagi-anak-disabilitas",
+      "source": "ANTARA",
+      "published": "2026-12-05T04:24:42+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/05/1000327613.jpg"
+    },
     {
       "title": "Sudaryono Dorong Dapur MBG Prioritaskan Bahan Baku dari Produsen Lokal",
       "summary": "Kepala BGN, Sudaryono, menyoroti tantangan penyerapan bahan baku lokal dalam Program Makan Bergizi Gratis. BGN dorong pengadaan pangan dari produsen lokal.",
@@ -8,32 +24,16 @@
       "source": "Detik",
       "published": "2026-12-05T04:22:32+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/05/bgn-1796443455583_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Seruan Damai untuk Papua dari Pemerintah hingga Organisasi Keagamaan",
-      "summary": "Pemerintah hingga organisasi masyarakat serukan perdamaian di Papua agar tak ada lagi kerusuhan yang menelan korban dan memecah persatuan.",
-      "url": "https://www.cnnindonesia.com/nasional/20261205105111-20-1435269/seruan-damai-untuk-papua-dari-pemerintah-hingga-organisasi-keagamaan",
-      "source": "CNN Indonesia",
-      "published": "2026-12-05T04:20:11+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/04/pengungsi-di-mapolres-jayawijaya-1796388777040_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Rekomendasi kegiatan akhir pekan di Jakarta",
-      "summary": "Beragam kegiatan hiburan, olahraga, seni, serta pasar kreatif meramaikan Jakarta dan dapat menjadi pilihan bagi Anda ...",
-      "url": "https://www.antaranews.com/berita/5900303/rekomendasi-kegiatan-akhir-pekan-di-jakarta",
-      "source": "ANTARA",
-      "published": "2026-12-05T01:44:40+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/05/Jakarta-Innovation-Days-2026-041226-Bay-1.jpg"
     }
   ],
   "international": [
     {
-      "title": "Anthony Albanese to visit Mar-a-Lago for first time as Donald Trump relocates G20 dinner",
-      "summary": "US president says he invited as many as 15 world leaders from ‘very important countries’ Anthony Albanese will visit Mar-a-Lago this month for the first time after Donald Trump relocated the upcoming G20 summit dinner to his Palm Beach resort. On Friday morning local time, the US president told reporters world leaders would converge at his Palm Beach home for the 14 December occasion, instead of the Trump National Doral golf club near Miami where the global gathering is taking place, 110 kilometres away. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/05/anthony-albanese-visit-mar-a-lago-first-time-donald-trump-relocates-g20-dinner-ntwnfb",
+      "title": "At least two Australians among miners taken hostage in Pakistan – reports",
+      "summary": "Militants attacked a camp at Barrick Mining’s Reko Diq copper-gold project and took several people hostage, including foreign nationals At least two Australians are reportedly among the hostages taken by separatist militants in an attack on a mining camp in Pakistan’s southwest. “The Australian Government is urgently working to establish the circumstances of the incident,” a spokesperson for the country’s foreign ministry told AFP. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
       "source": "The Guardian",
-      "published": "2026-12-05T04:23:36+00:00",
-      "image": "https://i.guim.co.uk/img/media/a58823aab54f273c58bfafb7cac55ac890304d24/500_0_2917_2334/master/2917.jpg?width=140&quality=85&auto=format&fit=max&s=f77e5a259fe11a6a4d4ba412032ca96a"
+      "published": "2026-12-05T04:28:23+00:00",
+      "image": "https://i.guim.co.uk/img/media/d93892b250d6bad60c0e66caf226d3307c95018a/495_1880_2210_1768/master/2210.jpg?width=140&quality=85&auto=format&fit=max&s=a49a1ed77125f5def47a8d1429864766"
     },
     {
       "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a14b/live/671b5ce0-f05c-11f1-9d29-6f315bc15854.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
