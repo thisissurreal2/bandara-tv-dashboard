@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T17:30:39.059428+00:00",
+  "updated_at": "2026-12-05T17:45:24.716028+00:00",
   "national": [
     {
       "title": "Sempat Bebas, Residivis Jambret Wanita hingga Tewas di Ciputat Ditangkap",
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/92bb2356bf2b557ce1400dc9b7c2fa8e1ae153a7/54_0_1854_1484/master/1854.jpg?width=140&quality=85&auto=format&fit=max&s=3571b23f57b068205b711da3daa502be"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
