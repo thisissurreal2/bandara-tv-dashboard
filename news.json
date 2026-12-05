@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-05T11:45:27.987809+00:00",
+  "updated_at": "2026-12-05T12:00:39.320234+00:00",
   "national": [
+    {
+      "title": "Blora Sabet Gelar Kabupaten Sangat Inovatif IGA 2026",
+      "summary": "Kabupaten Blora raih penghargaan Kabupaten Sangat Inovatif di IGA 2026. Bupati Arief Rohman sebut inovasi sebagai kunci pelayanan publik yang lebih baik.",
+      "url": "https://www.cnnindonesia.com/nasional/20261205185302-20-1435395/blora-sabet-gelar-kabupaten-sangat-inovatif-iga-2026",
+      "source": "CNN Indonesia",
+      "published": "2026-12-05T11:59:14+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/05/bupati-arief-rohman-1796471564364_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Curi Barang di Pesawat, WN China Dideportasi & Ditangkal Imigrasi Soetta",
       "summary": "WN China diamankan Imigrasi Bandara Soekarno-Hatta (Soetta). Dia disanksi deportasi dan ditangkal masuk ke RI.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-05T11:17:44+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/05/wn-china-diamankan-imigrasi-bandara-soekarno-hatta-soetta-dia-disanksi-deportasi-dan-ditangkal-masuk-ke-ri-dok-imigrasi-soetta-1796469447560_169.png?w=360&q=90"
-    },
-    {
-      "title": "Pramono Resmikan 8 Water Station dan Rescue Vehicle Truck PAM Jaya",
-      "summary": "Kehadiran fasilitas ini diharapkan dapat mendorong masyarakat membawa tumbler atau botol minum sendiri sehingga mengurangi penggunaan plastik sekali pakai.",
-      "url": "https://www.cnnindonesia.com/nasional/20261205180317-25-1435387/pramono-resmikan-8-water-station-dan-rescue-vehicle-truck-pam-jaya",
-      "source": "CNN Indonesia",
-      "published": "2026-12-05T11:17:17+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/05/pemprov-dki-1796468843847_169.png?w=360&q=90"
     },
     {
       "title": "PBB: Tidak ada perdamaian di Timur Tengah tanpa mengakui Palestina",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
+      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+      "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-05T11:46:11+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
+    },
+    {
       "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
       "summary": "António Guterres points to Tehran’s status under NPT treaty as he calls for his successor to defend UN charter The Iran-US conflict can be settled if Iran reopens the strait of Hormuz in return for the US accepting that Iran can enrich uranium domestically, António Guterres, the outgoing UN secretary general said in Doha. It is rare for international diplomats to assert that Iran, as a signatory to the nuclear non-proliferation treaty (NPT), retains a right to enrich uranium, so long as the uranium is not enriched beyond 3.75% and is subject to UN inspection. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
       "source": "The Guardian",
       "published": "2026-12-05T11:39:34+00:00",
-      "image": "https://i.guim.co.uk/img/media/275c3ba3b81e8a17b208b4a4881ace4244ae50d3/394_331_1283_1026/master/1283.jpg?width=140&quality=85&auto=format&fit=max&s=314ee7d36294e1e315b22ac4eec412ef"
+      "image": "https://i.guim.co.uk/img/media/cf0defc6e3597ab73c9962a23f2e951709ff625b/729_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=93b8afa66f79792dada08001d5d847a1"
     },
     {
       "title": "US F-16 aircraft downed near Hormuz: What happened and how?",
@@ -42,14 +50,6 @@
       "source": "Al Jazeera",
       "published": "2026-12-05T11:29:30+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b13cb0d7e-1796459277.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-05T11:20:56+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg"
     }
   ],
   "feed_warnings": [
