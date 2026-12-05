@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-05T05:00:42.032173+00:00",
+  "updated_at": "2026-12-05T05:15:24.016079+00:00",
   "national": [
     {
-      "title": "Polisi Tetapkan 3 Tersangka Penyerangan Asrama Papua di Kendari",
-      "summary": "Polda Sulawesi Tenggara menetapkan tiga tersangka dalam kasus penyerangan asrama mahasiswa Papua. Polisi mengumpulkan bukti dan melanjutkan penyelidikan.",
-      "url": "https://www.cnnindonesia.com/nasional/20261205112407-12-1435282/polisi-tetapkan-3-tersangka-penyerangan-asrama-papua-di-kendari",
+      "title": "Pasutri Warga Probolinggo Korban Kerusuhan Wamena Papua Dimakamkan",
+      "summary": "Pasangan suami istri korban kerusuhan Wamena dimakamkan di Probolinggo. Pemerintah Jatim berkomitmen mendampingi keluarga dan memastikan keamanan warga Papua.",
+      "url": "https://www.cnnindonesia.com/nasional/20261205114924-20-1435284/pasutri-warga-probolinggo-korban-kerusuhan-wamena-papua-dimakamkan",
       "source": "CNN Indonesia",
-      "published": "2026-12-05T04:39:40+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/11/11/2-pelempar-molotov-saat-demo-10-november-di-yogya-jadi-tersangka-1794400692622_169.jpeg?w=360&q=90"
+      "published": "2026-12-05T05:05:34+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/05/pemakaman-pasutri-warga-jatim-korban-rusuh-wamena-1796446248087_169.jpeg?w=360&q=90"
     },
     {
       "title": "2 Siswa Mesum dalam Kelas, Disdik Polman Singgung Pengaruh Medsos",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Rivalries, rifts and an electoral rout: the chaotic demise of Podemos",
+      "summary": "Pablo Iglesias and his anti-austerity party upended Spain’s bipartisan political system. Then everything fell apart In January 2020, a ponytailed, leftwing former university lecturer with a nice line in rallying cries – “you don’t take heaven by consensus, you take it by force” – cemented his party’s extraordinary rise from protest camps to parliament by becoming one of Spain’s deputy prime ministers. Over the course of six short years, Pablo Iglesias and his anti-austerity Podemos party had succeeded in upending the country’s bipartisan political system and had even briefly threatened to overtake the Socialists as the dominant party of the Spanish left. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/05/demise-podemos-spain-election",
+      "source": "The Guardian",
+      "published": "2026-12-05T05:00:16+00:00",
+      "image": "https://i.guim.co.uk/img/media/eeaea936c7a65aa490f9fb29abed64f6f189b0d3/162_0_4109_3289/master/4109.jpg?width=140&quality=85&auto=format&fit=max&s=00090099d74c32278810ce798abba1be"
+    },
+    {
       "title": "Fire breaks out in Chinese traffic tunnel, kills 26",
       "summary": "Truck caught fire at about midnight in Fujian province and spread to other vehicles in tunnel, according to state media.",
       "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-05T04:42:38+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2025/01/AFP__20180311__12B6DG__v1__HighRes__ChinaPolitics-1735983252.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "US F-16 fighter jet pilot rescued after crashing near strait of Hormuz",
-      "summary": "Cause of crash unknown, with pilot rescued by US drone boat after flying near the waterway and ejecting near the coast of Oman A US F-16 fighter jet crashed near the strait of Hormuz on Friday, with the pilot rescued by a US drone boat, a US official said on Friday. US Central Command later confirmed the unnamed official’s report, saying that an F-16 pilot was rescued “following an emergency ejection near the coast of Oman”. The pilot was in “good condition” and the cause of the incident was under investigation, it added in a post on X. It did not confirm whether a drone boat was involved in the rescue operation. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
-      "source": "The Guardian",
-      "published": "2026-12-05T04:35:28+00:00",
-      "image": "https://i.guim.co.uk/img/media/666e7dcd1a6fb50eaa1c41d249f340d6af5b0854/411_0_2388_1912/master/2388.jpg?width=140&quality=85&auto=format&fit=max&s=764c53fbd0f01f9caab377d109c65b22"
     },
     {
       "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a14b/live/671b5ce0-f05c-11f1-9d29-6f315bc15854.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
