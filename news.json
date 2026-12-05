@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T18:00:38.849241+00:00",
+  "updated_at": "2026-12-05T18:15:27.957881+00:00",
   "national": [
     {
       "title": "Sempat Bebas, Residivis Jambret Wanita hingga Tewas di Ciputat Ditangkap",
@@ -32,7 +32,7 @@
       "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
       "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-05T17:18:22+00:00",
+      "published": "2026-12-05T18:08:07+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
     },
     {
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/92bb2356bf2b557ce1400dc9b7c2fa8e1ae153a7/54_0_1854_1484/master/1854.jpg?width=140&quality=85&auto=format&fit=max&s=3571b23f57b068205b711da3daa502be"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
