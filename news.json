@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T07:15:34.440068+00:00",
+  "updated_at": "2026-12-05T07:30:35.531382+00:00",
   "national": [
     {
       "title": "Deddy PDIP Kritik Pilkada Lewat DPRD: Kalau Mau Murah Diundi Saja",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "FT journalists escalate row over order to return to office four days a week",
+      "summary": "Exclusive: Union members vote to take dispute to Acas with NUJ saying management have not ‘presented a business case’ for move Journalists at the Financial Times have escalated a row over management plans to order staff back to the office four days a week. Members of the FT’s union have overwhelmingly voted to take the dispute to Acas, the government-backed workplace conciliation service, the final stage under the FT and National Union of Journalists house agreement. Continue reading...",
+      "url": "https://www.theguardian.com/media/2026/dec/05/ft-journalists-escalate-row-return-to-office-acas-dispute",
+      "source": "The Guardian",
+      "published": "2026-12-05T07:00:20+00:00",
+      "image": "https://i.guim.co.uk/img/media/0791699c642680149f86e0b99358a8916222268d/0_0_1113_890/master/1113.jpg?width=140&quality=85&auto=format&fit=max&s=20b56d58ab36e9adb4a9bd3698ab3615"
+    },
+    {
       "title": "Trump names UN envoy Mike Waltz as White House press secretary",
       "summary": "Waltz is expected to start on January 1 as the third White House press secretary of Trump’s second term.",
       "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-05T06:59:57+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b13a83caedc-1796450364.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Trump picks Mike Waltz as next White House press secretary",
-      "summary": "The US ambassador to the UN ‘has been outstanding at every level’, says Donald Trump in announcing new role Michael Waltz, the ⁠US ambassador ⁠to ​the ‌United Nations, ‌will be the next White House press secretary, starting ‌on 1 January, Donald Trump said in ⁠a social media post ​late on ​Friday. “I am pleased to announce that Michael Waltz, our distinguished United States Ambassador to the United Nations, will become White House Press Secretary,” the president wrote in a Truth Social post on Friday night. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
-      "source": "The Guardian",
-      "published": "2026-12-05T06:57:50+00:00",
-      "image": "https://i.guim.co.uk/img/media/80b8029e336a5e1a5beebb2432acdce634ba142b/912_470_4052_3242/master/4052.jpg?width=140&quality=85&auto=format&fit=max&s=24f60fba4d8920a4ecd92734167b3e40"
     },
     {
       "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
