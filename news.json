@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T14:15:28.337579+00:00",
+  "updated_at": "2026-12-05T14:30:33.646276+00:00",
   "national": [
     {
       "title": "Momen Kapolri Pastikan Langsung Milad GAM di Aceh Berlangsung Kondusif",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
-      "summary": "Blaise Metreweli says use of artificial intelligence is bringing frontline ‘ever closer to home’ and calls for humans to retain agency Why has MI6 chief issued warnings about Russian AI cyber-attacks? The head of Britain’s foreign intelligence agency has warned of the “potentially catastrophic risks” of AI, including greater Russian use of cognitive warfare. Blaise Metreweli said war was “spreading into new dimensions”, including “into space and below ground”. She added: “The frontline has edged ever closer to home, with drones, sabotage, assassination plots, cyber and cognitive warfare designed to divide us and disrupt our democracies.” Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
-      "source": "The Guardian",
-      "published": "2026-12-05T13:49:14+00:00",
-      "image": "https://i.guim.co.uk/img/media/dddb780d086f8ced458540dae4da4ea28cda19bb/2113_142_5278_4224/master/5278.jpg?width=140&quality=85&auto=format&fit=max&s=1a2c6e93095e374ba75c1b48873bc5f2"
+      "title": "How are ships getting through Bab al-Mandeb despite Houthi threat?",
+      "summary": "Shipping through the Bab al-Mandeb strait at its highest point since December 2023 despite continued conflict in Yemen",
+      "url": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-05T14:15:48+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b14069d-1796474525.jpg?resize=1920%2C1440"
     },
     {
-      "title": "Why has Trump granted a posthumous pardon to Billie Holiday?",
-      "summary": "Trump has issued a batch of more than 60 pardons, including posthumous ones for Billie Holiday and boxer Joe Louis.",
-      "url": "https://www.aljazeera.com/news/2026/12/5/why-has-trump-granted-a-posthumous-pardon-to-billie-holiday?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-05T13:24:16+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-73906516-1796475321.jpg?resize=1920%2C1440"
+      "title": "Germany returns thousands of ‘lost’ prehistoric artefacts to Greece",
+      "summary": "‘Crucial’ objects, missing for decades, were excavated from cave near Thebes during Nazi occupation The German state of Saxony-Anhalt has returned more than 8,000 stone age artefacts excavated by a Nazi archaeologist from a cave in Greece near Thebes in 1941, Greek authorities have said. For decades the artefacts, which consist of 8,086 stone and three bone objects, 29 pottery shards and 677 bone fragments, were thought to be lost. Continue reading...",
+      "url": "https://www.theguardian.com/science/2026/dec/05/germany-returns-lost-prehistoric-artefacts-to-greece",
+      "source": "The Guardian",
+      "published": "2026-12-05T14:07:48+00:00",
+      "image": "https://i.guim.co.uk/img/media/1a06f1d400eff4231e5ee5ca0fe97fc0a52fafe2/40_0_1200_960/master/1200.jpg?width=140&quality=85&auto=format&fit=max&s=0aa0bb0def0c682890a8df0dfcfa407a"
     },
     {
       "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
