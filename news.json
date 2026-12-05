@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T16:15:33.436838+00:00",
+  "updated_at": "2026-12-05T16:30:29.708980+00:00",
   "national": [
     {
       "title": "Tari Bubuka Meriahkan Panggung West Java Festival 2026",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Russian drones target people gathering round Christmas tree in Zaporizhzhia",
-      "summary": "‘Vile, brutal and completely cynical’ attack injures five, including two children, as they pose for photo Russian drones have targeted people taking photographs of the Christmas tree in the Ukrainian city of Zaporizhzhia’s main square, injuring five including two young children. Video footage of the attack showed a group posing for pictures with Ukrainian flags in front of the 20-metre tall tree as the drone struck and then exploded, in the latest Russian strike on a civilian target. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia",
+      "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
+      "summary": "António Guterres points to Tehran’s status under NPT treaty as he calls for his successor to defend UN charter The Iran-US conflict can be settled if Iran reopens the strait of Hormuz in return for the US accepting that Iran can enrich uranium domestically, António Guterres, the outgoing UN secretary general has said. It is rare for international diplomats to assert that Iran, as a signatory to the nuclear non-proliferation treaty (NPT), retains a right to enrich uranium, as long as it is not enriched beyond 3.75% and is subject to UN inspection. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
       "source": "The Guardian",
-      "published": "2026-12-05T15:56:01+00:00",
-      "image": "https://i.guim.co.uk/img/media/3e826a1e2d28f01c599e344ee96bbfca1c9970d6/0_0_5624_4500/master/5624.jpg?width=140&quality=85&auto=format&fit=max&s=021b59ae863e47a9d9d1a2d449c7754d"
+      "published": "2026-12-05T16:23:16+00:00",
+      "image": "https://i.guim.co.uk/img/media/cf0defc6e3597ab73c9962a23f2e951709ff625b/729_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=93b8afa66f79792dada08001d5d847a1"
     },
     {
       "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-thumb-araghchi-0512-1796484773.png?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
