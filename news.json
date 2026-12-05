@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T09:15:37.890850+00:00",
+  "updated_at": "2026-12-05T09:30:32.081887+00:00",
   "national": [
     {
       "title": "Pakar UI Sebut Intelijen Gagal Cegah Kerusuhan Kendari dan Papua",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "In Yemen’s besieged Taiz, war forces children to learn from home",
+      "summary": "More than half a million students face disruption to their education as war forces schools in Taiz to close.",
+      "url": "https://www.aljazeera.com/features/2026/12/5/in-yemens-besieged-taiz-war-forces-children-to-learn-from-home?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-05T08:57:59+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/%D8%A3%D8%AE%D9%88%D8%A7%D9%86-%D8%A7%D8%AB%D9%86%D8%A7%D8%A1-%D8%B9%D9%88%D8%AF%D8%AA%D9%87%D9%85%D8%A7-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D8%B5%D9%88%D8%B1%D8%A9-%D8%AE%D8%A7%D8%B5%D8%A9-%D9%84%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9-1796441421.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
       "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
       "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-05T08:54:40+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4297/live/e9293c20-f011-11f1-b798-c3540079c0bd.png"
-    },
-    {
-      "title": "Olise fires Bayern back to Bundesliga summit with 1-0 win against Paderborn",
-      "summary": "Bayern Munich shrug off absence of Harry Kane at top of long injury list as Michael Olise nets in 1-0 home win.",
-      "url": "https://www.aljazeera.com/sports/2026/12/5/olise-fires-bayern-back-to-bundesliga-summit-with-1-0-win-against-paderborn?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-05T08:31:15+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2308304310-1796458279.jpg?resize=1200%2C675"
     },
     {
       "title": "Tory selections in chaos, activists say, with only 18 of 635 candidates in place",
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/6c6cadd833fc6c19f6ea489eb3213e1f44f3e67e/1000_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=cdb4eea5d0716b05d981f0508052c3a2"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
