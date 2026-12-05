@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-05T19:30:31.482359+00:00",
+  "updated_at": "2026-12-05T19:45:23.956261+00:00",
   "national": [
+    {
+      "title": "Netanyahu Terancam Lengser dari PM Israel, Iran Pilih Masa Bodoh",
+      "summary": "Dia mengatakan pemerintahan baru Israel, meski tanpa Netanyahu, tidak akan mengubah apa pun bagi Iran.",
+      "url": "https://news.detik.com/internasional/d-8785102/netanyahu-terancam-lengser-dari-pm-israel-iran-pilih-masa-bodoh",
+      "source": "Detik",
+      "published": "2026-12-05T19:37:02+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/09/22/menlu-iran-abbas-araghchi-1790051275168_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Menko Dudung: Satu Kalimat Ulama Lebih Kuat dari 1.000 Aparat",
       "summary": "Menko Polkam Dudung Abdurachman menekankan kekuatan ulama dalam menjaga kedamaian. Ia mengajak tokoh agama untuk menyebarkan pesan kasih sayang dan toleransi.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-05T19:00:13+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/05/menteri-koordinator-bidang-politik-dan-keamanan-republik-indonesia-menko-polkam-ri-jenderal-tni-purn-prof-dr-dudung-abdurachma-1796482709958_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Polda Papua Bara Daya Beri Trauma Healing ke Warga Usai Kerusuhan Sorong",
-      "summary": "Polda Papua Barat Daya memberikan dukungan psikososial atau trauma healing bagi masyarakat pascakejadian demonstrasi 1 Desember 2026.",
-      "url": "https://news.detik.com/berita/d-8785080/polda-papua-bara-daya-beri-trauma-healing-ke-warga-usai-kerusuhan-sorong",
-      "source": "Detik",
-      "published": "2026-12-05T18:07:57+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/05/polda-papua-barat-daya-memberikan-dukungan-psikososial-atau-trauma-healing-bagi-masyarakat-pascakejadian-demonstrasi-1-desembe-1796485380349_169.jpeg?w=360&q=90"
     },
     {
       "title": "Gol tunggal Kaio Nunes bawa Java United bungkam PSIM 1-0",
@@ -29,32 +29,28 @@
   "international": [
     {
       "title": "US military executes Fort Hood attacker by firing squad",
-      "summary": "The execution, the first carried out by the US military since 1961, has been the subject of a years-long legal battle.",
+      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
       "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-05T19:27:04+00:00",
+      "published": "2026-12-05T19:42:19+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg"
     },
     {
-      "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
-      "summary": "The move comes after testing revealed weaknesses ⁠in the encoding that keeps data secure Anthropic and OpenAI said on Saturday they are speeding up implementation ⁠of safeguards on their commercially available and internal AI models to prevent them from ⁠being used to ⁠attack ​the cryptography that protects the internet. The move comes after the companies in testing discovered weaknesses ⁠in the cryptography, the encoding that keeps data secure. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+      "title": "Hegseth’s brutal firing-squad spectacle echoes cold worldview of Nidal Hasan",
+      "summary": "In pursuing his own religious vendetta for a death by firing squad, the self-styled secretary of war has affirmed terror and made all Americans less safe Pete Hegseth finally got what he wanted. After all the legal to-ing and fro-ing, after all the talk of constitutional rights and “unlawful command influence”, after the brouhaha over his aborted plan to livestream the firing squad execution around the world, the defense secretary has at last put an end to the life of Nidal Hasan . Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/fort-hood-firing-squad-execution-hegseth",
       "source": "The Guardian",
-      "published": "2026-12-05T19:15:21+00:00",
-      "image": "https://i.guim.co.uk/img/media/835735b9461d2b7effcd304dc24b0fb9eb65d8ea/301_0_2501_2001/master/2501.jpg?width=140&quality=85&auto=format&fit=max&s=86ddf7ebef75ef97f599beb2b73f8c7a"
+      "published": "2026-12-05T19:32:56+00:00",
+      "image": "https://i.guim.co.uk/img/media/4e076fd305de889e5f218510097812cccce7fc3d/188_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=92b72d7767654ab36e362a2e3b6e096e"
     },
     {
-      "title": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
-      "summary": "Naim Qassem criticises government after explosives case referred to Judicial Council, says protests will continue.",
-      "url": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
+      "title": "US executes Fort Hood gunman Nidal Hasan by firing squad",
+      "summary": "Hasan’s execution was the US military’s first by firing squad since 1945.",
+      "url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-05T17:15:37+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b144073dfd7b-1796489331.jpg?resize=1920%2C1440"
+      "published": "2026-12-05T19:24:53+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26338783065135-1796490115.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
