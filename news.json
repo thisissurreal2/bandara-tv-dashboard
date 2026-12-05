@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-05T09:30:32.081887+00:00",
+  "updated_at": "2026-12-05T09:45:34.820101+00:00",
   "national": [
+    {
+      "title": "Truk Pertamina dan Mobil Kecelakaan di Tol Wiyoto Wiyono, Petugas Evakuasi",
+      "summary": "Kecelakaan lalu lintas melibatkan dua kendaraan terjadi di ruas Tol Wiyoto Wiyono. Saat ini, proses evakuasi masih dilakukan.",
+      "url": "https://news.detik.com/berita/d-8784647/truk-pertamina-dan-mobil-kecelakaan-di-tol-wiyoto-wiyono-petugas-evakuasi",
+      "source": "Detik",
+      "published": "2026-12-05T09:39:54+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/05/kecelakaan-melibatkan-truk-pertamina-dan-mobil-di-tol-wiyoto-wiryono-1796463444723_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Pakar UI Sebut Intelijen Gagal Cegah Kerusuhan Kendari dan Papua",
       "summary": "Pakar UI, Stanislaus Riyanta, menilai kerusuhan di Kendari dan Papua menunjukkan kegagalan intelijen negara dalam deteksi dini. Korban jiwa mencapai 62 orang.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-05T09:10:24+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/04/warga-pendatang-di-wamena-mengungsi-dikawal-aparat-1796367050926_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Aceh Tengah Terima Dua Ekskavator Hibah Presiden untuk Penanganan Bencana",
-      "summary": "Pemerintah Aceh Tengah siapkan dua ekskavator hibah dari Presiden Prabowo untuk penanganan bencana. Alat ini akan mempercepat pemulihan masyarakat pascabencana.",
-      "url": "https://news.detik.com/berita/d-8784591/aceh-tengah-terima-dua-ekskavator-hibah-presiden-untuk-penanganan-bencana",
-      "source": "Detik",
-      "published": "2026-12-05T09:07:24+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/05/kemendagri-1796461632046_169.jpeg?w=360&q=90"
     },
     {
       "title": "Pemprov kirim tim khusus jemput 330 warga pengungsi Sultra di Papua",
@@ -52,9 +52,5 @@
       "image": "https://i.guim.co.uk/img/media/6c6cadd833fc6c19f6ea489eb3213e1f44f3e67e/1000_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=cdb4eea5d0716b05d981f0508052c3a2"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
