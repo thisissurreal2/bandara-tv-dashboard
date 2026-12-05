@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-12-05T07:45:26.311871+00:00",
+  "updated_at": "2026-12-05T08:00:44.337592+00:00",
   "national": [
     {
-      "title": "Polda Tangkap Dirut Terkait ITE, Pertamina Hulu Energi Buka Suara",
-      "summary": "Polda Metro Jaya menangkap Direktur Utama PT Pertamina Hulu Energi di Bandara Soekarno-Hatta terkait kasus UU ITE. Penahanan dilakukan setelah pemeriksaan.",
-      "url": "https://www.cnnindonesia.com/nasional/20261205121235-12-1435294/polda-tangkap-dirut-terkait-ite-pertamina-hulu-energi-buka-suara",
+      "title": "Menag Imbau Umat Redam Ketegangan di Sultra dan Papua",
+      "summary": "Menteri Agama Nasaruddin Umar mengimbau masyarakat di Sulawesi Tenggara dan Papua untuk menjaga persatuan dan meredam konflik.",
+      "url": "https://www.cnnindonesia.com/nasional/20261205144303-20-1435332/menag-imbau-umat-redam-ketegangan-di-sultra-dan-papua",
       "source": "CNN Indonesia",
-      "published": "2026-12-05T07:36:46+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/01/09/kabid-humas-polda-metro-jaya-kombes-pol-budi-hermanto-1767929559679_169.jpeg?w=360&q=90"
+      "published": "2026-12-05T07:55:03+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/09/08/nasaruddin-umar-1788865829305_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Perkuat Silaturahmi, Kapolda Metro Jaya Gelar Sabtu Bahagia Bareng Ojol",
+      "summary": "Kapolda Metro Komjen Dadang menggelar kegiatan 'Sabtu Bahagia' bersama pengemudi ojol. Kapolda menekankan silaturahmi, kesehatan, dan keselamatan berkendara.",
+      "url": "https://news.detik.com/berita/d-8784487/perkuat-silaturahmi-kapolda-metro-jaya-gelar-sabtu-bahagia-bareng-ojol",
+      "source": "Detik",
+      "published": "2026-12-05T07:48:40+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/05/kapolda-metro-jaya-komjen-dadang-hartanto-menghadiri-kegiatan-sabtu-bahagia-bersama-komunitas-pengemudi-ojol-1796456811577_169.jpeg?w=360&q=90"
     },
     {
       "title": "Menko Polkam instruksikan agar Satu Data Karhutla Nasional diperkuat",
@@ -16,14 +24,6 @@
       "source": "ANTARA",
       "published": "2026-12-05T07:03:30+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/04/demonstrasi-bahan-additive-untuk-pemadaman-karhutla-2921735.jpg"
-    },
-    {
-      "title": "Kapolres Bogor Hadiri WJF 2026, Dukung Kemajuan Pariwisata-Ekonomi Kreatif",
-      "summary": "Kapolres Bogor, AKBP Arfan, hadir di West Java Festival 2026. Ia mendukung perekonomian dan menunjang pariwisata di Kabupaten Bogor.",
-      "url": "https://news.detik.com/berita/d-8784437/kapolres-bogor-hadiri-wjf-2026-dukung-kemajuan-pariwisata-ekonomi-kreatif",
-      "source": "Detik",
-      "published": "2026-12-05T06:53:59+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/05/kapolres-bogor-akbp-arfan-zulkan-sipayung-menghadiri-undangan-perhelatan-west-java-festival-wjf-2026-di-cibinong-sabtu-5112026-1796453374910_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
