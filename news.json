@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T20:45:27.179725+00:00",
+  "updated_at": "2026-12-05T21:00:39.646412+00:00",
   "national": [
     {
       "title": "Hampir Senggolan di Jalan, Pemotor Ancam Warga Pakai Airsoft Gun di Depok",
@@ -32,16 +32,16 @@
       "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
       "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-05T20:41:14+00:00",
+      "published": "2026-12-05T20:56:05+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg"
     },
     {
-      "title": "Hezbollah supporters block roads in protest over disarmament",
-      "summary": "Hezbollah supporters block roads in protest over disarmament",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/hezbollah-supporters-block-roads-in-protest-over-disarmament?traffic_source=rss",
+      "title": "US Army executes Nidal Hasan by firing squad at Fort Hood",
+      "summary": "US Army executes Nidal Hasan by firing squad at Fort Hood",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-05T20:31:14+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796499374.jpg?resize=1620%2C1080&quality=80"
+      "published": "2026-12-05T20:34:40+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796502749.jpg?resize=1620%2C1080&quality=80"
     },
     {
       "title": "Two men die during Channel crossing, taking toll to three in two days",
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/741f12d0ecda5b8aa7df7bba5d6af954e930663b/815_0_2685_2149/master/2685.jpg?width=140&quality=85&auto=format&fit=max&s=65689971c515a85a2d24a250327eaf39"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
