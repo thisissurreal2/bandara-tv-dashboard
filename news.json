@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T22:30:37.011481+00:00",
+  "updated_at": "2026-12-05T22:45:32.842486+00:00",
   "national": [
     {
       "title": "Wanita di Medan Bunuh Anak Pacar yang Masih Balita gegara BAB di Celana",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
-      "summary": "At least 82 US aircraft have been lost or damaged since the US-Israel war on Iran began in February, mostly drones.",
-      "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss",
+      "title": "How Google Maps is failing Palestinians",
+      "summary": "Al Jazeera's Leila Warah explains how Google's mapping system is helping normalise Israel's occupation.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/how-google-maps-is-failing-palestinians?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-05T22:16:18+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b147dbae6-1796505018.jpg?resize=1920%2C1440"
+      "published": "2026-12-05T22:38:26+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796510270.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
+      "title": "‘His life was not cheap’: New York City march honors chef slain in subway attack",
+      "summary": "Lawmakers and relatives cross Brooklyn Bridge to demand justice for Liang Jie Cai, who died after subway attack New York City politicians, community leaders and others marched across the Brooklyn Bridge on Saturday to call for justice for Liang Jie Cai, a restaurant chef who died after being severely beaten in a subway train on his way home from work. “His life was not cheap. Our lives are not cheap,” Susan Zhuang, a New York City council member, who organized the rally and march, said in a statement. Noting that she, like Liang, is a Chinese immigrant, Zhuang said the city failed him, and called for a hate-crime investigation, “full accountability” for everyone involved, more police patrols and better language services for immigrant families. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-chef-subway-attack-march",
+      "source": "The Guardian",
+      "published": "2026-12-05T22:36:01+00:00",
+      "image": "https://i.guim.co.uk/img/media/9ff711bffed6893325dfc58caa66c9f6af48ff93/193_0_3469_2777/master/3469.jpg?width=140&quality=85&auto=format&fit=max&s=6002bf465a4143d129269721ae834ba8"
     },
     {
       "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
@@ -42,15 +50,11 @@
       "source": "BBC",
       "published": "2026-12-05T22:02:07+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
-    },
-    {
-      "title": "Two men die during Channel crossing, taking toll to three in two days",
-      "summary": "Girl, 11, died on Friday during ‘incident’ on small boat, while two men were pronounced dead in Dover on Saturday Three people, including an 11-year-old girl, have died during crossings in the Channel over the last two days. Kent police were notified at 12.55pm on Saturday of “concern for two men during a small vessel crossing in the English Channel”. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/05/three-people-die-english-channel-crossings-two-days-girl-11",
-      "source": "The Guardian",
-      "published": "2026-12-05T22:01:49+00:00",
-      "image": "https://i.guim.co.uk/img/media/741f12d0ecda5b8aa7df7bba5d6af954e930663b/815_0_2685_2149/master/2685.jpg?width=140&quality=85&auto=format&fit=max&s=65689971c515a85a2d24a250327eaf39"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: TimeoutError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
