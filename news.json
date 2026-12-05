@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-05T03:30:33.694635+00:00",
+  "updated_at": "2026-12-05T03:45:25.675846+00:00",
   "national": [
     {
-      "title": "64 Tewas di Konflik Papua-Kendari, Belasan Ribu Mengungsi",
-      "summary": "Kerusuhan yang terjadi di sejumlah wilayah Papua dan Kendari membuat 64 orang tewas dan belasan ribu mengungsi.",
-      "url": "https://www.cnnindonesia.com/nasional/20261205094702-12-1435259/64-tewas-di-konflik-papua-kendari-belasan-ribu-mengungsi",
-      "source": "CNN Indonesia",
-      "published": "2026-12-05T03:20:10+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/03/gejolak-di-papua-korban-tewas-capai-10-orang-di-jayapura-dan-nduga-1796270059335_169.jpeg?w=360&q=90"
+      "title": "Wabup Garut Pastikan Aspri dan Sopir yang Digerebek Ngamar Bukan ASN",
+      "summary": "Wakil Bupati Garut Putri Karlina memastikan mantan sopir dan asisten pribadinya yang terlibat dalam skandal hotel bukan ASN. Keduanya telah dipecat.",
+      "url": "https://news.detik.com/berita/d-8784185/wabup-garut-pastikan-aspri-dan-sopir-yang-digerebek-ngamar-bukan-asn",
+      "source": "Detik",
+      "published": "2026-12-05T03:41:31+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/03/21/ilustrasi-kamar-hotel-1774072321738_169.jpeg?w=360&q=90"
     },
     {
-      "title": "5 Siswa SMP di Polman Diskorsing Buntut Mesum dalam Kelas dan Ditonton Teman",
-      "summary": "Dua siswa SMP di Polewali Mandar dijatuhi skorsing setelah diduga melakukan adegan tidak senonoh di kelas. Tiga siswa lainnya juga dikenai sanksi.",
-      "url": "https://news.detik.com/berita/d-8784125/5-siswa-smp-di-polman-diskorsing-buntut-mesum-dalam-kelas-dan-ditonton-teman",
-      "source": "Detik",
-      "published": "2026-12-05T02:30:39+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/04/tangkapan-layar-2-siswa-smp-di-polman-mesum-dalam-kelas-dok-isimewa-1796355842842_169.png?w=360&q=90"
+      "title": "Tim Ad Hoc Pesimis Pemilihan Wapres di MPR Pakai Musyawarah Mufakat",
+      "summary": "Wakil Ketua Panitia Ad Hoc Sarifuddin Sudding pesimis musyawarah mufakat untuk pemilihan wapres pada 11 Desember. Sejumlah fraksi mendukung voting.",
+      "url": "https://www.cnnindonesia.com/nasional/20261204193809-32-1435174/tim-ad-hoc-pesimis-pemilihan-wapres-di-mpr-pakai-musyawarah-mufakat",
+      "source": "CNN Indonesia",
+      "published": "2026-12-05T03:40:28+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/19/sidang-paripurna-ke-13-masa-sidang-ii-2026-2027-dengan-agenda-pengesahan-ruu-perampasan-aset-1795067965771_169.jpeg?w=360&q=90"
     },
     {
       "title": "Rekomendasi kegiatan akhir pekan di Jakarta",
@@ -27,6 +27,14 @@
     }
   ],
   "international": [
+    {
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-05T03:34:13+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a14b/live/671b5ce0-f05c-11f1-9d29-6f315bc15854.jpg"
+    },
     {
       "title": "Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine",
       "summary": "Operation to release ‌hostages by Pakistani security forces is ongoing, Balochistan province's chief minister says.",
@@ -42,19 +50,7 @@
       "source": "The Guardian",
       "published": "2026-12-05T03:01:07+00:00",
       "image": "https://i.guim.co.uk/img/media/4edcb17676e82d07308d931353c94b8b660b90b3/202_0_6481_5186/master/6481.jpg?width=140&quality=85&auto=format&fit=max&s=cd1a8692dda0adcc4bb66fbe49d14e78"
-    },
-    {
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-05T02:34:15+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
