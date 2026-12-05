@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-05T20:30:30.144489+00:00",
+  "updated_at": "2026-12-05T20:45:27.179725+00:00",
   "national": [
     {
-      "title": "Netanyahu Terancam Lengser dari PM Israel, Iran Pilih Masa Bodoh",
-      "summary": "Dia mengatakan pemerintahan baru Israel, meski tanpa Netanyahu, tidak akan mengubah apa pun bagi Iran.",
-      "url": "https://news.detik.com/internasional/d-8785102/netanyahu-terancam-lengser-dari-pm-israel-iran-pilih-masa-bodoh",
+      "title": "Hampir Senggolan di Jalan, Pemotor Ancam Warga Pakai Airsoft Gun di Depok",
+      "summary": "Seorang pengendara motor (pemotor) di Cinere, Depok, viral usai diduga mengancam warga dengan senjata api. Polisi turun tangan melakukan penyelidikan.",
+      "url": "https://news.detik.com/berita/d-8785105/hampir-senggolan-di-jalan-pemotor-ancam-warga-pakai-airsoft-gun-di-depok",
       "source": "Detik",
-      "published": "2026-12-05T19:37:02+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/09/22/menlu-iran-abbas-araghchi-1790051275168_169.jpeg?w=360&q=90"
+      "published": "2026-12-05T20:30:49+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2015/07/13/d0083e38-b99b-4a73-bcd4-715f929bac25_169.jpg?w=360&q=90"
     },
     {
       "title": "Menko Dudung: Satu Kalimat Ulama Lebih Kuat dari 1.000 Aparat",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Greece tax site temporarily taken offline over cyber-attack",
-      "summary": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
-      "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-05T20:16:36+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/32b4/live/5b6cd0e0-f0de-11f1-9e7a-2f3e6e7f1688.jpg"
+      "published": "2026-12-05T20:41:14+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg"
     },
     {
-      "title": "Is Iran’s influence weakening in Iraq?",
-      "summary": "Drive for state control of oil and arms rises tension with Tehran.",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/5/is-irans-influence-weakening-in-iraq?traffic_source=rss",
+      "title": "Hezbollah supporters block roads in protest over disarmament",
+      "summary": "Hezbollah supporters block roads in protest over disarmament",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/hezbollah-supporters-block-roads-in-protest-over-disarmament?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-05T20:06:41+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796495390.jpg?resize=1920%2C1080&quality=80"
+      "published": "2026-12-05T20:31:14+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796499374.jpg?resize=1620%2C1080&quality=80"
     },
     {
       "title": "Two men die during Channel crossing, taking toll to three in two days",
@@ -52,9 +52,5 @@
       "image": "https://i.guim.co.uk/img/media/741f12d0ecda5b8aa7df7bba5d6af954e930663b/815_0_2685_2149/master/2685.jpg?width=140&quality=85&auto=format&fit=max&s=65689971c515a85a2d24a250327eaf39"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
