@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T23:00:39.437491+00:00",
+  "updated_at": "2026-12-05T23:15:25.930224+00:00",
   "national": [
     {
       "title": "Wanita di Medan Bunuh Anak Pacar yang Masih Balita gegara BAB di Celana",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-05T23:09:51+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
+    },
+    {
       "title": "How Google Maps is failing Palestinians",
       "summary": "Al Jazeera's Leila Warah explains how Google's mapping system is helping normalise Israel's occupation.",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/how-google-maps-is-failing-palestinians?traffic_source=rss",
@@ -42,14 +50,6 @@
       "source": "The Guardian",
       "published": "2026-12-05T22:36:01+00:00",
       "image": "https://i.guim.co.uk/img/media/9ff711bffed6893325dfc58caa66c9f6af48ff93/193_0_3469_2777/master/3469.jpg?width=140&quality=85&auto=format&fit=max&s=6002bf465a4143d129269721ae834ba8"
-    },
-    {
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-05T22:02:07+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
     }
   ],
   "feed_warnings": [
