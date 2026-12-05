@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-05T04:00:39.168271+00:00",
+  "updated_at": "2026-12-05T04:15:28.011733+00:00",
   "national": [
     {
-      "title": "Temuan Perahu Tua di Sungai Musi, Tim Cagar Budaya Diturunkan",
-      "summary": "Penemuan perahu tua berusia ratusan tahun di Sungai Musi, Palembang, menarik perhatian. Dinas Kebudayaan telusuri nilai sejarahnya sebagai cagar budaya.",
-      "url": "https://www.cnnindonesia.com/nasional/20261205100416-20-1435260/temuan-perahu-tua-di-sungai-musi-tim-cagar-budaya-diturunkan",
+      "title": "Pramono Gandeng IMI Dongkrak Sport Tourism Jelang 500 Tahun Jakarta",
+      "summary": "IMI DKI dinilai berperan strategis mengembangkan pariwisata otomotif, sejalan dengan upaya Pemprov DKI menjadikan Jakarta sebagai destinasi sport tourism.",
+      "url": "https://www.cnnindonesia.com/nasional/20261205104523-25-1435266/pramono-gandeng-imi-dongkrak-sport-tourism-jelang-500-tahun-jakarta",
       "source": "CNN Indonesia",
-      "published": "2026-12-05T03:55:42+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/04/perahu-kuno-di-perairan-sungai-musi-1796340366653_169.jpeg?w=360&q=90"
+      "published": "2026-12-05T04:14:05+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/05/pemprov-dki-1796442528576_169.png?w=360&q=90"
     },
     {
-      "title": "Wabup Garut Pastikan Aspri dan Sopir yang Digerebek Ngamar Bukan ASN",
-      "summary": "Wakil Bupati Garut Putri Karlina memastikan mantan sopir dan asisten pribadinya yang terlibat dalam skandal hotel bukan ASN. Keduanya telah dipecat.",
-      "url": "https://news.detik.com/berita/d-8784185/wabup-garut-pastikan-aspri-dan-sopir-yang-digerebek-ngamar-bukan-asn",
+      "title": "BGN Siapkan Loka MBG, Rp 145 Triliun Didorong Gerakkan Ekonomi Desa",
+      "summary": "Badan Gizi Nasional siapkan Loka MBG untuk perkuat rantai pasok pangan. Program ini dukung ekonomi lokal dan jaga keseimbangan harga komoditas.",
+      "url": "https://news.detik.com/berita/d-8784244/bgn-siapkan-loka-mbg-rp-145-triliun-didorong-gerakkan-ekonomi-desa",
       "source": "Detik",
-      "published": "2026-12-05T03:41:31+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/03/21/ilustrasi-kamar-hotel-1774072321738_169.jpeg?w=360&q=90"
+      "published": "2026-12-05T04:06:46+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/05/bgn-1796443455327_169.jpeg?w=360&q=90"
     },
     {
       "title": "Rekomendasi kegiatan akhir pekan di Jakarta",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Nvidia CEO accused of ‘willful blindness’ after transcript released",
+      "summary": "Transcript shows Jensen Huang said 'I don't recall' and 'I don’t know' at least 200 times during closed-door testimony.",
+      "url": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-05T03:48:59+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b13733b52d5-1796436795.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
       "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
       "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-05T03:48:08+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a14b/live/671b5ce0-f05c-11f1-9d29-6f315bc15854.jpg"
-    },
-    {
-      "title": "Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine",
-      "summary": "Operation to release ‌hostages by Pakistani security forces is ongoing, Balochistan province's chief minister says.",
-      "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-05T03:10:28+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/04/ap_69ef8889cb5a1-1777305737.jpg?resize=1920%2C1440"
     },
     {
       "title": "Trump says US ambassador to UN, Mike Waltz, will take on new role – as it happened",
@@ -52,9 +52,5 @@
       "image": "https://i.guim.co.uk/img/media/4edcb17676e82d07308d931353c94b8b660b90b3/202_0_6481_5186/master/6481.jpg?width=140&quality=85&auto=format&fit=max&s=cd1a8692dda0adcc4bb66fbe49d14e78"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
