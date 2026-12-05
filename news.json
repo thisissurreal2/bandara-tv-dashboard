@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-05T17:00:39.437810+00:00",
+  "updated_at": "2026-12-05T17:15:26.366968+00:00",
   "national": [
+    {
+      "title": "Kapolri Suyudi soal Bahaya Hoaks: Kita Bisa Terpecah Karena Satu Klik",
+      "summary": "Kapolri Jenderal Suyudi ingatkan bahaya hoaks yang dapat memicu perpecahan. Ia mendorong masyarakat untuk selalu memverifikasi informasi sebelum bertindak.",
+      "url": "https://www.cnnindonesia.com/nasional/20261205210154-12-1435415/kapolri-suyudi-soal-bahaya-hoaks-kita-bisa-terpecah-karena-satu-klik",
+      "source": "CNN Indonesia",
+      "published": "2026-12-05T17:01:29+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/03/kapolri-dan-panglima-tni-turun-ke-wamena-1796272740401_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Koalisi Saudi Siap Gempur Houthi, Warga Diminta Tinggalkan Kota Sanaa Yaman",
       "summary": "Koalisi Saudi mengatakan mereka akan melancarkan 'respons militer yang tegas' terhadap kelompok Houthi.",
@@ -16,32 +24,24 @@
       "source": "ANTARA",
       "published": "2026-12-05T14:52:17+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/05/java-united-menang-atas-psim-2922987.jpg"
-    },
-    {
-      "title": "Survei LSI: 30,2 Persen Warga Tak Tahu Siapa yang Layak Jadi Wapres",
-      "summary": "Survei LSI menunjukkan 59,1 persen warga mengetahui bahwa Presiden Prabowo telah mengajukan Sugiono dan Amran sebagai cawapres ke MPR.",
-      "url": "https://www.cnnindonesia.com/nasional/20261205203747-32-1435412/survei-lsi-302-persen-warga-tak-tahu-siapa-yang-layak-jadi-wapres",
-      "source": "CNN Indonesia",
-      "published": "2026-12-05T14:30:05+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/02/penetapan-nomor-urut-cawapres-di-mpr-1796211670364_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
     {
-      "title": "Girl dies after incident on small boat trying to cross Channel",
-      "summary": "Police investigation has begun, officials say, into death of child who is believed to be of primary school age A girl has died after an incident on a small boat crossing the Channel. Kent police confirmed on Saturday the child was 11 years old and a Turkish national. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel",
+      "title": "New York City chef dies after being beaten by youths in subway station",
+      "summary": "Three children aged 12 to 17 charged with attempted murder over attack on Jacky Jie Cai Liang in Brooklyn A 42-year-old Brooklyn chef has died after New York City authorities say he was beaten by teenagers inside a subway station in the Sunset Park neighborhood. Jacky Jie Cai Liang, a Chinese immigrant, died on Friday, according to a statement from the Brooklyn district attorney, Eric Gonzalez. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/new-york-city-chef-dies-subway-station-attack",
       "source": "The Guardian",
-      "published": "2026-12-05T16:49:57+00:00",
-      "image": "https://i.guim.co.uk/img/media/5b99f9f2589f2e5f3178dc9e8a1d5f4a55a5fa3a/723_0_4340_3472/master/4340.jpg?width=140&quality=85&auto=format&fit=max&s=fcde2ff561d3ea2ff6134c083a2d1b74"
+      "published": "2026-12-05T17:09:04+00:00",
+      "image": "https://i.guim.co.uk/img/media/92bb2356bf2b557ce1400dc9b7c2fa8e1ae153a7/54_0_1854_1484/master/1854.jpg?width=140&quality=85&auto=format&fit=max&s=3571b23f57b068205b711da3daa502be"
     },
     {
-      "title": "Rare white lion cubs delight visitors at Pakistan zoo",
-      "summary": "Two rare two-month-old white lion cubs are captivating visitors at Peshawar Zoo in north-western Pakistan",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/rare-white-lion-cubs-delight-visitors-at-pakistan-zoo?traffic_source=rss",
+      "title": "Polls close in The Gambia as Adama Barrow seeks third term",
+      "summary": "Economic hardship and stalled democratic reforms weigh on voters.",
+      "url": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-05T16:35:31+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796488523.jpg?resize=1920%2C1080&quality=80"
+      "published": "2026-12-05T17:04:52+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_9938-1-1796489431.jpg?resize=1920%2C1440"
     },
     {
       "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/43e5/live/348874d0-f01a-11f1-9198-bb1a645c2481.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
