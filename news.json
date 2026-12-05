@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T09:45:34.820101+00:00",
+  "updated_at": "2026-12-05T10:00:37.720459+00:00",
   "national": [
     {
       "title": "Truk Pertamina dan Mobil Kecelakaan di Tol Wiyoto Wiyono, Petugas Evakuasi",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "In Yemen’s besieged Taiz, war forces children to learn from home",
-      "summary": "More than half a million students face disruption to their education as war forces schools in Taiz to close.",
-      "url": "https://www.aljazeera.com/features/2026/12/5/in-yemens-besieged-taiz-war-forces-children-to-learn-from-home?traffic_source=rss",
+      "title": "Sandpapergate did not sway Bancroft selection, says Australia’s McDonald",
+      "summary": "Cameron Bancroft, who was central in the Sandpapergate scandal, has a chance of a first Test for Australia since 2019.",
+      "url": "https://www.aljazeera.com/sports/2026/12/5/bancroft-sandpapergate-australia-first-test-new-zealand-perth-mcdonald?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-05T08:57:59+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/%D8%A3%D8%AE%D9%88%D8%A7%D9%86-%D8%A7%D8%AB%D9%86%D8%A7%D8%A1-%D8%B9%D9%88%D8%AF%D8%AA%D9%87%D9%85%D8%A7-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D8%B5%D9%88%D8%B1%D8%A9-%D8%AE%D8%A7%D8%B5%D8%A9-%D9%84%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9-1796441421.jpg?resize=1920%2C1440"
+      "published": "2026-12-05T09:47:03+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2308182448-1796461202.jpg?resize=1920%2C1440"
     },
     {
       "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/6c6cadd833fc6c19f6ea489eb3213e1f44f3e67e/1000_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=cdb4eea5d0716b05d981f0508052c3a2"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
