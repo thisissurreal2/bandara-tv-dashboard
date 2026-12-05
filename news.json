@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T22:45:32.842486+00:00",
+  "updated_at": "2026-12-05T23:00:39.437491+00:00",
   "national": [
     {
       "title": "Wanita di Medan Bunuh Anak Pacar yang Masih Balita gegara BAB di Celana",
@@ -53,7 +53,7 @@
     }
   ],
   "feed_warnings": [
-    "Detik: TimeoutError",
+    "Detik: URLError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
