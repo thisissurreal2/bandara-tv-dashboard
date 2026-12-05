@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-05T16:45:27.989367+00:00",
+  "updated_at": "2026-12-05T17:00:39.437810+00:00",
   "national": [
     {
-      "title": "Tari Bubuka Meriahkan Panggung West Java Festival 2026",
-      "summary": "Tari Bubuka tampil memeriahkan West Java Festival 2026 di Kabupaten Bogor sebagai suguhan seni tradisional yang memperkenalkan kekayaan budaya Sunda.",
-      "url": "https://news.detik.com/foto-news/d-8785019/tari-bubuka-meriahkan-panggung-west-java-festival-2026",
+      "title": "Koalisi Saudi Siap Gempur Houthi, Warga Diminta Tinggalkan Kota Sanaa Yaman",
+      "summary": "Koalisi Saudi mengatakan mereka akan melancarkan 'respons militer yang tegas' terhadap kelompok Houthi.",
+      "url": "https://news.detik.com/internasional/d-8785063/koalisi-saudi-siap-gempur-houthi-warga-diminta-tinggalkan-kota-sanaa-yaman",
       "source": "Detik",
-      "published": "2026-12-05T15:38:09+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/05/tari-bubuka-meriahkan-panggung-west-java-festival-2026-1796484848517.jpeg?w=360&q=90"
+      "published": "2026-12-05T16:59:41+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2023/12/20/siapa-kelompok-pemberontak-houthi-di-yaman-dan-mengapa-mereka-menyerang-kapal-kapal-kargo-yang-menuju-israel_169.jpeg?w=360&q=90"
     },
     {
       "title": "Gol tunggal Kaio Nunes bawa Java United bungkam PSIM 1-0",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
-      "summary": "António Guterres points to Tehran’s status under NPT treaty as he calls for his successor to defend UN charter The Iran-US conflict can be settled if Iran reopens the strait of Hormuz in return for the US accepting that Iran can enrich uranium domestically, António Guterres, the outgoing UN secretary general has said. It is rare for international diplomats to assert that Iran, as a signatory to the nuclear non-proliferation treaty (NPT), retains a right to enrich uranium, as long as it is not enriched beyond 3.75% and is subject to UN inspection. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+      "title": "Girl dies after incident on small boat trying to cross Channel",
+      "summary": "Police investigation has begun, officials say, into death of child who is believed to be of primary school age A girl has died after an incident on a small boat crossing the Channel. Kent police confirmed on Saturday the child was 11 years old and a Turkish national. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel",
       "source": "The Guardian",
-      "published": "2026-12-05T16:23:16+00:00",
-      "image": "https://i.guim.co.uk/img/media/cf0defc6e3597ab73c9962a23f2e951709ff625b/729_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=93b8afa66f79792dada08001d5d847a1"
+      "published": "2026-12-05T16:49:57+00:00",
+      "image": "https://i.guim.co.uk/img/media/5b99f9f2589f2e5f3178dc9e8a1d5f4a55a5fa3a/723_0_4340_3472/master/4340.jpg?width=140&quality=85&auto=format&fit=max&s=fcde2ff561d3ea2ff6134c083a2d1b74"
+    },
+    {
+      "title": "Rare white lion cubs delight visitors at Pakistan zoo",
+      "summary": "Two rare two-month-old white lion cubs are captivating visitors at Peshawar Zoo in north-western Pakistan",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/rare-white-lion-cubs-delight-visitors-at-pakistan-zoo?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-05T16:35:31+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796488523.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
@@ -42,19 +50,7 @@
       "source": "BBC",
       "published": "2026-12-05T15:55:50+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/43e5/live/348874d0-f01a-11f1-9198-bb1a645c2481.jpg"
-    },
-    {
-      "title": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
-      "summary": "Iranian Foreign Minister Abbas Araghchi says Iran targets US bases in neighbouring nations as it cannot strike US soil.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-05T15:33:49+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-thumb-araghchi-0512-1796484773.png?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
