@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T21:00:39.646412+00:00",
+  "updated_at": "2026-12-05T21:15:30.970138+00:00",
   "national": [
     {
       "title": "Hampir Senggolan di Jalan, Pemotor Ancam Warga Pakai Airsoft Gun di Depok",
@@ -28,33 +28,29 @@
   ],
   "international": [
     {
+      "title": "US executes Fort Hood shooter by military firing squad",
+      "summary": "Nidal Hasan, convicted of killing 13 people in 2009 shooting spree, put to death after bid for stay rejected by courts Nidal Hasan, the Fort Hood shooter who was convicted of killing 13 people and wounding 32 others, has been executed in a hail of bullets in the first US military firing squad in 81 years. Hasan went to his death – hotly pursued by the US defense secretary, Pete Hegseth – inside the same military base where he carried out his attack. The condemned man, wearing a burgundy jumpsuit, was strapped tightly to a makeshift execution chair located in the open air inside Fort Hood, according to a pair of media witnesses. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution",
+      "source": "The Guardian",
+      "published": "2026-12-05T21:03:56+00:00",
+      "image": "https://i.guim.co.uk/img/media/6235349fe3894b1504088a3c498c11ad9388f465/394_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=17c233891d6883dd81c7a58a986b2f0f"
+    },
+    {
       "title": "US military executes Fort Hood attacker by firing squad",
       "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
       "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-05T20:56:05+00:00",
+      "published": "2026-12-05T21:02:42+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg"
     },
     {
-      "title": "US Army executes Nidal Hasan by firing squad at Fort Hood",
-      "summary": "US Army executes Nidal Hasan by firing squad at Fort Hood",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss",
+      "title": "Man United fans block team bus, delaying Coventry match",
+      "summary": "Man United fans blocked the team’s bus from leaving the training ground, delaying their match against Coventry City.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/man-united-fans-block-team-bus-delaying-coventry-match?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-05T20:34:40+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796502749.jpg?resize=1620%2C1080&quality=80"
-    },
-    {
-      "title": "Two men die during Channel crossing, taking toll to three in two days",
-      "summary": "Girl, 11, died on Friday during ‘incident’ on small boat, while two men were pronounced dead in Dover on Saturday Three people, including an 11-year-old girl, have died during crossings in the English Channel over the last two days. Kent police were notified at 12.55pm on Saturday of “concern for two men during a small vessel crossing in the English Channel”. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/05/three-people-die-english-channel-crossings-two-days-girl-11",
-      "source": "The Guardian",
-      "published": "2026-12-05T19:55:22+00:00",
-      "image": "https://i.guim.co.uk/img/media/741f12d0ecda5b8aa7df7bba5d6af954e930663b/815_0_2685_2149/master/2685.jpg?width=140&quality=85&auto=format&fit=max&s=65689971c515a85a2d24a250327eaf39"
+      "published": "2026-12-05T20:52:02+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-THUMB-MAN-U-FANS-0512-1796503873.png?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
