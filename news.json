@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-12-05T08:45:26.446123+00:00",
+  "updated_at": "2026-12-05T09:00:47.803887+00:00",
   "national": [
     {
-      "title": "Masisnis Terima Telepon, Kereta Melaju Terlalu Cepat Berujung Maut",
-      "summary": "Kecelakaan kereta api Santiago de Compostela pada 2013 terjadi akibat masinis terdistraksi oleh telepon. Sebanyak 80 orang tewas, 152 luka-luka.",
-      "url": "https://news.detik.com/berita/d-8784555/masisnis-terima-telepon-kereta-melaju-terlalu-cepat-berujung-maut",
+      "title": "Kemensos Salurkan Bantuan bagi Warga Terdampak Konflik di Papua dan Kendari",
+      "summary": "Kemensos memperkuat penanganan warga terdampak konflik di Papua dan Kendari dengan bantuan logistik, dapur umum, dan pendataan korban.",
+      "url": "https://news.detik.com/berita/d-8784567/kemensos-salurkan-bantuan-bagi-warga-terdampak-konflik-di-papua-dan-kendari",
       "source": "Detik",
-      "published": "2026-12-05T08:26:13+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/05/kecelakaan-kereta-api-santiago-de-compostela-di-spanyol-1796436706438_169.jpeg?w=360&q=90"
+      "published": "2026-12-05T08:40:16+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/05/kemensos-1796459996770.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Pemprov kirim tim khusus jemput 330 warga pengungsi Sultra di Papua",
+      "summary": "Pemerintah Provinsi (Pemprov) Sulawesi Tenggara (Sultra) mengirim tim khusus menjemput 330 warga Sultra yang mengungsi ...",
+      "url": "https://www.antaranews.com/berita/5900779/pemprov-kirim-tim-khusus-jemput-330-warga-pengungsi-sultra-di-papua",
+      "source": "ANTARA",
+      "published": "2026-12-05T08:09:21+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/05/e04ae3a3-f83c-4d48-9dfd-3122010ddcac.jpeg"
     },
     {
       "title": "Menag Imbau Umat Redam Ketegangan di Sultra dan Papua",
@@ -16,14 +24,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-05T07:55:03+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/09/08/nasaruddin-umar-1788865829305_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Menko Polkam instruksikan agar Satu Data Karhutla Nasional diperkuat",
-      "summary": "Menteri Koordinator Bidang Politik dan Keamanan Dudung Abdurachman menginstruksikan jajaran kementerian dan lembaga ...",
-      "url": "https://www.antaranews.com/berita/5900687/menko-polkam-instruksikan-agar-satu-data-karhutla-nasional-diperkuat",
-      "source": "ANTARA",
-      "published": "2026-12-05T07:03:30+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/04/demonstrasi-bahan-additive-untuk-pemadaman-karhutla-2921735.jpg"
     }
   ],
   "international": [
@@ -36,12 +36,12 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg"
     },
     {
-      "title": "Baloch separatists take hostages from Reko Diq copper mine in Pakistan",
-      "summary": ": At least 30 miners have reportedly been taken hostage from the Reko Diq mining project in Pakistan’s Balochistan.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss",
+      "title": "Olise fires Bayern back to Bundesliga summit with 1-0 win against Paderborn",
+      "summary": "Bayern Munich shrug off absence of Harry Kane at top of long injury list as Michael Olise nets in 1-0 home win.",
+      "url": "https://www.aljazeera.com/sports/2026/12/5/olise-fires-bayern-back-to-bundesliga-summit-with-1-0-win-against-paderborn?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-05T08:27:25+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796459213.jpg?resize=1594%2C1080&quality=80"
+      "published": "2026-12-05T08:31:15+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2308304310-1796458279.jpg?resize=1200%2C675"
     },
     {
       "title": "Tory selections in chaos, activists say, with only 18 of 635 candidates in place",
@@ -52,9 +52,5 @@
       "image": "https://i.guim.co.uk/img/media/6c6cadd833fc6c19f6ea489eb3213e1f44f3e67e/1000_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=cdb4eea5d0716b05d981f0508052c3a2"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
