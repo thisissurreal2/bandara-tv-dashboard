@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-12-05T12:30:30.760616+00:00",
+  "updated_at": "2026-12-05T12:45:31.337919+00:00",
   "national": [
     {
-      "title": "Blora Sabet Gelar Kabupaten Sangat Inovatif IGA 2026",
-      "summary": "Kabupaten Blora raih penghargaan Kabupaten Sangat Inovatif di IGA 2026. Bupati Arief Rohman sebut inovasi sebagai kunci pelayanan publik yang lebih baik.",
-      "url": "https://www.cnnindonesia.com/nasional/20261205185302-20-1435395/blora-sabet-gelar-kabupaten-sangat-inovatif-iga-2026",
+      "title": "Truk Pertamina Kecelakaan di Tol Wiyoto, 2 Pemotor Tertimpa Besi Guardrail",
+      "summary": "Dia mengatakan truk tangki Pertamina mengalami hilang kontrol sehingga menabrak mobil Xenia, lalu menabrak pembatas tol.",
+      "url": "https://news.detik.com/berita/d-8784858/truk-pertamina-kecelakaan-di-tol-wiyoto-2-pemotor-tertimpa-besi-guardrail",
+      "source": "Detik",
+      "published": "2026-12-05T12:39:19+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/05/kecelakaan-melibatkan-truk-pertamina-dan-mobil-di-tol-wiyoto-wiryono-1796463444723_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Hercules AU Evakuasi 103 Warga-Antar Jenazah Korban Kerusuhan Wamena",
+      "summary": "TNI Angkatan Udara evakuasi 103 warga dari Wamena menggunakan pesawat C-130 Hercules. Jenazah korban kerusuhan juga dipulangkan ke Malang.",
+      "url": "https://www.cnnindonesia.com/nasional/20261205191341-20-1435400/hercules-au-evakuasi-103-warga-antar-jenazah-korban-kerusuhan-wamena",
       "source": "CNN Indonesia",
-      "published": "2026-12-05T11:59:14+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/05/bupati-arief-rohman-1796471564364_169.jpeg?w=360&q=90"
+      "published": "2026-12-05T12:35:07+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/05/gelombang-eksodus-warga-pendatang-tinggalkan-wamena-1796466778839_169.jpeg?w=360&q=90"
     },
     {
       "title": "Bakom RI perkuat komunikasi dengan elemen masyarakat daerah Maluku",
@@ -16,14 +24,6 @@
       "source": "ANTARA",
       "published": "2026-12-05T11:25:22+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/05/IMG_9051.jpg"
-    },
-    {
-      "title": "Curi Barang di Pesawat, WN China Dideportasi & Ditangkal Imigrasi Soetta",
-      "summary": "WN China diamankan Imigrasi Bandara Soekarno-Hatta (Soetta). Dia disanksi deportasi dan ditangkal masuk ke RI.",
-      "url": "https://news.detik.com/berita/d-8784774/curi-barang-di-pesawat-wn-china-dideportasi-ditangkal-imigrasi-soetta",
-      "source": "Detik",
-      "published": "2026-12-05T11:17:44+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/05/wn-china-diamankan-imigrasi-bandara-soekarno-hatta-soetta-dia-disanksi-deportasi-dan-ditangkal-masuk-ke-ri-dok-imigrasi-soetta-1796469447560_169.png?w=360&q=90"
     }
   ],
   "international": [
@@ -52,9 +52,5 @@
       "image": "https://i.guim.co.uk/img/media/774d9cd4716a4d9f4905736c8596592d681ca772/347_0_6718_5374/master/6718.jpg?width=140&quality=85&auto=format&fit=max&s=2c898dd4c709dd6185572ca41e8704bc"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
