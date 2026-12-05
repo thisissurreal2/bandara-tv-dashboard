@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-05T06:15:25.864783+00:00",
+  "updated_at": "2026-12-05T06:30:35.049428+00:00",
   "national": [
+    {
+      "title": "Kilang Pertamina Balikpapan Terbakar, Api Sudah Padam",
+      "summary": "Kilang PT Pertamina di Balikpapan terbakar diduga akibat sambaran petir. Api berhasil dipadamkan, dan operasional kilang tetap normal.",
+      "url": "https://www.cnnindonesia.com/nasional/20261205124542-20-1435299/kilang-pertamina-balikpapan-terbakar-api-sudah-padam",
+      "source": "CNN Indonesia",
+      "published": "2026-12-05T06:23:30+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2019/10/22/b975a9eb-9565-46d3-9b7f-55cdb2fd8afa_169.jpeg?w=360&q=90"
+    },
     {
       "title": "6 Orang Jadi Tersangka Kerusuhan di Sorong, Langsung Ditahan",
       "summary": "Polisi menetapkan 6 tersangka kerusuhan di Sorong, Papua Barat Daya, sementara 20 orang lainnya masih diperiksa",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-05T06:09:53+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/05/kapolda-papua-barat-daya-brigjen-hengki-haryadi-merilis-perkembangan-kasus-kerusuhan-di-kota-sorong-1796448710458_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Polisi Ungkap Peran 3 Tersangka Penyerangan Asrama Papua di Kendari",
-      "summary": "Kapolda Sultra Irjen Langgeng Purnomo mengungkap peran tiga tersangka penyerangan asrama mahasiswa Papua di Kendari, Sultra.",
-      "url": "https://www.cnnindonesia.com/nasional/20261205123514-12-1435297/polisi-ungkap-peran-3-tersangka-penyerangan-asrama-papua-di-kendari",
-      "source": "CNN Indonesia",
-      "published": "2026-12-05T05:55:21+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/02/polisi-melakukan-penjagaan-pascabentrokan-di-kendari-1796197767401_169.jpeg?w=360&q=90"
     },
     {
       "title": "Kemenkes perkuat layanan inklusif lewat CKG bagi anak disabilitas",
@@ -44,13 +44,17 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-04T214950Z_632975939_RC281PA6TV5R_RTRMADP_3_UKRAINE-CRISIS-ATTACK-KYIV-1796442387.jpg?resize=1920%2C1440"
     },
     {
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+      "summary": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.",
+      "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-05T03:57:42+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg"
+      "published": "2026-12-05T05:25:10+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bf78/live/23adfa40-f06a-11f1-99a1-253766e7ad8b.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
