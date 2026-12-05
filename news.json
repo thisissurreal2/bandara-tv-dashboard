@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-05T22:00:36.004270+00:00",
+  "updated_at": "2026-12-05T22:15:30.741542+00:00",
   "national": [
     {
-      "title": "Speedboat Angkut 19 Penumpang Tenggelam di Perairan Nabire, 3 Orang Tewas",
-      "summary": "Insiden tersebut mengakibatkan tiga orang tewas dan dua lainnya masih dalam pencarian.",
-      "url": "https://news.detik.com/berita/d-8785106/speedboat-angkut-19-penumpang-tenggelam-di-perairan-nabire-3-orang-tewas",
+      "title": "Eks Prajurit AS Tersangka Pembunuhan 13 Orang Dieksekusi Mati",
+      "summary": "Eksekusi terhadap Nidal telah dilakukan pada Sabtu (5/12) waktu setempat. Eksekusi berlangsung di pangkalan militer di Texas.",
+      "url": "https://news.detik.com/internasional/d-8785108/eks-prajurit-as-tersangka-pembunuhan-13-orang-dieksekusi-mati",
       "source": "Detik",
-      "published": "2026-12-05T21:14:01+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/05/tim-sar-gabungan-melakukan-pencarian-terhadap-korban-speedboat-tenggelam-di-perairan-nabire-1796473849981_169.jpeg?w=360&q=90"
+      "published": "2026-12-05T21:57:32+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/10/06/nidal-hasan-terpidana-mati-dalam-kasus-penembakan-massal-yang-menewaskan-13-orang-di-pangkalan-as-tahun-2009-1791279890476_169.jpeg?w=360&q=90"
     },
     {
       "title": "Menko Dudung: Satu Kalimat Ulama Lebih Kuat dari 1.000 Aparat",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "US military executes Fort Hood attacker by firing squad",
-      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-05T21:48:29+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg"
+      "published": "2026-12-05T22:02:07+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
+    },
+    {
+      "title": "Two men die during Channel crossing, taking toll to three in two days",
+      "summary": "Girl, 11, died on Friday during ‘incident’ on small boat, while two men were pronounced dead in Dover on Saturday Three people, including an 11-year-old girl, have died during crossings in the Channel over the last two days. Kent police were notified at 12.55pm on Saturday of “concern for two men during a small vessel crossing in the English Channel”. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/05/three-people-die-english-channel-crossings-two-days-girl-11",
+      "source": "The Guardian",
+      "published": "2026-12-05T22:01:49+00:00",
+      "image": "https://i.guim.co.uk/img/media/741f12d0ecda5b8aa7df7bba5d6af954e930663b/815_0_2685_2149/master/2685.jpg?width=140&quality=85&auto=format&fit=max&s=65689971c515a85a2d24a250327eaf39"
     },
     {
       "title": "Who is Mike Waltz, Donald Trump’s new White House press secretary?",
@@ -42,19 +50,7 @@
       "source": "Al Jazeera",
       "published": "2026-12-05T21:46:35+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1448ab5630-1796491435.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "One Australian hostage killed by militants in Pakistan mine attack",
-      "summary": "Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project An Australian hostage was among those killed ‌after armed militants attacked Canadian miner Barrick’s Reko Diq copper-goldmine project in Pakistan, the country’s foreign ministry has confirmed. A second Australian hostage is believed to have survived, while two South Africans and five Pakistani nationals were also killed. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
-      "source": "The Guardian",
-      "published": "2026-12-05T21:27:32+00:00",
-      "image": "https://i.guim.co.uk/img/media/b44259a63e4b609145645a5679ac13f2535b6c76/476_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=d5ee075663c0046f4a9d58779990ff99"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
