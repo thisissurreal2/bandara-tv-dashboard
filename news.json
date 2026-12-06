@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-06T10:45:22.954855+00:00",
+  "updated_at": "2026-12-06T11:00:35.783141+00:00",
   "national": [
+    {
+      "title": "Sugiono Resmi Jadi Anggota ICMI",
+      "summary": "Menteri Koordinator Bidang Pembangunan Manusia dan Kebudayaan (PMK) Sugiono resmi menjadi anggota Ikatan Cendekiawan Muslim se-Indonesia (ICMI).",
+      "url": "https://www.cnnindonesia.com/nasional/20261206174613-32-1435622/sugiono-resmi-jadi-anggota-icmi",
+      "source": "CNN Indonesia",
+      "published": "2026-12-06T10:51:05+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/06/menko-pmk-sugiono-diangkat-menjadi-anggota-icmi-1796551824593_169.jpeg?w=360&q=90"
+    },
     {
       "title": "'Justice for Jacky' Menggema Usai Chef Asal China Tewas Dipukuli di New York",
       "summary": "Para politisi dan tokoh masyarakat di New York melakukan aksi untuk mendesak polisi mengusut dugaan pembunuhan bermotif ras.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-06T10:37:54+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2024/02/13/horor-penembakan-massal-di-kereta-bawah-tanah-new-york-1_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Viral Akun Medsos Kemenag Diduga Pakai Bintang Porno, ASN Akui Lalai",
-      "summary": "Kemenag menanggapi akun Kemenag Pesisir Barat yang diduga menggunakan foto bintang film dewasa atau porno di akun resmi medsos.",
-      "url": "https://www.cnnindonesia.com/nasional/20261206162316-20-1435586/viral-akun-medsos-kemenag-diduga-pakai-bintang-porno-asn-akui-lalai",
-      "source": "CNN Indonesia",
-      "published": "2026-12-06T10:30:53+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2018/09/04/071fa50a-ae98-4f61-8cdc-94f6761c0bd1_169.jpeg?w=360&q=90"
     },
     {
       "title": "Polda Aceh tangkap penyebar hoaks terkait kericuhan Kendari",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
-      "title": "Unions urge MPs to back plan of up to £40bn for parliament – or put lives at risk",
-      "summary": "Members will get free vote on proposal to modernise Palace of Westminster, with final decision expected by 2030 Four major trade union leaders are calling on all MPs to back plans that could reach £40bn to restore the Palace of Westminster this week, warning lives are at risk without action. In a joint letter, the general secretaries of the GMB, the Public and Commercial Services union, the FDA and Prospect wrote to party leaders urging them to encourage MPs to support the proposal for the first £3bn phase of preliminary work. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/06/unions-palace-of-westminster-modernise",
+      "title": "Israeli ultra-Orthodox leaders meet Eisenkot for coalition talks before Sunday deadline",
+      "summary": "Chief rival to Netanyahu has vowed to form emergency minority government if negotiations prove unsuccessful Israeli ultra-Orthodox leaders have met to consider a proposed coalition with the prime ministerial hopeful Gadi Eisenkot as the chief rival to Benjamin Netanyahu races to shore up political alliances before a Sunday deadline to form a coalition government. Eisenkot, whose Yashar party was endorsed by a majority of 67 lawmakers, is trying to woo both Arab and Orthodox Jewish parties into an unlikely coalition united by their desire to unseat Netanyahu, who since the election in October has been caretaker prime minister. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/06/israeli-ultra-orthodox-leaders-meet-eisenkot-for-coalition-talks-before-sunday-deadline",
       "source": "The Guardian",
-      "published": "2026-12-06T10:00:53+00:00",
-      "image": "https://i.guim.co.uk/img/media/4e450e588a2ccf37ad5e5de47f1b2aabdba8f9df/422_0_4215_3372/master/4215.jpg?width=140&quality=85&auto=format&fit=max&s=fbc947f2f46672d0f0363877420570ab"
-    },
-    {
-      "title": "Israel Adesanya loses to Roman Kopylov on return to UFC Fight Night",
-      "summary": "Russia's Kopylov defeated Nigerian-New Zealander Adesanya 48-47, 49-46, 48-47 during the main event in Riyadh.",
-      "url": "https://www.aljazeera.com/sports/2026/12/6/israel-adesanya-loses-to-roman-kopylov-on-return-to-ufc-fight-night?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-06T09:54:37+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261206__D9M42ZY__v1__HighRes__MmaUfcSauMiddleweight-1796548561.jpg?resize=1920%2C1440"
+      "published": "2026-12-06T10:53:08+00:00",
+      "image": "https://i.guim.co.uk/img/media/347c6163ba8f3ace875d3f205db9138ec3eb237a/0_803_5487_4392/master/5487.jpg?width=140&quality=85&auto=format&fit=max&s=9d10cb7b9ae7b21c515a62b08757d3cf"
     },
     {
       "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
       "summary": "Thousands are gathering in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
       "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-06T09:12:23+00:00",
+      "published": "2026-12-06T10:51:18+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/faf1/live/bcfd03b0-f14d-11f1-9170-c12af563799c.jpg"
+    },
+    {
+      "title": "Premature births, deformities: The newborn victims of New Delhi’s toxic air",
+      "summary": "Doctors back growing research showing potential links between the city's air pollution and birth complications.",
+      "url": "https://www.aljazeera.com/news/2026/12/6/premature-births-deformities-the-newborn-victims-of-new-delhis-toxic-air?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-06T10:30:54+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_7910-1796550506.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
