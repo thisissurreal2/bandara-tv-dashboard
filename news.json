@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T03:15:23.708626+00:00",
+  "updated_at": "2026-12-06T03:30:32.362079+00:00",
   "national": [
     {
       "title": "Pasar Singosari Malang Ambruk, Pedagang Tertimbun Reruntuhan",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-06T03:21:21+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
+    },
+    {
       "title": "Hegseth calls Fort Hood execution by firing squad ‘justice’",
       "summary": "US Defense Secretary Pete Hegseth called the firing squad execution of Fort Hood gunman Nidal Hasan ‘justice’.",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss",
@@ -42,15 +50,11 @@
       "source": "The Guardian",
       "published": "2026-12-06T02:05:51+00:00",
       "image": "https://i.guim.co.uk/img/media/158ad5bfc078959fcac6ea077900f5580d2f6cc2/22_0_2083_1667/master/2083.jpg?width=140&quality=85&auto=format&fit=max&s=466bb3f1efbcad9de63ebb40a6363380"
-    },
-    {
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-05T23:09:51+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
