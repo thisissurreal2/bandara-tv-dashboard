@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-06T16:00:38.758424+00:00",
+  "updated_at": "2026-12-06T16:15:25.754145+00:00",
   "national": [
+    {
+      "title": "Mees Hilgers tampil 79 menit saat Heerenveen kalahkan Cambuur 2-1",
+      "summary": "Bek tim nasional Indonesia Mees Hilgers tampil 79 menit saat membawa skuadnya SC Heerenveen mengalahkan ...",
+      "url": "https://www.antaranews.com/berita/5902807/mees-hilgers-tampil-79-menit-saat-heerenveen-kalahkan-cambuur-2-1",
+      "source": "ANTARA",
+      "published": "2026-12-06T16:08:52+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/06/1000096141.jpg"
+    },
+    {
+      "title": "Sekjen Parpol KIM Bertemu, Bahas Hoax yang Picu Gangguan Keamanan di Papua",
+      "summary": "Sekjen partai KIM menggelar pertemuan untuk membahas keamanan di Papua. Mereka prihatin atas hoax yang memicu kericuhan dan mengusulkan aturan bermedia sosial.",
+      "url": "https://news.detik.com/berita/d-8786265/sekjen-parpol-kim-bertemu-bahas-hoax-yang-picu-gangguan-keamanan-di-papua",
+      "source": "Detik",
+      "published": "2026-12-06T16:03:30+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/06/sekjen-partai-kim-bertemu-membahas-hoax-berimbas-gangguan-di-papua-dok-istimewa-1796572982974_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Sekjen Parpol Koalisi Indonesia Maju Kumpul Bahas Rusuh Papua-Kendari",
       "summary": "Para sekjen partai politik yang tergabung dalam Koalisi Indonesia Maju (KIM) menggelar pertemuan khusus untuk membahas situasi keamanan di Papua.",
@@ -8,22 +24,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-06T15:40:57+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/06/sekjen-partai-kim-adakan-pertemuan-bahas-hoaks-dan-imbasnya-terhadap-gangguan-keamanan-di-papua-1796571085795_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Bongkar Pasang Jubir Gedung Putih Era Donald Trump",
-      "summary": "Posisi juru bicara Gedung Putih era Presiden Donald Trump terus mengalami bongkar pasang. Bahkan, ada jubir yang baru menjabat sepekan sudah dicopot.",
-      "url": "https://news.detik.com/internasional/d-8786247/bongkar-pasang-jubir-gedung-putih-era-donald-trump",
-      "source": "Detik",
-      "published": "2026-12-06T15:20:28+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/21/presiden-as-donald-trump-1795229365310_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Mesin PLTGU Senipah tiba dari AS untuk pulihkan listrik Kalimantan",
-      "summary": "Komponen utama mesin Pembangkit Listrik Tenaga Gas dan Uap (PLTGU) Senipah tiba di Balikpapan, Kalimantan Timur, ...",
-      "url": "https://www.antaranews.com/berita/5902679/mesin-pltgu-senipah-tiba-dari-as-untuk-pulihkan-listrik-kalimantan",
-      "source": "ANTARA",
-      "published": "2026-12-06T13:41:11+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/06/IMG_6922.jpg"
     }
   ],
   "international": [
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5257/live/73600020-f113-11f1-89b1-c5570cfb5faa.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
