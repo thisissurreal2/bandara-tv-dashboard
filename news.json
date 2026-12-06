@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T01:00:38.171701+00:00",
+  "updated_at": "2026-12-06T01:15:32.612060+00:00",
   "national": [
     {
       "title": "Fakta-fakta Terkini Konflik Sosial di Papua",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: TimeoutError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
