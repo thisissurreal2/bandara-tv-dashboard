@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-06T09:45:25.149852+00:00",
+  "updated_at": "2026-12-06T10:00:37.323320+00:00",
   "national": [
+    {
+      "title": "Pelindo Dorong Integrasi Logistik Lewat Sejumlah Kerja Sama Strategis",
+      "summary": "PT Pelindo gelar Pelindo One Customer 2026 untuk memperkuat kemitraan dengan pengguna jasa, optimalkan layanan, dan tingkatkan kolaborasi dalam sektor maritim.",
+      "url": "https://news.detik.com/berita/d-8785869/pelindo-dorong-integrasi-logistik-lewat-sejumlah-kerja-sama-strategis",
+      "source": "Detik",
+      "published": "2026-12-06T09:55:04+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/06/pelindo-1796550863281_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Sita Senjata dan Amunisi Brimob, Polisi Olah TKP Bentrokan di Aceh Timur",
       "summary": "Polisi memastikan telah menyita senjata hingga amunisi milik personel Brimob yang terlibat bentrokan dengan Serikat Petani Aceh Timur di Aceh Timur.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-06T09:10:01+00:00",
       "image": "https://akcdn.detik.net.id/visual/2021/12/25/ilustrasi-garis-polisi_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Prabowo Apresiasi Dasco: UKRI Lahir dari Cita-cita Besar",
-      "summary": "Presiden Prabowo Subianto apresiasi Rektor UKRI, Sufmi Dasco, dalam wisuda 438 sarjana. Ia menekankan pentingnya pendidikan untuk kemajuan bangsa.",
-      "url": "https://news.detik.com/berita/d-8785812/prabowo-apresiasi-dasco-ukri-lahir-dari-cita-cita-besar",
-      "source": "Detik",
-      "published": "2026-12-06T09:05:48+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/06/presiden-prabowo-subianto-bersama-rektor-universitas-kebangsaan-republik-indonesia-ukri-sufmi-dasco-ahmad-1796547896687_169.jpeg?w=360&q=90"
     },
     {
       "title": "Menko PMK: Maluku jadi percontohan merawat keberagaman",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "‘You do not stand alone’: Albanese addresses crowd gathered at Sydney’s Bondi beach to honour terror attack victims",
-      "summary": "Thousands attend event, including prime minister, New South Wales premier and loved ones of people who died on 14 December Get our breaking news email , free app or daily news podcast Australia’s prime minister, Anthony Albanese, has told a crowd at Sydney’s Bondi beach “you do not stand alone” as thousands turned out to honour the victims of last year’s terror attack. About 15,000 people gathered at Bondi Beach Park on Sunday evening for the event organised by the Chabad of Bondi centre, titled “We Are One – From Darkness to Light”. Thousands of others gathered in areas outside the park. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
+      "title": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
+      "summary": "Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project Get our breaking news email , free app or daily news podcast Former Australian Army soldier Shane Hudson has been identified by a federal MP as one of eight people killed by armed militants who attacked a copper-goldmine project in Pakistan. A second Australian hostage is believed to have survived, while two South Africans and five Pakistani nationals were also killed. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
       "source": "The Guardian",
-      "published": "2026-12-06T09:33:29+00:00",
-      "image": "https://i.guim.co.uk/img/media/348ac046ccbe014f00c14e6ad6b1183522d9478a/13_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=32895be9c3e091571027ec145faa798f"
+      "published": "2026-12-06T09:43:22+00:00",
+      "image": "https://i.guim.co.uk/img/media/5957cd87ccfaf7b82b4eb66555b38c5afc0a2d39/530_0_2534_2028/master/2534.jpg?width=140&quality=85&auto=format&fit=max&s=96055f9a809f22142b97fd3d11be2e1b"
     },
     {
       "title": "Canada women crowned CONCACAF champions with 3-1 win over Jamaica",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/faf1/live/bcfd03b0-f14d-11f1-9170-c12af563799c.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
