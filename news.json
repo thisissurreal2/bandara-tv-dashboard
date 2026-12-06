@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-06T23:36:26.037353+00:00",
+  "updated_at": "2026-12-06T23:45:31.872062+00:00",
   "national": [
+    {
+      "title": "5 Orang Jadi Tersangka Penyebar Hoaks Kematian 18 Mahasiswa Papua",
+      "summary": "Kepolisian telah menetapkan lima orang sebagai tersangka terkait dugaan penyebaran hoaks soal kematian 18 mahasiswa Papua di Kendari, Sulawesi Tenggara.",
+      "url": "https://www.cnnindonesia.com/nasional/20261207062551-12-1435675/5-orang-jadi-tersangka-penyebar-hoaks-kematian-18-mahasiswa-papua",
+      "source": "CNN Indonesia",
+      "published": "2026-12-06T23:37:40+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/03/kapolri-dan-panglima-tni-turun-ke-wamena-1796272740401_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Warga Taiwan Positif COVID Perijove Usai dari RI, Kemenkes Imbau Tak Panik",
       "summary": "Seorang pria Taiwan terdeteksi COVID-19 varian baru PJ.2.1 setelah kembali dari Indonesia. Kemenkes RI imbau masyarakat tetap tenang dan jaga kesehatan.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-06T23:30:09+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2022/06/03/gedung-kementerian-kesehatan-kemenkes-dok-kemenkes_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "FOTO: Kerusuhan Papua hingga Bendera Bulan Bintang Berkibar di Aceh",
-      "summary": "Kerusuhan di Papua dan Kendari yang menewaskan 64 orang karena dipicu hoaks hingga pengibaran bendera bulan bintang di Aceh mewarnai awal pekan Desember 2026.",
-      "url": "https://www.cnnindonesia.com/nasional/20261206173939-22-1435610/foto-kerusuhan-papua-hingga-bendera-bulan-bintang-berkibar-di-aceh",
-      "source": "CNN Indonesia",
-      "published": "2026-12-06T23:16:00+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/05/gelombang-eksodus-warga-pendatang-tinggalkan-wamena-1796466778839_169.jpeg?w=360&q=90"
     },
     {
       "title": "Juventus menang telak empat gol tanpa balas atas Udinese",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9649/live/70320160-f1c6-11f1-a094-5fdc692f3e33.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: TimeoutError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
