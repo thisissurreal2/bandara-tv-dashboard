@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-06T21:45:31.751709+00:00",
+  "updated_at": "2026-12-06T22:00:39.009683+00:00",
   "national": [
     {
-      "title": "Geger! Jasad Pria Ditemukan dalam Selokan Depan Musala di Padang",
-      "summary": "Jasad seorang pria ditemukan dalam selokan depan masjid di Kurao Kapalo Banda, Padang. Polisi sedang menyelidiki penyebab kematian korban.",
-      "url": "https://news.detik.com/berita/d-8786306/geger-jasad-pria-ditemukan-dalam-selokan-depan-musala-di-padang",
+      "title": "Hoax Picu Kendari-Papua Rusuh, Menimipas Ajak Netizen Kompak Jaga Kedamaian",
+      "summary": "Menteri Imigrasi Agus Andrianto menyesalkan kerusuhan akibat hoax di Kendari dan Papua. Ia mengajak masyarakat menjaga ketertiban dan persatuan.",
+      "url": "https://news.detik.com/berita/d-8786309/hoax-picu-kendari-papua-rusuh-menimipas-ajak-netizen-kompak-jaga-kedamaian",
       "source": "Detik",
-      "published": "2026-12-06T20:47:31+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/07/personel-polresta-padang-melakukan-olah-tempat-kejadian-perkara-dalam-peristiwa-penemuan-mayat-di-daerah-kuranji-padang-minggu-1796590032177_169.jpeg?w=360&q=90"
+      "published": "2026-12-06T21:42:53+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/07/menteri-imipas-agus-andrianto-audreydetik-1796580213694_43.jpeg?w=360&q=90"
     },
     {
       "title": "Mees Hilgers tampil 79 menit saat Heerenveen kalahkan Cambuur 2-1",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – latest updates",
+      "summary": "Dramatic breakthrough follows weeks of negotiations and paves the way for the end of Netanyahu’s tenure as prime minister The American Israel Public Affairs Committee (Aipac), the most prominent pro-Israel lobby group in the US, said in a statement : “Earlier today, Gadi Eisenkot took the next step toward forming a new Israeli governing coalition, announcing that he has the votes needed to be sworn into office later this week.” “As we await the Knesset vote, any new government will require time and space to set its own direction for the future of Israel. American decision-makers should respect Israel’s democratic process and continue to help forge a path for deeper cooperation between the two allies.” Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
+      "source": "The Guardian",
+      "published": "2026-12-06T21:47:36+00:00",
+      "image": "https://i.guim.co.uk/img/media/a15be6238ef56fd54818567236892c0c6c2b08ee/261_0_2855_2284/master/2855.jpg?width=140&quality=85&auto=format&fit=max&s=71877c0914e6f6f17cb0366062be8965"
+    },
+    {
       "title": "Watch: Destruction as tornadoes hit southern US states",
       "summary": "Multiple tornadoes have been reported in Texas, Arkansas, Louisiana and Mississippi.",
       "url": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-06T21:27:27+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/febd/live/bc624050-f1bb-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – latest updates",
-      "summary": "Dramatic breakthrough follows weeks of negotiations and paves the way for the end of Netanyahu’s tenure as prime minister He has been called the man who is everything the Israeli prime minister, Benjamin Netanyahu , is not. Gadi Eisenkot , a former general and the frontrunner to become Israel’s next prime minister, is unpolished where Netanyahu is slick. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
-      "source": "The Guardian",
-      "published": "2026-12-06T21:24:38+00:00",
-      "image": "https://i.guim.co.uk/img/media/a15be6238ef56fd54818567236892c0c6c2b08ee/261_0_2855_2284/master/2855.jpg?width=140&quality=85&auto=format&fit=max&s=71877c0914e6f6f17cb0366062be8965"
     },
     {
       "title": "The Gambia’s incumbent Barrow re-elected for third presidential term",
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b15c4cb3ee1d-1796588747.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
