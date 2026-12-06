@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-06T05:45:25.374339+00:00",
+  "updated_at": "2026-12-06T06:00:38.313371+00:00",
   "national": [
+    {
+      "title": "Prabowo Ungkap Pendiri Bangsa Pernah Dianggap Lebih Rendah dari Anjing",
+      "summary": "Di hadapan mahasiswa, Prabowo mengingatkan penghinaan yang dialami pendiri bangsa sebelum kemerdekaan yang disamakan dengan anjing.",
+      "url": "https://www.cnnindonesia.com/nasional/20261206122613-32-1435521/prabowo-ungkap-pendiri-bangsa-pernah-dianggap-lebih-rendah-dari-anjing",
+      "source": "CNN Indonesia",
+      "published": "2026-12-06T05:56:32+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/06/presiden-prabowo-hadiri-sidang-senat-terbuka-wisuda-sarjana-ukri-bandung-6-desember-2026-1796534077093_169.png?w=360&q=90"
+    },
     {
       "title": "Kemendagri Gelar Workshop Perkuat Kapasitas ASN Produksi Konten Visual",
       "summary": "Kemendagri gelar Workshop ASN Adaptif untuk tingkatkan kemampuan komunikasi publik. Fokus konten visual berkualitas melalui smartphone dan kamera profesional.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-06T05:35:06+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/06/kemendagri-1796535248585_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Hilang Sebulan, Satu Pendaki Gunung Semeru Ditemukan Meninggal",
-      "summary": "Satu pendaki yang dilaporkan hilang di kawasan Gunung Semeru sejak 2 November 2026, diduga kuat Berylyant Kusuma Wiraditama (19), ditemukan Jumat (4/12).",
-      "url": "https://www.cnnindonesia.com/nasional/20261206121427-20-1435519/hilang-sebulan-satu-pendaki-gunung-semeru-ditemukan-meninggal",
-      "source": "CNN Indonesia",
-      "published": "2026-12-06T05:30:27+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/11/15/kawasan-tnbts-kembali-menghijau-pascakebakaran-1794728087397_169.jpeg?w=360&q=90"
     },
     {
       "title": "Polri imbau warga tidak terprovokasi usai kasus penembakan Aceh Timur",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
