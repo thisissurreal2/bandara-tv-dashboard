@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T00:53:38.098874+00:00",
+  "updated_at": "2026-12-06T01:00:38.171701+00:00",
   "national": [
     {
       "title": "Fakta-fakta Terkini Konflik Sosial di Papua",
@@ -10,12 +10,12 @@
       "image": "https://akcdn.detik.net.id/visual/2026/12/05/gelombang-eksodus-warga-pendatang-tinggalkan-wamena-1796466778839_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Aksi Bikin Onar WNA 'Spider-Man' di Jalan dan Mal Berujung Deportasi",
-      "summary": "Pria WNA bikin keributan di mal di Setiabudi, Jaksel. Imigrasi mengusut dan akhirnya diketahui WNA itu pernah bikin onar di Jalan Gatot Subroto.",
-      "url": "https://news.detik.com/berita/d-8785162/aksi-bikin-onar-wna-spider-man-di-jalan-dan-mal-berujung-deportasi",
+      "title": "Pramono dan Ketua KPK Buka Jakin Run 2026, Titip Pelari Jaga Integritas",
+      "summary": "Jakarta Integrity Run (Jakin) 2026 digelar dalam rangkaian Hakordia di Ancol. Acara dibuka oleh Gubernur DKI Jakarta Pramono Anung dan Ketua KPK Setyo Budiyanto",
+      "url": "https://news.detik.com/berita/d-8785171/pramono-dan-ketua-kpk-buka-jakin-run-2026-titip-pelari-jaga-integritas",
       "source": "Detik",
-      "published": "2026-12-06T00:31:56+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/10/08/wna-nangkring-di-mobil-warga-di-jaksel-dokistimewa-1791446769607_169.jpeg?w=360&q=90"
+      "published": "2026-12-06T00:43:10+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/06/jakarta-integrity-run-jakin-2026-digelar-dalam-rangkaian-hakordia-di-ancol-acara-dibuka-oleh-gubernur-dki-jakarta-pramono-anun-1796517720844_169.jpeg?w=360&q=90"
     },
     {
       "title": "Yusril ajak masyarakat Aceh tetap tenang sikapi insiden penembakan",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "New York City activists rally against plan to raze and rebuild public housing",
+      "summary": "Protesters include victims of deadly building collapse in Flatbush, who still need permanent housing Dozens of community activists rallied outside Gracie Mansion, the New York City mayoral residence, on Saturday, decrying the city’s plan to raze and rebuild a Manhattan public housing development. Private developers are set to construct mixed-income units on a parcel where the Fulton and Elliott-Chelsea houses currently stand in Chelsea. Tenants have been promised apartments in the new building. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-public-housing-rally",
+      "source": "The Guardian",
+      "published": "2026-12-06T00:43:28+00:00",
+      "image": "https://i.guim.co.uk/img/media/db89104e725791fbdf34e9f688e605ef73f005aa/219_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=480b4a9d67a79b3be9b7d5745d48e9b4"
+    },
+    {
       "title": "Cars swept away as floods devastate Portugal’s Azores",
       "summary": "Floodwaters swept cars through the streets of Portugal’s Sao Miguel Island after torrential rain battered the Azores.",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/cars-swept-away-as-floods-devastate-portugals-azores?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-06T00:21:19+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-06-at-00.17.29-1796516353.png?resize=1200%2C675"
-    },
-    {
-      "title": "Search under way for surfer after suspected shark attack on NSW south coast",
-      "summary": "State’s ambulance service responded to call about possible shark attack at Handkerchief beach, south of Narooma, on Sunday morning Surf lifesavers say they have retrieved a surfboard from a remote beach near Narooma on the New South Wales south coast, as they search for a missing person following a suspected shark attack. Authorities have closed beaches between Dalmeny and Bermagui amid the large-scale search and rescue operation, involving a rescue helicopter, inflatable rescue boats and jet skis. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
-      "source": "The Guardian",
-      "published": "2026-12-05T23:41:30+00:00",
-      "image": "https://i.guim.co.uk/img/media/158ad5bfc078959fcac6ea077900f5580d2f6cc2/22_0_2083_1667/master/2083.jpg?width=140&quality=85&auto=format&fit=max&s=466bb3f1efbcad9de63ebb40a6363380"
     },
     {
       "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
