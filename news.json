@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-06T20:45:31.886094+00:00",
+  "updated_at": "2026-12-06T21:00:40.045858+00:00",
   "national": [
     {
-      "title": "Kapal Tanker Terbakar Usai Hantam Ranjau di Laut Oman",
-      "summary": "Militer Iran melaporkan kapal tanker minyak terbakar setelah menghantam ranjau laut di Laut Oman. Mereka mengingatkan pentingnya mematuhi aturan pelayaran.",
-      "url": "https://news.detik.com/internasional/d-8786305/kapal-tanker-terbakar-usai-hantam-ranjau-di-laut-oman",
+      "title": "Geger! Jasad Pria Ditemukan dalam Selokan Depan Musala di Padang",
+      "summary": "Jasad seorang pria ditemukan dalam selokan depan masjid di Kurao Kapalo Banda, Padang. Polisi sedang menyelidiki penyebab kematian korban.",
+      "url": "https://news.detik.com/berita/d-8786306/geger-jasad-pria-ditemukan-dalam-selokan-depan-musala-di-padang",
       "source": "Detik",
-      "published": "2026-12-06T19:40:59+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2022/11/08/ilustrasi-api_169.jpeg?w=360&q=90"
+      "published": "2026-12-06T20:47:31+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/07/personel-polresta-padang-melakukan-olah-tempat-kejadian-perkara-dalam-peristiwa-penemuan-mayat-di-daerah-kuranji-padang-minggu-1796590032177_169.jpeg?w=360&q=90"
     },
     {
       "title": "Mees Hilgers tampil 79 menit saat Heerenveen kalahkan Cambuur 2-1",
@@ -29,10 +29,10 @@
   "international": [
     {
       "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – latest updates",
-      "summary": "Dramatic breakthrough follows weeks of negotiations and paves the way for the end of Netanyahu’s tenure as prime minister Speaking shortly after announcing that he had told president Isaac Herzog of his success in forming a government, Gadi Eisenkot addressed the IDF’s conscription laws, stating that forming a broad unity government capable of passing a non-compromised conscription law was not an option. “I can look you in the eye and say with certainty that such a government is not possible. Time and again, that possibility was rejected out of hand. I was not the one who rejected it. Anyone who tells you otherwise is knowingly lying,” he said. Continue reading...",
+      "summary": "Dramatic breakthrough follows weeks of negotiations and paves the way for the end of Netanyahu’s tenure as prime minister Gadi Eisenkot vowed to continue efforts to broaden his coalition both before and after his party has been sworn into power. “We have no choice but to form a new government first — an emergency government — and then continue negotiations to broaden it from a position of stability and strength,” he said. Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
       "source": "The Guardian",
-      "published": "2026-12-06T20:38:27+00:00",
+      "published": "2026-12-06T20:52:51+00:00",
       "image": "https://i.guim.co.uk/img/media/a15be6238ef56fd54818567236892c0c6c2b08ee/261_0_2855_2284/master/2855.jpg?width=140&quality=85&auto=format&fit=max&s=71877c0914e6f6f17cb0366062be8965"
     },
     {
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f439/live/4fdc82a0-f15d-11f1-99a1-253766e7ad8b.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
