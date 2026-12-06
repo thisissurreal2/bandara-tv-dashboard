@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T21:00:40.045858+00:00",
+  "updated_at": "2026-12-06T21:15:29.170837+00:00",
   "national": [
     {
       "title": "Geger! Jasad Pria Ditemukan dalam Selokan Depan Musala di Padang",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f439/live/4fdc82a0-f15d-11f1-99a1-253766e7ad8b.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
