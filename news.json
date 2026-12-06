@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-06T04:15:26.853335+00:00",
+  "updated_at": "2026-12-06T04:30:33.864759+00:00",
   "national": [
+    {
+      "title": "Polri Ungkap Akar Masalah Bentrok Maut di Aceh, Dipicu Konflik Agraria",
+      "summary": "Mabes Polri mengungkap penyebab konflik yang berujung bentrokan maut antara personel Brimob dengan kelompok masyarakat dalam Serikat Petani Aceh Timur.",
+      "url": "https://www.cnnindonesia.com/nasional/20261206102446-20-1435493/polri-ungkap-akar-masalah-bentrok-maut-di-aceh-dipicu-konflik-agraria",
+      "source": "CNN Indonesia",
+      "published": "2026-12-06T04:20:02+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/30/sidang-etik-digelar-tanpa-kehadiran-lsp-1796014358747_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Polri imbau warga tidak terprovokasi usai kasus penembakan Aceh Timur",
       "summary": "Kepolisian Negara Republik Indonesia (Polri) mengimbau warga untuk tidak terprovokasi seusai kasus penembakan di ...",
@@ -8,14 +16,6 @@
       "source": "ANTARA",
       "published": "2026-12-06T04:00:30+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/06/WhatsApp-Image-2026-12-06-at-08.39.18.jpeg"
-    },
-    {
-      "title": "Andre Rosiade: 188 Perantau Minang di Papua akan Dievakuasi Pulang",
-      "summary": "Sebanyak 188 perantau Minang yang saat ini berada di pengungsian Papua akan dievakuasi kembali ke Sumatra Barat.",
-      "url": "https://www.cnnindonesia.com/nasional/20261206095237-32-1435480/andre-rosiade-188-perantau-minang-di-papua-akan-dievakuasi-pulang",
-      "source": "CNN Indonesia",
-      "published": "2026-12-06T03:55:00+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/01/12/andre-rosiade-datangi-bareskrim-1768194673930_169.jpeg?w=360&q=90"
     },
     {
       "title": "Berduka dan Pastikan Oknum Brimob Diproses, Polri Ajak Warga Jaga Aceh Tetap Aman",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Albanian prosecutors probe former defence minister for corruption",
+      "summary": "Prosecutors suspect that funds for a public event were channelled to Olta Xhacka's husband using fake invoices.",
+      "url": "https://www.aljazeera.com/news/2026/12/6/albanian-prosecutors-probe-former-defence-minister-for-corruption?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-06T04:11:53+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20230223__339V6TX__v2__HighRes__UnDiplomacyUkraineRussiaConflict-1796525591.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "Wilson government weighs cancellation of Melbourne Suburban Rail Loop as review into project ordered",
-      "summary": "Sir Rod Eddington to lead review into controversial transport development as new premier Jess Wilson asks whether SRL is in Victoria’s best interests Victoria’s Coalition government will investigate cancelling Melbourne’s controversial Suburban Rail Loop in a three-month review of the costly project already under construction. Jess Wilson said the review, one of her first acts as premier, would determine whether the project’s eastern arm was worth progressing without the rest of the proposed loop. Continue reading...",
+      "summary": "Sir Rod Eddington to lead review into controversial transport development as new premier Jess Wilson asks whether SRL is in Victoria’s best interests Get our daily political email , free app or daily news podcast Victoria’s Coalition government will investigate cancelling Melbourne’s controversial Suburban Rail Loop in a three-month review of the costly project already under construction. Jess Wilson said the review, one of her first acts as premier, would determine whether the project’s eastern arm was worth progressing without the rest of the proposed loop. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/06/wilson-government-weighs-cancellation-of-melbourne-suburban-rail-loop-as-review-into-project-ordered",
       "source": "The Guardian",
       "published": "2026-12-06T03:55:29+00:00",
       "image": "https://i.guim.co.uk/img/media/4e727f8df8bf787b207ddd6c5e81550f93a52746/250_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=5a0024883e2277935455245eba652398"
-    },
-    {
-      "title": "Flash floods injure at least five, displace dozens in Portugal’s Azores",
-      "summary": "Floodwaters sweep away cars and inundate homes on Sao Miguel, the archipelago's largest island.",
-      "url": "https://www.aljazeera.com/news/2026/12/6/flash-floods-injure-at-least-five-displace-dozens-in-portugals-azores?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-06T03:40:01+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b14c6b77fc1-1796523703.jpg?resize=1920%2C1440"
     },
     {
       "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
@@ -53,7 +53,7 @@
     }
   ],
   "feed_warnings": [
-    "Detik: TimeoutError",
+    "Detik: URLError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
