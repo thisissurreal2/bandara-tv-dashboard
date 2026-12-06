@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-06T23:30:36.863327+00:00",
+  "updated_at": "2026-12-06T23:36:26.037353+00:00",
   "national": [
+    {
+      "title": "Warga Taiwan Positif COVID Perijove Usai dari RI, Kemenkes Imbau Tak Panik",
+      "summary": "Seorang pria Taiwan terdeteksi COVID-19 varian baru PJ.2.1 setelah kembali dari Indonesia. Kemenkes RI imbau masyarakat tetap tenang dan jaga kesehatan.",
+      "url": "https://news.detik.com/berita/d-8786326/warga-taiwan-positif-covid-perijove-usai-dari-ri-kemenkes-imbau-tak-panik",
+      "source": "Detik",
+      "published": "2026-12-06T23:30:09+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2022/06/03/gedung-kementerian-kesehatan-kemenkes-dok-kemenkes_169.jpeg?w=360&q=90"
+    },
     {
       "title": "FOTO: Kerusuhan Papua hingga Bendera Bulan Bintang Berkibar di Aceh",
       "summary": "Kerusuhan di Papua dan Kendari yang menewaskan 64 orang karena dipicu hoaks hingga pengibaran bendera bulan bintang di Aceh mewarnai awal pekan Desember 2026.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-06T23:16:00+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/05/gelombang-eksodus-warga-pendatang-tinggalkan-wamena-1796466778839_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "7 Langkah Polri Tindak Oknum Brimob Diduga Tembak Warga Aceh",
-      "summary": "Seorang warga bernama Bakhtiar (47) tewas diduga kena tembak oknum Brimob di Aceh Timur. Polri pun telah menindak oknum Brimob tersebut.",
-      "url": "https://news.detik.com/berita/d-8786321/7-langkah-polri-tindak-oknum-brimob-diduga-tembak-warga-aceh",
-      "source": "Detik",
-      "published": "2026-12-06T23:07:20+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/06/kapolda-aceh-ruddi-setiawan-turut-mengantarkan-jenazah-warga-aceh-timur-yang-diduga-tewas-ditembak-anggota-brimob-dok-polda-ac-1796527719169_169.jpeg?w=360&q=90"
     },
     {
       "title": "Juventus menang telak empat gol tanpa balas atas Udinese",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
-      "summary": "US official confirms that aircraft crashed near strait of Hormuz after being fired on by American forces US military said that an F-16 fighter jet went down near the strait of Hormuz last week due to “incorrect targeting” by another American aircraft. US Central Command (Centcom) said on social media on Sunday that the downing on Friday followed multiple “aerial drone and missile threats launched toward commercial shipping and American forces in and near the Strait of Hormuz” by Iran’s paramilitary Revolutionary Guard. The US military added that the pilot was in good condition after making an emergency ejection. A full investigation was still underway, according to the post. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
+      "title": "Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting",
+      "summary": "The US president argues lower borrowing costs would benefit businesses and consumers, despite inflation concerns.",
+      "url": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-06T23:28:36+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b15bdd4-1796586964.jpg?resize=1920%2C1440"
+    },
+    {
+      "title": "US military kills 2 in strike on alleged drug boat in Caribbean",
+      "summary": "Latest attack brings the number of people killed in such boat strikes to at least 248 since September 2025 The US military said on Sunday it blew up a boat accused of smuggling drugs in the Caribbean Sea, killing two people as the Trump administration wages a campaign against suspected drug traffickers in Latin America. The latest attack on Saturday brings the number of people who have been killed in such boat strikes to at least 248 since the Trump administration began targeting those it calls “narcoterrorists” in September 2025. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean",
       "source": "The Guardian",
-      "published": "2026-12-06T23:12:36+00:00",
-      "image": "https://i.guim.co.uk/img/media/4305777e2a9e34c2cc8dccfc5781b2f38369618d/41_0_2412_1931/master/2412.jpg?width=140&quality=85&auto=format&fit=max&s=805165874cd397b763e373305096d468"
+      "published": "2026-12-06T23:24:58+00:00",
+      "image": "https://i.guim.co.uk/img/media/b78bd09c92d89960e79cab8a33338868663794eb/171_0_1706_1365/master/1706.jpg?width=140&quality=85&auto=format&fit=max&s=7b854afa2bb649ef6e181a19df87e7c0"
     },
     {
       "title": "Watch: What hurdles remain before a new Israeli government forms?",
@@ -42,19 +50,7 @@
       "source": "BBC",
       "published": "2026-12-06T22:51:59+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9649/live/70320160-f1c6-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "title": "Qatar PM says Middle East security must come from within the region",
-      "summary": "Sheikh Mohammed says restoring Palestinians' rights is key to regional stability and normalisation with Israel.",
-      "url": "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-06T22:19:56+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b15b587ec82-1796584839.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
