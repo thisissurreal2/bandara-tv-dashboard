@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T18:30:39.392882+00:00",
+  "updated_at": "2026-12-06T18:45:25.958967+00:00",
   "national": [
     {
       "title": "Gempa M 5,4 Terjadi di Rotendao NTT",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Why are right-wing parties winning more votes in Europe?",
+      "summary": "Vote share for right-wing parties is on the rise across the European Union.",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/6/why-are-right-wing-parties-winning-more-votes-in-europe?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-06T18:25:05+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261129__D8ZC7BR__v1__MidRes__SpainElectionPoliticsVote-1796578602.jpg?resize=1200%2C630"
+    },
+    {
       "title": "Burnham to make decision on BBC funding within days, sources say",
       "summary": "PM likely to cut TV licence fee and offer discounts for poorer viewers in return for making streaming users pay Andy Burnham will decide the fate of the BBC within days, according to government sources, with the prime minister likely to offer a cut in the TV licence fee and discounts for poorer viewers in return for forcing more people to pay for the corporation. Burnham has been presented with a list of options for how to fund the corporation in the long term amid the decline of live television, and will make his decision before Christmas, insiders say. Continue reading...",
       "url": "https://www.theguardian.com/media/2026/dec/06/bbc-licence-fee-streamers-not-comparable-poll-tax-minister",
@@ -42,15 +50,11 @@
       "source": "BBC",
       "published": "2026-12-06T18:02:44+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f40/live/6929d060-f1a2-11f1-b840-d5fc1d3f36fd.jpg"
-    },
-    {
-      "title": "Iran grants women motorcycle licences, requires hijab",
-      "summary": "Female officers and instructors to train and test women for new licenses.",
-      "url": "https://www.aljazeera.com/news/2026/12/6/iran-grants-women-motorcycle-licences-requires-hijab?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-06T18:00:11+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-06T163641Z_1242752988_RC2C2PAKDTY5_RTRMADP_3_IRAN-WOMEN-MOTORCYCLE-1-1796576335.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
