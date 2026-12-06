@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T20:15:36.186766+00:00",
+  "updated_at": "2026-12-06T20:30:32.691386+00:00",
   "national": [
     {
       "title": "Kapal Tanker Terbakar Usai Hantam Ranjau di Laut Oman",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Southern California beaches close after storm-related sewage spills into ocean",
-      "summary": "Closure affects beaches in Los Angeles and Ventura as discharge poses health risks to swimmers and surfers Several beaches in Los Angeles and Ventura are scheduled to be closed until Monday after millions of gallons of sewage and storm runoff were discharged, posing a health risk to swimmers and surfers in southern California. The Los Angeles county department of public health and the county of Ventura issued statements on Thursday and Friday warning beach visitors to avoid the coastal strip extending from the Ventura county line down to Las Tunas State Beach. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/06/southern-california-beaches-close-sewage-storm-runoff",
+      "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – latest updates",
+      "summary": "Dramatic breakthrough follows weeks of negotiations and paves the way for the end of Netanyahu’s tenure as prime minister Benjamin Netanyahu ’s party claimed on Sunday that rival Gadi Eisenkot , who announced he will form a minority government, is relying on “enemies” through the backing of the country’s Arab minority. “Eisenkot consciously chooses a minority government dominated by his partners who support terrorism – enemies of the state,” Netanyahu’s Likud party said in a statement shared with AFP. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
       "source": "The Guardian",
-      "published": "2026-12-06T20:00:04+00:00",
-      "image": "https://i.guim.co.uk/img/media/b809a0cb076184b10072440668aaee90750a9b59/255_0_4368_3493/master/4368.jpg?width=140&quality=85&auto=format&fit=max&s=2681810c7d2bbeafbe78e7b94e30b6b0"
+      "published": "2026-12-06T20:19:12+00:00",
+      "image": "https://i.guim.co.uk/img/media/a15be6238ef56fd54818567236892c0c6c2b08ee/261_0_2855_2284/master/2855.jpg?width=140&quality=85&auto=format&fit=max&s=71877c0914e6f6f17cb0366062be8965"
     },
     {
       "title": "Massive car bomb used in Pakistani mining camp attack, officials say",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f439/live/4fdc82a0-f15d-11f1-99a1-253766e7ad8b.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
