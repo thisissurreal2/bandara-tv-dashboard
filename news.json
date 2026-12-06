@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-12-06T03:30:32.362079+00:00",
+  "updated_at": "2026-12-06T03:45:34.688444+00:00",
   "national": [
     {
-      "title": "Pasar Singosari Malang Ambruk, Pedagang Tertimbun Reruntuhan",
-      "summary": "Atap Pasar Singosari di Malang ambruk dini hari. Tim evakuasi dari TNI-Polri dan relawan sudah berada di lokasi.",
-      "url": "https://news.detik.com/berita/d-8785320/pasar-singosari-malang-ambruk-pedagang-tertimbun-reruntuhan",
+      "title": "Puan Sebut Kenaikan Harga Kedelai Tambah Beban Rakyat, Minta Segera Diatasi",
+      "summary": "Ketua DPR Puan Maharani mendesak pemerintah tangani lonjakan harga kedelai yang berdampak pada perajin tahu-tempe dan konsumen. Solusi segera diperlukan.",
+      "url": "https://news.detik.com/berita/d-8785355/puan-sebut-kenaikan-harga-kedelai-tambah-beban-rakyat-minta-segera-diatasi",
       "source": "Detik",
-      "published": "2026-12-06T03:00:23+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/06/pasar-singosari-malang-ambruk-1796523575406_169.jpeg?w=360&q=90"
+      "published": "2026-12-06T03:38:26+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/06/puan-maharani-1796528267373_43.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Polda Aceh Akui Brimob Tembakkan Peluru Karet ke Petani, Satu Tewas",
+      "summary": "Polda Aceh mengakui personel Brimob menggunakan gas air mata dan peluru karet saat membubarkan massa di area perkebunan PT Bumi Flora, Aceh Timur, Sabtu (5/12).",
+      "url": "https://www.cnnindonesia.com/nasional/20261206093937-20-1435478/polda-aceh-akui-brimob-tembakkan-peluru-karet-ke-petani-satu-tewas",
+      "source": "CNN Indonesia",
+      "published": "2026-12-06T03:35:17+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/08/16/polisi-pastikan-situasi-kondusif-usai-peringatan-hari-damai-aceh-ke-21-1786848155998_169.png?w=360&q=90"
     },
     {
       "title": "Gauff puncaki daftar atlet perempuan berpenghasilan tertinggi",
@@ -16,17 +24,25 @@
       "source": "ANTARA",
       "published": "2026-12-06T02:47:00+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2025/09/02/XxjpbeE000118_20250902_PEPFN0A001.jpg"
-    },
-    {
-      "title": "Kepala Bakom Syahganda Respons Jokowi Bantah Terlibat Penyadapan-Makar",
-      "summary": "Kepala Bakom RI, Syahganda Nainggolan merespons pernyataan resmi Jokowi soal bantahan terlibat penyadapan dan makar terrhadap Presiden.",
-      "url": "https://www.cnnindonesia.com/nasional/20261206090252-20-1435462/kepala-bakom-syahganda-respons-jokowi-bantah-terlibat-penyadapan-makar",
-      "source": "CNN Indonesia",
-      "published": "2026-12-06T02:30:51+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/06/kepala-bakom-syahganda-respons-jokowi-bantah-terlibat-makar-1796523278543_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
+    {
+      "title": "Flash floods injure at least five, displace dozens in Portugal’s Azores",
+      "summary": "Floodwaters sweep away cars and inundate homes on Sao Miguel, the archipelago's largest island.",
+      "url": "https://www.aljazeera.com/news/2026/12/6/flash-floods-injure-at-least-five-displace-dozens-in-portugals-azores?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-06T03:40:01+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b14c6b77fc1-1796523703.jpg?resize=1920%2C1440"
+    },
+    {
+      "title": "Tiger’s zoo escape in India prompts search using drones, commandos … and goats",
+      "summary": "Blood and live goats placed as bait to lure big cat named T37, which had been captured and kept in a zoo in Tamil Nadu after reports it had killed two people India’s southernmost state has deployed commandos, thermal drones and even goats in a bid to find a tiger that escaped from its zoo enclosure. The tiger, named T37, was found to be missing from its cage at the Arignar Anna zoological park, also known as the Vandalur zoo, in Tamil Nadu state on Saturday morning, state forest minister RV Ranjithkumar said. “Search operations to locate the tiger that went missing ... are being carried out intensively,” he said. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/06/india-tiger-zoo-escape-search-drones-commandos-goats-tamil-nadu-arignar-anna",
+      "source": "The Guardian",
+      "published": "2026-12-06T03:26:31+00:00",
+      "image": "https://i.guim.co.uk/img/media/7b5ad73d48ee55c89601c4c082d1ea5a7b4129ad/582_982_2063_1651/master/2063.jpg?width=140&quality=85&auto=format&fit=max&s=9cbaa52bdc5aad8004691282d385c104"
+    },
     {
       "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
       "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
@@ -34,27 +50,7 @@
       "source": "BBC",
       "published": "2026-12-06T03:21:21+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
-    },
-    {
-      "title": "Hegseth calls Fort Hood execution by firing squad ‘justice’",
-      "summary": "US Defense Secretary Pete Hegseth called the firing squad execution of Fort Hood gunman Nidal Hasan ‘justice’.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-06T02:51:02+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-06-at-02.45.05-1796525179.png?resize=1200%2C675"
-    },
-    {
-      "title": "Human remains found in search for missing surfer after suspected shark attack on NSW south coast",
-      "summary": "Police say search called off after man in his 20s was reported to have been attacked by shark at Handkerchief beach, south of Narooma, on Sunday Get our breaking news email , free app or daily news podcast Police say they have found human remains and part of a surfboard belonging to a missing man who was reportedly attacked by a shark at a beach near Narooma on the New South Wales south coast Authorities have called off efforts to locate the surfer – aged in his 20s – after a wide-scale search and rescue operation involving a rescue helicopter, inflatable rescue boats and jetskis. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
-      "source": "The Guardian",
-      "published": "2026-12-06T02:05:51+00:00",
-      "image": "https://i.guim.co.uk/img/media/158ad5bfc078959fcac6ea077900f5580d2f6cc2/22_0_2083_1667/master/2083.jpg?width=140&quality=85&auto=format&fit=max&s=466bb3f1efbcad9de63ebb40a6363380"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
