@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-06T23:00:40.321399+00:00",
+  "updated_at": "2026-12-06T23:15:31.125459+00:00",
   "national": [
     {
-      "title": "Hoax Picu Kendari-Papua Rusuh, Menimipas Ajak Netizen Kompak Jaga Kedamaian",
-      "summary": "Menteri Imigrasi Agus Andrianto menyesalkan kerusuhan akibat hoax di Kendari dan Papua. Ia mengajak masyarakat menjaga ketertiban dan persatuan.",
-      "url": "https://news.detik.com/berita/d-8786309/hoax-picu-kendari-papua-rusuh-menimipas-ajak-netizen-kompak-jaga-kedamaian",
+      "title": "7 Langkah Polri Tindak Oknum Brimob Diduga Tembak Warga Aceh",
+      "summary": "Seorang warga bernama Bakhtiar (47) tewas diduga kena tembak oknum Brimob di Aceh Timur. Polri pun telah menindak oknum Brimob tersebut.",
+      "url": "https://news.detik.com/berita/d-8786321/7-langkah-polri-tindak-oknum-brimob-diduga-tembak-warga-aceh",
       "source": "Detik",
-      "published": "2026-12-06T21:42:53+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/07/menteri-imipas-agus-andrianto-audreydetik-1796580213694_43.jpeg?w=360&q=90"
+      "published": "2026-12-06T23:07:20+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/06/kapolda-aceh-ruddi-setiawan-turut-mengantarkan-jenazah-warga-aceh-timur-yang-diduga-tewas-ditembak-anggota-brimob-dok-polda-ac-1796527719169_169.jpeg?w=360&q=90"
     },
     {
       "title": "Mees Hilgers tampil 79 menit saat Heerenveen kalahkan Cambuur 2-1",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
+      "summary": "US official confirms that aircraft crashed near strait of Hormuz after being fired on by American forces US military said that an F-16 fighter jet went down near the strait of Hormuz last week due to “incorrect targeting” by another American aircraft. US Central Command (Centcom) said on social media on Sunday that the downing on Friday followed multiple “aerial drone and missile threats launched toward commercial shipping and American forces in and near the Strait of Hormuz” by Iran’s paramilitary Revolutionary Guard. The US military added that the pilot was in good condition after making an emergency ejection. A full investigation was still underway, according to the post. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
+      "source": "The Guardian",
+      "published": "2026-12-06T23:12:36+00:00",
+      "image": "https://i.guim.co.uk/img/media/4305777e2a9e34c2cc8dccfc5781b2f38369618d/41_0_2412_1931/master/2412.jpg?width=140&quality=85&auto=format&fit=max&s=805165874cd397b763e373305096d468"
+    },
+    {
       "title": "Watch: What hurdles remain before a new Israeli government forms?",
       "summary": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.",
       "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-06T22:51:59+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9649/live/70320160-f1c6-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – latest updates",
-      "summary": "Dramatic breakthrough follows weeks of negotiations and paves the way for the end of Netanyahu’s tenure as prime minister The American Israel Public Affairs Committee (Aipac), the most prominent pro-Israel lobby group in the US, said in a statement : “Earlier today, Gadi Eisenkot took the next step toward forming a new Israeli governing coalition, announcing that he has the votes needed to be sworn into office later this week.” “As we await the Knesset vote, any new government will require time and space to set its own direction for the future of Israel. American decision-makers should respect Israel’s democratic process and continue to help forge a path for deeper cooperation between the two allies.” Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
-      "source": "The Guardian",
-      "published": "2026-12-06T22:41:02+00:00",
-      "image": "https://i.guim.co.uk/img/media/a15be6238ef56fd54818567236892c0c6c2b08ee/261_0_2855_2284/master/2855.jpg?width=140&quality=85&auto=format&fit=max&s=71877c0914e6f6f17cb0366062be8965"
     },
     {
       "title": "Qatar PM says Middle East security must come from within the region",
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b15b587ec82-1796584839.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
