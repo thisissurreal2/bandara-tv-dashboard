@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T17:00:36.997354+00:00",
+  "updated_at": "2026-12-06T17:15:27.748473+00:00",
   "national": [
     {
       "title": "NasDem: Suasana Kebatinan 7 Sekjen Partai Rasanya Satu Hati Dukung Sugiono",
@@ -36,21 +36,25 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b157bb7e4a7-1796570039.jpg?resize=1920%2C1440"
     },
     {
+      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+      "summary": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
+      "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-06T16:45:42+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/35ff/live/0ed2dac0-f185-11f1-b8ec-f71800d56289.jpg"
+    },
+    {
       "title": "Nearly 5 million under tornado watch in US amid severe weather in south",
       "summary": "Large tornado devastated Siloam Springs, Arkansas, as storms, power outages and strong winds hit southern US Nearly 5 million people are under a tornado watch on Sunday as a dangerous outbreak of severe weather unleashed intensely forceful winds across the southern US, leaving widespread destruction and thousands without power. A violent night of severe storms and tornadoes across the Great Plains and south intensified overnight as a large tornado ripped through Siloam Springs, Arkansas, devastating much of the town and injuring several residents. Continue reading...",
       "url": "https://www.theguardian.com/us-news/2026/dec/06/tornado-arkansas-storms-south",
       "source": "The Guardian",
       "published": "2026-12-06T16:42:22+00:00",
       "image": "https://i.guim.co.uk/img/media/9eb74de97ff3dd76fafd7a640ef99776512eef8d/652_0_2472_1980/master/2472.jpg?width=140&quality=85&auto=format&fit=max&s=713a5949d176bccfc77da295f1dcd620"
-    },
-    {
-      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-      "summary": "Schumer first won election to public office in 1974, and will serve as the Senate's majority leader for his final two years in Congress.",
-      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-06T16:08:49+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4233/live/053047a0-f194-11f1-a094-5fdc692f3e33.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
