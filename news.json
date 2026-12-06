@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-06T10:15:26.754781+00:00",
+  "updated_at": "2026-12-06T10:30:30.231617+00:00",
   "national": [
+    {
+      "title": "Polda Aceh tangkap penyebar hoaks terkait kericuhan Kendari",
+      "summary": "Tim Subdit Siber Direktorat Reserse Kriminal Khusus Kepolisian Daerah Aceh menangkap seorang pria diduga ...",
+      "url": "https://www.antaranews.com/berita/5902411/polda-aceh-tangkap-penyebar-hoaks-terkait-kericuhan-kendari",
+      "source": "ANTARA",
+      "published": "2026-12-06T10:14:56+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/06/joko-humas-polda-aceh.jpeg"
+    },
     {
       "title": "Kembali Pimpin ICMI, Arif Satria Siap Perkuat Peran Cendekiawan Muslim",
       "summary": "Arif Satria terpilih kembali sebagai Ketua Umum ICMI 2026-2031. Ia berkomitmen memperkuat peran intelektual dan kontribusi bagi umat.",
@@ -16,14 +24,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-06T09:10:01+00:00",
       "image": "https://akcdn.detik.net.id/visual/2021/12/25/ilustrasi-garis-polisi_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Prabowo: Pengembangan bahan bakar alternatif hemat ratusan triliun",
-      "summary": "Presiden Prabowo Subianto menyampaikan optimisme terhadap masa depan Indonesia dengan besarnya potensi kekayaan ...",
-      "url": "https://www.antaranews.com/berita/5902311/prabowo-pengembangan-bahan-bakar-alternatif-hemat-ratusan-triliun",
-      "source": "ANTARA",
-      "published": "2026-12-06T08:36:01+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/06/presiden-prabowo-hadiri-sidang-senat-terbuka-wisuda-ukri-2923255_1.jpg"
     }
   ],
   "international": [
@@ -36,12 +36,12 @@
       "image": "https://i.guim.co.uk/img/media/4e450e588a2ccf37ad5e5de47f1b2aabdba8f9df/422_0_4215_3372/master/4215.jpg?width=140&quality=85&auto=format&fit=max&s=fbc947f2f46672d0f0363877420570ab"
     },
     {
-      "title": "Canada women crowned CONCACAF champions with 3-1 win over Jamaica",
-      "summary": "Hosts USA deafeated Mexico 3-1 in their third-place match.",
-      "url": "https://www.aljazeera.com/sports/2026/12/6/canada-women-crowned-concacaf-champions-with-3-1-win-over-jamaica?traffic_source=rss",
+      "title": "Israel Adesanya loses to Roman Kopylov on return to UFC Fight Night",
+      "summary": "Russia's Kopylov defeated Nigerian-New Zealander Adesanya 48-47, 49-46, 48-47 during the main event in Riyadh.",
+      "url": "https://www.aljazeera.com/sports/2026/12/6/israel-adesanya-loses-to-roman-kopylov-on-return-to-ufc-fight-night?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-06T09:23:33+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b14f8640ec89-1796536420.jpg?resize=1920%2C1440"
+      "published": "2026-12-06T09:54:37+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261206__D9M42ZY__v1__HighRes__MmaUfcSauMiddleweight-1796548561.jpg?resize=1920%2C1440"
     },
     {
       "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/faf1/live/bcfd03b0-f14d-11f1-9170-c12af563799c.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
