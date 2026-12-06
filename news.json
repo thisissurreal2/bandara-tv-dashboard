@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T06:45:25.656529+00:00",
+  "updated_at": "2026-12-06T07:00:38.796289+00:00",
   "national": [
     {
       "title": "Kebakaran Gudang di Cikarang: Asap Mengepul, Damkar Berjibaku Padamkan Api",
@@ -28,16 +28,16 @@
   ],
   "international": [
     {
-      "title": "Heatwaves intensify in Queensland and WA as bushfire risk spikes in Australia’s south-east",
-      "summary": "South Australia endured temperatures as high as 46C on Sunday ahead of an expected cool change Get our breaking news email , free app or daily news podcast Australia’s south-east is facing heightened bushfire risk as high winds combine with scorching temperatures ahead of a cool change expected to bring relief to heatwave-affected areas. On Sunday, the Bureau of Meteorology forecast heatwaves to intensify in Australia’s north and west, with extreme heat expected across the Pilbara and in Queensland’s north on Tuesday and Wednesday. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/06/heatwaves-intensify-in-queensland-and-wa-as-bushfire-risk-spikes-in-australias-south-east",
+      "title": "Man arrested as crowds begin to gather at Sydney’s Bondi beach to honour victims of terror attack",
+      "summary": "Large police presence in area ahead of event expected to draw about 15,000 people Jewish community members are beginning to gather at Sydney’s Bondi beach where there is a major security and police presence to remember the victims of a terror attack last December. About 15,000 people were expected to gather at Bondi Beach Park on Sunday evening for the Chabad of Bondi’s event, titled “We Are One – From Darkness to Light”. The event was touted as an opportunity to remember those lives lost, and find a way through collective grief to a celebration of Jewish identity. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
       "source": "The Guardian",
-      "published": "2026-12-06T06:33:20+00:00",
-      "image": "https://i.guim.co.uk/img/media/ecf77d3fcef844823b959b532c04938741bc7bb2/175_0_1771_1417/master/1771.jpg?width=140&quality=85&auto=format&fit=max&s=721c1fbec5de66ff7d0dec2fa5455340"
+      "published": "2026-12-06T06:40:36+00:00",
+      "image": "https://i.guim.co.uk/img/media/6f91fd98586c93826de8f061623d73780ca4c421/0_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=8f9666f233072c3e5085488969679459"
     },
     {
       "title": "Israel says it killed Hamas commander Nafez Sabih in Gaza attack",
-      "summary": "Source at Al-Shifa Hospital says at least four people killed in air strike on a residential building in Gaza City.",
+      "summary": "Source at al-Shifa Hospital says at least four people killed in an air attack on a residential building in Gaza City.",
       "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-06T06:17:58+00:00",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
