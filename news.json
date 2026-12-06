@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-06T20:00:38.442508+00:00",
+  "updated_at": "2026-12-06T20:15:36.186766+00:00",
   "national": [
     {
-      "title": "Bayi Tewas dalam Ember, Pengasuh Daycare di Pekanbaru Jadi Tersangka",
-      "summary": "Bayi 15 bulan ditemukan tewas di ember kamar mandi daycare Aisyiyah Pekanbaru. Pengasuh berinisial SL ditetapkan sebagai tersangka akibat kelalaian.",
-      "url": "https://news.detik.com/berita/d-8786303/bayi-tewas-dalam-ember-pengasuh-daycare-di-pekanbaru-jadi-tersangka",
+      "title": "Kapal Tanker Terbakar Usai Hantam Ranjau di Laut Oman",
+      "summary": "Militer Iran melaporkan kapal tanker minyak terbakar setelah menghantam ranjau laut di Laut Oman. Mereka mengingatkan pentingnya mematuhi aturan pelayaran.",
+      "url": "https://news.detik.com/internasional/d-8786305/kapal-tanker-terbakar-usai-hantam-ranjau-di-laut-oman",
       "source": "Detik",
-      "published": "2026-12-06T18:38:36+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2017/07/07/04d6bdb2-2cac-4687-93cd-130c776b3edd_169.jpg?w=360&q=90"
+      "published": "2026-12-06T19:40:59+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2022/11/08/ilustrasi-api_169.jpeg?w=360&q=90"
     },
     {
       "title": "Mees Hilgers tampil 79 menit saat Heerenveen kalahkan Cambuur 2-1",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Southern California beaches close after storm-related sewage spills into ocean",
+      "summary": "Closure affects beaches in Los Angeles and Ventura as discharge poses health risks to swimmers and surfers Several beaches in Los Angeles and Ventura are scheduled to be closed until Monday after millions of gallons of sewage and storm runoff were discharged, posing a health risk to swimmers and surfers in southern California. The Los Angeles county department of public health and the county of Ventura issued statements on Thursday and Friday warning beach visitors to avoid the coastal strip extending from the Ventura county line down to Las Tunas State Beach. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/06/southern-california-beaches-close-sewage-storm-runoff",
+      "source": "The Guardian",
+      "published": "2026-12-06T20:00:04+00:00",
+      "image": "https://i.guim.co.uk/img/media/b809a0cb076184b10072440668aaee90750a9b59/255_0_4368_3493/master/4368.jpg?width=140&quality=85&auto=format&fit=max&s=2681810c7d2bbeafbe78e7b94e30b6b0"
+    },
+    {
       "title": "Massive car bomb used in Pakistani mining camp attack, officials say",
       "summary": "Pakistani officials say the copper-gold mine attack was carried out using a car packed with tonnes of explosives",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/massive-car-bomb-used-in-pakistani-mining-camp-attack-officials-say?traffic_source=rss",
@@ -42,19 +50,7 @@
       "source": "BBC",
       "published": "2026-12-06T19:42:03+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f439/live/4fdc82a0-f15d-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
-      "title": "Israel’s Eisenkot announces formation of new government, ousting Netanyahu – latest updates",
-      "summary": "Dramatic breakthrough follows weeks of negotiations and paves the way for the end of Netanyahu’s tenure as prime minister After weeks of political wrangling in Israel, Gadi Eisenkot has announced the formation of a new government, paving the way for the end of Benjamin Netanyahu’s tenure as prime minister and ushering in a new political chapter for the country. Eisenkot, the former chief of staff of the Israel Defense Forces (IDF) and leader of the Yashar party, told Israel’s president, Isaac Herzog, late on Sunday that he had succeeded in forming a coalition. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
-      "source": "The Guardian",
-      "published": "2026-12-06T19:39:34+00:00",
-      "image": "https://i.guim.co.uk/img/media/a15be6238ef56fd54818567236892c0c6c2b08ee/261_0_2855_2284/master/2855.jpg?width=140&quality=85&auto=format&fit=max&s=71877c0914e6f6f17cb0366062be8965"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
