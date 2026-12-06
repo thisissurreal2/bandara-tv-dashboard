@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-06T07:45:25.431901+00:00",
+  "updated_at": "2026-12-06T08:00:39.701886+00:00",
   "national": [
+    {
+      "title": "Polri Amankan Senpi Oknum Brimob Diduga Terkait Warga Tewas di Aceh",
+      "summary": "Seorang warga bernama Bakhtiar (47) tewas diduga akibat kena tembak oknum Brimob di Aceh Timur.",
+      "url": "https://news.detik.com/berita/d-8785666/polri-amankan-senpi-oknum-brimob-diduga-terkait-warga-tewas-di-aceh",
+      "source": "Detik",
+      "published": "2026-12-06T07:43:57+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/02/karo-penmas-divisi-humas-polri-brigjen-trunoyudo-wisnu-andiko-1796189515641_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Kronologi Atap Selasar Pasar Singosari Malang Ambruk Tewaskan 2 Orang",
       "summary": "Atap beton balkon Pasar Singosari ambruk, menewaskan dua pedagang. BPBD Malang menegaskan Investigasi masih berlanjut.",
@@ -16,14 +24,6 @@
       "source": "ANTARA",
       "published": "2026-12-06T07:14:53+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/06/1000046514.jpg"
-    },
-    {
-      "title": "CIA Peringatkan Iran Bakal Kehilangan Pendapatan Minyak Akhir Tahun Ini",
-      "summary": "Central Intelligence Agency (CIA) menyebut Iran akan kehabisan minyak untuk diekspor. CIA mengklaim hal ini terjadi blokade angkatan AS.",
-      "url": "https://news.detik.com/internasional/d-8785624/cia-peringatkan-iran-bakal-kehilangan-pendapatan-minyak-akhir-tahun-ini",
-      "source": "Detik",
-      "published": "2026-12-06T07:07:56+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/08/26/direktur-cia-john-ratcliffe-1787738063950_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261205__D9LM8ZA__v1__HighRes__FblEngUkrWomenWc2027-1796538892.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
