@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-06T15:00:38.998822+00:00",
+  "updated_at": "2026-12-06T15:15:35.226554+00:00",
   "national": [
+    {
+      "title": "Truk Tronton Tabrak Mobil hingga ATM di Kudus, 1 Orang Tewas",
+      "summary": "Kecelakaan truk tronton di Kudus menewaskan satu nasabah bank setelah menabrak beberapa kendaraan dan bangunan ATM. Kejadian terjadi pada pukul 13.30 WIB.",
+      "url": "https://news.detik.com/berita/d-8786228/truk-tronton-tabrak-mobil-hingga-atm-di-kudus-1-orang-tewas",
+      "source": "Detik",
+      "published": "2026-12-06T15:09:07+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2023/05/15/ilustrasi-kecelakaan_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Polda Papua Barat Komitmen Usut Penembakan 2 Mahasiswa di Manokwari",
       "summary": "Aparat kepolisian kini mendalami bukti dan keterangan saksi guna mengidentifikasi pelaku serta mengungkap motif di balik insiden berdarah di Manokwari itu.",
@@ -16,17 +24,17 @@
       "source": "ANTARA",
       "published": "2026-12-06T13:41:11+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/06/IMG_6922.jpeg"
-    },
-    {
-      "title": "Pramono Kick Off 500 Kegiatan Sambut Perayaan 5 Abad Jakarta",
-      "summary": "Gubernur DKI Jakarta Pramono Anung meluncurkan Calendar of Event 2027 untuk merayakan 500 tahun Jakarta. Ada sebanyak 500 kegiatan yang akan digelar.",
-      "url": "https://news.detik.com/berita/d-8786116/pramono-kick-off-500-kegiatan-sambut-perayaan-5-abad-jakarta",
-      "source": "Detik",
-      "published": "2026-12-06T13:18:59+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/04/gubernur-pramono-anung-1796357637126_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
+    {
+      "title": "Mugabe’s Secret Genocide | True Crime Reports",
+      "summary": "Robert Mugabe's government denied it for years - thousands were killed in Matabeleland. What happened during Gukurahundi?",
+      "url": "https://www.aljazeera.com/video/true-crime-reports/2026/12/6/mugabes-secret-genocide-true-crime-reports?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-06T14:53:49+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796568370.jpg?resize=1920%2C1080&quality=80"
+    },
     {
       "title": "La Monte Young, US minimalist composer and conceptual artist, dies aged 91",
       "summary": "Young was known for longform works such as the ever-evolving The Well-Tuned Piano and his permanent installation Dream House La Monte Young, the composer and conceptual artist who was a founding figure in 20th century American minimalism, has died aged 91. The news was announced by Jung Hee Choi, executive director of the Mela arts organisation that Young co-founded in 1985. Choi said Young died peacefully of natural causes at his home in New York, and gave “profound gratitude for his life, his work, and his incomparable legacy”. Continue reading...",
@@ -34,14 +42,6 @@
       "source": "The Guardian",
       "published": "2026-12-06T14:46:02+00:00",
       "image": "https://i.guim.co.uk/img/media/5b2cba3f2be7a08d8685ba996f31da8fe52c5cf0/0_44_4462_3570/master/4462.jpg?width=140&quality=85&auto=format&fit=max&s=d16a387e2a1a2e26b8cd5265f4455b27"
-    },
-    {
-      "title": "Fighting flares in battle for control of Somalia’s southern city of Baidoa",
-      "summary": "Fighting has erupted in Somalia’s Baidoa, leaving at least eight people wounded as rival forces clash for its control.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/fighting-flares-in-battle-for-control-of-somalias-southern-city-of-baidoa?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-06T14:35:05+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796567691.jpg?resize=1918%2C1080&quality=80"
     },
     {
       "title": "Surfer dies in shark attack in eastern Australia",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5257/live/73600020-f113-11f1-89b1-c5570cfb5faa.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
