@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-06T13:30:36.088948+00:00",
+  "updated_at": "2026-12-06T13:45:27.285372+00:00",
   "national": [
+    {
+      "title": "Menko Sugiono: ICMI Berperan Penting Tingkatkan Kualitas Manusia RI",
+      "summary": "Menko PMK Sugiono menegaskan peran ICMI sebagai mitra strategis pemerintah dalam meningkatkan SDM unggul lewat ilmu pengetahuan dan moral.",
+      "url": "https://www.cnnindonesia.com/nasional/20261206165031-20-1435600/menko-sugiono-icmi-berperan-penting-tingkatkan-kualitas-manusia-ri",
+      "source": "CNN Indonesia",
+      "published": "2026-12-06T13:40:58+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/06/menko-pmk-sugiono-diangkat-menjadi-anggota-icmi-1796551824656_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Pramono Kick Off 500 Kegiatan Sambut Perayaan 5 Abad Jakarta",
       "summary": "Gubernur DKI Jakarta Pramono Anung meluncurkan Calendar of Event 2027 untuk merayakan 500 tahun Jakarta. Ada sebanyak 500 kegiatan yang akan digelar.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-06T13:18:59+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/04/gubernur-pramono-anung-1796357637126_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Kapolri: Papua Sudah Aman, Sebagian Pengungsi Sudah Kembali ke Rumah",
-      "summary": "Kapolri Jenderal Suyudi memastikan Papua kondusif usai kerusuhan. Masyarakat yang mengungsi sudah mulai kembali, bandara dibuka.",
-      "url": "https://www.cnnindonesia.com/nasional/20261206185210-12-1435631/kapolri-papua-sudah-aman-sebagian-pengungsi-sudah-kembali-ke-rumah",
-      "source": "CNN Indonesia",
-      "published": "2026-12-06T12:50:16+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/03/kapolri-dan-panglima-tni-turun-ke-wamena-1796272740310_169.jpeg?w=360&q=90"
     },
     {
       "title": "Tim SAR temukan satu lagi pendaki ilegal Semeru meninggal dunia",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Father of man who died from apricot kernel poisoning calls for ban in UK",
+      "summary": "Joe Robinson, 26, died from cyanide poisoning after accidentally overdosing on health supplement containing kernel extract The father of a 26-year-old man who died after consuming too many apricot kernels in a health supplement has called for them to be banned from sale in the UK. Joe Robinson accidentally overdosed on capsules containing apricot kernel extract, leading to his death by cyanide poisoning. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/06/apricot-kernel-poisoning-father-calls-for-ban-sale-uk",
+      "source": "The Guardian",
+      "published": "2026-12-06T13:30:06+00:00",
+      "image": "https://i.guim.co.uk/img/media/11c71f0032f9b5c43fee2074c614ce877ef8756c/386_0_4320_3456/master/4320.jpg?width=140&quality=85&auto=format&fit=max&s=a93b87c6d2adc4ed4ed3e9ca18bda726"
+    },
+    {
       "title": "Surfer dies in shark attack in eastern Australia",
       "summary": "Police identified the surfer as 22-year-old Phillip Davies, according to local media reports.",
       "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-06T13:24:41+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5257/live/73600020-f113-11f1-89b1-c5570cfb5faa.jpg"
-    },
-    {
-      "title": "Mariella Frostrup denies racism claims after I’m A Celebrity row",
-      "summary": "Broadcaster prompted nearly 900 complaints to Ofcom after she called AJ Odudu aggressive Mariella Frostrup has said anyone who thinks she is racist is very misguided after hundreds of complaints over her calling the presenter AJ Odudu aggressive on an episode of ITV’s I’m a Celebrity … Get Me Out of Here! She said she would absolutely use the word – which many see as a racist trope – again and “everyone should feel free to use it”, but added that people should be mindful of the “baggage for certain communities” it entailed. Continue reading...",
-      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/06/mariella-frostrup-denies-racism-claims-im-a-celebrity-row",
-      "source": "The Guardian",
-      "published": "2026-12-06T13:19:47+00:00",
-      "image": "https://i.guim.co.uk/img/media/ae0eb6c69c620a84b758b107ddec39d17ef4a790/352_0_1406_1126/master/1406.jpg?width=140&quality=85&auto=format&fit=max&s=13c5f50946b7c1496cd8d09a3f6b0b0b"
     },
     {
       "title": "‘Existential’ protests continue in Beirut over Hezbollah explosives case",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b144073dfd7b-1796489331.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
