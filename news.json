@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-06T11:15:26.053332+00:00",
+  "updated_at": "2026-12-06T11:30:32.610170+00:00",
   "national": [
     {
-      "title": "Pemilik Medsos Olla Kambuway Penyebar Hoaks soal Papua Diperiksa",
-      "summary": "Polisi menangkap Olla Kambuway, pemilik akun media sosial yang menyebarkan hoax tentang kematian mahasiswa hingga memicu kericuhan di Papua.",
-      "url": "https://www.cnnindonesia.com/nasional/20261206170534-12-1435602/pemilik-medsos-olla-kambuway-penyebar-hoaks-soal-papua-diperiksa",
+      "title": "Kapolri: 5 Orang Ditangkap Usai Tersangka Penyebar Hoaks soal Papua",
+      "summary": "Kapolri Jenderal Suyudi mengungkapkan lima tersangka penyebar hoaks terkait kematian mahasiswa yang membuat kerusuhan di Kendari dan Papua.",
+      "url": "https://www.cnnindonesia.com/nasional/20261206180703-12-1435625/kapolri-5-orang-ditangkap-usai-tersangka-penyebar-hoaks-soal-papua",
       "source": "CNN Indonesia",
-      "published": "2026-12-06T11:10:26+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/06/kerusuhan-di-timika-1796551551090_169.jpeg?w=360&q=90"
+      "published": "2026-12-06T11:15:30+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/03/kapolri-dan-panglima-tni-turun-ke-wamena-1796272740401_169.jpeg?w=360&q=90"
     },
     {
       "title": "Banjir Rendam 12 Lokasi Pengungsian di Gaza, 4.000 Pengungsi Terdampak",
@@ -36,21 +36,25 @@
       "image": "https://i.guim.co.uk/img/media/348ac046ccbe014f00c14e6ad6b1183522d9478a/13_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=32895be9c3e091571027ec145faa798f"
     },
     {
+      "title": "France’s Le Pen to meet Italy’s Meloni with eyes on European alliance",
+      "summary": "Sunday's meeting marks a significant thaw in relations between the two leaders.",
+      "url": "https://www.aljazeera.com/news/2026/12/6/frances-le-pen-to-meet-italys-meloni-with-eyes-on-european-alliance?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-06T10:52:20+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b119e4486b2-1796316740.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
       "summary": "Thousands are gathering in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
       "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-06T10:51:18+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c88/live/2eb74670-f165-11f1-8477-69f8b8f099c0.jpg"
-    },
-    {
-      "title": "Premature births, deformities: The newborn victims of New Delhi’s toxic air",
-      "summary": "Doctors back growing research showing potential links between the city's air pollution and birth complications.",
-      "url": "https://www.aljazeera.com/news/2026/12/6/premature-births-deformities-the-newborn-victims-of-new-delhis-toxic-air?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-06T10:30:54+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_7910-1796550506.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
