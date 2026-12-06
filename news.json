@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-06T04:00:45.395528+00:00",
+  "updated_at": "2026-12-06T04:15:26.853335+00:00",
   "national": [
+    {
+      "title": "Polri imbau warga tidak terprovokasi usai kasus penembakan Aceh Timur",
+      "summary": "Kepolisian Negara Republik Indonesia (Polri) mengimbau warga untuk tidak terprovokasi seusai kasus penembakan di ...",
+      "url": "https://www.antaranews.com/berita/5901895/polri-imbau-warga-tidak-terprovokasi-usai-kasus-penembakan-aceh-timur",
+      "source": "ANTARA",
+      "published": "2026-12-06T04:00:30+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/06/WhatsApp-Image-2026-12-06-at-08.39.18.jpeg"
+    },
     {
       "title": "Andre Rosiade: 188 Perantau Minang di Papua akan Dievakuasi Pulang",
       "summary": "Sebanyak 188 perantau Minang yang saat ini berada di pengungsian Papua akan dievakuasi kembali ke Sumatra Barat.",
@@ -16,17 +24,17 @@
       "source": "Detik",
       "published": "2026-12-06T03:48:54+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/03/brigjen-trunoyudo-dok-polri-1796282253070_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Gauff puncaki daftar atlet perempuan berpenghasilan tertinggi",
-      "summary": "Coco Gauff kembali menempati posisi teratas dalam daftar tahunan atlet perempuan berpenghasilan tertinggi versi ...",
-      "url": "https://www.antaranews.com/berita/5901727/gauff-puncaki-daftar-atlet-perempuan-berpenghasilan-tertinggi",
-      "source": "ANTARA",
-      "published": "2026-12-06T02:47:00+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2025/09/02/XxjpbeE000118_20250902_PEPFN0A001.jpg"
     }
   ],
   "international": [
+    {
+      "title": "Wilson government weighs cancellation of Melbourne Suburban Rail Loop as review into project ordered",
+      "summary": "Sir Rod Eddington to lead review into controversial transport development as new premier Jess Wilson asks whether SRL is in Victoria’s best interests Victoria’s Coalition government will investigate cancelling Melbourne’s controversial Suburban Rail Loop in a three-month review of the costly project already under construction. Jess Wilson said the review, one of her first acts as premier, would determine whether the project’s eastern arm was worth progressing without the rest of the proposed loop. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/wilson-government-weighs-cancellation-of-melbourne-suburban-rail-loop-as-review-into-project-ordered",
+      "source": "The Guardian",
+      "published": "2026-12-06T03:55:29+00:00",
+      "image": "https://i.guim.co.uk/img/media/4e727f8df8bf787b207ddd6c5e81550f93a52746/250_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=5a0024883e2277935455245eba652398"
+    },
     {
       "title": "Flash floods injure at least five, displace dozens in Portugal’s Azores",
       "summary": "Floodwaters sweep away cars and inundate homes on Sao Miguel, the archipelago's largest island.",
@@ -34,14 +42,6 @@
       "source": "Al Jazeera",
       "published": "2026-12-06T03:40:01+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b14c6b77fc1-1796523703.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Tiger’s zoo escape in India prompts search using drones, commandos … and goats",
-      "summary": "Blood and live goats placed as bait to lure big cat named T37, which had been captured and kept in a zoo in Tamil Nadu after reports it had killed two people India’s southernmost state has deployed commandos, thermal drones and even goats in a bid to find a tiger that escaped from its zoo enclosure. The tiger, named T37, was found to be missing from its cage at the Arignar Anna zoological park, also known as the Vandalur zoo, in Tamil Nadu state on Saturday morning, state forest minister RV Ranjithkumar said. “Search operations to locate the tiger that went missing ... are being carried out intensively,” he said. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/06/india-tiger-zoo-escape-search-drones-commandos-goats-tamil-nadu-arignar-anna",
-      "source": "The Guardian",
-      "published": "2026-12-06T03:26:31+00:00",
-      "image": "https://i.guim.co.uk/img/media/7b5ad73d48ee55c89601c4c082d1ea5a7b4129ad/582_982_2063_1651/master/2063.jpg?width=140&quality=85&auto=format&fit=max&s=9cbaa52bdc5aad8004691282d385c104"
     },
     {
       "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: TimeoutError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
