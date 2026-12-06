@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T19:30:35.922905+00:00",
+  "updated_at": "2026-12-06T19:45:26.377411+00:00",
   "national": [
     {
       "title": "Bayi Tewas dalam Ember, Pengasuh Daycare di Pekanbaru Jadi Tersangka",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Police advise pro-Palestine protester in Cornwall to add full stop to sign to avoid arrest",
-      "summary": "Footage shows officer asking woman to amend ‘I support Palestine Action’ sign at demonstration against group’s proscription A protester was advised by police to add a full stop between the words “Palestine” and “Action” on her sign to avoid being arrested. The footage was posted online by the activist group Defend our Juries after a demonstration on Saturday in Truro, Cornwall, against the UK’s proscription of Palestine Action as a terrorist organisation. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/06/police-cornwall-pro-palestine-protester-sign-full-stop",
-      "source": "The Guardian",
-      "published": "2026-12-06T19:10:44+00:00",
-      "image": "https://i.guim.co.uk/img/media/10d2c96788a2e01098c67d6dc319b9f81979db00/0_1_5000_3998/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=3ec8fe9ca021717e04c6e1e0b0744ff4"
+      "title": "Runner hurt in Colombia crash improving, say team",
+      "summary": "Mike Humphreys is \"battling through states of consciousness\", reports his support team.",
+      "url": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-06T19:42:03+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f439/live/4fdc82a0-f15d-11f1-99a1-253766e7ad8b.jpg"
     },
     {
-      "title": "Gambian president wins third term in tight election",
-      "summary": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
-      "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-06T18:53:33+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f076/live/6c6ddc00-f19b-11f1-83d1-754153def42c.jpg"
+      "title": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
+      "summary": "The former Israeli PM faces a corruption trial and is wanted by the ICC, but he will be poised to return if the new government fails Benjamin Netanyahu looks set to be ousted as Israel’s prime minister, but no one acquainted with his long career is writing his political obituary just yet – let alone declaring the end of the Netanyahu era. He has dominated Israeli politics for three decades, but has spent more than 10 of those years out of government. He has been ousted from the prime minister’s office twice before, in 1999 and 2021 – and after the first of those defeats left politics altogether – but he made comebacks both times. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics",
+      "source": "The Guardian",
+      "published": "2026-12-06T19:34:09+00:00",
+      "image": "https://i.guim.co.uk/img/media/a87c2c37fbac121ece3ebec0f020dce17b2e4b83/246_0_2456_1965/master/2456.jpg?width=140&quality=85&auto=format&fit=max&s=a97eaf38a01b4d2031a0ddb1f7fd3892"
     },
     {
       "title": "Flash floods tear through villages in Indonesia’s Aceh",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796582800.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
