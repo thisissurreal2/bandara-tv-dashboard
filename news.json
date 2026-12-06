@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-06T18:15:26.534967+00:00",
+  "updated_at": "2026-12-06T18:30:39.392882+00:00",
   "national": [
     {
-      "title": "NasDem: Suasana Kebatinan 7 Sekjen Partai Rasanya Satu Hati Dukung Sugiono",
-      "summary": "Sekjen Partai NasDem Hermawi Taslim melihat tujuh Sekjen partai rasanya seperti mendukung Sugiono menjadi Wapres. Ketujuhnya bertemu di rumah dinas Sugiono.",
-      "url": "https://news.detik.com/berita/d-8786276/nasdem-suasana-kebatinan-7-sekjen-partai-rasanya-satu-hati-dukung-sugiono",
+      "title": "Gempa M 5,4 Terjadi di Rotendao NTT",
+      "summary": "Gempa magnitudo 5,4 mengguncang Rotendao, NTT pada 7 Desember 2026. Kedalaman gempa 28 km, berlokasi 74 km barat laut Rotendao.",
+      "url": "https://news.detik.com/berita/d-8786292/gempa-m-5-4-terjadi-di-rotendao-ntt",
       "source": "Detik",
-      "published": "2026-12-06T16:30:59+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/06/sekjen-partai-nasdem-hermawi-taslim-usai-bertemu-seken-partai-kim-di-rumah-dinas-sugiono-adrialdetik-1796574627636_169.jpeg?w=360&q=90"
+      "published": "2026-12-06T17:48:35+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/06/08/ilustrasi-gempa-1780909642348_169.jpeg?w=360&q=90"
     },
     {
       "title": "Mees Hilgers tampil 79 menit saat Heerenveen kalahkan Cambuur 2-1",
@@ -41,20 +41,16 @@
       "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-06T18:02:44+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b22/live/c8db5ef0-f19f-11f1-99b6-a35a62fa4264.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f40/live/6929d060-f1a2-11f1-b840-d5fc1d3f36fd.jpg"
     },
     {
-      "title": "US Senator Chuck Schumer announces his retirement after 2028 election",
-      "summary": "The Democrat from New York was elected majority leader last week, despite a challenge from the progressive wing.",
-      "url": "https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029?traffic_source=rss",
+      "title": "Iran grants women motorcycle licences, requires hijab",
+      "summary": "Female officers and instructors to train and test women for new licenses.",
+      "url": "https://www.aljazeera.com/news/2026/12/6/iran-grants-women-motorcycle-licences-requires-hijab?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-06T16:49:47+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b157bb7e4a7-1796570039.jpg?resize=1920%2C1440"
+      "published": "2026-12-06T18:00:11+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-06T163641Z_1242752988_RC2C2PAKDTY5_RTRMADP_3_IRAN-WOMEN-MOTORCYCLE-1-1796576335.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
