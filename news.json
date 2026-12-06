@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-06T05:15:26.136754+00:00",
+  "updated_at": "2026-12-06T05:30:35.168023+00:00",
   "national": [
     {
-      "title": "Makin Meriah! Zumba dan CFD Warnai West Java Festival 2026",
-      "summary": "West Java Festival 2026 makin meriah di hari kedua. Senam Zumba, CFD, hingga bazar UMKM ramaikan Alun-alun Kabupaten Bogor.",
-      "url": "https://news.detik.com/foto-news/d-8785449/makin-meriah-zumba-dan-cfd-warnai-west-java-festival-2026",
+      "title": "Perkosa Anak Tiri, Pria di Kalideres Jakbar Ditangkap Polisi",
+      "summary": "Seorang remaja perempuan berusia 17 tahun diperkosa ayah tirinya berinisial K (40) di Kalideres, Jakarta Barat (Jakbar).",
+      "url": "https://news.detik.com/berita/d-8785524/perkosa-anak-tiri-pria-di-kalideres-jakbar-ditangkap-polisi",
       "source": "Detik",
-      "published": "2026-12-06T04:40:40+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/06/makin-meriah-zumba-dan-cfd-warnai-west-java-festival-2026-1796531732066_169.jpeg?w=360&q=90"
+      "published": "2026-12-06T05:23:23+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2019/12/04/e2cfe200-a0c3-4e5c-9598-f4db83de23de_169.jpeg?w=360&q=90"
     },
     {
       "title": "Pascakerusuhan Papua, Warga Nabire Berharap Damai Jelang Natal",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief",
+      "summary": "⁠John Ratcliffe says Russian president plans to break Kyiv this winter but that Kremlin’s assessment of the war was ‘rosier’ than that of US intelligence Vladimir Putin is unlikely to consider a diplomatic end to the Ukraine war until at ⁠least next spring, the director of the CIA has said. The Kremlin was poised to fight through the winter while Ukraine ⁠holds its ground, ⁠John Ratcliffe said, but Putin might be forced to the negotiating ⁠table as more Russians see Ukraine’s longer-range strikes hitting targets in Moscow and St Petersburg. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief",
+      "source": "The Guardian",
+      "published": "2026-12-06T05:15:15+00:00",
+      "image": "https://i.guim.co.uk/img/media/4295cec2ad04c6a8989d1c4b5585e0595fcd3379/1270_0_6359_5090/master/6359.jpg?width=140&quality=85&auto=format&fit=max&s=5afb099fbe8f78f58a045681972175b5"
+    },
+    {
       "title": "Albanian prosecutors probe former defence minister for corruption",
       "summary": "Prosecutors suspect that funds for a public event were channelled to Olta Xhacka's husband using fake invoices.",
       "url": "https://www.aljazeera.com/news/2026/12/6/albanian-prosecutors-probe-former-defence-minister-for-corruption?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-06T04:11:53+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20230223__339V6TX__v2__HighRes__UnDiplomacyUkraineRussiaConflict-1796525591.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Wilson government weighs cancellation of Melbourne Suburban Rail Loop as review into project ordered",
-      "summary": "Sir Rod Eddington to lead review into controversial transport development as new premier Jess Wilson asks whether SRL is in Victoria’s best interests Get our daily political email , free app or daily news podcast Victoria’s Coalition government will investigate cancelling Melbourne’s controversial Suburban Rail Loop in a three-month review of the costly project already under construction. Jess Wilson said the review, one of her first acts as premier, would determine whether the project’s eastern arm was worth progressing without the rest of the proposed loop. Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/06/wilson-government-weighs-cancellation-of-melbourne-suburban-rail-loop-as-review-into-project-ordered",
-      "source": "The Guardian",
-      "published": "2026-12-06T03:55:29+00:00",
-      "image": "https://i.guim.co.uk/img/media/4e727f8df8bf787b207ddd6c5e81550f93a52746/250_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=5a0024883e2277935455245eba652398"
     },
     {
       "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
