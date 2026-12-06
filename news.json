@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-06T08:45:26.406567+00:00",
+  "updated_at": "2026-12-06T09:00:41.278686+00:00",
   "national": [
+    {
+      "title": "Layanan Transjabodetabek Bawa Transjakarta Raih Penghargaan",
+      "summary": "PT Transportasi Jakarta (Transjakarta) meraih peringkat ke-3 di Jakarta Innovation Awards 2026 berkat inovasi layanan Transjabodetabek.",
+      "url": "https://news.detik.com/berita/d-8785789/layanan-transjabodetabek-bawa-transjakarta-raih-penghargaan",
+      "source": "Detik",
+      "published": "2026-12-06T08:52:53+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/06/transjakarta-1796547040764_43.jpeg?w=360&q=90"
+    },
     {
       "title": "Tekankan Integritas, Pramono Gandeng KPK Kawal Pemerintahan DKI",
       "summary": "Sebagai wujud komitmen membangun birokrasi bersih, Pemprov DKI Jakarta membuka diri terhadap pengawasan dan pendampingan KPK.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-06T08:41:50+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/06/pemprov-dki-1796544737390_169.png?w=360&q=90"
-    },
-    {
-      "title": "Sosok Saida Mirziyoyeva, Anak Presiden Uzbekistan yang Pimpin Partai Berkuasa",
-      "summary": "Sebelum memimpin partai, Mirziyoyeva sudah banyak terlibat dalam pemerintahan Uzbekistan.",
-      "url": "https://news.detik.com/internasional/d-8785732/sosok-saida-mirziyoyeva-anak-presiden-uzbekistan-yang-pimpin-partai-berkuasa",
-      "source": "Detik",
-      "published": "2026-12-06T08:23:34+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/06/uzbekistan-politicsmirziyoyeva-1796536979361_169.jpeg?w=360&q=90"
     },
     {
       "title": "Menko PMK: Maluku jadi percontohan merawat keberagaman",
@@ -29,19 +29,19 @@
   "international": [
     {
       "title": "‘You do not stand alone’: Albanese addresses crowd gathered at Sydney’s Bondi beach to honour terror attack victims",
-      "summary": "Thousands attend event including dignitaries and loved ones of people who died on 14 December Get our breaking news email , free app or daily news podcast For 35 years, the Chabad of Bondi has lit a menorah at Bondi beach to mark the beginning of Hanukah. Usually, around 1,500 people attend their event. This year, tens of thousands have turned out in the largest Jewish gathering Australia has ever seen, with the prime minister, Anthony Albanese, declaring “you do not stand alone”. Continue reading...",
+      "summary": "Thousands attend event, including dignitaries and loved ones of people who died on 14 December Get our breaking news email , free app or daily news podcast For 35 years, the Chabad of Bondi has lit a menorah at Bondi beach to mark the beginning of Hanukah. Usually, around 1,500 people attend their event. This year, tens of thousands have turned out in the largest Jewish gathering Australia has ever seen, with the prime minister, Anthony Albanese, declaring “you do not stand alone”. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
       "source": "The Guardian",
       "published": "2026-12-06T08:38:06+00:00",
       "image": "https://i.guim.co.uk/img/media/348ac046ccbe014f00c14e6ad6b1183522d9478a/13_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=32895be9c3e091571027ec145faa798f"
     },
     {
-      "title": "David Benavidez stops Michal Cieslak to win WBC cruiserweight belt",
-      "summary": "The win, Benavidez's 27th by knockout, improves his professional career record to 33-0.",
-      "url": "https://www.aljazeera.com/sports/2026/12/6/david-benavidez-stops-michal-cieslak-to-win-wbc-cruiserweight-belt?traffic_source=rss",
+      "title": "‘They know it’s racist’: Netherlands’ Black Pete tradition on its way out",
+      "summary": "The racist depiction of St Nicholas's aide has long been a Dutch staple. That is now changing.",
+      "url": "https://www.aljazeera.com/features/2026/12/6/they-know-its-racist-netherlands-black-pete-tradition-on-its-way-out?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-06T08:14:56+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b14fffbcd3f-1796538363.jpg?resize=1920%2C1440"
+      "published": "2026-12-06T08:28:15+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP20341517060767-1796540001.jpg?resize=1920%2C1440"
     },
     {
       "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/097e/live/2a050c00-f144-11f1-a241-ff45795296e4.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
