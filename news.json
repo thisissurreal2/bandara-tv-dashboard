@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T06:00:38.313371+00:00",
+  "updated_at": "2026-12-06T06:15:34.093096+00:00",
   "national": [
     {
       "title": "Prabowo Ungkap Pendiri Bangsa Pernah Dianggap Lebih Rendah dari Anjing",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief",
-      "summary": "⁠John Ratcliffe says Russian president plans to break Kyiv this winter but that Kremlin’s assessment of the war was ‘rosier’ than that of US intelligence Vladimir Putin is unlikely to consider a diplomatic end to the Ukraine war until at ⁠least next spring, the director of the CIA has said. The Kremlin was poised to fight through the winter while Ukraine ⁠holds its ground, ⁠John Ratcliffe said, but Putin might be forced to the negotiating ⁠table as more Russians see Ukraine’s longer-range strikes hitting targets in Moscow and St Petersburg. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief",
+      "title": "More than 1.5m Meta accounts removed in first year of Australia’s under-16s social media ban, company says",
+      "summary": "Tech company is using AI to identify more underage accounts but Australian communications minister says there are ‘still too many kids on social media’ More than 1.5m Facebook and Instagram accounts used by under-16s have been removed over the past year, Meta says, as investigations into the social media sites by the online safety watchdog continue for potential non-compliance. The fresh data comes as the social media ban for young people nears its first anniversary with the global tech company revealing it had doubled the number of account removals in the five months since its last update. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/more-than-15m-meta-accounts-removed-in-first-year-of-under-16s-social-media-ban-company-says",
       "source": "The Guardian",
-      "published": "2026-12-06T05:15:15+00:00",
-      "image": "https://i.guim.co.uk/img/media/4295cec2ad04c6a8989d1c4b5585e0595fcd3379/1270_0_6359_5090/master/6359.jpg?width=140&quality=85&auto=format&fit=max&s=5afb099fbe8f78f58a045681972175b5"
+      "published": "2026-12-06T06:00:48+00:00",
+      "image": "https://i.guim.co.uk/img/media/ec5ab098a009cfc494078bde569d8390feed7a99/453_0_4343_3475/master/4343.jpg?width=140&quality=85&auto=format&fit=max&s=df4c3f74d71f233638141e435c805486"
     },
     {
-      "title": "Albanian prosecutors probe former defence minister for corruption",
-      "summary": "Prosecutors suspect that funds for a public event were channelled to Olta Xhacka's husband using fake invoices.",
-      "url": "https://www.aljazeera.com/news/2026/12/6/albanian-prosecutors-probe-former-defence-minister-for-corruption?traffic_source=rss",
+      "title": "Chavistas attack Machado convoy en route to Venezuelan shrine",
+      "summary": "Pro-Maduro supporters have attacked a Venezuelan opposition convoy as it traveled on its ‘Pilgrimage of Hope’.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_chavistas-attack-machado-convoy-venezuela-shrine-061226?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-06T04:11:53+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20230223__339V6TX__v2__HighRes__UnDiplomacyUkraineRussiaConflict-1796525591.jpg?resize=1920%2C1440"
+      "published": "2026-12-06T05:48:16+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796536089.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
@@ -53,7 +53,7 @@
     }
   ],
   "feed_warnings": [
-    "Detik: URLError",
+    "Detik: TimeoutError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
