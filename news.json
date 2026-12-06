@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-06T00:45:35.092304+00:00",
+  "updated_at": "2026-12-06T00:53:38.098874+00:00",
   "national": [
+    {
+      "title": "Fakta-fakta Terkini Konflik Sosial di Papua",
+      "summary": "Konflik sosial di sejumlah wilayah Papua memicu korban jiwa, warga mengungsi, hingga kerusakan fasilitas umum.",
+      "url": "https://www.cnnindonesia.com/nasional/20261206072342-20-1435454/fakta-fakta-terkini-konflik-sosial-di-papua",
+      "source": "CNN Indonesia",
+      "published": "2026-12-06T00:50:20+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/05/gelombang-eksodus-warga-pendatang-tinggalkan-wamena-1796466778839_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Aksi Bikin Onar WNA 'Spider-Man' di Jalan dan Mal Berujung Deportasi",
       "summary": "Pria WNA bikin keributan di mal di Setiabudi, Jaksel. Imigrasi mengusut dan akhirnya diketahui WNA itu pernah bikin onar di Jalan Gatot Subroto.",
@@ -16,24 +24,16 @@
       "source": "ANTARA",
       "published": "2026-12-06T00:21:46+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/01/1000045954.jpg"
-    },
-    {
-      "title": "Menko Dudung: Satu Kalimat Ulama Lebih Kuat dari 1.000 Aparat",
-      "summary": "Menko Polkam Dudung Abdurachman menekankan kekuatan ulama dalam menjaga kedamaian. Ia mengajak tokoh agama untuk menyebarkan pesan kasih sayang dan toleransi.",
-      "url": "https://www.cnnindonesia.com/nasional/20261205214456-32-1435424/menko-dudung-satu-kalimat-ulama-lebih-kuat-dari-1000-aparat",
-      "source": "CNN Indonesia",
-      "published": "2026-12-05T19:00:13+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/05/menteri-koordinator-bidang-politik-dan-keamanan-republik-indonesia-menko-polkam-ri-jenderal-tni-purn-prof-dr-dudung-abdurachma-1796482709958_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
     {
-      "title": "Iran war live: IRGC says 5 tankers on fire; Hezbollah protests in Beirut",
-      "summary": "Hezbollah says its supporters will continue protests against decision to send a weapons case to security court.",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
+      "title": "Cars swept away as floods devastate Portugal’s Azores",
+      "summary": "Floodwaters swept cars through the streets of Portugal’s Sao Miguel Island after torrential rain battered the Azores.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/cars-swept-away-as-floods-devastate-portugals-azores?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-06T00:00:00+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-04T122311Z_1355509505_RC201PAS2HUR_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-PROTESTS-1796514999.jpg?resize=1920%2C1440"
+      "published": "2026-12-06T00:21:19+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-06-at-00.17.29-1796516353.png?resize=1200%2C675"
     },
     {
       "title": "Search under way for surfer after suspected shark attack on NSW south coast",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
