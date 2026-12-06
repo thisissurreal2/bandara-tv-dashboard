@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-12-06T04:30:33.864759+00:00",
+  "updated_at": "2026-12-06T04:45:33.246705+00:00",
   "national": [
     {
-      "title": "Polri Ungkap Akar Masalah Bentrok Maut di Aceh, Dipicu Konflik Agraria",
-      "summary": "Mabes Polri mengungkap penyebab konflik yang berujung bentrokan maut antara personel Brimob dengan kelompok masyarakat dalam Serikat Petani Aceh Timur.",
-      "url": "https://www.cnnindonesia.com/nasional/20261206102446-20-1435493/polri-ungkap-akar-masalah-bentrok-maut-di-aceh-dipicu-konflik-agraria",
+      "title": "Makin Meriah! Zumba dan CFD Warnai West Java Festival 2026",
+      "summary": "West Java Festival 2026 makin meriah di hari kedua. Senam Zumba, CFD, hingga bazar UMKM ramaikan Alun-alun Kabupaten Bogor.",
+      "url": "https://news.detik.com/foto-news/d-8785449/makin-meriah-zumba-dan-cfd-warnai-west-java-festival-2026",
+      "source": "Detik",
+      "published": "2026-12-06T04:40:40+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/06/makin-meriah-zumba-dan-cfd-warnai-west-java-festival-2026-1796531732066_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Pascakerusuhan Papua, Warga Nabire Berharap Damai Jelang Natal",
+      "summary": "Sejumlah rumah dan tempat usaha yang rusak serta hangus terbakar terlihat di sepanjang jalan Nabire, Papua Tengah, pada Sabtu (5/12).",
+      "url": "https://www.cnnindonesia.com/nasional/20261206095944-24-1435490/pascakerusuhan-papua-warga-nabire-berharap-damai-jelang-natal",
       "source": "CNN Indonesia",
-      "published": "2026-12-06T04:20:02+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/11/30/sidang-etik-digelar-tanpa-kehadiran-lsp-1796014358747_169.jpeg?w=360&q=90"
+      "published": "2026-12-06T04:40:04+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/06/pascakerusuhan-papua-warga-nabire-berharap-damai-jelang-natal-1796526131500_169.jpeg?w=360&q=90"
     },
     {
       "title": "Polri imbau warga tidak terprovokasi usai kasus penembakan Aceh Timur",
@@ -16,14 +24,6 @@
       "source": "ANTARA",
       "published": "2026-12-06T04:00:30+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/06/WhatsApp-Image-2026-12-06-at-08.39.18.jpeg"
-    },
-    {
-      "title": "Berduka dan Pastikan Oknum Brimob Diproses, Polri Ajak Warga Jaga Aceh Tetap Aman",
-      "summary": "Mabes Polri menyampaikan duka terkait warga bernama Bakhtiar (47) diduga tewas ditembak oknum Brimob di Aceh Timur.",
-      "url": "https://news.detik.com/berita/d-8785364/berduka-dan-pastikan-oknum-brimob-diproses-polri-ajak-warga-jaga-aceh-tetap-aman",
-      "source": "Detik",
-      "published": "2026-12-06T03:48:54+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/03/brigjen-trunoyudo-dok-polri-1796282253070_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
@@ -37,7 +37,7 @@
     },
     {
       "title": "Wilson government weighs cancellation of Melbourne Suburban Rail Loop as review into project ordered",
-      "summary": "Sir Rod Eddington to lead review into controversial transport development as new premier Jess Wilson asks whether SRL is in Victoria’s best interests Get our daily political email , free app or daily news podcast Victoria’s Coalition government will investigate cancelling Melbourne’s controversial Suburban Rail Loop in a three-month review of the costly project already under construction. Jess Wilson said the review, one of her first acts as premier, would determine whether the project’s eastern arm was worth progressing without the rest of the proposed loop. Continue reading...",
+      "summary": "Sir Rod Eddington to lead review into controversial transport development as new premier Jess Wilson asks whether SRL is in Victoria’s best interests Get our daily political email , free app or daily news podcast Victoria’s Coalition government will investigate cancelling Melbourne’s controversial Suburban Rail Loop in a three-month review of the costly project already under construction. Jess Wilson said the review, one of her first acts as premier, would determine whether the project’s eastern arm was worth progressing without the rest of the proposed loop. Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/06/wilson-government-weighs-cancellation-of-melbourne-suburban-rail-loop-as-review-into-project-ordered",
       "source": "The Guardian",
       "published": "2026-12-06T03:55:29+00:00",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
