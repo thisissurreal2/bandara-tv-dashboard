@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-12-06T10:30:30.231617+00:00",
+  "updated_at": "2026-12-06T10:45:22.954855+00:00",
   "national": [
+    {
+      "title": "'Justice for Jacky' Menggema Usai Chef Asal China Tewas Dipukuli di New York",
+      "summary": "Para politisi dan tokoh masyarakat di New York melakukan aksi untuk mendesak polisi mengusut dugaan pembunuhan bermotif ras.",
+      "url": "https://news.detik.com/internasional/d-8785916/justice-for-jacky-menggema-usai-chef-asal-china-tewas-dipukuli-di-new-york",
+      "source": "Detik",
+      "published": "2026-12-06T10:37:54+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2024/02/13/horor-penembakan-massal-di-kereta-bawah-tanah-new-york-1_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Viral Akun Medsos Kemenag Diduga Pakai Bintang Porno, ASN Akui Lalai",
+      "summary": "Kemenag menanggapi akun Kemenag Pesisir Barat yang diduga menggunakan foto bintang film dewasa atau porno di akun resmi medsos.",
+      "url": "https://www.cnnindonesia.com/nasional/20261206162316-20-1435586/viral-akun-medsos-kemenag-diduga-pakai-bintang-porno-asn-akui-lalai",
+      "source": "CNN Indonesia",
+      "published": "2026-12-06T10:30:53+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2018/09/04/071fa50a-ae98-4f61-8cdc-94f6761c0bd1_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Polda Aceh tangkap penyebar hoaks terkait kericuhan Kendari",
       "summary": "Tim Subdit Siber Direktorat Reserse Kriminal Khusus Kepolisian Daerah Aceh menangkap seorang pria diduga ...",
       "url": "https://www.antaranews.com/berita/5902411/polda-aceh-tangkap-penyebar-hoaks-terkait-kericuhan-kendari",
       "source": "ANTARA",
       "published": "2026-12-06T10:14:56+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/06/joko-humas-polda-aceh.jpeg"
-    },
-    {
-      "title": "Kembali Pimpin ICMI, Arif Satria Siap Perkuat Peran Cendekiawan Muslim",
-      "summary": "Arif Satria terpilih kembali sebagai Ketua Umum ICMI 2026-2031. Ia berkomitmen memperkuat peran intelektual dan kontribusi bagi umat.",
-      "url": "https://news.detik.com/berita/d-8785884/kembali-pimpin-icmi-arif-satria-siap-perkuat-peran-cendekiawan-muslim",
-      "source": "Detik",
-      "published": "2026-12-06T10:10:07+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/06/icmi-1796551761370_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Sita Senjata dan Amunisi Brimob, Polisi Olah TKP Bentrokan di Aceh Timur",
-      "summary": "Polisi memastikan telah menyita senjata hingga amunisi milik personel Brimob yang terlibat bentrokan dengan Serikat Petani Aceh Timur di Aceh Timur.",
-      "url": "https://www.cnnindonesia.com/nasional/20261206151224-20-1435567/sita-senjata-amunisi-brimob-polisi-olah-tkp-bentrokan-di-aceh-timur",
-      "source": "CNN Indonesia",
-      "published": "2026-12-06T09:10:01+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2021/12/25/ilustrasi-garis-polisi_169.jpeg?w=360&q=90"
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/06/POLDA-ACEH.jpg"
     }
   ],
   "international": [
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/faf1/live/bcfd03b0-f14d-11f1-9170-c12af563799c.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
