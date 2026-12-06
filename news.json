@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-06T18:45:25.958967+00:00",
+  "updated_at": "2026-12-06T19:00:37.632843+00:00",
   "national": [
     {
-      "title": "Gempa M 5,4 Terjadi di Rotendao NTT",
-      "summary": "Gempa magnitudo 5,4 mengguncang Rotendao, NTT pada 7 Desember 2026. Kedalaman gempa 28 km, berlokasi 74 km barat laut Rotendao.",
-      "url": "https://news.detik.com/berita/d-8786292/gempa-m-5-4-terjadi-di-rotendao-ntt",
+      "title": "Bayi Tewas dalam Ember, Pengasuh Daycare di Pekanbaru Jadi Tersangka",
+      "summary": "Bayi 15 bulan ditemukan tewas di ember kamar mandi daycare Aisyiyah Pekanbaru. Pengasuh berinisial SL ditetapkan sebagai tersangka akibat kelalaian.",
+      "url": "https://news.detik.com/berita/d-8786303/bayi-tewas-dalam-ember-pengasuh-daycare-di-pekanbaru-jadi-tersangka",
       "source": "Detik",
-      "published": "2026-12-06T17:48:35+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/06/08/ilustrasi-gempa-1780909642348_169.jpeg?w=360&q=90"
+      "published": "2026-12-06T18:38:36+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2017/07/07/04d6bdb2-2cac-4687-93cd-130c776b3edd_169.jpg?w=360&q=90"
     },
     {
       "title": "Mees Hilgers tampil 79 menit saat Heerenveen kalahkan Cambuur 2-1",
@@ -28,33 +28,29 @@
   ],
   "international": [
     {
-      "title": "Why are right-wing parties winning more votes in Europe?",
-      "summary": "Vote share for right-wing parties is on the rise across the European Union.",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/6/why-are-right-wing-parties-winning-more-votes-in-europe?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-06T18:25:05+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261129__D8ZC7BR__v1__MidRes__SpainElectionPoliticsVote-1796578602.jpg?resize=1200%2C630"
-    },
-    {
-      "title": "Burnham to make decision on BBC funding within days, sources say",
-      "summary": "PM likely to cut TV licence fee and offer discounts for poorer viewers in return for making streaming users pay Andy Burnham will decide the fate of the BBC within days, according to government sources, with the prime minister likely to offer a cut in the TV licence fee and discounts for poorer viewers in return for forcing more people to pay for the corporation. Burnham has been presented with a list of options for how to fund the corporation in the long term amid the decline of live television, and will make his decision before Christmas, insiders say. Continue reading...",
-      "url": "https://www.theguardian.com/media/2026/dec/06/bbc-licence-fee-streamers-not-comparable-poll-tax-minister",
-      "source": "The Guardian",
-      "published": "2026-12-06T18:10:24+00:00",
-      "image": "https://i.guim.co.uk/img/media/c992ebe4d19994c43ac12f00cc0278f899ce0f6a/1172_0_4964_3971/master/4964.jpg?width=140&quality=85&auto=format&fit=max&s=6ddb722db83a55ab152b6a7a314805c5"
-    },
-    {
-      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-      "summary": "Schumer, who first won election to public office in 1974, said on Sunday that \"this is where I pass the baton\".",
-      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+      "title": "Gambian president wins third term in tight election",
+      "summary": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
+      "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-06T18:02:44+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f40/live/6929d060-f1a2-11f1-b840-d5fc1d3f36fd.jpg"
+      "published": "2026-12-06T18:53:33+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f076/live/6c6ddc00-f19b-11f1-83d1-754153def42c.jpg"
+    },
+    {
+      "title": "Flash floods tear through villages in Indonesia’s Aceh",
+      "summary": "Flash floods and landslides have hit Indonesia’s Aceh province again, a year after devastating floods swept Sumatra.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/flash-floods-tear-through-villages-in-indonesias-aceh?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-06T18:48:24+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796582800.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
+      "title": "Chuck Schumer aims to use the next two years to usher in ‘Rooseveltian’ era",
+      "summary": "Incoming Senate majority leader will seek to transform America into the ‘shining city on the hill’ before retiring Chuck Schumer pledged to spend the next two years working to elect Democratic supermajorities in Congress and a Democratic president to replace Donald Trump even as the incoming majority Senate leader announced his own retirement in 2028. Schumer, 76, announced he would leave his job just days after he won a bid to return as the party’s leader in the Senate, staving off a progressive-backed challenger. The New York senator has been a huge force in American politics for decades, who has at times frustrated progressive as a dedicated centrist. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-senate-retirement",
+      "source": "The Guardian",
+      "published": "2026-12-06T18:36:15+00:00",
+      "image": "https://i.guim.co.uk/img/media/fc0b52ea078b6311182a4a0779c64600d2276af9/250_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=e6926be3dda423e10de33e35d3fa8f27"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
