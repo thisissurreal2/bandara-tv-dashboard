@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-06T15:30:41.302283+00:00",
+  "updated_at": "2026-12-06T15:45:27.847993+00:00",
   "national": [
+    {
+      "title": "Sekjen Parpol Koalisi Indonesia Maju Kumpul Bahas Rusuh Papua-Kendari",
+      "summary": "Para sekjen partai politik yang tergabung dalam Koalisi Indonesia Maju (KIM) menggelar pertemuan khusus untuk membahas situasi keamanan di Papua.",
+      "url": "https://www.cnnindonesia.com/nasional/20261206222807-32-1435659/sekjen-parpol-koalisi-indonesia-maju-kumpul-bahas-rusuh-papua-kendari",
+      "source": "CNN Indonesia",
+      "published": "2026-12-06T15:40:57+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/06/sekjen-partai-kim-adakan-pertemuan-bahas-hoaks-dan-imbasnya-terhadap-gangguan-keamanan-di-papua-1796571085795_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Bongkar Pasang Jubir Gedung Putih Era Donald Trump",
       "summary": "Posisi juru bicara Gedung Putih era Presiden Donald Trump terus mengalami bongkar pasang. Bahkan, ada jubir yang baru menjabat sepekan sudah dicopot.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-06T15:20:28+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/21/presiden-as-donald-trump-1795229365310_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Polda Papua Barat Komitmen Usut Penembakan 2 Mahasiswa di Manokwari",
-      "summary": "Aparat kepolisian kini mendalami bukti dan keterangan saksi guna mengidentifikasi pelaku serta mengungkap motif di balik insiden berdarah di Manokwari itu.",
-      "url": "https://www.cnnindonesia.com/nasional/20261206211250-12-1435647/polda-papua-barat-komitmen-usut-penembakan-2-mahasiswa-di-manokwari",
-      "source": "CNN Indonesia",
-      "published": "2026-12-06T14:30:02+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2022/07/12/ilustrasi-penembakan-7_169.jpeg?w=360&q=90"
     },
     {
       "title": "Mesin PLTGU Senipah tiba dari AS untuk pulihkan listrik Kalimantan",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Australians honour Bondi victims one year since mass shooting",
-      "summary": "Australians honour Bondi victims one year since mass shooting",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/australians-honour-bondi-victims-one-year-since-mass-shooting?traffic_source=rss",
+      "title": "Zelenskyy attends Ukraine’s Army Day in Kyiv",
+      "summary": "Ukrainian President Volodymyr Zelenskyy attended Ukraine’s Army Day parade in Kyiv.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/zelenskyy-attends-ukraines-army-day-in-kyiv?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-06T15:22:04+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/bondi-attack-horizontal-thumb-1796570456.jpg?resize=1920%2C1080&quality=80"
+      "published": "2026-12-06T15:39:18+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/thumb-wide-clean-1796571512.jpg?resize=1920%2C1080&quality=80"
     },
     {
-      "title": "New York police search for man who punched one-year-old at Brooklyn mall",
-      "summary": "Girl taken to hospital with lip and head injuries after incident at Brooklyn’s Kings Plaza Shopping Center Police in New York City are searching for a man who apparently punched a one-year-old toddler at a shopping mall. The incident happened at a shopping mall in Brooklyn on Saturday. The child was taken to hospital with a hurt lip and head, local ABC News reported . Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/06/new-york-child-punched-mall-manhunt",
+      "title": "Chuck Schumer to retire in 2028 after bid to oust him as Senate leader",
+      "summary": "New York senator confirms he will not seek re-election amid calls for change in Democratic party after midterms success New York senator Chuck Schumer , after fending off a bid to oust him as the Democratic leader, will not seek re-election in 2028, making way for generational change after his decades-long run as a dominant force in the party. “It’s time to pass the torch,” Schumer told the New York Times . Schumer’s office also confirmed his retirement plans to the Associated Press . Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader",
       "source": "The Guardian",
-      "published": "2026-12-06T15:11:06+00:00",
-      "image": "https://i.guim.co.uk/img/media/6121211bc7528c029e0150a21bca06fb698d8352/280_0_2700_2160/master/2700.jpg?width=140&quality=85&auto=format&fit=max&s=0b694bea774118346eaa46efa9450276"
+      "published": "2026-12-06T15:34:04+00:00",
+      "image": "https://i.guim.co.uk/img/media/fdab25df47041be0d17a659f0ebc8656a1c74ab6/84_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=57fbcae9e2c3c00938a48b74495d58b5"
     },
     {
       "title": "Surfer dies in shark attack in eastern Australia",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5257/live/73600020-f113-11f1-89b1-c5570cfb5faa.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
