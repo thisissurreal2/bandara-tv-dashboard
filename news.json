@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T07:15:28.284278+00:00",
+  "updated_at": "2026-12-07T07:30:31.259390+00:00",
   "national": [
     {
       "title": "Driver Ojol Lansia Tewas Dibegal di Bekasi Timur, Motor Dibawa Kabur",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Gambia’s Barrow wins third term despite broken term-limit pledge",
+      "summary": "Gambian President Adama Barrow has won a third term, nearly a decade after promising a short transitional presidency.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/gambias-barrow-wins-third-term-despite-broken-term-limit-pledge?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-07T07:09:40+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796627197.jpg?resize=1664%2C1080&quality=80"
+    },
+    {
       "title": "A monumental day: couples to get the chance to marry at Stonehenge",
       "summary": "English Heritage to offer four couples opportunity to have their wedding within the circle from spring next year For thousands of years, people have gathered at Stonehenge to mark the longest and shortest days of the year and take part in great feasts. From spring next year, a lucky few will be able to legally get married within the great Wiltshire circle and have “Stonehenge” recorded as the location of their nuptials on their certificate. Continue reading...",
       "url": "https://www.theguardian.com/uk-news/2026/dec/07/stonehenge-english-heritage-couples-marry-weddings",
       "source": "The Guardian",
       "published": "2026-12-07T06:53:57+00:00",
       "image": "https://i.guim.co.uk/img/media/495d7b38bd0a2b7fd42c9790d75466d174c47408/468_0_4680_3744/master/4680.jpg?width=140&quality=85&auto=format&fit=max&s=94820c1383a74bf41651e01d2dcb288b"
-    },
-    {
-      "title": "The Democrats have a chance to rebuild US higher education",
-      "summary": "The Democratic Party laid the ground for Trump’s crackdown on universities. It now has a chance to redeem itself.",
-      "url": "https://www.aljazeera.com/opinions/2026/12/7/the-democrats-have-a-chance-to-rebuild-us-higher-education?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-07T06:38:16+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2024-04-29T190913Z_1461273627_RC2JG7AU7RDM_RTRMADP_3_ISRAEL-PALESTINIANS-USA-PROTEST-1796568948.jpg?resize=1920%2C1440"
     },
     {
       "title": "'They hate you,' Zelensky warns UK about Russia",
@@ -53,8 +53,11 @@
     }
   ],
   "feed_warnings": [
+    "ANTARA: HTTPError",
+    "ANTARA: no fresh stories",
     "Detik: URLError",
     "Detik: no fresh stories",
+    "ANTARA: keeping previous story",
     "Detik: keeping previous story"
   ]
 }
