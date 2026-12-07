@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-07T04:00:41.618510+00:00",
+  "updated_at": "2026-12-07T04:15:33.395170+00:00",
   "national": [
     {
-      "title": "Hotman Paris Dampingi Ibu Korban Perundungan Maut SMAN 7 Malang",
-      "summary": "Pengacara Hotman Paris mendampingi keluarga korban penganiayaan Silva Nur Intania Putri di Polda Jatim, mendesak penerapan KUHAP dalam kasus ini.",
-      "url": "https://www.cnnindonesia.com/nasional/20261207103607-12-1435749/hotman-paris-dampingi-ibu-korban-perundungan-maut-sman-7-malang",
+      "title": "Pramono Dorong DKI Kembali Jadi Tuan Rumah FIA Rallycross World Cup",
+      "summary": "Gubernur Pramono optimistis, penyelenggaraan FIA Rallycross World Cup 2026 akan menambah daya tarik Jakarta sebagai tuan rumah kegiatan internasional.",
+      "url": "https://www.cnnindonesia.com/nasional/20261207104716-25-1435763/pramono-dorong-dki-kembali-jadi-tuan-rumah-fia-rallycross-world-cup",
       "source": "CNN Indonesia",
-      "published": "2026-12-07T03:43:51+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/07/hotman-paris-tiba-dampingi-ibu-silva-di-polda-jatim-1796614652363_169.jpeg?w=360&q=90"
+      "published": "2026-12-07T04:12:16+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/07/pemprov-dki-1796615353975_169.png?w=360&q=90"
     },
     {
-      "title": "Khofifah Resmikan Taman Candra Pandaan, Perkuat Wisata Keluarga di Jatim",
-      "summary": "Gubernur Khofifah meresmikan Wisata Taman Candra di Pasuruan, destinasi baru untuk keluarga. Diharapkan jadi magnet wisata lokal dan mancanegara.",
-      "url": "https://news.detik.com/berita/d-8786542/khofifah-resmikan-taman-candra-pandaan-perkuat-wisata-keluarga-di-jatim",
+      "title": "Australia Selidiki Dugaan Kasus Ebola pada Pelancong dari Kongo",
+      "summary": "Australia akan mengkarantina seorang pelancong yang baru kembali dari Kongo, karena menunjukkan gejala yang bersesuaian dengan penyakit Ebola.",
+      "url": "https://news.detik.com/internasional/d-8786570/australia-selidiki-dugaan-kasus-ebola-pada-pelancong-dari-kongo",
       "source": "Detik",
-      "published": "2026-12-07T03:40:39+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/07/khofifah-resmikan-taman-candra-pandaan-perkuat-wisata-keluarga-di-jatim-1796614690561_169.jpeg?w=360&q=90"
+      "published": "2026-12-07T04:04:14+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/05/20/ilustrasi-virus-ebola-1779251164181_169.jpeg?w=360&q=90"
     },
     {
       "title": "BEI: Tujuh perusahaan antre gelar IPO di pasar modal per 4 Desember",
@@ -27,6 +27,14 @@
     }
   ],
   "international": [
+    {
+      "title": "Ecuador arrests former Chilean police major over dictatorship-era murders",
+      "summary": "Ecuador’s interior minister says the retired Chilean police officer was wanted for murders committed 53 years ago.",
+      "url": "https://www.aljazeera.com/news/2026/12/7/ecuador-arrests-former-chilean-police-major-over-dictatorship-era-murders?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-07T04:02:28+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1626fe8c-1796613886.jpg?resize=1920%2C1440"
+    },
     {
       "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
       "summary": "It is now easier for investors in key Asian financial hubs to trade US shares during their own working day.",
@@ -42,19 +50,7 @@
       "source": "The Guardian",
       "published": "2026-12-07T03:41:14+00:00",
       "image": "https://i.guim.co.uk/img/media/ddddc54dd415879a31903b2757e07b75423e9040/257_0_2864_2292/master/2864.jpg?width=140&quality=85&auto=format&fit=max&s=624ce0099aa8d065994760776c5d9ffa"
-    },
-    {
-      "title": "US admits F-16 shot down by ‘friendly fire’",
-      "summary": "The US military has confirmed that an American aircraft accidentally shot down a US F-16.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-2?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-07T03:38:10+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796614678.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
