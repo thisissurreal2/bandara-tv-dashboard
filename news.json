@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-07T04:30:33.205568+00:00",
+  "updated_at": "2026-12-07T04:34:50.789369+00:00",
   "national": [
+    {
+      "title": "Jadi Tersangka Bullying, 5 Siswa SMP Makassar Dikeluarkan dari Sekolah",
+      "summary": "Lima pelaku bullying dikeluarkan dari sekolah usai ditetapkan menjadi tersangka kasus kekerasan dan perundungan.",
+      "url": "https://www.cnnindonesia.com/nasional/20261207105629-12-1435777/jadi-tersangka-bullying-5-siswa-smp-makassar-dikeluarkan-dari-sekolah",
+      "source": "CNN Indonesia",
+      "published": "2026-12-07T04:30:54+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/04/22/ilustrasi-misogini-1776848009032_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Guru Tewas Ditembak di Malaysia",
       "summary": "Seorang guru berusia 51 tahun ditemukan tewas dengan luka akibat tembakan senjata api.",
@@ -10,20 +18,12 @@
       "image": "https://akcdn.detik.net.id/community/media/visual/2024/12/17/ilustrasi-penembakan_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Pramono Dorong DKI Kembali Jadi Tuan Rumah FIA Rallycross World Cup",
-      "summary": "Gubernur Pramono optimistis, penyelenggaraan FIA Rallycross World Cup 2026 akan menambah daya tarik Jakarta sebagai tuan rumah kegiatan internasional.",
-      "url": "https://www.cnnindonesia.com/nasional/20261207104716-25-1435763/pramono-dorong-dki-kembali-jadi-tuan-rumah-fia-rallycross-world-cup",
-      "source": "CNN Indonesia",
-      "published": "2026-12-07T04:12:16+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/07/pemprov-dki-1796615353975_169.png?w=360&q=90"
-    },
-    {
-      "title": "BEI: Tujuh perusahaan antre gelar IPO di pasar modal per 4 Desember",
-      "summary": "PT Bursa Efek Indonesia (BEI) melaporkan terdapat tujuh perusahaan berada dalam pipeline (antrean) pencatatan perdana ...",
-      "url": "https://www.antaranews.com/berita/5903131/bei-tujuh-perusahaan-antre-gelar-ipo-di-pasar-modal-per-4-desember",
+      "title": "Kemendikdasmen tingkatkan pendidikan inklusi bagi disabilitas",
+      "summary": "Kementerian Pendidikan Dasar dan Menengah (Kemendikdasmen) terus memperkuat layanan pendidikan inklusif guna memastikan ...",
+      "url": "https://www.antaranews.com/berita/5903223/kemendikdasmen-tingkatkan-pendidikan-inklusi-bagi-disabilitas",
       "source": "ANTARA",
-      "published": "2026-12-07T03:09:41+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/02/20261202_112004-1.jpg"
+      "published": "2026-12-07T04:11:09+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/07/1000328832.jpg"
     }
   ],
   "international": [
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1626fe8c-1796613886.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
