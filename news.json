@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-07T02:15:29.382396+00:00",
+  "updated_at": "2026-12-07T02:30:39.191170+00:00",
   "national": [
+    {
+      "title": "Ojol Lansia Tewas Ditikam Begal di Bekasi, Motor Dibawa Kabur",
+      "summary": "Seorang driver ojek online berusia 61 tahun tewas dibegal di Bekasi Timur. Polisi masih menyelidiki kasus ini dan mencari pelaku.",
+      "url": "https://news.detik.com/berita/d-8786442/ojol-lansia-tewas-ditikam-begal-di-bekasi-motor-dibawa-kabur",
+      "source": "Detik",
+      "published": "2026-12-07T02:15:52+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2016/01/04/4b537431-b1e8-493d-9650-e12834217658_169.jpg?w=360&q=90"
+    },
     {
       "title": "Dua Pendaki di Semeru Akhirnya Ditemukan Setelah Sebulan Hilang",
       "summary": "Dua pendaki hilang di Gunung Semeru ditemukan meninggal. Berylyant dan Wahyu dilaporkan hilang sejak 2 November. Proses evakuasi masih berlangsung.",
@@ -16,14 +24,6 @@
       "source": "ANTARA",
       "published": "2026-12-07T02:01:29+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/04/08/309654_edited.jpegWisata-Kota-Suci-Tiga-Agama-13022026-Adm-16.jpg"
-    },
-    {
-      "title": "Militan Pakai Mobil Berisi 2 Ton Peledak Serang Tambang Emas Pakistan",
-      "summary": "Militan meledakkan mobil berisi 2.000 kg bahan peledak di Reko Diq, Pakistan, menyandera 24 orang. Tiga warga asing tewas dalam serangan tersebut.",
-      "url": "https://news.detik.com/internasional/d-8786403/militan-pakai-mobil-berisi-2-ton-peledak-serang-tambang-emas-pakistan",
-      "source": "Detik",
-      "published": "2026-12-07T01:50:26+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2016/09/02/6facc3b3-9ab8-4399-a479-2faa0abf9bc8_169.jpg?w=360&q=90"
     }
   ],
   "international": [
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796606659.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
