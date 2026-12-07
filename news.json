@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-07T01:45:26.945528+00:00",
+  "updated_at": "2026-12-07T02:00:40.249859+00:00",
   "national": [
     {
-      "title": "Pengantin Baru Dibekuk Densus di Kosan Klaten, Diduga Terafiliasi ISIS",
-      "summary": "Densus 88 menangkap Z, pengantin baru di Klaten, terkait kasus terorisme. Penangkapan ini bagian dari operasi terhadap kelompok berafiliasi ISIS.",
-      "url": "https://www.cnnindonesia.com/nasional/20261207072740-12-1435693/pengantin-baru-dibekuk-densus-di-kosan-klaten-diduga-terafiliasi-isis",
-      "source": "CNN Indonesia",
-      "published": "2026-12-07T01:34:47+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2021/09/08/ilustrasi-tindakan-kriminal-6_169.jpeg?w=360&q=90"
+      "title": "Militan Pakai Mobil Berisi 2 Ton Peledak Serang Tambang Emas Pakistan",
+      "summary": "Militan meledakkan mobil berisi 2.000 kg bahan peledak di Reko Diq, Pakistan, menyandera 24 orang. Tiga warga asing tewas dalam serangan tersebut.",
+      "url": "https://news.detik.com/internasional/d-8786403/militan-pakai-mobil-berisi-2-ton-peledak-serang-tambang-emas-pakistan",
+      "source": "Detik",
+      "published": "2026-12-07T01:50:26+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2016/09/02/6facc3b3-9ab8-4399-a479-2faa0abf9bc8_169.jpg?w=360&q=90"
     },
     {
-      "title": "Lapangan di Jakarta Era Kolonial Eksklusif, Kini Taman Buka 24 Jam untuk Warga",
-      "summary": "Pada zaman kolonial Belanda, ruang terbuka di Jakarta tak selalu terbuka untuk umum. Namun, kini taman-taman di Jakarta sudah dibuka 24 jam untuk warga.",
-      "url": "https://news.detik.com/berita/d-8786355/lapangan-di-jakarta-era-kolonial-eksklusif-kini-taman-buka-24-jam-untuk-warga",
-      "source": "Detik",
-      "published": "2026-12-07T00:36:10+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/06/lapangan-banteng-dulu-dan-sekarang-1796521861391_169.jpeg?w=360&q=90"
+      "title": "Jaksel Tertibkan Jukir Patok Parkir Rp10 Ribu untuk Motor di M Bloc",
+      "summary": "Suku Dinas Perhubungan Jakarta Selatan menertibkan jukir liar di M Bloc yang mematok tarif Rp10 ribu. Penertiban dilakukan setelah aduan masyarakat.",
+      "url": "https://www.cnnindonesia.com/nasional/20261207064454-20-1435682/jaksel-tertibkan-jukir-patok-parkir-rp10-ribu-untuk-motor-di-m-bloc",
+      "source": "CNN Indonesia",
+      "published": "2026-12-07T01:50:25+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/18/penertiban-parkir-liar-di-blok-m-1794984250260_169.jpeg?w=360&q=90"
     },
     {
       "title": "Pakistan gagalkan penyanderaan massal di proyek tambang Reko Diq",
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796606659.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
