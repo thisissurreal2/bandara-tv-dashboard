@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T16:45:30.597892+00:00",
+  "updated_at": "2026-12-07T17:00:44.629309+00:00",
   "national": [
     {
       "title": "Polri Sebut Tersangka Makar Listyo dkk Intai Presiden dan Lingkar Istana",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
-      "title": "Far-right AfD on verge of governing first German state as vote for premier looms",
-      "summary": "Mainstream parties scrambling to find candidate at last minute to stop Ulrich Siegmund winning Saxony-Anhalt ballot The far-right Alternative für Deutschland is on the brink of taking power in a German state for the first time as mainstream parties scramble to find a last-minute candidate capable of attracting enough support to block the anti-immigrant force from taking office. After its victory in Saxony-Anhalt’s parliament election in September, the AfD is determined to get its candidate, Ulrich Siegmund, elected state leader in a secret ballot on Tuesday. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/07/far-right-afd-germany-saxony-anhalt-state-premier-vote",
-      "source": "The Guardian",
-      "published": "2026-12-07T16:30:23+00:00",
-      "image": "https://i.guim.co.uk/img/media/44b114bde734b20727672a86ac8d28919d2cdad9/530_0_5304_4243/master/5304.jpg?width=140&quality=85&auto=format&fit=max&s=860a8c07826c3ea209576ea84138bb03"
-    },
-    {
-      "title": "Government declares Nigeria Ebola-free after 42 days without infection",
-      "summary": "Nigeria recorded its only case of the virus, which continues to rage in DR Congo, in October.",
-      "url": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-07T16:22:49+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b16bf3646cf9-1796652854.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-      "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
-      "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "summary": "The chipmaker said those weaknesses related to Huang's affair and other policy violations.",
+      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-07T15:21:07+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b147/live/ee7d19f0-f244-11f1-99b6-a35a62fa4264.jpg"
+      "published": "2026-12-07T16:46:39+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc9e/live/fcdb04b0-f255-11f1-a7b6-7f8dac36caa4.jpg"
+    },
+    {
+      "title": "UK to provide more Storm Shadow missiles to Ukraine, as Zelenskyy meets with Burnham and Prince of Wales – UK politics live",
+      "summary": "Ukrainian president warned Russia wants to ‘destroy’ Britain’s financial markets ahead of his meeting at No 10 Zelenskyy said Ukraine has not let its moral standards slip in the way Russia had during the war. He said: We have not become the dragon in our fight against the dragon. Our drones do not hunt children. It is very important that Britain has taken up the issue of using Russia’s frozen assets to help Ukraine defend itself against Russia’s war. Please remember, it’s Ukraine that now stands in the way of those killers who don’t care whose life they destroy, who don’t care whether there is a child beneath their drone or not. Continue reading...",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
+      "source": "The Guardian",
+      "published": "2026-12-07T16:42:46+00:00",
+      "image": "https://i.guim.co.uk/img/media/16d65aa70f102bad7ab7ab900e7f34dddd454d1f/999_0_6729_5384/master/6729.jpg?width=140&quality=85&auto=format&fit=max&s=b152af88774ed3ee555bfb9e9675814f"
+    },
+    {
+      "title": "Pochettino blames Premier League over Yoro injury",
+      "summary": "French defender injured after shortened warm-up before Manchester United game against Coventry caused by fan protests.",
+      "url": "https://www.aljazeera.com/sports/2026/12/7/pochettino-blames-premier-league-for-yoro-injury?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-07T16:34:03+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2307349028-1796242451.jpg?resize=1200%2C675"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
