@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-07T05:45:27.519036+00:00",
+  "updated_at": "2026-12-07T06:00:39.114549+00:00",
   "national": [
+    {
+      "title": "MPR Bakal Putuskan Mekanisme Pemilihan Wapres Hari Ini",
+      "summary": "Majelis Permusyawaratan Rakyat (MPR) bakal memutuskan mekanisme pemilihan wakil presiden untuk rapat paripurna 11 Desember, pada Senin (7/12).",
+      "url": "https://www.cnnindonesia.com/nasional/20261207124723-32-1435829/mpr-bakal-putuskan-mekanisme-pemilihan-wapres-hari-ini",
+      "source": "CNN Indonesia",
+      "published": "2026-12-07T05:56:18+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2018/03/21/e2f7067a-9bd5-4468-a474-f36f3a15e382_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Dekatkan Layanan Hukum ke Warga, Kejaksaan Hadirkan Rumah RJ di Lampung Timur",
       "summary": "Kejaksaan Negeri menghadirkan Rumah Restorative Justice (RJ) di Lampung Timur. Rumah RJ menjadi cara kejaksaan mendekatkan pelayanan hukum hingga ke masyarakat.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-07T05:35:14+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/04/pelaksana-harian-plh-kepala-kejaksaan-negeri-lampung-timur-alifin-wanda-1796384411765_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "BMW Tabrak Avanza di Jalan Benyamin Sueb Kemayoran, 1 Orang Terluka",
-      "summary": "Kecelakaan yang melibatkan mobil BMW dan Toyota Avanza terjadi di Jaan Benyamin Sueb, Kemayoran, Jakarta Utara terjadi pada Senin (7/12) pukul 03.00 WIB.",
-      "url": "https://www.cnnindonesia.com/nasional/20261207122709-20-1435825/bmw-tabrak-avanza-di-jalan-benyamin-sueb-kemayoran-1-orang-terluka",
-      "source": "CNN Indonesia",
-      "published": "2026-12-07T05:32:17+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2018/09/28/803b1081-121c-4035-b949-47fd3f52f655_169.jpeg?w=360&q=90"
     },
     {
       "title": "Kemendikdasmen tingkatkan pendidikan inklusi bagi disabilitas",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "North Korea calls on its citizens to crowdfund warship construction",
+      "summary": "State TV aired footage of citizens donating to national projects using a smartphone app, as Kim Jong-un pushes to expand the country’s navy North Korea has turned to its citizens to crowdfund the construction of warships, with the country’s state broadcaster airing footage of citizens donating to state projects through a smartphone app, as Pyongyang presses ahead to expand its navy. The footage was aired on North Korean state broadcaster Korean Central Television on 3 December in a programme about public support for education. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un",
+      "source": "The Guardian",
+      "published": "2026-12-07T05:58:28+00:00",
+      "image": "https://i.guim.co.uk/img/media/a9225613edd5a6a14f220e4154373b5a1f89fd17/822_4_4154_3325/master/4154.jpg?width=140&quality=85&auto=format&fit=max&s=5e5234e486afbc718b22d85d909ecdee"
+    },
+    {
       "title": "Malaysia sends more Myanmar nationals home in second repatriation round",
       "summary": "The move comes only weeks after the UN's top court found Myanmar guilty of genocide.",
       "url": "https://www.aljazeera.com/news/2026/12/7/malaysia-sends-more-myanmar-nationals-home-in-second-repatriation-round?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-07T05:15:53+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261207__D9P36L7__v1__HighRes__MalaysiaMyanmarMigrantsRohingya-1796617159.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "‘Hugely troubling’ decline in England’s health sadly comes as no surprise",
-      "summary": "Years of evidence offer ample incentive to use Marmot review’s recommendations to inform national policy Growing health inequalities in England cost £100bn a year, Marmot review finds To many public health experts, the findings of Prof Michael Marmot’s latest report on health inequalities in England will come as no surprise. The report describes a “hugely troubling” decline in the country’s health, putting the UK among the lowest of 38 countries for increases in life expectancy over two decades. A widening gap between the health of the most and least deprived people in England is costing at least £100bn a year . Life expectancy has stalled, and healthy life expectancy has deteriorated. Continue reading...",
-      "url": "https://www.theguardian.com/politics/2026/dec/07/decline-england-health-marmot-report-analysis",
-      "source": "The Guardian",
-      "published": "2026-12-07T05:00:17+00:00",
-      "image": "https://i.guim.co.uk/img/media/43fc3059149ef98c110e90e5e16be288b9c9435e/0_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=7c074f933060034f613db6308414da9f"
     },
     {
       "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
