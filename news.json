@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-07T02:00:40.249859+00:00",
+  "updated_at": "2026-12-07T02:15:29.382396+00:00",
   "national": [
+    {
+      "title": "Dua Pendaki di Semeru Akhirnya Ditemukan Setelah Sebulan Hilang",
+      "summary": "Dua pendaki hilang di Gunung Semeru ditemukan meninggal. Berylyant dan Wahyu dilaporkan hilang sejak 2 November. Proses evakuasi masih berlangsung.",
+      "url": "https://www.cnnindonesia.com/nasional/20261207090028-20-1435712/dua-pendaki-di-semeru-akhirnya-ditemukan-setelah-sebulan-hilang",
+      "source": "CNN Indonesia",
+      "published": "2026-12-07T02:11:15+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/06/06/nekat-menerobos-jalur-ilegal-evakuasi-pendaki-semeru-masuk-jurang-butuh-waktu-4-hari-1780736625193_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Ratusan pemukim Israel serbu Masjid Al-Aqsa",
+      "summary": "Sebanyak 281 pemukim Israel pada Ahad (6/12) menyerbu Masjid Al-Aqsa yang berlokasi di Yerusalem dengan pengawalan ...",
+      "url": "https://www.antaranews.com/berita/5903047/ratusan-pemukim-israel-serbu-masjid-al-aqsa",
+      "source": "ANTARA",
+      "published": "2026-12-07T02:01:29+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/04/08/309654_edited.jpegWisata-Kota-Suci-Tiga-Agama-13022026-Adm-16.jpg"
+    },
     {
       "title": "Militan Pakai Mobil Berisi 2 Ton Peledak Serang Tambang Emas Pakistan",
       "summary": "Militan meledakkan mobil berisi 2.000 kg bahan peledak di Reko Diq, Pakistan, menyandera 24 orang. Tiga warga asing tewas dalam serangan tersebut.",
@@ -8,22 +24,6 @@
       "source": "Detik",
       "published": "2026-12-07T01:50:26+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2016/09/02/6facc3b3-9ab8-4399-a479-2faa0abf9bc8_169.jpg?w=360&q=90"
-    },
-    {
-      "title": "Jaksel Tertibkan Jukir Patok Parkir Rp10 Ribu untuk Motor di M Bloc",
-      "summary": "Suku Dinas Perhubungan Jakarta Selatan menertibkan jukir liar di M Bloc yang mematok tarif Rp10 ribu. Penertiban dilakukan setelah aduan masyarakat.",
-      "url": "https://www.cnnindonesia.com/nasional/20261207064454-20-1435682/jaksel-tertibkan-jukir-patok-parkir-rp10-ribu-untuk-motor-di-m-bloc",
-      "source": "CNN Indonesia",
-      "published": "2026-12-07T01:50:25+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/11/18/penertiban-parkir-liar-di-blok-m-1794984250260_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Pakistan gagalkan penyanderaan massal di proyek tambang Reko Diq",
-      "summary": "Sekitar 1.700 orang berhasil diselamatkan dalam operasi penyelamatan sandera dan pembersihan lokasi selama 24 jam di ...",
-      "url": "https://www.antaranews.com/berita/5902935/pakistan-gagalkan-penyanderaan-massal-di-proyek-tambang-reko-diq",
-      "source": "ANTARA",
-      "published": "2026-12-06T23:32:43+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/06/pasukan-keamanan-Pakistan-provinsi-Khyber-Pakhtunkhwa.jpg"
     }
   ],
   "international": [
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796606659.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
