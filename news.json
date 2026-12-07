@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T18:45:27.321177+00:00",
+  "updated_at": "2026-12-07T19:00:36.812123+00:00",
   "national": [
     {
       "title": "RI Dapat Tambahan Rp1,6 Triliun dari Norwegia untuk Jaga Hutan",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "UN increases 2027 aid appeal citing Ebola and El Nino",
-      "summary": "The UN and its partners aim to reach 148 million people in 41 countries, 13 million more than this year’s target.",
-      "url": "https://www.aljazeera.com/news/2026/12/7/un-increases-2027-aid-appeal-citing-ebola-and-el-nino?traffic_source=rss",
+      "title": "What’s the endgame for Manchester City and the Premier League?",
+      "summary": "‘Sham’ deals and ‘unreliable witnesses’ - just some of the headlines found in the latest Manchester City legal saga.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/whats-the-endgame-for-manchester-city-and-the-premier-league?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-07T18:18:48+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b16dcef880b-1796660463.jpg?resize=1920%2C1440"
+      "published": "2026-12-07T18:33:04+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796668331.jpg?resize=1920%2C1080&quality=80"
     },
     {
-      "title": "Supreme court weighs whether parents can sue Washington state over runaway trans youth – US politics live",
-      "summary": "Justices hear arguments over whether parents can challenge state when transgender young people run away from home, enter state-run shelters and seek gender-affirming care Sign up for the Breaking News US email Since its founding days, the United States has been a story of growth, welcoming immigrants and expanding frontiers. But a report published last week suggested it may have reached a turning point, with a forecast that the US population is set to decline for only the second time since census records began in 1970. Researchers at the Brookings Institution and the American Enterprise Institute attributed the decline largely to Donald Trump’s policies toward legal and illegal immigration. The Brookings study found a potential drop of 340,000 to 890,000 people this year , and a further 700,000 in 2027 and 2028. The current population of the US is around 342 million. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
+      "title": "Counter-terrorism police return to Oxfordshire barracks after more suspicious packages found",
+      "summary": "First package being investigated understood to be similar to explosive devices recently posted in Northern Ireland Two “suspicious” items are being examined after being found at a military barracks in Oxfordshire, a day after another suspicious package was found at the same location, counter-terrorism police have said. The explosive ordnance disposal team went to Vauxhall barracks in Didcot on Sunday, Thames Valley police said. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/07/bomb-disposal-team-called-after-suspicious-package-sent-to-oxfordshire-barracks",
       "source": "The Guardian",
-      "published": "2026-12-07T18:17:17+00:00",
-      "image": "https://i.guim.co.uk/img/media/63f93fcf7d18a3aefaab12a3eb83dba9e0f43cfb/530_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=d8d92c88f32066597da52a059db40f3f"
+      "published": "2026-12-07T18:32:49+00:00",
+      "image": "https://i.guim.co.uk/img/media/1443c139c4d16b4fbb0aacc579ebf2f0ec49bb9f/0_1_2907_2326/master/2907.jpg?width=140&quality=85&auto=format&fit=max&s=3ef48f17ed62c59362fb7e9636b143a6"
     },
     {
       "title": "Nvidia shares fall further as Huang's affair delays financial filing",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc9e/live/fcdb04b0-f255-11f1-a7b6-7f8dac36caa4.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
