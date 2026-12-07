@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-07T19:34:54.189836+00:00",
+  "updated_at": "2026-12-07T19:45:26.409021+00:00",
   "national": [
+    {
+      "title": "Sahroni Desak Hukum Berat Penyebar Hoax Picu Kerusuhan Papua: Sangat Bahaya",
+      "summary": "Wakil Ketua Komisi III DPR Sahroni mendesak polisi menghukum berat penyebar hoax yang memicu kerusuhan di Kendari dan Papua, menekankan bahaya informasi palsu.",
+      "url": "https://news.detik.com/berita/d-8787868/sahroni-desak-hukum-berat-penyebar-hoax-picu-kerusuhan-papua-sangat-bahaya",
+      "source": "Detik",
+      "published": "2026-12-07T19:34:06+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/02/20/wakil-ketua-komisi-iii-dpr-ri-ahmad-sahroni-1771531633340_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Indonesia Diklaim Berhasil Tekan Deforestasi dan Degradasi Hutan",
       "summary": "Norwegia berikan kontribusi US$100 juta kepada Indonesia sebagai pengakuan atas keberhasilan menekan deforestasi.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-07T19:30:30+00:00",
       "image": "https://akcdn.detik.net.id/visual/2023/09/19/dampak-kerusakan-lingkungan-akibat-tambak-udang-di-karimunjawa-4_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Baleg DPR dan Pemerintah Rapat Bahas RUU Pemerintahan Aceh, Ini 20 Poin Isinya",
-      "summary": "Baleg DPR mengadakan rapat kerja membahas RUU Pemerintahan Aceh. Fokus pada Dana Otonomi Khusus dan penyesuaian untuk kebutuhan masyarakat Aceh.",
-      "url": "https://news.detik.com/berita/d-8787861/baleg-dpr-dan-pemerintah-rapat-bahas-ruu-pemerintahan-aceh-ini-20-poin-isinya",
-      "source": "Detik",
-      "published": "2026-12-07T18:03:33+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2024/11/19/anggota-komisi-xiii-ahmad-iman-sukri_169.jpeg?w=360&q=90"
     },
     {
       "title": "MPR siapkan 3 skenario pemilihan wapres yang bisa hingga tengah malam",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
