@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-07T14:15:34.611149+00:00",
+  "updated_at": "2026-12-07T14:30:38.445703+00:00",
   "national": [
     {
-      "title": "MPR Putuskan Pemilihan Wapres Dilakukan Sesuai UU MD3",
-      "summary": "Panitia Ad Hoc MPR merampungkan rapat pleno untuk mekanisme pemilihan wakil presiden sisa masa jabatan 2024-2029, Senin (7/12). Ini dia hasilnya.",
-      "url": "https://www.cnnindonesia.com/nasional/20261207110539-32-1435780/mpr-putuskan-pemilihan-wapres-dilakukan-sesuai-uu-md3",
+      "title": "Inflasi Turun, Tito Minta Pemda Waspada Tekanan Harga Jelang Nataru",
+      "summary": "Mendagri Tito Karnavian ingatkan Pemda waspadai inflasi menjelang Nataru. Stabilitas harga perlu dijaga meski inflasi nasional turun menjadi 3,01%.",
+      "url": "https://www.cnnindonesia.com/nasional/20261207210225-20-1436060/inflasi-turun-tito-minta-pemda-waspada-tekanan-harga-jelang-nataru",
       "source": "CNN Indonesia",
-      "published": "2026-12-07T14:13:07+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/11/24/foto-kolase-amran-sulaiman-dan-sugiono-1795493318706_169.jpeg?w=360&q=90"
+      "published": "2026-12-07T14:20:33+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/07/menteri-dalam-negeri-mendagri-muhammad-tito-karnavian-1796652123697_169.jpeg?w=360&q=90"
     },
     {
       "title": "Usai Palembang, Pemerintah Akan Bangun 21 PSEL Lagi",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Scott Reef gas proposal a ‘litmus test’ for Albanese government’s environmental protections, Labor MPs say",
-      "summary": "Murray Watt expected to make a decision on Woodside’s Browse gas development, off WA’s Kimberley coast, next year Get our daily political email , free app or daily news podcast Labor MPs are warning a looming decision on a contentious Woodside offshore gas development will be a “litmus test” for whether the Albanese government plans to use a revamped national environment law to protect nature. The environment minister, Murray Watt, is expected to make a decision on whether to approve the Browse gas proposal near Scott Reef, about 300km off the Kimberley coast, next year. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/08/scott-reef-gas-decision-albanese-gov-woodside-browse-kimberley-wa-environment",
+      "title": "Ex-LA sheriff’s deputy sentenced for smuggling heroin into jail in Pringles cans",
+      "summary": "Michael Meiser sentenced to more than nine years in prison for smuggling drug to gang affiliates in potato chip cans A former Los Angeles county sheriff’s deputy belonging to a taskforce investigating gangs in the local jail system has been sentenced to more than nine years in prison for smuggling heroin to detained gang affiliates. Michael Meiser, 41, had been previously been arrested with potato chip cans containing more than a pound of the drug, according to authorities. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/07/los-angeles-sheriff-deputy-sentenced-drugs",
       "source": "The Guardian",
-      "published": "2026-12-07T14:00:27+00:00",
-      "image": "https://i.guim.co.uk/img/media/1a86bc8117c2bf6e29fcfddb0da5c9cd9d467ac4/7_0_2083_1667/master/2083.jpg?width=140&quality=85&auto=format&fit=max&s=c226f885b8a8507c6df714983500cbdc"
+      "published": "2026-12-07T14:09:46+00:00",
+      "image": "https://i.guim.co.uk/img/media/8b75be03f7ab33c041dcc9ff86dd3344edeb5a17/0_339_1268_1014/master/1268.jpg?width=140&quality=85&auto=format&fit=max&s=29c22bbae241cbc3233f7601987ecbcb"
     },
     {
-      "title": "China flaunts military hardware in biggest air show",
-      "summary": "China’s biggest air show has taken flight in Zhuhai, showcasing its latest jets and defence technologies.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/china-flaunts-military-hardware-in-biggest-air-show?traffic_source=rss",
+      "title": "The Scarcer, The Better",
+      "summary": "Water scarcity is a pressing global crisis, threatening human survival, economic development and the environment.",
+      "url": "https://www.aljazeera.com/video/featured-documentaries/2026/12/7/the-scarcer-the-better?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-07T13:35:56+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796650523.jpg?resize=1920%2C1080&quality=80"
+      "published": "2026-12-07T13:57:40+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796651852.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0ad9/live/b9373db0-f240-11f1-a094-5fdc692f3e33.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
