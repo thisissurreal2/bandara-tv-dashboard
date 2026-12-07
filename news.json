@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-06T23:45:31.872062+00:00",
+  "updated_at": "2026-12-07T00:00:57.131118+00:00",
   "national": [
     {
-      "title": "5 Orang Jadi Tersangka Penyebar Hoaks Kematian 18 Mahasiswa Papua",
-      "summary": "Kepolisian telah menetapkan lima orang sebagai tersangka terkait dugaan penyebaran hoaks soal kematian 18 mahasiswa Papua di Kendari, Sulawesi Tenggara.",
-      "url": "https://www.cnnindonesia.com/nasional/20261207062551-12-1435675/5-orang-jadi-tersangka-penyebar-hoaks-kematian-18-mahasiswa-papua",
+      "title": "Hadiri Wisuda UKRI, Tito Komitmen Dukung Pendidikan Tinggi",
+      "summary": "Mendagri Tito Karnavian hadir di wisuda UKRI 2026, mendukung pendidikan tinggi. Prabowo apresiasi wisudawan, menekankan pentingnya pengabdian untuk bangsa.",
+      "url": "https://www.cnnindonesia.com/nasional/20261207064709-20-1435683/hadiri-wisuda-ukri-tito-komitmen-dukung-pendidikan-tinggi",
       "source": "CNN Indonesia",
-      "published": "2026-12-06T23:37:40+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/03/kapolri-dan-panglima-tni-turun-ke-wamena-1796272740401_169.jpeg?w=360&q=90"
+      "published": "2026-12-06T23:51:59+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/07/menteri-dalam-negeri-mendagri-muhammad-tito-karnavian-mendampingi-presiden-prabowo-subianto-menghadiri-sidang-senat-terbuka-wi-1796600687958_169.jpeg?w=360&q=90"
     },
     {
       "title": "Warga Taiwan Positif COVID Perijove Usai dari RI, Kemenkes Imbau Tak Panik",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting",
-      "summary": "The US president argues lower borrowing costs would benefit businesses and consumers, despite inflation concerns.",
-      "url": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-06T23:28:36+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b15bdd4-1796586964.jpg?resize=1920%2C1440"
+      "title": "Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter – and defiance",
+      "summary": "Anthony Albanese tells crowd ‘you do not stand alone’ as thousands come to remember lives lost at Hanukah celebration on 14 December Get our breaking news email , free app or daily news podcast Twelve months ago, a Hanukah celebration at Sydney’s Bondi beach became the site of Australia’s worst terror attack. On Sunday, the same place was home to the largest Jewish gathering in the nation’s history. About 15,000 people gathered at Bondi Beach Park on Sunday evening for the event, titled “We Are One – From Darkness to Light”. Thousands of others gathered in areas outside the park. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
+      "source": "The Guardian",
+      "published": "2026-12-06T23:44:08+00:00",
+      "image": "https://i.guim.co.uk/img/media/348ac046ccbe014f00c14e6ad6b1183522d9478a/13_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=32895be9c3e091571027ec145faa798f"
     },
     {
-      "title": "US military kills 2 in strike on alleged drug boat in Caribbean",
-      "summary": "Latest attack brings the number of people killed in such boat strikes to at least 248 since September 2025 The US military said on Sunday it blew up a boat accused of smuggling drugs in the Caribbean Sea, killing two people as the Trump administration wages a campaign against suspected drug traffickers in Latin America. The latest attack on Saturday brings the number of people who have been killed in such boat strikes to at least 248 since the Trump administration began targeting those it calls “narcoterrorists” in September 2025. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean",
-      "source": "The Guardian",
-      "published": "2026-12-06T23:24:58+00:00",
-      "image": "https://i.guim.co.uk/img/media/b78bd09c92d89960e79cab8a33338868663794eb/171_0_1706_1365/master/1706.jpg?width=140&quality=85&auto=format&fit=max&s=7b854afa2bb649ef6e181a19df87e7c0"
+      "title": "US says F-16 likely downed by ‘incorrect targeting’ near Iran",
+      "summary": "A preliminary US assessment supports Iran's claim that another US aircraft targeted the fighter jet.",
+      "url": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-06T23:36:49+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/rtrs-jet-1796592979.jpg?resize=1920%2C1440"
     },
     {
       "title": "Watch: What hurdles remain before a new Israeli government forms?",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9649/live/70320160-f1c6-11f1-a094-5fdc692f3e33.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: TimeoutError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
