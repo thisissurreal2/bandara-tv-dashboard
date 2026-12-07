@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-07T20:00:35.235000+00:00",
+  "updated_at": "2026-12-07T20:15:31.590481+00:00",
   "national": [
+    {
+      "title": "Menko Sugiono Tekankan Peran Cendekiawan Kawal Pembangunan Nasional",
+      "summary": "Menteri Sugiono menekankan peran cendikiawan dalam mengawal pembangunan nasional. ICMI diharapkan meningkatkan kualitas SDM untuk kemakmuran rakyat.",
+      "url": "https://www.cnnindonesia.com/nasional/20261207062752-32-1435676/menko-sugiono-tekankan-peran-cendekiawan-kawal-pembangunan-nasional",
+      "source": "CNN Indonesia",
+      "published": "2026-12-07T20:00:30+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/06/menko-pmk-sugiono-diangkat-menjadi-anggota-icmi-1796551824593_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Sahroni Desak Hukum Berat Penyebar Hoax Picu Kerusuhan Papua: Sangat Bahaya",
       "summary": "Wakil Ketua Komisi III DPR Sahroni mendesak polisi menghukum berat penyebar hoax yang memicu kerusuhan di Kendari dan Papua, menekankan bahaya informasi palsu.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-07T19:34:06+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/02/20/wakil-ketua-komisi-iii-dpr-ri-ahmad-sahroni-1771531633340_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Indonesia Diklaim Berhasil Tekan Deforestasi dan Degradasi Hutan",
-      "summary": "Norwegia berikan kontribusi US$100 juta kepada Indonesia sebagai pengakuan atas keberhasilan menekan deforestasi.",
-      "url": "https://www.cnnindonesia.com/nasional/20261207224630-20-1436075/indonesia-diklaim-berhasil-tekan-deforestasi-dan-degradasi-hutan",
-      "source": "CNN Indonesia",
-      "published": "2026-12-07T19:30:30+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2023/09/19/dampak-kerusakan-lingkungan-akibat-tambak-udang-di-karimunjawa-4_169.jpeg?w=360&q=90"
     },
     {
       "title": "MPR siapkan 3 skenario pemilihan wapres yang bisa hingga tengah malam",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Trump threatens to withdraw troops and halt foreign aid if government funding lapses – US politics live",
-      "summary": "President claims US would ‘not be in a position’ to provide aid to Ukraine if the government shuts down this weekend Sign up for the Breaking News US email Since its founding days, the United States has been a story of growth, welcoming immigrants and expanding frontiers. But a report published last week suggested it may have reached a turning point, with a forecast that the US population is set to decline for only the second time since census records began in 1970. Researchers at the Brookings Institution and the American Enterprise Institute attributed the decline largely to Donald Trump’s policies toward legal and illegal immigration. The Brookings study found a potential drop of 340,000 to 890,000 people this year , and a further 700,000 in 2027 and 2028. The current population of the US is around 342 million. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
+      "title": "What we know about New York subway killing of chef Liang Jie Cai",
+      "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-07T20:04:54+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg"
+    },
+    {
+      "title": "‘Senseless violence’: outrage builds after death of chef beaten in New York subway",
+      "summary": "Zohran Mamdani says he successfully asked Trump for travel visas for the family of slain Chinese chef Jie Cai Liang With outrage building in New York City over the death of Jie Cai “Jacky” Liang who was brutally beaten in a subway station, Zohran Mamdani on Sunday said he had successfully asked Donald Trump for travel visas for the family of the slain Chinese chef. A social media post from the New York City mayor said he was “grateful” that the US president had granted that request and one for family members of the eight people who were killed in a recent building collapse in the Flatbush area of Brooklyn. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/07/jie-cai-liang-mamdani-family-visas",
       "source": "The Guardian",
-      "published": "2026-12-07T19:39:59+00:00",
-      "image": "https://i.guim.co.uk/img/media/aea52169f8e2fc491cc3e6ab440618affd39878c/0_0_3928_3144/master/3928.jpg?width=140&quality=85&auto=format&fit=max&s=e849678a5e23ec1590ced6ba52877ef1"
+      "published": "2026-12-07T19:59:22+00:00",
+      "image": "https://i.guim.co.uk/img/media/0b7a278d6fd8a88a7d08f38c118fed0615ffd72c/1010_0_5842_4672/master/5842.jpg?width=140&quality=85&auto=format&fit=max&s=897ae3b6d58d924b79fbae2a7d084089"
     },
     {
       "title": "Dozens reported killed in second day of clashes in Somalia",
@@ -42,14 +50,6 @@
       "source": "Al Jazeera",
       "published": "2026-12-07T19:13:29+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b16d8ec-1796659436.jpg?resize=1200%2C675"
-    },
-    {
-      "title": "What we know about New York subway killing of chef Liang Jie Cai",
-      "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-07T19:03:43+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg"
     }
   ],
   "feed_warnings": []
