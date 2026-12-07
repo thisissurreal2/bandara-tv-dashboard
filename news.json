@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-07T08:15:30.114962+00:00",
+  "updated_at": "2026-12-07T08:30:32.729221+00:00",
   "national": [
+    {
+      "title": "Dua Siswi SMP Tewas Usai Motor Tergelincir Masuk Kolong Truk di Bekasi",
+      "summary": "Dua siswi SMP meninggal dalam kecelakaan di Bekasi saat sepeda motor tergelincir dan terjebak di kolong truk.",
+      "url": "https://www.cnnindonesia.com/nasional/20261207150937-20-1435896/dua-siswi-smp-tewas-usai-motor-tergelincir-masuk-kolong-truk-di-bekasi",
+      "source": "CNN Indonesia",
+      "published": "2026-12-07T08:23:56+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2024/02/04/ilustrasi-korban-tewas_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "ASEAN-PBB susun rencana aksi bersama untuk mencegah konflik kawasan",
+      "summary": "ASEAN dan Perserikatan Bangsa-Bangsa (PBB) memperkuat kerja sama diplomasi preventif melalui penyusunan rencana aksi ...",
+      "url": "https://www.antaranews.com/berita/5903839/asean-pbb-susun-rencana-aksi-bersama-untuk-mencegah-konflik-kawasan",
+      "source": "ANTARA",
+      "published": "2026-12-07T08:15:17+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/07/IMG_3083.jpg"
+    },
     {
       "title": "Kebakaran Maut di Jakut Dipicu Korsleting Listrik Kontrakan, 20 Rumah Hangus",
       "summary": "Kebakaran di Jalan Rawa Bebek Selatan, Jakarta Utara, menewaskan wanita D (55) saat menyelamatkan kucing. Api berasal dari kontrakan kosong, 20 rumah terbakar.",
@@ -8,32 +24,24 @@
       "source": "Detik",
       "published": "2026-12-07T08:14:49+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2022/10/17/ilustrasi-kebakaran_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Ibu Silva Korban Perundungan Maut Diperiksa, Harap Pelaku Dihukum Mati",
-      "summary": "Ibu korban perundungan maut, Mistiani, diperiksa Polda Jatim. Dia berharap pelaku dihukum mati.",
-      "url": "https://www.cnnindonesia.com/nasional/20261207144354-12-1435881/ibu-silva-korban-perundungan-maut-diperiksa-harap-pelaku-dihukum-mati",
-      "source": "CNN Indonesia",
-      "published": "2026-12-07T08:12:55+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/07/hotman-paris-tiba-dampingi-ibu-silva-di-polda-jatim-1796614652141_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "KPK cetak 5.334 penyuluh antikorupsi hingga 4 Desember 2026",
-      "summary": "Komisi Pemberantasan Korupsi (KPK) menyatakan telah mencetak sejumlah 5.334 orang penyuluh antikorupsi (PAKSI) hingga 4 ...",
-      "url": "https://www.antaranews.com/berita/5903711/kpk-cetak-5334-penyuluh-antikorupsi-hingga-4-desember-2026",
-      "source": "ANTARA",
-      "published": "2026-12-07T07:27:30+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/07/IMG_0856.jpg"
     }
   ],
   "international": [
     {
-      "title": "An Eisenkot-led Israeli gov’t offers little hope of change for Palestinians",
-      "summary": "Analysts say a new Eisenkot-led Israeli government offers a managed occupation, but little else for Palestinians.",
-      "url": "https://www.aljazeera.com/news/2026/12/7/an-eisenkot-israeli-govt-offers-little-hope-of-change-for-palestinians?traffic_source=rss",
+      "title": "UK house prices rise but market remains subdued, says Lloyds",
+      "summary": "First rise in prices since June belies fact prices are lower than a year ago with a sluggish market forecast into 2027 The UK housing market returned to growth in November, after four consecutive months of falling prices, but is expected to remain “subdued” into next year, according to the lender Lloyds. House prices nudged up by 0.2% in November compared with the month before, Lloyds found, with the average property price now standing at £297,055. Continue reading...",
+      "url": "https://www.theguardian.com/money/2026/dec/07/uk-housing-market-returns-to-growth-but-house-prices-remain-subdued-says-lloyds",
+      "source": "The Guardian",
+      "published": "2026-12-07T08:10:28+00:00",
+      "image": "https://i.guim.co.uk/img/media/f56346c6848eb430025c1560dea036bda93e918d/467_0_4376_3501/master/4376.jpg?width=140&quality=85&auto=format&fit=max&s=3912e67651e55000a02e5fe9d9756538"
+    },
+    {
+      "title": "US military attacks LPG tanker in Gulf of Oman",
+      "summary": "The US says it ‘disabled’ a ship in the Gulf of Oman.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-military-attacks-lpg-tanker-in-gulf-of-oman?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-07T07:47:59+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261125__D8KZ93E__v1__HighRes__IsraelPoliticsParliament-1796287566.jpg?resize=1920%2C1440"
+      "published": "2026-12-07T08:07:35+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796630826.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Zelensky warns UK that Russia 'hates you'",
@@ -42,15 +50,11 @@
       "source": "BBC",
       "published": "2026-12-07T07:41:57+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7ba/live/7405ab90-f1fb-11f1-b9ff-8defe6d40c34.jpg"
-    },
-    {
-      "title": "Man charged with murdering partner, 23, in Brisbane CBD was subject to domestic violence order",
-      "summary": "Queensland police allege man, 22, fled scene before crashing car and injuring a second woman on Sunday morning Get our breaking news email , free app or daily news podcast A 22-year-old man charged with murdering his 23-year-old partner in Brisbane on Sunday was subject to a domestic violence protection order, police say. He is alleged to have then injured a 56-year-old woman in a car crash while attempting to flee the scene. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/07/23-year-old-woman-allegedly-beaten-to-death-by-partner-brisbane-cbd-ntwnfb",
-      "source": "The Guardian",
-      "published": "2026-12-07T07:20:56+00:00",
-      "image": "https://i.guim.co.uk/img/media/250ac9f6414d08b08c7f2089f564578513e719a0/288_0_5282_4225/master/5282.jpg?width=140&quality=85&auto=format&fit=max&s=3514b5d41ed9dd153ea6f91d7d188695"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
