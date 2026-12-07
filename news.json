@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T20:15:31.590481+00:00",
+  "updated_at": "2026-12-07T20:30:34.363493+00:00",
   "national": [
     {
       "title": "Menko Sugiono Tekankan Peran Cendekiawan Kawal Pembangunan Nasional",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
-      "title": "What we know about New York subway killing of chef Liang Jie Cai",
-      "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+      "title": "White House uses $300m in settlement funds for Trump's DC projects",
+      "summary": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
+      "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-07T20:04:54+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg"
+      "published": "2026-12-07T20:26:16+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/35c3/live/f12802f0-f276-11f1-99b6-a35a62fa4264.jpg"
     },
     {
-      "title": "‘Senseless violence’: outrage builds after death of chef beaten in New York subway",
-      "summary": "Zohran Mamdani says he successfully asked Trump for travel visas for the family of slain Chinese chef Jie Cai Liang With outrage building in New York City over the death of Jie Cai “Jacky” Liang who was brutally beaten in a subway station, Zohran Mamdani on Sunday said he had successfully asked Donald Trump for travel visas for the family of the slain Chinese chef. A social media post from the New York City mayor said he was “grateful” that the US president had granted that request and one for family members of the eight people who were killed in a recent building collapse in the Flatbush area of Brooklyn. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/07/jie-cai-liang-mamdani-family-visas",
+      "title": "Trump threatens to withdraw troops and halt foreign aid if government funding lapses – US politics live",
+      "summary": "President claims US would ‘not be in a position’ to provide aid to Ukraine if the government shuts down this weekend Sign up for the Breaking News US email Since its founding days, the United States has been a story of growth, welcoming immigrants and expanding frontiers. But a report published last week suggested it may have reached a turning point, with a forecast that the US population is set to decline for only the second time since census records began in 1970. Researchers at the Brookings Institution and the American Enterprise Institute attributed the decline largely to Donald Trump’s policies toward legal and illegal immigration. The Brookings study found a potential drop of 340,000 to 890,000 people this year , and a further 700,000 in 2027 and 2028. The current population of the US is around 342 million. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-07T19:59:22+00:00",
-      "image": "https://i.guim.co.uk/img/media/0b7a278d6fd8a88a7d08f38c118fed0615ffd72c/1010_0_5842_4672/master/5842.jpg?width=140&quality=85&auto=format&fit=max&s=897ae3b6d58d924b79fbae2a7d084089"
+      "published": "2026-12-07T20:18:43+00:00",
+      "image": "https://i.guim.co.uk/img/media/aea52169f8e2fc491cc3e6ab440618affd39878c/0_0_3928_3144/master/3928.jpg?width=140&quality=85&auto=format&fit=max&s=e849678a5e23ec1590ced6ba52877ef1"
     },
     {
-      "title": "Dozens reported killed in second day of clashes in Somalia",
-      "summary": "Heavy fighting in southwestern Somalia has killed at least 20 people, although reports of casualty figures vary widely.",
-      "url": "https://www.aljazeera.com/news/2026/12/7/dozens-reported-killed-in-second-day-of-clashes-in-somalia?traffic_source=rss",
+      "title": "DC lawmakers call on new Democratic governors to withdraw US National Guard",
+      "summary": "Trump relies on mostly Republican governors to support DC deployment, but midterms have brought shift in state leaders.",
+      "url": "https://www.aljazeera.com/news/2026/12/7/dc-lawmakers-call-on-new-democratic-governors-to-withdraw-us-national-guard?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-07T19:13:29+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b16d8ec-1796659436.jpg?resize=1200%2C675"
+      "published": "2026-12-07T20:01:14+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-08-14T211935Z_9900292_RC2CXMA81AIS_RTRMADP_3_USA-TRUMP-GRAND-PRIX-TRUMP-1796671524.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
