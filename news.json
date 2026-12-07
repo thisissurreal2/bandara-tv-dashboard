@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-07T00:30:35.823511+00:00",
+  "updated_at": "2026-12-07T00:45:29.026833+00:00",
   "national": [
     {
-      "title": "Kapolri: Situasi Keamanan di Papua Berangsur Terkendali",
-      "summary": "Kapolri Jenderal Pol Suyudi Ario Seto menyatakan situasi keamanan di Papua berangsur terkendali pascakerusuhan di sejumlah tempat awal Desember ini.",
-      "url": "https://www.cnnindonesia.com/nasional/20261207065150-20-1435684/kapolri-situasi-keamanan-di-papua-berangsur-terkendali",
-      "source": "CNN Indonesia",
-      "published": "2026-12-07T00:19:37+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/03/kapolri-panglima-tni-di-papua-1796304345663_169.jpeg?w=360&q=90"
+      "title": "Lapangan di Jakarta Era Kolonial Eksklusif, Kini Taman Buka 24 Jam untuk Warga",
+      "summary": "Pada zaman kolonial Belanda, ruang terbuka di Jakarta tak selalu terbuka untuk umum. Namun, kini taman-taman di Jakarta sudah dibuka 24 jam untuk warga.",
+      "url": "https://news.detik.com/berita/d-8786355/lapangan-di-jakarta-era-kolonial-eksklusif-kini-taman-buka-24-jam-untuk-warga",
+      "source": "Detik",
+      "published": "2026-12-07T00:36:10+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/06/lapangan-banteng-dulu-dan-sekarang-1796521861391_169.jpeg?w=360&q=90"
     },
     {
-      "title": "⁠Saat Prabowo Unjuk Prestasi 2 Tahun Bukan Abal-abal",
-      "summary": "Presiden Prabowo menilai prestasi pemerintahannya dalam dua tahun nyata dan terukur, menciptakan lebih dari 5 juta lapangan kerja dan fokus perbaikan kebijakan.",
-      "url": "https://news.detik.com/berita/d-8786334/saat-prabowo-unjuk-prestasi-2-tahun-bukan-abal-abal",
-      "source": "Detik",
-      "published": "2026-12-07T00:02:31+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/06/presiden-prabowo-subianto-1796544656987_169.jpeg?w=360&q=90"
+      "title": "Kabakom soal Jokowi Bantah Terlibat Makar: Biarkan Saja, Tunggu Polri",
+      "summary": "Kabakom Syahganda Nainggolan menanggapi bantahan Jokowi terkait penyadapan dan makar. Dia serahkan proses hukum kepada Polri untuk mengumpulkan bukti.",
+      "url": "https://www.cnnindonesia.com/nasional/20261207071738-32-1435690/kabakom-soal-jokowi-bantah-terlibat-makar-biarkan-saja-tunggu-polri",
+      "source": "CNN Indonesia",
+      "published": "2026-12-07T00:30:58+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/10/02/presiden-lantik-syahganda-nainggolan-sebagai-kepala-bakom-1790942977350_169.jpeg?w=360&q=90"
     },
     {
       "title": "Pakistan gagalkan penyanderaan massal di proyek tambang Reko Diq",
@@ -44,7 +44,7 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/20261201_135949-1796466912.jpg?resize=1920%2C1440"
     },
     {
-      "title": "NSW man with possible Ebola to be transported to biocontainment facility for testing",
+      "title": "NSW man with possible Ebola transported to biocontainment facility for testing",
       "summary": "Traveller did not have symptoms on flight home from DR Congo and would not have been infectious at time, authorities say Get our breaking news email , free app or daily news podcast A New South Wales man with a possible Ebola infection will undergo testing at a biocontainment facility in Sydney after returning from the epicentre of a deadly outbreak. The man had recently returned from a work trip to the Democratic Republic of the Congo when he reported “non-specific symptoms for an infection consistent with a number of diseases which could include Ebola, malaria, or typhoid”, NSW Health said. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia",
       "source": "The Guardian",
@@ -52,9 +52,5 @@
       "image": "https://i.guim.co.uk/img/media/ce63ee55602fa5cfeb387bf22cb1d48350fff1e0/1067_0_6748_5401/master/6748.jpg?width=140&quality=85&auto=format&fit=max&s=4d8bec9ccb0f5dc6dfe17b97769eb11d"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
