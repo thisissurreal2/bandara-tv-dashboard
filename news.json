@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T18:15:28.232005+00:00",
+  "updated_at": "2026-12-07T18:30:32.341922+00:00",
   "national": [
     {
       "title": "Baleg DPR dan Pemerintah Rapat Bahas RUU Pemerintahan Aceh, Ini 20 Poin Isinya",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "UK to provide more Storm Shadow missiles to Ukraine, as Zelenskyy meets with Burnham and Prince of Wales – UK politics live",
+      "summary": "Ukrainian president warned Russia wants to ‘destroy’ Britain’s financial markets ahead of his meeting at No 10 Zelenskyy said Ukraine has not let its moral standards slip in the way Russia had during the war. He said: We have not become the dragon in our fight against the dragon. Our drones do not hunt children. It is very important that Britain has taken up the issue of using Russia’s frozen assets to help Ukraine defend itself against Russia’s war. Please remember, it’s Ukraine that now stands in the way of those killers who don’t care whose life they destroy, who don’t care whether there is a child beneath their drone or not. Continue reading...",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
+      "source": "The Guardian",
+      "published": "2026-12-07T18:12:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/2d9ddc5043d966732c341275cd04a2db4aa3944c/1006_1190_4958_3966/master/4958.jpg?width=140&quality=85&auto=format&fit=max&s=94261db1fdc574634132dff4d87811e6"
+    },
+    {
       "title": "Gadi Eisenkot’s poisoned chalice",
       "summary": "Israeli PM-in-waiting inherits a fragile coalition, deeply divided society and a country embroiled in regional conflict.",
       "url": "https://www.aljazeera.com/news/2026/12/7/gadi-eisenkots-poisoned-chalice?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-07T18:02:04+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26300857503629-1796636118.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Elon Musk’s Tesla and SpaceX end merger talks",
-      "summary": "Carmaker reveals valuation was a sticking point as it says tech companies were ‘unable to reach agreement’ The billionaire Elon Musk’s Tesla and SpaceX ventures have abruptly abandoned talks about a mooted mega merger that would have created one of the world’s biggest companies. In a filing to the US stock exchange on Monday, Tesla said both companies had been “unable to reach agreement” on the terms of a combination, which Musk had supported. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
-      "source": "The Guardian",
-      "published": "2026-12-07T17:58:43+00:00",
-      "image": "https://i.guim.co.uk/img/media/5ab2cb0916af2221f2996062a3e1b0ff434e3958/917_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=3f159849b7bbe357d76f85f5eb830df0"
     },
     {
       "title": "Nvidia shares fall further as Huang's affair delays financial filing",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc9e/live/fcdb04b0-f255-11f1-a7b6-7f8dac36caa4.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
