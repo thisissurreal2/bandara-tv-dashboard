@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-07T16:00:38.546119+00:00",
+  "updated_at": "2026-12-07T16:10:04.093298+00:00",
   "national": [
+    {
+      "title": "Motif Listyo di Kasus Makar: Pertahankan Jabatan untuk Kepentingan Politik",
+      "summary": "Bareskrim Polri mengungkap motif Jenderal Listyo Sigit dalam kasus dugaan makar, yaitu mempertahankan jabatan untuk kepentingan politik.",
+      "url": "https://news.detik.com/berita/d-8787822/motif-listyo-di-kasus-makar-pertahankan-jabatan-untuk-kepentingan-politik",
+      "source": "Detik",
+      "published": "2026-12-07T15:58:12+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/23/kabareskrim-polri-komjen-asep-safrudin-dalam-jumpa-pers-di-mabes-polri-senin-23112026-rumondangdetik-1795438245832_169.jpeg?w=360&q=90"
+    },
     {
       "title": "FOTO: TPA Sumur Batu Bekasi Tutup Sabtu Minggu dan Dampaknya ke Warga",
       "summary": "Antrean truk pengangkut sampah di Tempat Pembuangan Akhir (TPA) Sumur Batu, Bantargebang, Kota Bekasi, Jawa Barat berdampak ke warga.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-07T15:45:00+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/07/tpa-sumur-batu-kaji-tutup-sabtu-minggu-ini-dampaknya-ke-warga-1796650280390_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Kabareskrim Ungkap Peran Listyo dkk, Singgung Tindakan Ekstra Konstitusional",
-      "summary": "Bareskrim Polri ungkap peran mantan Kapolri Listyo Sigit dalam kasus makar. Ada tindakan bermufakat untuk lakukan tindakan ekstra konstitusional",
-      "url": "https://news.detik.com/berita/d-8787815/kabareskrim-ungkap-peran-listyo-dkk-singgung-tindakan-ekstra-konstitusional",
-      "source": "Detik",
-      "published": "2026-12-07T15:40:59+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/07/penampakan-puluhan-senpi-barbuk-kasus-makar-listyo-sigit-dkk-1796654713505_169.jpeg?w=360&q=90"
     },
     {
       "title": "MPR siapkan 3 skenario pemilihan wapres yang bisa hingga tengah malam",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b147/live/ee7d19f0-f244-11f1-99b6-a35a62fa4264.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
