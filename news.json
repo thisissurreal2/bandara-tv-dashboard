@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-08T10:30:33.777916+00:00",
+  "updated_at": "2026-12-08T10:45:27.348164+00:00",
   "national": [
     {
-      "title": "Sumur Bor di Bangkalan Semburkan Api, 13 Hari Belum Padam",
-      "summary": "Sumur bor di Dusun Timur Leke, Bangkalan, menyemburkan api setinggi 15 meter selama 13 hari. BPBD menetapkan area steril untuk warga.",
-      "url": "https://www.cnnindonesia.com/nasional/20261208171303-20-1436436/sumur-bor-di-bangkalan-semburkan-api-13-hari-belum-padam",
+      "title": "FOTO: Sumber Energi Alternatif dari Limbah Ranting Kayu",
+      "summary": "Inovasi ini menjadi upaya memanfaatkan limbah pohon agar memiliki nilai guna sebagai bahan bakar biomassa.",
+      "url": "https://www.cnnindonesia.com/nasional/20261208170229-22-1436414/foto-sumber-energi-alternatif-dari-limbah-ranting-kayu",
       "source": "CNN Indonesia",
-      "published": "2026-12-08T10:22:32+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/08/sumur-bor-bangkalan-semburkan-api-15-meter-1796723726918_169.jpeg?w=360&q=90"
+      "published": "2026-12-08T10:39:17+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/08/sumber-energi-alternatif-dari-limbah-ranting-kayu-1796719846915_169.jpeg?w=360&q=90"
     },
     {
       "title": "Inovasi Ngawi Hadapi Efisiensi TKD, Permudah Investasi dan Perkuat PAD",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "FTSE 100 hits new all-time high; AI demand drives China trade surplus to record – business live",
+      "summary": "Rolling coverage of the latest economic and financial news AI is raising concerns over digital security: tell us how you are responding Other European stock indices are also higher this morning, lifting the pan-European Stoxx 600 up 0.45%. Dan Coatsworth, head of markets at AJ Bell , says European and Asian markets have a spring in their step: “This suggests investors are embracing the festive spirit and not dwelling on the multitude of concerns around AI that have dogged the tech sector in recent months. Whether this positivity is sustained remains an unknown, particularly as futures prices imply another bad day on Wall Street. “The FTSE 100 enjoyed broad-based gains, with consumer-facing stocks being the exception. British American Tobacco fell on a disappointing update, while supermarkets fell after Worldpanel data implied sluggish sales volumes in the lead up to Christmas. The prospect of a sharp rise in energy prices next month is likely to be weighing on consumers’ minds and they might be tightening their purse strings in advance. Continue reading...",
+      "url": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
+      "source": "The Guardian",
+      "published": "2026-12-08T10:29:11+00:00",
+      "image": "https://i.guim.co.uk/img/media/d94b469c1981cebf947e7879da7b35be43372d0b/0_0_4873_3899/master/4873.jpg?width=140&quality=85&auto=format&fit=max&s=b44a4fd6525d6b8dbe3db3b4ba89b527"
+    },
+    {
       "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
       "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
       "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-08T10:21:37+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg"
-    },
-    {
-      "title": "FTSE 100 hits new all-time high; AI demand drives China trade surplus to record – business live",
-      "summary": "Rolling coverage of the latest economic and financial news AI is raising concerns over digital security: tell us how you are responding Other European stock indices are also higher this morning, lifting the pan-European Stoxx 600 up 0.45%. Dan Coatsworth, head of markets at AJ Bell , says European and Asian markets have a spring in their step: “This suggests investors are embracing the festive spirit and not dwelling on the multitude of concerns around AI that have dogged the tech sector in recent months. Whether this positivity is sustained remains an unknown, particularly as futures prices imply another bad day on Wall Street. “The FTSE 100 enjoyed broad-based gains, with consumer-facing stocks being the exception. British American Tobacco fell on a disappointing update, while supermarkets fell after Worldpanel data implied sluggish sales volumes in the lead up to Christmas. The prospect of a sharp rise in energy prices next month is likely to be weighing on consumers’ minds and they might be tightening their purse strings in advance. Continue reading...",
-      "url": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
-      "source": "The Guardian",
-      "published": "2026-12-08T10:16:03+00:00",
-      "image": "https://i.guim.co.uk/img/media/d94b469c1981cebf947e7879da7b35be43372d0b/0_0_4873_3899/master/4873.jpg?width=140&quality=85&auto=format&fit=max&s=b44a4fd6525d6b8dbe3db3b4ba89b527"
     },
     {
       "title": "Bangladesh and India face a Ganges dilemma as water treaty nears expiry",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-05-04T123303Z_350500428_RC2C2LA53QNT_RTRMADP_3_BANGLADESH-DAILYLIFE-1796717792.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: TimeoutError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
