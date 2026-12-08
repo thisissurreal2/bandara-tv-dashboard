@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T17:15:23.926930+00:00",
+  "updated_at": "2026-12-08T17:30:35.273756+00:00",
   "national": [
     {
       "title": "Remaja di Jakbar Diduga Diperkosa Ayah Tirinya Usai Ibunya Meninggal",
@@ -28,32 +28,32 @@
   ],
   "international": [
     {
-      "title": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
-      "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
-      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+      "summary": "Miller, best known for his works like Sin City and 300, died from atherosclerotic cardiovascular disease, his family said in a statement.",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-08T17:10:12+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae53/live/60069990-f329-11f1-be71-e7f20e05de79.jpg"
+      "published": "2026-12-08T17:28:31+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b10c/live/e6059ea0-f32a-11f1-be71-e7f20e05de79.jpg"
     },
     {
-      "title": "Alexandria Ocasio-Cortez Senate run welcomed by Mamdani and El-Sayed – US politics live",
-      "summary": "New York congresswoman makes announcement days after Senate majority leader says he will stand down at next election Alexandria Ocasio-Cortez announces run for US Senate in 2028 Sign up for the Breaking News US email One quick note, as we continue to bring you the latest on Alexandria Ocasio-Cortez’s announcement to run for US Senate in 2028. Progressive strategist Adam Wren points to what this could mean for the age profile of the 2028 field. At 37, Ocasio-Cortez was the youngest Democrat regularly mentioned as a potential contender. With her attention now focused on another federal office, former transportation secretary Pete Buttigieg , 44, could become the youngest Democrat to mount a second presidential campaign. On the Republican side, vice-president JD Vance , 42, is the youngest of the party’s expected contenders. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
+      "title": "Badenoch hits back at ‘ridiculous’ criticism of her ‘when a woman says no’ consent joke about Labour MPs – UK politics live",
+      "summary": "Conservative leader says ‘I have no apology to make’ after joke made in Commons last night Adults who have sex with children under the age of 16 will face prosecution for rape even if they have consent, under new laws to be introduced in England and Wales. Caroline Davies has the story. At her press conference, Kemi Badenoch also claimed that Andy Burnham had “something to hide” because he had not yet released full details of all the meetings he had with Manchester City when he was mayor of Greater Manchester. What is very suspicious about what’s happened with Manchester City is that the prime minister gave an interview where he said he only had one meeting. And now we know that there are multiple meetings that took place – I believe, up to 14. My view is that there’s only one reason why he would not have said that he had up to 14 meetings, and that is because there is something to hide. Continue reading...",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-08T17:04:41+00:00",
-      "image": "https://i.guim.co.uk/img/media/851279ecb157a53faccedaef660fed2dce323d68/322_0_3001_2402/master/3001.jpg?width=140&quality=85&auto=format&fit=max&s=37075a72e77e409aaecebf093073c0cd"
+      "published": "2026-12-08T17:19:46+00:00",
+      "image": "https://i.guim.co.uk/img/media/3c566cdd7b880eb65434f6c8c5ca13a13835d5b3/220_0_2565_2052/master/2565.jpg?width=140&quality=85&auto=format&fit=max&s=d06ed25591efaee7139b0d1ab2cc90cc"
     },
     {
-      "title": "Ebola outbreak set to worsen in DRC amid ongoing clashes, WHO warns",
-      "summary": "Medical supplies halted for weeks in conflict zones, while fighting exacerbates displacement of healthcare workers.",
-      "url": "https://www.aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns?traffic_source=rss",
+      "title": "AOC announces Senate bid, forgoing campaign for president",
+      "summary": "US House Representative and progressive leader Alexandria Ocasio-Cortez says she’ll run for Senate in 2028.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/aoc-announces-senate-bid-forgoing-campaign-for-president?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-08T16:53:12+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b18252d-1796744493.jpg?resize=1920%2C1440"
+      "published": "2026-12-08T17:18:57+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796750288.jpg?resize=1920%2C1080&quality=80"
     }
   ],
   "feed_warnings": [
-    "Detik: URLError",
+    "Detik: TimeoutError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
