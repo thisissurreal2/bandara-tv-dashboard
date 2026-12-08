@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-08T22:15:27.122980+00:00",
+  "updated_at": "2026-12-08T22:30:34.791529+00:00",
   "national": [
+    {
+      "title": "DPR Target Sahkan UU Perlindungan dan Sistem Peradilan Anak Awal 2027",
+      "summary": "Ketua DPR Puan Maharani menyatakan RUU Perlindungan Anak dan RUU Sistem Peradilan Anak akan disahkan awal 2027, menunggu mekanisme sidang berikutnya.",
+      "url": "https://www.cnnindonesia.com/nasional/20261208210942-20-1436522/dpr-target-sahkan-uu-perlindungan-dan-sistem-peradilan-anak-awal-2027",
+      "source": "CNN Indonesia",
+      "published": "2026-12-08T22:15:06+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/10/rapat-paripurna-pembukaan-masa-sidang-1794294204936_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Berkas Perkara Lengkap, Tersangka Pembunuh Silva Segera Disidang",
       "summary": "Berkas perkara kematian siswi SMAN 7 Malang, Silva Nur Intania, dinyatakan lengkap. Empat anak berhadapan dengan hukum segera disidang.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-08T21:22:17+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/03/kabid-humas-polda-jatim-kombes-pol-jules-abraham-abast-1796273063539_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Inisiasi RUU Perbukuan, Willy Aditya Dorong Pajak Buku Dihapus",
-      "summary": "Ketua Komisi XIII DPR, Willy Adity, menginisiasi revisi Undang-undang Sistem Perbukuan untuk mengatasi sejumlah masalah dalam ekosistem dan industri perbukuan.",
-      "url": "https://www.cnnindonesia.com/nasional/20261208202742-32-1436512/inisiasi-ruu-perbukuan-willy-aditya-dorong-pajak-buku-dihapus",
-      "source": "CNN Indonesia",
-      "published": "2026-12-08T21:15:14+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2023/07/27/politikus-partai-nasdem-willy-aditya-2_169.jpeg?w=360&q=90"
     },
     {
       "title": "Pemerintah siapkan empat strategi kejar pertumbuhan ekonomi 6 persen",
@@ -28,7 +28,15 @@
   ],
   "international": [
     {
-      "title": "Woolworths customers refunded for online orders amid second cyber-attack this month",
+      "title": "Who’s the CEO allegedly working to divert Nvidia AI chips to China?",
+      "summary": "The indictment alleges that Megaspeed, a company formerly led by Alice Huang, helped divert Nvidia technology to China.",
+      "url": "https://www.aljazeera.com/news/2026/12/8/whos-the-ceo-allegedly-working-to-divert-nvidia-ai-chips-to-china?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-08T22:18:21+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1870af-1796763823.jpg?resize=1920%2C1440"
+    },
+    {
+      "title": "Woolworths customers refunded for online orders amid second cyber-attack in a week",
       "summary": "Home delivery and direct to boot services suspended as grocer giant ‘rapidly’ investigates hack Woolworths’ website and apps remain offline and customers are being refunded for their online orders after the grocery giant reported a second cyber-attack this month. Woolworths on Wednesday assured customers they could still make purchases in-person as all stores remained open and its Everyday Rewards service was still operational after the breach, which it first reported on Tuesday. Continue reading...",
       "url": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month",
       "source": "The Guardian",
@@ -42,14 +50,6 @@
       "source": "BBC",
       "published": "2026-12-08T21:42:10+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg"
-    },
-    {
-      "title": "Beijing residents react to NYC subway killing of Chinese immigrant",
-      "summary": "Residents in Beijing expressed concerns about discrimination in the US after a Chinese immigrant was beaten to death.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-08T21:27:41+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796764999.jpg?resize=1920%2C1080&quality=80"
     }
   ],
   "feed_warnings": [
