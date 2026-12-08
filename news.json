@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T22:00:38.407897+00:00",
+  "updated_at": "2026-12-08T22:15:27.122980+00:00",
   "national": [
     {
       "title": "Berkas Perkara Lengkap, Tersangka Pembunuh Silva Segera Disidang",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Woolworths customers refunded for online orders amid second cyber-attack this month",
+      "summary": "Home delivery and direct to boot services suspended as grocer giant ‘rapidly’ investigates hack Woolworths’ website and apps remain offline and customers are being refunded for their online orders after the grocery giant reported a second cyber-attack this month. Woolworths on Wednesday assured customers they could still make purchases in-person as all stores remained open and its Everyday Rewards service was still operational after the breach, which it first reported on Tuesday. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month",
+      "source": "The Guardian",
+      "published": "2026-12-08T21:58:33+00:00",
+      "image": "https://i.guim.co.uk/img/media/b6b0a4b2d23026a7ef100c6eeb2a4576e1746d75/443_0_4425_3541/master/4425.jpg?width=140&quality=85&auto=format&fit=max&s=56ae1ccec03ba7558aacdabbe7708cc8"
+    },
+    {
       "title": "What we know about New York subway killing of chef Liang Jie Cai",
       "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
       "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
@@ -36,15 +44,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg"
     },
     {
-      "title": "Fourteen sailors took their lives during Iran war, raising questions about war management",
-      "summary": "Another 124 sailors assigned to carrier groups have attempted suicide in the same period Fourteen sailors took their lives while deployed during the months of the Iran conflict this year, raising questions about whether the strain of increased operational tempo contributed to mental health crises aboard ship. The office of Hung Cao, the acting navy secretary, provided the fatality figures to the US senator Tammy Duckworth’s office after he faced questions about sailor suicide attempts during his confirmation hearing to serve in the role permanently. Lawmakers have cited the prevalence of mental health issues aboard the USS Abraham Lincoln as a sign of mismanagement of the war. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/08/iran-war-navy-suicides",
-      "source": "The Guardian",
-      "published": "2026-12-08T21:41:20+00:00",
-      "image": "https://i.guim.co.uk/img/media/dafb032915fb96312424078df8a64a2241309d41/318_0_3165_2533/master/3165.jpg?width=140&quality=85&auto=format&fit=max&s=9310582d86fd2e216287fd9dc40a2296"
-    },
-    {
-      "title": "Beijing residents react to NYC Subway killing of Chinese immigrant",
+      "title": "Beijing residents react to NYC subway killing of Chinese immigrant",
       "summary": "Residents in Beijing expressed concerns about discrimination in the US after a Chinese immigrant was beaten to death.",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss",
       "source": "Al Jazeera",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796764999.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
