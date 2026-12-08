@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-12-08T11:15:38.327719+00:00",
+  "updated_at": "2026-12-08T11:30:40.441124+00:00",
   "national": [
     {
-      "title": "Ada Demo di Depan Kantor PBB, Lalin Sekitar HI Macet",
-      "summary": "Lalu lintas (lalin) di Jalan MH Thamrin, Jakarta Pusat, macet pada sore hari ini karena ada demonstrasi.",
-      "url": "https://news.detik.com/berita/d-8789009/ada-demo-di-depan-kantor-pbb-lalin-sekitar-hi-macet",
+      "title": "Andre Rosiade Minta Mendagri Tegur 2 Kepala Daerah soal Penanganan Pengungsi",
+      "summary": "Andre Rosiade kritik Gubernur Papua Pegunungan dan Bupati Jayawijaya terkait penanganan pengungsi kerusuhan. Ia menilai penanganan pengungsi tak optimal.",
+      "url": "https://news.detik.com/berita/d-8789057/andre-rosiade-minta-mendagri-tegur-2-kepala-daerah-soal-penanganan-pengungsi",
       "source": "Detik",
-      "published": "2026-12-08T11:05:04+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2020/11/02/melihat-lagi-potret-kendaraan-mengular-di-puncak-arus-balik-liburan-5_169.jpeg?w=360&q=90"
+      "published": "2026-12-08T11:28:31+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/08/andre-rosiade-terima-perantau-minang-dari-papua-di-padang-1796720087396_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Pramono Ingin Sekolah Lansia Ada di Seluruh Kelurahan di Jakarta",
+      "summary": "Gubernur DKI Jakarta Pramono Anung ingin program Sekolah Lansia hadir di 267 kelurahan di Jakarta.",
+      "url": "https://www.cnnindonesia.com/nasional/20261208180122-20-1436460/pramono-ingin-sekolah-lansia-ada-di-seluruh-kelurahan-di-jakarta",
+      "source": "CNN Indonesia",
+      "published": "2026-12-08T11:24:10+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/08/wisuda-sekolah-lansia-dki-jakarta-1796726854713_169.jpeg?w=360&q=90"
     },
     {
       "title": "Destry sebut rupiah masih undervalued, BI terus jaga stabilitas",
@@ -16,40 +24,32 @@
       "source": "ANTARA",
       "published": "2026-12-08T10:56:53+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/08/1000046744.jpg"
-    },
-    {
-      "title": "Longsor di Samosir, Jalan Penghubung Dua Dusun Terputus",
-      "summary": "Hujan dengan intensitas tinggi yang mengguyur wilayah Kabupaten Samosir, Sumatera Utara, mengakibatkan longsor dan memutus akses jalan penghubung antar dusun.",
-      "url": "https://www.cnnindonesia.com/nasional/20261208174150-20-1436453/longsor-di-samosir-jalan-penghubung-dua-dusun-terputus",
-      "source": "CNN Indonesia",
-      "published": "2026-12-08T10:46:16+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/01/longsor-putuskan-jalan-di-kabupaten-tasikmalaya-1796116513280_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
     {
-      "title": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
-      "summary": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+      "summary": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
+      "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-08T11:06:42+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9150/live/353a5380-f2ea-11f1-9540-23dedee026a3.jpg"
+      "published": "2026-12-08T11:17:32+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7679/live/184bad30-f2d3-11f1-ab99-9f04c3706548.jpg"
     },
     {
-      "title": "No decision in first round of voting in Saxony-Anhalt as Germany’s far-right AfD bids for state government – Europe live",
-      "summary": "Ulrich Siegmund narrowly misses required majority in first vote for new state premier but AfD confident for second vote Far-right AfD on verge of governing first German state as vote for premier looms Berlin correspondent As well as the protests taking place outside the parliament building in Magdeburg, there have been disturbances inside the chamber, with a member of the far-left Die Linke party producing a loudspeaker from a black briefcase, with which he started shouting into the room. The items were immediately confiscated from him. Continue reading...",
+      "title": "Second round of voting begins in Saxony-Anhalt as Germany’s far-right AfD bids for state government – Europe live",
+      "summary": "AfD’s Ulrich Siegmund narrowly misses majority in first vote for new state premier but party says they are confident as second round begins Berlin correspondent As well as the protests taking place outside the parliament building in Magdeburg, there have been disturbances inside the chamber, with a member of the far-left Die Linke party producing a loudspeaker from a black briefcase, with which he started shouting into the room. The items were immediately confiscated from him. Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-08T10:59:48+00:00",
+      "published": "2026-12-08T11:14:56+00:00",
       "image": "https://i.guim.co.uk/img/media/1957c51d1589629b276759c9f78cb3f08d87e247/410_0_3340_2672/master/3340.jpg?width=140&quality=85&auto=format&fit=max&s=02c7e87a142f692d7c73c1e85293b416"
     },
     {
-      "title": "How Israel’s ultra-Orthodox parties hold spotlight in new government",
-      "summary": "Israel’s ultra-Orthodox United Torah Judaism party is in talks with Gadi Eisenkot to join his government.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/how-israels-ultra-orthodox-parties-hold-spotlight-in-new-government?traffic_source=rss",
+      "title": "South Africa, Ukraine, UN: Who’s not on Trump’s G20 invite list?",
+      "summary": "Experts say the move shines a light on Trump's ‘unilateral approach to world politics’.",
+      "url": "https://www.aljazeera.com/news/2026/12/8/south-africa-ukraine-un-whos-not-on-trumps-g20-invite-list?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-08T10:35:51+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796725979.jpg?resize=1920%2C1080&quality=80"
+      "published": "2026-12-08T11:13:54+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2025/10/13270822-1761651156.jpg?resize=1200%2C675"
     }
   ],
   "feed_warnings": []
