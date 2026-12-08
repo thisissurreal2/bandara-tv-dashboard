@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T15:00:45.008982+00:00",
+  "updated_at": "2026-12-08T15:15:29.941390+00:00",
   "national": [
     {
       "title": "Kemensos Raih Penghargaan Kualifikasi Informatif dalam Anugerah KIP 2026",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
+      "title": "Alexandria Ocasio-Cortez says she will run for Chuck Schumer’s Senate seat in 2028 – US politics live",
+      "summary": "New York congresswoman makes announcement days after Senate majority leader says he will stand down at next election Alexandria Ocasio-Cortez announces run for US Senate in 2028 Sign up for the Breaking News US email One quick note, as we continue to bring you the latest on Alexandria Ocasio-Cortez’s announcement to run for US Senate in 2028. Progressive strategist Adam Wren points to what this could mean for the age profile of the 2028 field. At 37, Ocasio-Cortez was the youngest Democrat regularly mentioned as a potential contender. With her attention now focused on another federal office, former transportation secretary Pete Buttigieg , 44, could become the youngest Democrat to mount a second presidential campaign. On the Republican side, vice-president JD Vance , 42, is the youngest of the party’s expected contenders. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
+      "source": "The Guardian",
+      "published": "2026-12-08T15:01:15+00:00",
+      "image": "https://i.guim.co.uk/img/media/851279ecb157a53faccedaef660fed2dce323d68/322_0_3001_2402/master/3001.jpg?width=140&quality=85&auto=format&fit=max&s=37075a72e77e409aaecebf093073c0cd"
+    },
+    {
+      "title": "UN Security Council demands end to attacks on hospitals in war",
+      "summary": "The US and Russia abstain as 13 council members back a resolution condemning attacks on medical workers.",
+      "url": "https://www.aljazeera.com/news/2026/12/8/un-security-council-demands-end-to-attacks-on-hospitals-in-war?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-08T15:00:12+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b180bff65-1796738047.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "Far right takes power in German state for first time since World War Two",
       "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
       "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-08T15:00:06+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23b4/live/267ecbb0-f316-11f1-88b9-059a8c8889e3.jpg"
-    },
-    {
-      "title": "Is virtue today about being good or looking good?",
-      "summary": "Is virtue today about being good or looking good?",
-      "url": "https://www.aljazeera.com/video/doha-debates/2026/12/8/is-virtue-today-about-being-good-or-looking-good?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-08T14:46:25+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Copy-of-AJ_TH_PUBLIC_VIRTUE_THUMB_HORIZ-1796740481.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Catalan writers up in arms over Barcelona bursary for authors using Spanish",
-      "summary": "Literary union accuses council leaders of ‘excluding authors who write in the city’s own language’ Catalan writers are protesting against a council bursary that supports Latin American authors writing about Barcelona in Spanish. Piedad Bonnett, a Colombian poet and novelist, was awarded a €20,000 (£16,700) share of the €80,000 fund this week to set down her impressions of the Catalan capital. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/08/catalan-writers-up-in-arms-over-barcelona-bursary-for-authors-using-spanish",
-      "source": "The Guardian",
-      "published": "2026-12-08T14:39:37+00:00",
-      "image": "https://i.guim.co.uk/img/media/46d5875202182cf738deda38d8ee161f6edf0aae/472_0_2122_1698/master/2122.jpg?width=140&quality=85&auto=format&fit=max&s=c0a2678b446d350b6da36d0e562ff110"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
