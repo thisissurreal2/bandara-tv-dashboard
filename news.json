@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-08T08:15:29.538423+00:00",
+  "updated_at": "2026-12-08T08:30:35.731077+00:00",
   "national": [
     {
-      "title": "DPR Sahkan RUU Statistik Jadi Undang-undang",
-      "summary": "DPR sahkan RUU Statistik menjadi undang-undang. RUU ini menggantikan UU lama, mengatur sistem statistik nasional, dan meningkatkan koordinasi data.",
-      "url": "https://www.cnnindonesia.com/nasional/20261208150004-32-1436347/dpr-sahkan-ruu-statistik-jadi-undang-undang",
+      "title": "20 Desa Terisolasi Akibat Banjir Bandang dan Longsor Bener Meriah Aceh",
+      "summary": "Sebanyak 20 desa di Kabupaten Bener Meriah, Aceh, terisolasi akibat banjir bandang dan tanah longsor yang menerjang sejak Sabtu, 5 Desember 2026.",
+      "url": "https://www.cnnindonesia.com/nasional/20261208151430-20-1436352/20-desa-terisolasi-akibat-banjir-bandang-longsor-bener-meriah-aceh",
       "source": "CNN Indonesia",
-      "published": "2026-12-08T08:13:48+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/11/19/dpr-setujui-ruu-perampasan-aset-menjadi-undang-undang-1795070083813_169.jpeg?w=360&q=90"
+      "published": "2026-12-08T08:27:21+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/06/banjir-bandang-di-kabupaten-bener-meriah-aceh-1796554401171_169.jpeg?w=360&q=90"
     },
     {
       "title": "Puan Minta Komdigi Perketat Pengawasan Konten Buntut Hoaks Picu Ricuh Papua",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "WA’s vandalised King Jarrah lives – but 500-year-old tree’s future in doubt as engineers assess risk of collapse",
+      "summary": "Beloved 36-metre jarrah tree may need to be felled if experts deem structural damage from chainsaw attack too extensive Get our breaking news email , free app or daily news podcast The life of the vandalised 500-year-old King Jarrah remains hanging in the balance as structural engineers determine whether chainsaw wounds have left the 36-metre giant too unstable to remain standing. Western Australian police say they continue to investigate last month’s chainsaw attack on the jarrah tree in Wellington national park, about 150km south of Perth. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/08/was-vandalised-king-jarrah-lives-but-500-year-old-trees-future-in-doubt-as-engineers-assess-risk-of-collapse",
+      "source": "The Guardian",
+      "published": "2026-12-08T08:05:41+00:00",
+      "image": "https://i.guim.co.uk/img/media/29a0d0b33883b1e253cfa86831b3cd77f01765e9/0_591_1080_863/master/1080.jpg?width=140&quality=85&auto=format&fit=max&s=c5d70685162ca1a9fd4e9c5375cb9522"
+    },
+    {
       "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
       "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
       "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
@@ -36,20 +44,12 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg"
     },
     {
-      "title": "Grid operator issues power supply alert in Great Britain for second day in a row",
-      "summary": "Crisis-hit Neso calls on generators to make more capacity available on Tuesday, in sixth warning in a fortnight Business live – latest updates Great Britain faces an electricity squeeze for the second day in a row on Tuesday, the grid operator has warned, calling on generators to make more capacity available. The National Energy System Operator (Neso) said on Monday night that it faced a “shortfall” of 2,632 megawatts (MW) in its electricity supply margins from 7am until noon on Tuesday, and asked generators to provide more electricity to meet peak demand. On Tuesday morning, it reduced the shortfall to 700MW. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/08/grid-operator-neso-power-supply-alert-great-britain",
-      "source": "The Guardian",
-      "published": "2026-12-08T07:57:57+00:00",
-      "image": "https://i.guim.co.uk/img/media/913ed042f239516bf1ac4a9b68ee2abaa8d381a4/936_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=fd24307ec47d63fa87a8c6195905d316"
-    },
-    {
-      "title": "Indonesia evacuates more than 3,600 from riot-hit city in Papua",
-      "summary": "More than 60 people were killed when student protests turned violent last week.",
-      "url": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua?traffic_source=rss",
+      "title": "Afghanistan says at least three soldiers killed in Pakistani strike",
+      "summary": "A Pakistani air strike in Afghanistan’s Nimroz province on Monday has killed at least three soldiers, Kabul says.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/afghanistan-says-at-least-three-soldiers-killed-in-pakistani-strike?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-08T07:51:31+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b102e954f1a-1796222613.jpg?resize=1920%2C1440"
+      "published": "2026-12-08T08:00:47+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/8_12_Afghanistan_Pakistan-air-strike-killed-three-soldiers_WIDE-THUMB-1796716823.jpg?resize=1920%2C1080&quality=80"
     }
   ],
   "feed_warnings": [
