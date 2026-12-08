@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-08T01:00:43.574329+00:00",
+  "updated_at": "2026-12-08T01:15:28.129004+00:00",
   "national": [
+    {
+      "title": "Pramono Janjikan DKI Dukung Pendidikan Bocah Pinggir Rel Jago English",
+      "summary": "Gubernur DKI Jakarta Pramono Anung dukung pendidikan Fahry, bocah viral berbahasa Inggris. Fahry berencana lanjut ke SMK dan kuliah ke luar negeri.",
+      "url": "https://www.cnnindonesia.com/nasional/20261208071414-20-1436105/dki-akan-dukung-fahry-bocah-pinggir-rel-jago-english-sampai-kuliah",
+      "source": "CNN Indonesia",
+      "published": "2026-12-08T01:02:36+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/07/al-fahry-wahyu-pratama-1796629202319_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Barbuk Kasus Makar Listyo dkk, 86 Senpi hingga Uang Miliaran",
       "summary": "Bareskrim Polri menggeledah dan melakukan olah tempat kejadian perkara (TKP) di 42 lokasi terkait kasus dugaan tindak pidana makar.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-08T00:58:00+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/07/detik-pagi-barbuk-kasus-makar-listyo-dkk-86-senpi-hingga-uang-miliaran-1796656186004_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Kabareskrim soal Peluang Periksa Jokowi Kasus Makar: Selama Ada Bukti",
-      "summary": "Kabareskrim membuka peluang memeriksa Presiden ke-7 RI Joko Widodo terkait kasus dugaan makar terhadap Prabowo apabila penyidik menemukan bukti dan petunjuk.",
-      "url": "https://www.cnnindonesia.com/nasional/20261208072146-12-1436106/kabareskrim-soal-peluang-periksa-jokowi-kasus-makar-selama-ada-bukti",
-      "source": "CNN Indonesia",
-      "published": "2026-12-08T00:43:39+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/02/11/jokowi-diperiksa-kembali-di-polresta-surakarta-1770800845403_169.jpeg?w=360&q=90"
     },
     {
       "title": "RI mulai perundingan CEPA dengan Uruguay untuk tembus Amerika latin",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Blue Mountains crash: Boy dies and teenage girl critical as woman rescued after car plunges off cliff",
-      "summary": "A 14-year-old boy managed to climb up the cliff to call for help at Hawkesbury Heights, while woman airlifted to hospital Get our breaking news email , free app or daily news podcast A nine-year-old boy has died while another three children were injured – one critically – and a woman had to be rescued from the wreckage after a car drove over a cliff in the Blue Mountains on Monday afternoon. New South Wales police said emergency services were called to the nearby lookout on Hawkesbury Road, Hawkesbury Heights, at 4pm after reports a hatchback had driven over a cliff and crashed about 50m down an embankment. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/07/child-dead-after-car-plunges-over-blue-mountains-cliff-west-of-sydney",
+      "title": "Nvidia’s $25m donation to White House ballroom ‘bears every hallmark of a pay-to-play scheme’, Democratic senator says - live",
+      "summary": "Connecticut senator Richard Blumenthal said on Monday that records show Nvidia boosted its donation just weeks before the president agreed to let the company sell advanced AI chips to China Sign up for the Breaking News US email Since its founding days, the United States has been a story of growth, welcoming immigrants and expanding frontiers. But a report published last week suggested it may have reached a turning point, with a forecast that the US population is set to decline for only the second time since census records began in 1970. Researchers at the Brookings Institution and the American Enterprise Institute attributed the decline largely to Donald Trump’s policies toward legal and illegal immigration. The Brookings study found a potential drop of 340,000 to 890,000 people this year , and a further 700,000 in 2027 and 2028. The current population of the US is around 342 million. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-08T00:43:15+00:00",
-      "image": "https://i.guim.co.uk/img/media/24da6c85f4306b2087b0d2a142c8a008d99f51e9/263_4_1192_954/master/1192.jpg?width=140&quality=85&auto=format&fit=max&s=b3cb8e2ef227676738acfb1f5a9c9bb9"
+      "published": "2026-12-08T00:58:44+00:00",
+      "image": "https://i.guim.co.uk/img/media/2d3832750b4e0b3435ab9c1da113cb94cdd8b8cf/509_0_3290_2633/master/3290.jpg?width=140&quality=85&auto=format&fit=max&s=1f0dacddcf47f9efe77b04e15d8bfcd1"
     },
     {
       "title": "NASA reveals breathtaking first images from Roman Space Telescope",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc9e/live/fcdb04b0-f255-11f1-a7b6-7f8dac36caa4.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
