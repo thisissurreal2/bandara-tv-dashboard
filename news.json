@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-08T07:15:25.516609+00:00",
+  "updated_at": "2026-12-08T07:30:36.725754+00:00",
   "national": [
+    {
+      "title": "Paripurna DPR Resmi Sahkan Daftar 62 RUU Prolegnas Prioritas 2027",
+      "summary": "DPR menetapkan perubahan keenam Prolegnas 2027, menyetujui 6 RUU baru dan 4 RUU usulan pemerintah. Rincian lengkap 62 RUU prioritas juga diungkap.",
+      "url": "https://www.cnnindonesia.com/nasional/20261208133924-32-1436314/paripurna-dpr-resmi-sahkan-daftar-62-ruu-prolegnas-prioritas-2027",
+      "source": "CNN Indonesia",
+      "published": "2026-12-08T07:20:04+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2025/07/03/rapat-paripurna-dpr-ri-1751520937677_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Puan Minta Komdigi Perketat Pengawasan Konten Buntut Hoaks Picu Ricuh Papua",
       "summary": "Ketua DPR Puan Maharani minta Komdigi perketat pengawasan konten digital untuk mencegah kerusuhan di Papua, dengan pendekatan sosial dan kebudayaan.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-08T07:13:24+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/19/undang-undang-perampasan-aset-terkait-tindak-pidana-korupsi-dan-tindak-pidana-lainnya-telah-resmi-disahkan-dpr-ri-hari-ini-leb-1795070271545_43.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Yaqut: Ada Invisible Hand yang Buat Saya Jadi Terdakwa Korupsi Haji",
-      "summary": "Menteri Agama Yaqut Cholil Quomas mengklaim ada yang menjadikannya terdakwa korupsi haji. Ia menolak tuduhan dan meminta pembebasan.",
-      "url": "https://www.cnnindonesia.com/nasional/20261208125601-12-1436255/yaqut-ada-invisible-hand-yang-buat-saya-jadi-terdakwa-korupsi-haji",
-      "source": "CNN Indonesia",
-      "published": "2026-12-08T07:07:09+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/01/yaqut-cholil-qoumas-dituntut-75-tahun-penjara-1796088661168_169.jpeg?w=360&q=90"
     },
     {
       "title": "Pemerintah prediksi mobilitas masyarakat saat Nataru 127,78 juta orang",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2025-10-04T052550Z_382744733_RC2R4HA939I2_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-TRUMP-1796712226_43bf46-1796712286.jpg?resize=1200%2C630&quality=80"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
