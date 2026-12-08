@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-08T09:30:32.861333+00:00",
+  "updated_at": "2026-12-08T09:45:29.071571+00:00",
   "national": [
     {
-      "title": "2 Korban Helikopter Jatuh di Jayawijaya Papua Dievakuasi",
-      "summary": "Tim SAR berhasil evakuasi dua korban dari kecelakaan helikopter di Jayawijaya, Papua. Proses evakuasi terhambat cuaca buruk.",
-      "url": "https://www.cnnindonesia.com/nasional/20261208161645-20-1436382/2-korban-helikopter-jatuh-di-jayawijaya-papua-dievakuasi",
+      "title": "PKB Beri Sinyal Dukung Sugiono sebagai Wakil Presiden",
+      "summary": "Gerbong dukungan terhadap Sugiono dalam pemilihan wapres di MPR, bertambah. Kali ini, sinyal dukungan datang dari PKB.",
+      "url": "https://www.cnnindonesia.com/nasional/20261208162801-32-1436392/pkb-beri-sinyal-dukung-sugiono-sebagai-wakil-presiden",
       "source": "CNN Indonesia",
-      "published": "2026-12-08T09:26:52+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/08/heli-bawa-5-penumpang-jatuh-usai-baling-baling-kena-pohon-di-jayawijaya-1796715409398_169.jpeg?w=360&q=90"
+      "published": "2026-12-08T09:42:00+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2019/12/13/a9b2b171-805e-4192-9123-c79a2438fe00_169.jpeg?w=360&q=90"
     },
     {
       "title": "Program Poliran, Polres Lampung Utara Pantau Seleksi Pekerja Gudang Minimarket",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
-      "title": "Germany facing watershed as far-right AfD nears real power for first time",
+      "title": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
       "summary": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.",
       "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-08T09:19:17+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c3c8/live/831acff0-f2de-11f1-99a1-253766e7ad8b.jpg"
+      "published": "2026-12-08T09:33:08+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9150/live/353a5380-f2ea-11f1-9540-23dedee026a3.jpg"
     },
     {
-      "title": "Germany’s AfD bids for first far-right state government since second world war – Europe live",
-      "summary": "Saxony-Anhalt votes for a new state premier following record victory for party in September Far-right AfD on verge of governing first German state as vote for premier looms Berlin correspondent As well as the protests taking place outside the parliament building in Magdeburg, there have been disturbances inside the chamber, with a member of the far-left Die Linke party producing a loudspeaker from a black briefcase, with which he started shouting into the room. The items were immediately confiscated from him. Continue reading...",
+      "title": "No decision in first round of voting in Saxony-Anhalt as Germany’s AfD bids for state government – Europe live",
+      "summary": "AfD’s Ulrich Siegmund narrowly misses required majority in first vote for new state premier Far-right AfD on verge of governing first German state as vote for premier looms Berlin correspondent As well as the protests taking place outside the parliament building in Magdeburg, there have been disturbances inside the chamber, with a member of the far-left Die Linke party producing a loudspeaker from a black briefcase, with which he started shouting into the room. The items were immediately confiscated from him. Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-08T09:18:56+00:00",
+      "published": "2026-12-08T09:33:02+00:00",
       "image": "https://i.guim.co.uk/img/media/1957c51d1589629b276759c9f78cb3f08d87e247/410_0_3340_2672/master/3340.jpg?width=140&quality=85&auto=format&fit=max&s=02c7e87a142f692d7c73c1e85293b416"
     },
     {
-      "title": "The Gambia shows why Africa must change more than its presidents",
-      "summary": "Barrow’s re-election exposes the dangers of democratic transitions that leave authoritarian power structures intact.",
-      "url": "https://www.aljazeera.com/opinions/2026/12/8/the-gambia-shows-why-africa-must-change-more-than-its-presidents?traffic_source=rss",
+      "title": "Could AI unlock your digital secrets? What’s at stake",
+      "summary": "Recent AI-assisted discoveries have raised questions about how secure your data could be in the future.",
+      "url": "https://www.aljazeera.com/features/2026/12/8/could-ai-unlock-your-digital-secrets-whats-at-stake?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-08T08:37:24+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b17c16a29e0-1796718954.jpg?resize=1920%2C1440"
+      "published": "2026-12-08T09:23:03+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b17b6e3-1796716259.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
