@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T19:15:28.385923+00:00",
+  "updated_at": "2026-12-08T19:30:34.165179+00:00",
   "national": [
     {
       "title": "Mendes Sebut Stunting Masih Tinggi di Indonesia Timur, Tersebar di 26 Kabupaten",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
-      "title": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – US politics live",
-      "summary": "Gavin Newsom, Zohran Mamdani and Abdul El-Sayed among Democrats welcoming New York congresswoman’s announcement Alexandria Ocasio-Cortez announces run for US Senate in 2028 Sign up for the Breaking News US email One quick note, as we continue to bring you the latest on Alexandria Ocasio-Cortez’s announcement to run for US Senate in 2028. Progressive strategist Adam Wren points to what this could mean for the age profile of the 2028 field. At 37, Ocasio-Cortez was the youngest Democrat regularly mentioned as a potential contender. With her attention now focused on another federal office, former transportation secretary Pete Buttigieg , 44, could become the youngest Democrat to mount a second presidential campaign. On the Republican side, vice-president JD Vance , 42, is the youngest of the party’s expected contenders. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
-      "source": "The Guardian",
-      "published": "2026-12-08T19:04:37+00:00",
-      "image": "https://i.guim.co.uk/img/media/851279ecb157a53faccedaef660fed2dce323d68/322_0_3001_2402/master/3001.jpg?width=140&quality=85&auto=format&fit=max&s=37075a72e77e409aaecebf093073c0cd"
-    },
-    {
-      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-      "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
-      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+      "summary": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-08T18:58:15+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b394/live/785bc720-f32b-11f1-be71-e7f20e05de79.png"
+      "published": "2026-12-08T19:15:56+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b84e/live/eb52aa90-f32c-11f1-a094-5fdc692f3e33.jpg"
     },
     {
-      "title": "Netanyahu vows to lead protest against Eisenkot ‘government of disaster’",
-      "summary": "Netanyahu urges supporters to protest against Eisenkot's government formation outside the Knesset.",
-      "url": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster?traffic_source=rss",
+      "title": "MPs vote on spending £3bn on first stage of restoring parliament – UK politics live",
+      "summary": "Kemi Badenoch says spending such an amount is ‘unforgivable’ while the government argue delays are costing more money Adults who have sex with children under the age of 16 will face prosecution for rape even if they have consent, under new laws to be introduced in England and Wales. Caroline Davies has the story. At her press conference, Kemi Badenoch also claimed that Andy Burnham had “something to hide” because he had not yet released full details of all the meetings he had with Manchester City when he was mayor of Greater Manchester. What is very suspicious about what’s happened with Manchester City is that the prime minister gave an interview where he said he only had one meeting. And now we know that there are multiple meetings that took place – I believe, up to 14. My view is that there’s only one reason why he would not have said that he had up to 14 meetings, and that is because there is something to hide. Continue reading...",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
+      "source": "The Guardian",
+      "published": "2026-12-08T19:10:59+00:00",
+      "image": "https://i.guim.co.uk/img/media/d42eff086a6baee8f38afbe29477e10fe05703d9/697_0_6970_5576/master/6970.jpg?width=140&quality=85&auto=format&fit=max&s=fbd35936c344c7ad12a1bc4bb4c2b872"
+    },
+    {
+      "title": "Syrians celebrate two years since ouster of Assad dynasty",
+      "summary": "Syrians face poverty as international promises of investment remain unfulfilled.",
+      "url": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-08T18:41:49+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b184d372a3c-1796754743.jpg?resize=1920%2C1440"
+      "published": "2026-12-08T19:08:48+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1857734078-1796757363.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
