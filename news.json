@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-08T06:15:30.847469+00:00",
+  "updated_at": "2026-12-08T06:30:30.695420+00:00",
   "national": [
     {
-      "title": "FOTO: Kesiapsiagaan Bencana di Jaksel Diuji Lewat Simulasi",
-      "summary": "Apel kesiapsiagaan dan simulasi penanggulangan bencana hidrometeorologi digelar di Jakarta Selatan demi antisipasi ancaman banjir hingga pohon tumbang.",
-      "url": "https://www.cnnindonesia.com/nasional/20261208115250-22-1436224/foto-kesiapsiagaan-bencana-di-jaksel-diuji-lewat-simulasi",
+      "title": "Polisi Tetapkan 17 Tersangka Terkait Kerusuhan di Kendari dan Papua",
+      "summary": "Polisi menetapkan 17 tersangka dalam kasus kerusuhan di Kendari dan Papua yang menewaskan 62 warga.",
+      "url": "https://www.cnnindonesia.com/nasional/20261208125209-12-1436250/polisi-tetapkan-17-tersangka-terkait-kerusuhan-di-kendari-dan-papua",
       "source": "CNN Indonesia",
-      "published": "2026-12-08T06:09:56+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/08/simulasi-kebencanaan-di-jakarta-selatan-1796705324452_169.jpeg?w=360&q=90"
+      "published": "2026-12-08T06:28:00+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/06/kerusuhan-di-timika-1796551551090_169.jpeg?w=360&q=90"
     },
     {
       "title": "Viral Cekcok Sopir Truk dan Polisi Gegara Tak Terima Ditilang di Tol Jagorawi",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
+      "title": "Messi to consider football future ‘year by year’ after difficult period",
+      "summary": "The star forward led Argentina to the World Cup final in July before losing his father, Jorge, the following month.",
+      "url": "https://www.aljazeera.com/sports/2026/12/8/lionel-messi-argentina-football-future-inter-miami-major-league-soccer-mls?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-08T06:23:15+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2258713693-1796708230_e26a64-1796708608.jpg?resize=1200%2C630&quality=80"
+    },
+    {
+      "title": "‘Like a giant sponge’: restoring UK temperate rainforests may reduce downstream flood risk",
+      "summary": "Study highlights role of mosses and lichens in slowly releasing rainwater, potentially lowering flood peaks by up to 40% Restoring temperate rainforests in the British uplands could reduce the flood risk for communities downstream, according to a study. Temperate rainforests, which now mainly survive in tiny fragments close to Britain’s west coast, are full of broad-leaved trees on which grow an abundance of epiphytes such as mosses, ferns and lichens. This lush growth intercepts and slowly releases rainwater over time, buffering surrounding landscapes from extremes of flood and drought. Continue reading...",
+      "url": "https://www.theguardian.com/environment/2026/dec/08/restoring-uk-temperate-rainforests-reduce-downstream-flood-risk",
+      "source": "The Guardian",
+      "published": "2026-12-08T06:00:51+00:00",
+      "image": "https://i.guim.co.uk/img/media/fd99920302e710c38df691f79541ca8407516899/629_0_5600_4480/master/5600.jpg?width=140&quality=85&auto=format&fit=max&s=370f4c36a8bf4bd44dc8daba41e4c2da"
+    },
+    {
       "title": "Two years after Assad, optimism gives way to realism in Syria",
       "summary": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
       "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-08T05:53:15+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8206/live/784a94b0-f25d-11f1-96a0-edd3735fea89.jpg"
-    },
-    {
-      "title": "ICE officer kicked in head as their suspect escapes",
-      "summary": "An ICE agent was kicked in the face by a bystander while pinning a man down during an arrest in Los Angeles.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/ice-officer-kicked-in-head-as-their-suspect-escapes?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-08T05:29:57+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796707736.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Woolworths online shopping shut down after second cyber-attack",
-      "summary": "Potential breach affecting Australia and New Zealand prompts supermarket chain to temporarily close online shopping and Everyday Rewards Get our breaking news email , free app or daily news podcast Woolworths has shut down its online shopping services, with customers unable to access either the app or website, after the second cyber-attack on the company within days. People trying to access the company’s website on Tuesday afternoon found a message saying: “We understand this is an inconvenience. We’re currently fixing the issue, and we’ll have the website back as soon as possible. Thank you.” Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
-      "source": "The Guardian",
-      "published": "2026-12-08T05:11:16+00:00",
-      "image": "https://i.guim.co.uk/img/media/8206d5e722c33b6116822708c5537e30a487f533/0_1593_1170_936/master/1170.jpg?width=140&quality=85&auto=format&fit=max&s=1c5ade3e8571415126c7bf9b388c95e6"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
