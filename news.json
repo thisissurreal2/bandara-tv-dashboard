@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T20:45:27.012850+00:00",
+  "updated_at": "2026-12-08T21:00:39.341127+00:00",
   "national": [
     {
       "title": "Atasi Kesenjangan, Walkot Sebut Sejumlah Jalan Bakal Dibangun di Pelosok Serang",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – US politics live",
+      "summary": "Gavin Newsom, Zohran Mamdani and Abdul El-Sayed among Democrats welcoming New York congresswoman’s announcement Alexandria Ocasio-Cortez announces run for US Senate in 2028 Sign up for the Breaking News US email One quick note, as we continue to bring you the latest on Alexandria Ocasio-Cortez’s announcement to run for US Senate in 2028. Progressive strategist Adam Wren points to what this could mean for the age profile of the 2028 field. At 37, Ocasio-Cortez was the youngest Democrat regularly mentioned as a potential contender. With her attention now focused on another federal office, former transportation secretary Pete Buttigieg , 44, could become the youngest Democrat to mount a second presidential campaign. On the Republican side, vice-president JD Vance , 42, is the youngest of the party’s expected contenders. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
+      "source": "The Guardian",
+      "published": "2026-12-08T20:49:49+00:00",
+      "image": "https://i.guim.co.uk/img/media/851279ecb157a53faccedaef660fed2dce323d68/322_0_3001_2402/master/3001.jpg?width=140&quality=85&auto=format&fit=max&s=37075a72e77e409aaecebf093073c0cd"
+    },
+    {
       "title": "Carney silent on attending Modi’s Toronto rally amid Sikh-Canadian concerns",
       "summary": "Canada's Sikh community condemns Modi's visit, calling Carney's diplomatic approach a betrayal of fundamental rights.",
       "url": "https://www.aljazeera.com/economy/2026/12/8/carney-silent-on-attending-modis-toronto-rally-amid-sikh-canadian-concerns?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-08T20:33:18+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b185819-1796757529.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Trump assistant Natalie Harp faces scrutiny over cancer claims in new report",
-      "summary": "President’s close aide has claimed diagnoses of leukemia and bone cancer, and said Right to Try Act saved her life Natalie Harp, Donald Trump’s executive assistant , is facing renewed scrutiny following allegations that her past accounts of her medical history and cancer diagnosis are “inconsistent” and “contradictory”. The accusations were outlined in a report published in New York Magazine on Monday, which examined Harp’s statements over the years about her health and the role Trump’s policies may have played in her treatment. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/08/trump-assistant-natalie-harp-medical-history-claims",
-      "source": "The Guardian",
-      "published": "2026-12-08T20:28:57+00:00",
-      "image": "https://i.guim.co.uk/img/media/15ae8e6e3150c671aaa67ebb690d9c33a06b9b91/443_0_4414_3533/master/4414.jpg?width=140&quality=85&auto=format&fit=max&s=757071868935868fb69684c4aebbf9d7"
     },
     {
       "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a97e/live/860b8f00-f325-11f1-99b6-a35a62fa4264.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
