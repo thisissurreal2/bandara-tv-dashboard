@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-08T07:45:26.522195+00:00",
+  "updated_at": "2026-12-08T08:00:37.856424+00:00",
   "national": [
     {
-      "title": "Helikopter Bawa 5 Penumpang Jatuh di Jayawijaya Papua",
-      "summary": "Helikopter PT Intan Angkasa jatuh di Jayawijaya, Papua, membawa lima penumpang.",
-      "url": "https://www.cnnindonesia.com/nasional/20261208143526-20-1436327/helikopter-bawa-5-penumpang-jatuh-di-jayawijaya-papua",
+      "title": "Tito Tekankan Revisi UU Pemerintahan Aceh untuk Pemulihan Pascabencana",
+      "summary": "Mendagri Tito Karnavian menekankan revisi UU Pemerintahan Aceh untuk pemulihan pascabencana dan pembangunan daerah.",
+      "url": "https://www.cnnindonesia.com/nasional/20261208142348-20-1436320/tito-tekankan-revisi-uu-pemerintahan-aceh-untuk-pemulihan-pascabencana",
       "source": "CNN Indonesia",
-      "published": "2026-12-08T07:41:39+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/08/heli-bawa-5-penumpang-jatuh-usai-baling-baling-kena-pohon-di-jayawijaya-1796715409398_169.jpeg?w=360&q=90"
+      "published": "2026-12-08T08:00:48+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/08/menteri-dalam-negeri-mendagri-muhammad-tito-karnavian-1796714604214_169.jpeg?w=360&q=90"
     },
     {
       "title": "Puan Minta Komdigi Perketat Pengawasan Konten Buntut Hoaks Picu Ricuh Papua",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "What Modi’s divisive new electoral map means for India’s weakened democracy",
-      "summary": "A contentious bill to radically supersize parliament and redraw constituencies could have far-reaching consequences. Plus, a stolen Taj Mahal panel goes to auction In his 12 years in power, prime minister Narendra Modi has sought to recast India’s secular republic into a Hindu nationalist state. Now, through a divisive bill that will expand parliament and redraw electoral constituencies, he will alter the country’s electoral framework, with far-reaching consequences for its already depleted democracy. India’s parliament is going to get supersized, with the number of MPs potentially jumping from 547 to 850. Along with this change, the central government will appoint a commission comprised of a former supreme court judge, election commissioners, parliamentarians and state legislators to determine constituency boundaries. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/07/this-is-india-narendra-modi-hindu-delimitation-electoral-changes",
+      "title": "Visits to BoM website halved since contentious redesign that cost $96.5m",
+      "summary": "Drop reflects more people shifting to app and changes to how information is accessed online, including AI overviews, Bureau of Meteorology chief says Visits to the Bureau of Meteorology’s website have halved since a contentious $96.5m redesign last year, as users shifted to the app for weather forecasts and warnings. The BoM website received about 359m clicks in the year since the re-launch in October 2025 , compared to 685m the previous year, ABC news reported . Continue reading...",
+      "url": "https://www.theguardian.com/environment/2026/dec/08/bom-website-contentious-965m-redesign-visits-halved-bureau-of-meteorology",
       "source": "The Guardian",
-      "published": "2026-12-08T07:30:53+00:00",
-      "image": "https://i.guim.co.uk/img/media/36476d2ae326d0f04138fd4238996699586cbbe8/2289_0_6351_5080/master/6351.jpg?width=140&quality=85&auto=format&fit=max&s=23177cbccc77549f06fb3f3a118dd1b9"
+      "published": "2026-12-08T07:44:51+00:00",
+      "image": "https://i.guim.co.uk/img/media/82eecb81e4f531d1628cc547a97835444b81e97a/174_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=cd4deee24b573b67adecc9bc41982563"
+    },
+    {
+      "title": "Palestine Weekly: Eisenkot announces new coalition, amid settler pogroms",
+      "summary": "Gadi Eisenkot's move towards forming a government has raised more questions than answers about Israel's future.",
+      "url": "https://www.aljazeera.com/news/2026/12/8/palestine-weekly-eisenkot-announces-new-coalition-amid-settler-pogroms?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-08T07:28:35+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b179f7298-1796710258.jpg?resize=1920%2C1440"
     },
     {
       "title": "Retail giant Woolworths websites down after new suspected cyberattack",
@@ -42,18 +50,10 @@
       "source": "BBC",
       "published": "2026-12-08T06:52:29+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7679/live/184bad30-f2d3-11f1-ab99-9f04c3706548.jpg"
-    },
-    {
-      "title": "Attacks on water systems are now a common feature of war",
-      "summary": "Urgent action is needed to uphold international law and stop the targeting of water infrastructure in war.",
-      "url": "https://www.aljazeera.com/opinions/2026/12/8/attacks-on-water-systems-are-now-a-common-feature-of-war?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-08T06:46:53+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2025-10-04T052550Z_382744733_RC2R4HA939I2_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-TRUMP-1796712226_43bf46-1796712286.jpg?resize=1200%2C630&quality=80"
     }
   ],
   "feed_warnings": [
-    "Detik: URLError",
+    "Detik: TimeoutError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
