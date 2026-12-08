@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-08T06:00:36.709277+00:00",
+  "updated_at": "2026-12-08T06:15:30.847469+00:00",
   "national": [
     {
-      "title": "10 Orang Jadi Tersangka Kericuhan di Jogja, 1 Mahasiswa Masih DPO",
-      "summary": "Polda DIY menetapkan total 10 tersangka dalam kericuhan aksi demonstrasi di Jogja. Delapan di antaranya adalah mahasiswa, satu masih DPO.",
-      "url": "https://news.detik.com/berita/d-8788409/10-orang-jadi-tersangka-kericuhan-di-jogja-1-mahasiswa-masih-dpo",
-      "source": "Detik",
-      "published": "2026-12-08T05:56:09+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/08/jumpa-pers-kasus-demo-ricuh-jogja-1796700538464_169.jpeg?w=360&q=90"
+      "title": "FOTO: Kesiapsiagaan Bencana di Jaksel Diuji Lewat Simulasi",
+      "summary": "Apel kesiapsiagaan dan simulasi penanggulangan bencana hidrometeorologi digelar di Jakarta Selatan demi antisipasi ancaman banjir hingga pohon tumbang.",
+      "url": "https://www.cnnindonesia.com/nasional/20261208115250-22-1436224/foto-kesiapsiagaan-bencana-di-jaksel-diuji-lewat-simulasi",
+      "source": "CNN Indonesia",
+      "published": "2026-12-08T06:09:56+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/08/simulasi-kebencanaan-di-jakarta-selatan-1796705324452_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Kebakaran di Tanjung Priok Diduga Dipicu Obat Nyamuk, 2 Orang Terluka",
-      "summary": "Kebakaran melanda sebuah rumah kontrakan di Jalan Samudera 3, Tanjung Priok, Jakarta Utara pada Selasa (8/12) dini hari ini.",
-      "url": "https://www.cnnindonesia.com/nasional/20261208123344-20-1436243/kebakaran-di-tanjung-priok-diduga-dipicu-obat-nyamuk-2-orang-terluka",
-      "source": "CNN Indonesia",
-      "published": "2026-12-08T05:50:12+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2025/01/21/ratusan-rumah-hangus-akibat-kebakaran-di-kemayoran-7_169.jpeg?w=360&q=90"
+      "title": "Viral Cekcok Sopir Truk dan Polisi Gegara Tak Terima Ditilang di Tol Jagorawi",
+      "summary": "Video cekcok antara sopir truk dan polisi di Tol Jagorawi viral. Sopir tidak terima ditilang karena berhenti di bahu jalan, akhirnya meminta maaf.",
+      "url": "https://news.detik.com/berita/d-8788422/viral-cekcok-sopir-truk-dan-polisi-gegara-tak-terima-ditilang-di-tol-jagorawi",
+      "source": "Detik",
+      "published": "2026-12-08T06:08:09+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/08/sopir-truk-ditilang-polisi-di-km-44-tol-jagorawi-bogor-jawa-barat-karena-berhenti-di-bahu-jalan-1796710003200_169.jpeg?w=360&q=90"
     },
     {
       "title": "AHY pastikan kesiapan infrastruktur-transportasi jelang libur Nataru",
@@ -27,6 +27,14 @@
     }
   ],
   "international": [
+    {
+      "title": "Two years after Assad, optimism gives way to realism in Syria",
+      "summary": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-08T05:53:15+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8206/live/784a94b0-f25d-11f1-96a0-edd3735fea89.jpg"
+    },
     {
       "title": "ICE officer kicked in head as their suspect escapes",
       "summary": "An ICE agent was kicked in the face by a bystander while pinning a man down during an arrest in Los Angeles.",
@@ -42,14 +50,6 @@
       "source": "The Guardian",
       "published": "2026-12-08T05:11:16+00:00",
       "image": "https://i.guim.co.uk/img/media/8206d5e722c33b6116822708c5537e30a487f533/0_1593_1170_936/master/1170.jpg?width=140&quality=85&auto=format&fit=max&s=1c5ade3e8571415126c7bf9b388c95e6"
-    },
-    {
-      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-      "summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
-      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-07T21:16:30+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc9e/live/fcdb04b0-f255-11f1-a7b6-7f8dac36caa4.jpg"
     }
   ],
   "feed_warnings": []
