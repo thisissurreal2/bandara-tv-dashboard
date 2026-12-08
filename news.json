@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-08T23:00:40.828156+00:00",
+  "updated_at": "2026-12-08T23:15:27.005530+00:00",
   "national": [
+    {
+      "title": "Di Balik Penolakan Trump Angkat Telepon dari Netanyahu",
+      "summary": "Hubungan Donald Trump dan Benjamin Netanyahu merenggang. Trump dilaporkan menolak panggilan telepon dari Perdana Menteri Israel tersebut. Kenapa?",
+      "url": "https://news.detik.com/internasional/d-8789498/di-balik-penolakan-trump-angkat-telepon-dari-netanyahu",
+      "source": "Detik",
+      "published": "2026-12-08T23:05:11+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/06/20/netanyahu-dan-trump-saat-bertemu-di-mar-a-lago-di-florida-as-pada-desember-2025-1781941433824_169.jpeg?w=360&q=90"
+    },
     {
       "title": "DPR Target Sahkan UU Perlindungan dan Sistem Peradilan Anak Awal 2027",
       "summary": "Ketua DPR Puan Maharani menyatakan RUU Perlindungan Anak dan RUU Sistem Peradilan Anak akan disahkan awal 2027, menunggu mekanisme sidang berikutnya.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-08T22:15:06+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/11/10/rapat-paripurna-pembukaan-masa-sidang-1794294204936_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Berkas Perkara Lengkap, Tersangka Pembunuh Silva Segera Disidang",
-      "summary": "Berkas perkara kematian siswi SMAN 7 Malang, Silva Nur Intania, dinyatakan lengkap. Empat anak berhadapan dengan hukum segera disidang.",
-      "url": "https://news.detik.com/berita/d-8789483/berkas-perkara-lengkap-tersangka-pembunuh-silva-segera-disidang",
-      "source": "Detik",
-      "published": "2026-12-08T21:22:17+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/03/kabid-humas-polda-jatim-kombes-pol-jules-abraham-abast-1796273063539_169.jpeg?w=360&q=90"
     },
     {
       "title": "Pemerintah siapkan empat strategi kejar pertumbuhan ekonomi 6 persen",
@@ -28,33 +28,29 @@
   ],
   "international": [
     {
-      "title": "National Guard patrols added to NYC subway after Chinese man fatally beaten",
-      "summary": "Two teens face murder charges in killing of Liang Jie Cai as National Guard patrols expand across the transit system.",
-      "url": "https://www.aljazeera.com/news/2026/12/8/national-guard-patrols-added-to-nyc-subway-after-chinese-man-fatally-beaten?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-08T22:38:48+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26341810424044-1796762597.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Anthropic bans using Claude chatbot to crack encryption systems",
-      "summary": "Concerns within governments worldwide and tech industry are growing over after worrying security breakthroughs Anthropic is banning the use of its flagship chatbot for research into cracking protections for secure communications and transactions across the internet, the company announced on Tuesday. The changes to Claude’s usage policy were announced as the US National Security Agency (NSA) reportedly weighed restrictions on AI-assisted research into cryptography and encryption. Concerns within governments worldwide and the tech industry are growing over whether AI could break critical encryption systems. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
-      "source": "The Guardian",
-      "published": "2026-12-08T22:37:46+00:00",
-      "image": "https://i.guim.co.uk/img/media/d9a8f99d18fb543b76c41516705403f535ae8c51/498_0_4977_3983/master/4977.jpg?width=140&quality=85&auto=format&fit=max&s=d537bd06300f7de7cbfae01002eae251"
-    },
-    {
       "title": "What we know about New York subway killing of chef Liang Jie Cai",
       "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
       "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-08T21:42:10+00:00",
+      "published": "2026-12-08T23:10:52+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg"
+    },
+    {
+      "title": "Raphinha hands Barcelona 2-1 Champions League win over Manchester City",
+      "summary": "Barcelona beat Manchester City 2-1 in the league phase of the Champions League as Raphinha nets winner.",
+      "url": "https://www.aljazeera.com/sports/2026/12/8/raphinha-hands-barcelona-champions-league-win-over-man-city?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-08T22:58:28+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-08T215427Z_1776072701_UP1EMC81O6MO0_RTRMADP_3_SOCCER-CHAMPIONS-BAR-MCI-1796767213.jpg?resize=1920%2C1440"
+    },
+    {
+      "title": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – US politics live",
+      "summary": "Gavin Newsom, Zohran Mamdani and Abdul El-Sayed among Democrats welcoming New York congresswoman’s announcement Alexandria Ocasio-Cortez announces run for US Senate in 2028 Sign up for the Breaking News US email One quick note, as we continue to bring you the latest on Alexandria Ocasio-Cortez’s announcement to run for US Senate in 2028. Progressive strategist Adam Wren points to what this could mean for the age profile of the 2028 field. At 37, Ocasio-Cortez was the youngest Democrat regularly mentioned as a potential contender. With her attention now focused on another federal office, former transportation secretary Pete Buttigieg , 44, could become the youngest Democrat to mount a second presidential campaign. On the Republican side, vice-president JD Vance , 42, is the youngest of the party’s expected contenders. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
+      "source": "The Guardian",
+      "published": "2026-12-08T22:55:38+00:00",
+      "image": "https://i.guim.co.uk/img/media/851279ecb157a53faccedaef660fed2dce323d68/322_0_3001_2402/master/3001.jpg?width=140&quality=85&auto=format&fit=max&s=37075a72e77e409aaecebf093073c0cd"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
