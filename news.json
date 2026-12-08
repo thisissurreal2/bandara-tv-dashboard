@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-08T21:45:26.713878+00:00",
+  "updated_at": "2026-12-08T22:00:38.407897+00:00",
   "national": [
+    {
+      "title": "Berkas Perkara Lengkap, Tersangka Pembunuh Silva Segera Disidang",
+      "summary": "Berkas perkara kematian siswi SMAN 7 Malang, Silva Nur Intania, dinyatakan lengkap. Empat anak berhadapan dengan hukum segera disidang.",
+      "url": "https://news.detik.com/berita/d-8789483/berkas-perkara-lengkap-tersangka-pembunuh-silva-segera-disidang",
+      "source": "Detik",
+      "published": "2026-12-08T21:22:17+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/03/kabid-humas-polda-jatim-kombes-pol-jules-abraham-abast-1796273063539_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Inisiasi RUU Perbukuan, Willy Aditya Dorong Pajak Buku Dihapus",
       "summary": "Ketua Komisi XIII DPR, Willy Adity, menginisiasi revisi Undang-undang Sistem Perbukuan untuk mengatasi sejumlah masalah dalam ekosistem dan industri perbukuan.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-08T21:15:14+00:00",
       "image": "https://akcdn.detik.net.id/visual/2023/07/27/politikus-partai-nasdem-willy-aditya-2_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Atasi Kesenjangan, Walkot Sebut Sejumlah Jalan Bakal Dibangun di Pelosok Serang",
-      "summary": "Walkot Serang Budi Rustandi menekankan pentingnya pembangunan infrastruktur jalan di pelosok. Pemkot berencana melanjutkan proyek pada 2027.",
-      "url": "https://news.detik.com/berita/d-8789479/atasi-kesenjangan-walkot-sebut-sejumlah-jalan-bakal-dibangun-di-pelosok-serang",
-      "source": "Detik",
-      "published": "2026-12-08T20:40:50+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/09/walkot-serang-sebut-sejumlah-jalan-akan-dibangun-di-pelosok-serang-dokistimewa-1796758069109_169.jpeg?w=360&q=90"
     },
     {
       "title": "Pemerintah siapkan empat strategi kejar pertumbuhan ekonomi 6 persen",
@@ -36,25 +36,21 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg"
     },
     {
+      "title": "Fourteen sailors took their lives during Iran war, raising questions about war management",
+      "summary": "Another 124 sailors assigned to carrier groups have attempted suicide in the same period Fourteen sailors took their lives while deployed during the months of the Iran conflict this year, raising questions about whether the strain of increased operational tempo contributed to mental health crises aboard ship. The office of Hung Cao, the acting navy secretary, provided the fatality figures to the US senator Tammy Duckworth’s office after he faced questions about sailor suicide attempts during his confirmation hearing to serve in the role permanently. Lawmakers have cited the prevalence of mental health issues aboard the USS Abraham Lincoln as a sign of mismanagement of the war. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/08/iran-war-navy-suicides",
+      "source": "The Guardian",
+      "published": "2026-12-08T21:41:20+00:00",
+      "image": "https://i.guim.co.uk/img/media/dafb032915fb96312424078df8a64a2241309d41/318_0_3165_2533/master/3165.jpg?width=140&quality=85&auto=format&fit=max&s=9310582d86fd2e216287fd9dc40a2296"
+    },
+    {
       "title": "Beijing residents react to NYC Subway killing of Chinese immigrant",
       "summary": "Residents in Beijing expressed concerns about discrimination in the US after a Chinese immigrant was beaten to death.",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-08T21:27:41+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796764999.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – US politics live",
-      "summary": "Gavin Newsom, Zohran Mamdani and Abdul El-Sayed among Democrats welcoming New York congresswoman’s announcement Alexandria Ocasio-Cortez announces run for US Senate in 2028 Sign up for the Breaking News US email One quick note, as we continue to bring you the latest on Alexandria Ocasio-Cortez’s announcement to run for US Senate in 2028. Progressive strategist Adam Wren points to what this could mean for the age profile of the 2028 field. At 37, Ocasio-Cortez was the youngest Democrat regularly mentioned as a potential contender. With her attention now focused on another federal office, former transportation secretary Pete Buttigieg , 44, could become the youngest Democrat to mount a second presidential campaign. On the Republican side, vice-president JD Vance , 42, is the youngest of the party’s expected contenders. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
-      "source": "The Guardian",
-      "published": "2026-12-08T21:26:52+00:00",
-      "image": "https://i.guim.co.uk/img/media/851279ecb157a53faccedaef660fed2dce323d68/322_0_3001_2402/master/3001.jpg?width=140&quality=85&auto=format&fit=max&s=37075a72e77e409aaecebf093073c0cd"
     }
   ],
-  "feed_warnings": [
-    "Detik: TimeoutError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
