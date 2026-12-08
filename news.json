@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-08T05:30:43.481520+00:00",
+  "updated_at": "2026-12-08T05:45:26.425603+00:00",
   "national": [
     {
-      "title": "Pendamping Penyandang Disabilitas Dapat Akses Transum Gratis di DKI",
-      "summary": "Mulai 1 Januari 2027, pendamping penyandang disabilitas di DKI dapat akses semua transportasi umum gratis di Jakarta.",
-      "url": "https://www.cnnindonesia.com/nasional/20261208113905-20-1436216/pendamping-penyandang-disabilitas-dapat-akses-transum-gratis-di-dki",
+      "title": "DPR Resmi Bentuk Tim Pengawas Haji 2027",
+      "summary": "Rapat Paripurna ke-14 masa sidang II 2026-2027 resmi membentuk Tim Pengawas untuk persiapan dan pelaksanaan ibadah haji pada 2027 mendatang.",
+      "url": "https://www.cnnindonesia.com/nasional/20261208122406-32-1436240/dpr-resmi-bentuk-tim-pengawas-haji-2027",
       "source": "CNN Indonesia",
-      "published": "2026-12-08T05:22:22+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/08/pramono-bakal-bentuk-dewan-disabilitas-jakarta-1796702949634_169.jpeg?w=360&q=90"
+      "published": "2026-12-08T05:30:24+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/19/dpr-setujui-ruu-perampasan-aset-menjadi-undang-undang-1795070083598_169.jpeg?w=360&q=90"
     },
     {
       "title": "4 Pria Pencuri Meteran PAM di Tanah Merah Koja Ditangkap",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "ICE officer kicked in head as their suspect escapes",
+      "summary": "An ICE agent was kicked in the face by a bystander while pinning a man down during an arrest in Los Angeles.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/ice-officer-kicked-in-head-as-their-suspect-escapes?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-08T05:29:57+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796707736.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
       "title": "Woolworths online shopping shut down after second cyber-attack",
-      "summary": "Potential breach affecting Australia and New Zealand prompts supermarket chain to temporarily close online shopping and Everyday Rewards Woolworths has shut down its online shopping services, with customers unable to access either the app or website, after the second cyber-attack on the company within days. People trying to access the company’s website on Tuesday afternoon found a message saying: “We understand this is an inconvenience. We’re currently fixing the issue, and we’ll have the website back as soon as possible. Thank you.” Continue reading...",
+      "summary": "Potential breach affecting Australia and New Zealand prompts supermarket chain to temporarily close online shopping and Everyday Rewards Get our breaking news email , free app or daily news podcast Woolworths has shut down its online shopping services, with customers unable to access either the app or website, after the second cyber-attack on the company within days. People trying to access the company’s website on Tuesday afternoon found a message saying: “We understand this is an inconvenience. We’re currently fixing the issue, and we’ll have the website back as soon as possible. Thank you.” Continue reading...",
       "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
       "source": "The Guardian",
       "published": "2026-12-08T05:11:16+00:00",
       "image": "https://i.guim.co.uk/img/media/8206d5e722c33b6116822708c5537e30a487f533/0_1593_1170_936/master/1170.jpg?width=140&quality=85&auto=format&fit=max&s=1c5ade3e8571415126c7bf9b388c95e6"
-    },
-    {
-      "title": "Pakistani air strike kills three Afghan soldiers in Nimroz, official says",
-      "summary": "The attack heightens Afghan-Pakistani border tensions, which have stayed strained since deadly February clashes.",
-      "url": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-08T04:43:57+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/09/AFP__20260921__C8V667M__v1__HighRes__AfghanistanPakistanConflict-1789976925.jpg?resize=1920%2C1440"
     },
     {
       "title": "Nvidia shares fall further as Huang's affair delays financial filing",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc9e/live/fcdb04b0-f255-11f1-a7b6-7f8dac36caa4.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
