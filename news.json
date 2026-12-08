@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T22:45:27.648414+00:00",
+  "updated_at": "2026-12-08T23:00:40.828156+00:00",
   "national": [
     {
       "title": "DPR Target Sahkan UU Perlindungan dan Sistem Peradilan Anak Awal 2027",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "PM’s plan for care overhaul in England will not fix system, official review to say",
-      "summary": "Exclusive: Ministers will need to go further than offering older people free personal care at home, Louise Casey-led review to say Scathing Casey report into adult social care in England will put families first Andy Burnham’s plan to provide some free personal care for older people will not be radical enough to fix the broken system, according to a review to be published next week. Louise Casey will use the first part of her government-commissioned review to warn that the current care system is not working, many people having to raid their life savings to pay for care in their old age. Continue reading...",
-      "url": "https://www.theguardian.com/society/2026/dec/08/pms-plan-for-care-overhaul-in-england-will-not-fix-system-official-review-to-say",
+      "title": "National Guard patrols added to NYC subway after Chinese man fatally beaten",
+      "summary": "Two teens face murder charges in killing of Liang Jie Cai as National Guard patrols expand across the transit system.",
+      "url": "https://www.aljazeera.com/news/2026/12/8/national-guard-patrols-added-to-nyc-subway-after-chinese-man-fatally-beaten?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-08T22:38:48+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26341810424044-1796762597.jpg?resize=1920%2C1440"
+    },
+    {
+      "title": "Anthropic bans using Claude chatbot to crack encryption systems",
+      "summary": "Concerns within governments worldwide and tech industry are growing over after worrying security breakthroughs Anthropic is banning the use of its flagship chatbot for research into cracking protections for secure communications and transactions across the internet, the company announced on Tuesday. The changes to Claude’s usage policy were announced as the US National Security Agency (NSA) reportedly weighed restrictions on AI-assisted research into cryptography and encryption. Concerns within governments worldwide and the tech industry are growing over whether AI could break critical encryption systems. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
       "source": "The Guardian",
-      "published": "2026-12-08T22:27:50+00:00",
-      "image": "https://i.guim.co.uk/img/media/860b5a9535cfcf834db49bf2a07988a7b4b0ed12/760_0_5289_4232/master/5289.jpg?width=140&quality=85&auto=format&fit=max&s=767642db86937f8aebd341c720436699"
+      "published": "2026-12-08T22:37:46+00:00",
+      "image": "https://i.guim.co.uk/img/media/d9a8f99d18fb543b76c41516705403f535ae8c51/498_0_4977_3983/master/4977.jpg?width=140&quality=85&auto=format&fit=max&s=d537bd06300f7de7cbfae01002eae251"
     },
     {
       "title": "What we know about New York subway killing of chef Liang Jie Cai",
@@ -42,14 +50,6 @@
       "source": "BBC",
       "published": "2026-12-08T21:42:10+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg"
-    },
-    {
-      "title": "Beijing residents react to NYC subway killing of Chinese immigrant",
-      "summary": "Residents in Beijing expressed concerns about discrimination in the US after a Chinese immigrant was beaten to death.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-08T21:27:41+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796764999.jpg?resize=1920%2C1080&quality=80"
     }
   ],
   "feed_warnings": [
