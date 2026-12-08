@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-08T16:15:38.739330+00:00",
+  "updated_at": "2026-12-08T16:30:33.421202+00:00",
   "national": [
+    {
+      "title": "Kejagung Tetapkan PT PSMI Tersangka Kasus Lahan Inhutani V",
+      "summary": "Kejaksaan Agung menetapkan PT PSMI sebagai tersangka korporasi dalam kasus dugaan korupsi pemanfaatan kawasan hutan pada areal Inhutani V Provinsi Lampung.",
+      "url": "https://www.cnnindonesia.com/nasional/20261208195932-12-1436503/kejagung-tetapkan-pt-psmi-tersangka-kasus-lahan-inhutani-v",
+      "source": "CNN Indonesia",
+      "published": "2026-12-08T16:15:25+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/09/10/kejagung-sita-uang-kasus-pemanfaatan-hutan-di-lampung-1789041454639_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Pria di Brasil Ancam Ledakkan Mobil, Polisi Tutup Jalan Utama di Ibu Kota",
       "summary": "Polisi Brasil menutup jalan utama di ibu kota setelah seorang pria mengancam meledakkan mobil di depan Kementerian Luar Negeri. Situasi masih ditangani.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-08T16:03:05+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/08/brazil-violence-1796745763287_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Menko PMK Pastikan Ibadah dan Mobilitas Nataru Berjalan Lancar",
-      "summary": "Menko PMK Sugiono memastikan kelancaran ibadah Natal dan Tahun Baru 2027. Rapat koordinasi fokus pada keamanan dan pelayanan publik selama libur Nataru.",
-      "url": "https://www.cnnindonesia.com/nasional/20261208215605-20-1436538/menko-pmk-pastikan-ibadah-dan-mobilitas-nataru-berjalan-lancar",
-      "source": "CNN Indonesia",
-      "published": "2026-12-08T15:45:12+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/06/menko-pmk-sugiono-diangkat-menjadi-anggota-icmi-1796551824656_169.jpeg?w=360&q=90"
     },
     {
       "title": "Pemerintah siapkan empat strategi kejar pertumbuhan ekonomi 6 persen",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Supreme court weighs Trump-backed push for voters to prove citizenship – live",
-      "summary": "Case could make it easier for states to kick people it suspects of being non-citizens off the voter rolls Justice Sonia Sotomayor also made a point that Arizona’s law requires election officials to use the federal Systematic Alien Verification for Eligibility (SAVE) database. “ What do I do with the proof that we’re given that one database-driven program in Texas initially identified 98,000 registered voters as ineligible, as non-citizens, but only around 80 were later confirmed to be ineligible to vote? ” she asked. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/08/supreme-court-voting-rights-arizona-non-citizen-trump-latest",
+      "title": "Alexandria Ocasio-Cortez Senate run welcomed by fellow progressive Abdul El-Sayed: ‘cannot wait’ – US politics live",
+      "summary": "New York congresswoman makes announcement days after Senate majority leader says he will stand down at next election Alexandria Ocasio-Cortez announces run for US Senate in 2028 Sign up for the Breaking News US email One quick note, as we continue to bring you the latest on Alexandria Ocasio-Cortez’s announcement to run for US Senate in 2028. Progressive strategist Adam Wren points to what this could mean for the age profile of the 2028 field. At 37, Ocasio-Cortez was the youngest Democrat regularly mentioned as a potential contender. With her attention now focused on another federal office, former transportation secretary Pete Buttigieg , 44, could become the youngest Democrat to mount a second presidential campaign. On the Republican side, vice-president JD Vance , 42, is the youngest of the party’s expected contenders. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-08T15:59:59+00:00",
-      "image": "https://i.guim.co.uk/img/media/5d4b55eeb5e9a165bec4bbb2714cb5f8eb558fba/917_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=12f30273b6165cb600db518974816ce5"
+      "published": "2026-12-08T16:14:28+00:00",
+      "image": "https://i.guim.co.uk/img/media/851279ecb157a53faccedaef660fed2dce323d68/322_0_3001_2402/master/3001.jpg?width=140&quality=85&auto=format&fit=max&s=37075a72e77e409aaecebf093073c0cd"
     },
     {
       "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-24T114809Z_325563367_RC2L3LAZPF22_RTRMADP_3_IRAN-CRISIS-TANKERS-CMBTECH-1795731128.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
