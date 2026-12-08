@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T21:30:33.975829+00:00",
+  "updated_at": "2026-12-08T21:45:26.713878+00:00",
   "national": [
     {
       "title": "Inisiasi RUU Perbukuan, Willy Aditya Dorong Pajak Buku Dihapus",
@@ -28,32 +28,32 @@
   ],
   "international": [
     {
+      "title": "What we know about New York subway killing of chef Liang Jie Cai",
+      "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-08T21:42:10+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg"
+    },
+    {
+      "title": "Beijing residents react to NYC Subway killing of Chinese immigrant",
+      "summary": "Residents in Beijing expressed concerns about discrimination in the US after a Chinese immigrant was beaten to death.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-08T21:27:41+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796764999.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
       "title": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – US politics live",
       "summary": "Gavin Newsom, Zohran Mamdani and Abdul El-Sayed among Democrats welcoming New York congresswoman’s announcement Alexandria Ocasio-Cortez announces run for US Senate in 2028 Sign up for the Breaking News US email One quick note, as we continue to bring you the latest on Alexandria Ocasio-Cortez’s announcement to run for US Senate in 2028. Progressive strategist Adam Wren points to what this could mean for the age profile of the 2028 field. At 37, Ocasio-Cortez was the youngest Democrat regularly mentioned as a potential contender. With her attention now focused on another federal office, former transportation secretary Pete Buttigieg , 44, could become the youngest Democrat to mount a second presidential campaign. On the Republican side, vice-president JD Vance , 42, is the youngest of the party’s expected contenders. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-08T21:13:18+00:00",
+      "published": "2026-12-08T21:26:52+00:00",
       "image": "https://i.guim.co.uk/img/media/851279ecb157a53faccedaef660fed2dce323d68/322_0_3001_2402/master/3001.jpg?width=140&quality=85&auto=format&fit=max&s=37075a72e77e409aaecebf093073c0cd"
-    },
-    {
-      "title": "Why France is betting billions on nuclear power amid Europe’s energy crisis",
-      "summary": "Macron wants to reduce France's dependence on fossil fuels, but the first new reactor is more than a decade away.",
-      "url": "https://www.aljazeera.com/news/2026/12/8/why-france-is-betting-billions-on-nuclear-power-amid-europes-energy-crisis?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-08T21:09:23+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b18532a1a93-1796756266.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-      "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
-      "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-08T19:31:06+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a97e/live/860b8f00-f325-11f1-99b6-a35a62fa4264.jpg"
     }
   ],
   "feed_warnings": [
-    "Detik: URLError",
+    "Detik: TimeoutError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
