@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-08T02:45:29.052733+00:00",
+  "updated_at": "2026-12-08T03:00:42.698091+00:00",
   "national": [
     {
-      "title": "Puan Maharani: Perempuan Harus Ikut Menentukan Arah Masa Depan Bangsa",
-      "summary": "Puan berharap Kongres Perempuan Nasional 2026 dapat melahirkan pemikiran dan usulan kebijakan guna memperkuat posisi dan keberdayaan perempuan Indonesia.",
-      "url": "https://www.cnnindonesia.com/nasional/20261208094126-25-1436151/puan-maharani-perempuan-harus-ikut-menentukan-arah-masa-depan-bangsa",
+      "title": "Ramai-ramai Warga Luar Papua Tinggalkan Wamena",
+      "summary": "Ribuan warga dari luar Papua, beramai-ramai meninggalkan wilayah Wamena, Papua Pegunungan, buntut kerusuhan yang terjadi beberapa waktu lalu.",
+      "url": "https://www.cnnindonesia.com/nasional/20261208092326-20-1436147/ramai-ramai-warga-luar-papua-tinggalkan-wamena",
       "source": "CNN Indonesia",
-      "published": "2026-12-08T02:43:23+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/08/pdip-1796697779469_169.jpeg?w=360&q=90"
+      "published": "2026-12-08T02:50:05+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/08/kepulangan-perantau-minang-dari-papua-1796688680791_169.jpeg?w=360&q=90"
     },
     {
       "title": "Polisi Tangkap Pengedar Narkoba Modus Tempel di Depok, 27 Gram Sabu Disita",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Dezi Freeman suspected of trying to create child abuse material before killing two police during raid, coroner hears",
-      "summary": "Victoria police suspected sovereign citizen sexually abused child when 10 officers sent to execute search warrant in Porepunkah in 2025 Get our breaking news email , free app or daily news podcast Police suspected Dezi Freeman sexually abused a child and was attempting to involve the alleged victim in the production of child abuse material when they raided his Porepunkah home, leading to the deaths of two officers. The Victorian coroner’s court heard on Tuesday that an inquest into the deaths of Det Leading Sen Const Neal Thompson and Sen Const Vadim de Waart-Hottart, who were killed by Freeman in Victoria’s north-east in August 2025, would not refer to the sovereign citizen by name. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/08/dezi-freeman-coronial-inquest-suspected-child-abuse-ntwnfb",
+      "title": "Nvidia’s $25m donation to White House ballroom ‘bears every hallmark of a pay-to-play scheme’, Democratic senator says - live",
+      "summary": "Connecticut senator Richard Blumenthal said on Monday that records show Nvidia boosted its donation just weeks before the president agreed to let the company sell advanced AI chips to China Sign up for the Breaking News US email Since its founding days, the United States has been a story of growth, welcoming immigrants and expanding frontiers. But a report published last week suggested it may have reached a turning point, with a forecast that the US population is set to decline for only the second time since census records began in 1970. Researchers at the Brookings Institution and the American Enterprise Institute attributed the decline largely to Donald Trump’s policies toward legal and illegal immigration. The Brookings study found a potential drop of 340,000 to 890,000 people this year , and a further 700,000 in 2027 and 2028. The current population of the US is around 342 million. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-08T02:25:18+00:00",
-      "image": "https://i.guim.co.uk/img/media/79fd8383d2ea697783592ff827fdf3554385df7f/259_0_1121_897/master/1121.jpg?width=140&quality=85&auto=format&fit=max&s=41d0efaa07fcfc21ec8efaf6f7627eaa"
+      "published": "2026-12-08T02:44:12+00:00",
+      "image": "https://i.guim.co.uk/img/media/2d3832750b4e0b3435ab9c1da113cb94cdd8b8cf/509_0_3290_2633/master/3290.jpg?width=140&quality=85&auto=format&fit=max&s=1f0dacddcf47f9efe77b04e15d8bfcd1"
     },
     {
-      "title": "Reports of up to 100 killed in southern Somalia",
-      "summary": "Fighting has intensified in southwestern Somalia between the central government and an ousted state leader",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss",
+      "title": "Australian police arrest citizen accused of spying for China",
+      "summary": "Police allege a Sydney man collected details on a pro-Hong Kong democracy activist for China's state security.",
+      "url": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-08T02:14:29+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796696060.jpg?resize=1920%2C1080&quality=80"
+      "published": "2026-12-08T02:29:42+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/09/AFP__20250416__42GG9NQ__v1__MidRes__AustraliaEconomyTourism-1789965841_048725-1789974647.jpg?resize=1200%2C630&quality=80"
     },
     {
       "title": "Nvidia shares fall further as Huang's affair delays financial filing",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc9e/live/fcdb04b0-f255-11f1-a7b6-7f8dac36caa4.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
