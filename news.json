@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-12-08T05:45:26.425603+00:00",
+  "updated_at": "2026-12-08T06:00:36.709277+00:00",
   "national": [
     {
-      "title": "DPR Resmi Bentuk Tim Pengawas Haji 2027",
-      "summary": "Rapat Paripurna ke-14 masa sidang II 2026-2027 resmi membentuk Tim Pengawas untuk persiapan dan pelaksanaan ibadah haji pada 2027 mendatang.",
-      "url": "https://www.cnnindonesia.com/nasional/20261208122406-32-1436240/dpr-resmi-bentuk-tim-pengawas-haji-2027",
-      "source": "CNN Indonesia",
-      "published": "2026-12-08T05:30:24+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/11/19/dpr-setujui-ruu-perampasan-aset-menjadi-undang-undang-1795070083598_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "4 Pria Pencuri Meteran PAM di Tanah Merah Koja Ditangkap",
-      "summary": "Polisi menangkap empat orang terduga pencuri meteran pengukur aliran air PAM di Koja, Jakarta Utara (Jakut).",
-      "url": "https://news.detik.com/berita/d-8788314/4-pria-pencuri-meteran-pam-di-tanah-merah-koja-ditangkap",
+      "title": "10 Orang Jadi Tersangka Kericuhan di Jogja, 1 Mahasiswa Masih DPO",
+      "summary": "Polda DIY menetapkan total 10 tersangka dalam kericuhan aksi demonstrasi di Jogja. Delapan di antaranya adalah mahasiswa, satu masih DPO.",
+      "url": "https://news.detik.com/berita/d-8788409/10-orang-jadi-tersangka-kericuhan-di-jogja-1-mahasiswa-masih-dpo",
       "source": "Detik",
-      "published": "2026-12-08T05:21:05+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/08/polisi-menangkap-empat-orang-terduga-pencuri-meteran-pengukur-aliran-air-pam-di-koja-jakarta-utara-jakut-dok-polsek-koja-1796707224443_169.png?w=360&q=90"
+      "published": "2026-12-08T05:56:09+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/08/jumpa-pers-kasus-demo-ricuh-jogja-1796700538464_169.jpeg?w=360&q=90"
     },
     {
-      "title": "DPR setujui RUU Kadin disahkan jadi undang-undang",
-      "summary": "Rapat Paripurna Ke-14 DPR Masa Persidangan II Tahun Sidang 2026–2027 menyetujui Rancangan Undang-Undang (RUU) ...",
-      "url": "https://www.antaranews.com/berita/5905947/dpr-setujui-ruu-kadin-disahkan-jadi-undang-undang",
+      "title": "Kebakaran di Tanjung Priok Diduga Dipicu Obat Nyamuk, 2 Orang Terluka",
+      "summary": "Kebakaran melanda sebuah rumah kontrakan di Jalan Samudera 3, Tanjung Priok, Jakarta Utara pada Selasa (8/12) dini hari ini.",
+      "url": "https://www.cnnindonesia.com/nasional/20261208123344-20-1436243/kebakaran-di-tanjung-priok-diduga-dipicu-obat-nyamuk-2-orang-terluka",
+      "source": "CNN Indonesia",
+      "published": "2026-12-08T05:50:12+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2025/01/21/ratusan-rumah-hangus-akibat-kebakaran-di-kemayoran-7_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "AHY pastikan kesiapan infrastruktur-transportasi jelang libur Nataru",
+      "summary": "Menteri Koordinator (Menko) Bidang Infrastruktur dan Pembangunan Kewilayahan (IPK) Agus Harimurti Yudhoyono memastikan ...",
+      "url": "https://www.antaranews.com/berita/5906035/ahy-pastikan-kesiapan-infrastruktur-transportasi-jelang-libur-nataru",
       "source": "ANTARA",
-      "published": "2026-12-08T04:48:09+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/11/19/upscalemedia-transformed-190.jpeg"
+      "published": "2026-12-08T05:29:37+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/08/IMG_3471.jpeg"
     }
   ],
   "international": [
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc9e/live/fcdb04b0-f255-11f1-a7b6-7f8dac36caa4.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
