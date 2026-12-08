@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-12-08T00:00:39.692500+00:00",
+  "updated_at": "2026-12-08T00:15:28.655127+00:00",
   "national": [
     {
-      "title": "Tujuh Sekjen Partai Koalisi Akan Bentuk Sekber, Kawal Program Prabowo",
-      "summary": "Tujuh partai koalisi pemerintah sepakat membentuk sekretariat bersama untuk mempercepat program pemerintah dan merespon isu prioritas.",
-      "url": "https://www.cnnindonesia.com/nasional/20261207225832-32-1436077/tujuh-sekjen-partai-koalisi-akan-bentuk-sekber-kawal-program-prabowo",
+      "title": "Rapat Pematangan Siasat Makar Digelar 4 Juni 2026",
+      "summary": "Bareskrim mengungkap temuan skema pergantian presiden dan survei pilpres atas perintah Listyo Sigit Prabowo sebagai bukti permufakatan jahat kasus makar.",
+      "url": "https://www.cnnindonesia.com/nasional/20261208064949-12-1436094/siasat-pergantian-presiden-di-kasus-makar-skema-mangkat-pemakzulan",
       "source": "CNN Indonesia",
-      "published": "2026-12-07T23:53:36+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/06/sekjen-partai-kim-adakan-pertemuan-bahas-hoaks-dan-imbasnya-terhadap-gangguan-keamanan-di-papua-1796571085795_169.jpeg?w=360&q=90"
+      "published": "2026-12-08T00:07:39+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/08/22/prabowo-tinjau-lokasi-kebakaran-hutan-dan-lahan-di-pontianak-1787385101132_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "TPA Burangkeng Bekasi Ditutup Tiga Hari, Antisipasi Longsor Timbunan Sampah",
+      "summary": "TPA Burangkeng, Bekasi, ditutup sementara pada 7-9 Desember 2026. Penutupan dilakukan untuk menata timbunan sampah yang bergeser dan mencegah longsor.",
+      "url": "https://news.detik.com/foto-news/d-8787762/tpa-burangkeng-bekasi-ditutup-tiga-hari-antisipasi-longsor-timbunan-sampah",
+      "source": "Detik",
+      "published": "2026-12-08T00:00:43+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/07/tpa-burangkeng-bekasi-ditutup-tiga-hari-antisipasi-longsor-timbunan-sampah-1796655202925_169.jpeg?w=360&q=90"
     },
     {
       "title": "Sevilla berpesta gol ke gawang Malaga dengan skor 6-1",
@@ -16,24 +24,16 @@
       "source": "ANTARA",
       "published": "2026-12-07T23:30:20+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/08/image-2026-12-08T061918.656.jpg"
-    },
-    {
-      "title": "Anggota Kongres AS Kecam Trump Minta Rp 27.579 T untuk Perang Lawan Iran",
-      "summary": "Rashida Tlaib mengecam usulan pendanaan militer Trump sebesar USD 1,5 triliun untuk perang melawan Iran.",
-      "url": "https://news.detik.com/internasional/d-8787875/anggota-kongres-as-kecam-trump-minta-rp-27-579-t-untuk-perang-lawan-iran",
-      "source": "Detik",
-      "published": "2026-12-07T21:17:34+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/02/trump-panaskan-kampanye-paruh-waktu-di-kansas-pendukung-sambut-antusias-1793588734393_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
     {
-      "title": "Trump threatens to withdraw troops and halt foreign aid if government funding lapses – US politics live",
-      "summary": "President claims US would ‘not be in a position’ to provide aid to Ukraine if the government shuts down this weekend Sign up for the Breaking News US email Since its founding days, the United States has been a story of growth, welcoming immigrants and expanding frontiers. But a report published last week suggested it may have reached a turning point, with a forecast that the US population is set to decline for only the second time since census records began in 1970. Researchers at the Brookings Institution and the American Enterprise Institute attributed the decline largely to Donald Trump’s policies toward legal and illegal immigration. The Brookings study found a potential drop of 340,000 to 890,000 people this year , and a further 700,000 in 2027 and 2028. The current population of the US is around 342 million. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
+      "title": "Trump administration plans to use $300m TikTok settlement to fund DC arch",
+      "summary": "Democrats have argued the diversion of funds is illegal, and warned that ‘January is coming’ The Trump administration is planning to use the funds from a $300m settlement with TikTok to build Donald Trump’s 250ft triumphal arch construction project in Washington. The social media company paid out the settlement earlier this year to resolve allegations it had violated children’s privacy and illegally collected their information. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/07/trump-administration-tiktok-settlement-dc-arch",
       "source": "The Guardian",
-      "published": "2026-12-07T23:43:34+00:00",
-      "image": "https://i.guim.co.uk/img/media/aea52169f8e2fc491cc3e6ab440618affd39878c/0_0_3928_3144/master/3928.jpg?width=140&quality=85&auto=format&fit=max&s=e849678a5e23ec1590ced6ba52877ef1"
+      "published": "2026-12-07T23:46:04+00:00",
+      "image": "https://i.guim.co.uk/img/media/fd4e003dd5d076d288128700539483a9510813c9/441_0_4421_3536/master/4421.jpg?width=140&quality=85&auto=format&fit=max&s=3ce227d0a652dd466d38a99aac0e3c19"
     },
     {
       "title": "More than 100 states pledge to uphold rules of war at Jordan conference",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc9e/live/fcdb04b0-f255-11f1-a7b6-7f8dac36caa4.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
