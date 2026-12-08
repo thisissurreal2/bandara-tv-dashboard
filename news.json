@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-08T04:45:27.740089+00:00",
+  "updated_at": "2026-12-08T05:00:43.131989+00:00",
   "national": [
+    {
+      "title": "Auto Panik! Ular Gede Tiba-tiba Nimbrung Saat Warga Asyik Ngobrol Dini Hari",
+      "summary": "Ular sanca berukuran besar tiba-tiba muncul di atas pohon dekat pos ronda di Pakansari, Cibinong, Bogor, Jawa Barat (Jabar).",
+      "url": "https://news.detik.com/berita/d-8788261/auto-panik-ular-gede-tiba-tiba-nimbrung-saat-warga-asyik-ngobrol-dini-hari",
+      "source": "Detik",
+      "published": "2026-12-08T04:53:10+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/08/damkar-saat-mengevakuasi-ular-sanca-yang-muncul-di-dekat-pos-ronda-warga-di-bogor-dok-istimewa-1796705548015_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Momen Haru Keluarga Sambut Kepulangan Perantau Minang dari Papua",
       "summary": "Sebanyak 71 dari total 188 perantau Minangkabau berhasil dievakuasi dari Papua dan tiba di Sumatera Barat, pada Senin (7/12).",
@@ -16,24 +24,16 @@
       "source": "ANTARA",
       "published": "2026-12-08T04:27:47+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/11/10/kunjungan-kerja-menteri-perdagangan-di-solo-2903639.jpg"
-    },
-    {
-      "title": "Cegah Banjir, Ketua DPRD Jateng Ajak Warga Karanganyar Tanam Pohon",
-      "summary": "Ketua DPRD Jateng, Sumanto, ajak masyarakat tanam pohon untuk kelestarian lingkungan. Gerakan ini juga dukung budi daya lebah madu sebagai peluang ekonomi.",
-      "url": "https://news.detik.com/bangun-indonesia/d-8788129/cegah-banjir-ketua-dprd-jateng-ajak-warga-karanganyar-tanam-pohon",
-      "source": "Detik",
-      "published": "2026-12-08T03:48:38+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/08/cegah-banjir-ketua-dprd-jateng-ajak-warga-karanganyar-tanam-pohon-1796701697154_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
     {
-      "title": "CFMEU ‘made a sport of’ disruptions at Victorian worksites, Big Build inquiry hears",
-      "summary": "Matthew Phelan, a former staffer to Jacinta Allan, tells royal commission the union ‘would try to cause havoc’ if it was ‘annoyed’ with contractors The CFMEU “made a sport of” targeting contractors it had disputes with for disruption campaigns, according to a senior Big Build bureaucrat. A royal commission has probed whether an industrial relations manager who was on the bad side of the union was let go at the indirect direction of the government to avoid future disruptions. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/08/big-build-royal-commission-cfmeu-victoria-worksite-disruptions-ntwnfb",
+      "title": "‘Please don’t get angry’: South Korea’s banks struggle to keep up with demand for free calendars",
+      "summary": "Cherished as a symbol of good fortune, the freebie is being seized from the walls of bank branches and even resold online South Korean bank branches have begun taping apologetic notices to their doors after running out of the free new-year calendars that many customers believe will bring them wealth. “We have no calendars. We really don’t have any”, read a sign posted on Monday at a branch of NH NongHyup in Incheon, about 30km west of Seoul. “Please don’t get angry.” Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/08/south-korea-banks-free-calendars",
       "source": "The Guardian",
-      "published": "2026-12-08T04:32:39+00:00",
-      "image": "https://i.guim.co.uk/img/media/354aa80effe18726362b98c45c4ddd4128abf3ff/526_0_3046_2437/master/3046.jpg?width=140&quality=85&auto=format&fit=max&s=8bb5df675278ddb8e217f3aa36b98d70"
+      "published": "2026-12-08T04:47:01+00:00",
+      "image": "https://i.guim.co.uk/img/media/88a1bf204652cb9b61bfafafa0efd10a44d7baf2/125_73_809_647/master/809.jpg?width=140&quality=85&auto=format&fit=max&s=d82f9a2cf56ad32115829057df04b668"
     },
     {
       "title": "New York subway teens face murder over Chinese immigrant death",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc9e/live/fcdb04b0-f255-11f1-a7b6-7f8dac36caa4.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
