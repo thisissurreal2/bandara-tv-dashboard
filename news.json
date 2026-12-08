@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-08T15:30:36.065775+00:00",
+  "updated_at": "2026-12-08T15:45:24.643128+00:00",
   "national": [
+    {
+      "title": "Polda Riau Segel Kelab Malam di Pekanbaru Usai Temuan Narkoba",
+      "summary": "Aparat Polda Riau pasang garis polisi di kelab malam Pekanbaru setelah temukan narkotika. Penyelidikan mendalam dilakukan untuk ungkap jaringan peredaran.",
+      "url": "https://news.detik.com/melindungi-tuah-marwah/d-8789372/polda-riau-segel-kelab-malam-di-pekanbaru-usai-temuan-narkoba",
+      "source": "Detik",
+      "published": "2026-12-08T15:30:11+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/08/polda-riau-pasang-garis-polisi-di-kelab-malam-pekanbaru-setelah-temukan-narkotika-dokistimewa-1796743687717_169.jpeg?w=360&q=90"
+    },
     {
       "title": "FOTO: Wisuda Sekolah Lansia DKI Jakarta",
       "summary": "Acara Wisuda Akbar Sekolah Lansia DKI Jakarta diikuti oleh 1.908 peserta dari 79 sekolah lansia.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-08T15:16:26+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/08/wisuda-sekolah-lansia-dki-jakarta-1796726840341_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Kemensos Raih Penghargaan Kualifikasi Informatif dalam Anugerah KIP 2026",
-      "summary": "Kemensos raih penghargaan 'Badan Publik dengan Kualifikasi Informatif' dalam Anugerah Keterbukaan Informasi Publik 2026, berkomitmen tingkatkan akses informasi.",
-      "url": "https://news.detik.com/berita/d-8789324/kemensos-raih-penghargaan-kualifikasi-informatif-dalam-anugerah-kip-2026",
-      "source": "Detik",
-      "published": "2026-12-08T14:59:04+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/08/kemensos-1796741782672_169.jpeg?w=360&q=90"
     },
     {
       "title": "Pemerintah siapkan empat strategi kejar pertumbuhan ekonomi 6 persen",
@@ -27,6 +27,14 @@
     }
   ],
   "international": [
+    {
+      "title": "Supreme court weighs Trump-backed push for voters to prove citizenship – live",
+      "summary": "Case could make it easier for states to kick people it suspects of being non-citizens off the voter rolls As Sam just noted, federal voting law prohibits systemic purges of “ineligible voters” within 90 days of an election. But in that debate over what the term “ineligible voter” means, Dickey on behalf of the RNC argued that non-citizens are an exception to that rule because they were never eligible to begin with . Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/08/supreme-court-voting-rights-arizona-non-citizen-trump-latest",
+      "source": "The Guardian",
+      "published": "2026-12-08T15:33:50+00:00",
+      "image": "https://i.guim.co.uk/img/media/5d4b55eeb5e9a165bec4bbb2714cb5f8eb558fba/917_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=12f30273b6165cb600db518974816ce5"
+    },
     {
       "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
       "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
@@ -42,19 +50,7 @@
       "source": "Al Jazeera",
       "published": "2026-12-08T15:25:05+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/katrina-horizontal-thumb-1796743415.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Allow scientists to grow human embryos for 30 days, says Nuffield report",
-      "summary": "Extension of current 14-day rule would require UK law change – although some groups are opposed Scientists should be able to grow human embryos for up to a month so they can pursue medical advances that could save lives, but only on a case-by-case basis and with extreme caution, experts have said. Currently, the 14-day rule – established in 1990 – allows researchers to study the early stages of human development for two weeks. Most embryos donated for research are left over from IVF treatment, but sometimes they are created in a laboratory. The time limit became a global standard in countries where human embryo research was permitted. Continue reading...",
-      "url": "https://www.theguardian.com/science/2026/dec/08/allow-scientists-grow-human-embryos-30-days-nuffield-report-uk",
-      "source": "The Guardian",
-      "published": "2026-12-08T15:12:09+00:00",
-      "image": "https://i.guim.co.uk/img/media/0746aa4dcd744b1cd3cbc3e6fcd5aac864f231da/520_0_5200_4160/master/5200.jpg?width=140&quality=85&auto=format&fit=max&s=72b55540326abbecf768e6c4456c4395"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
