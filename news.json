@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-08T23:15:27.005530+00:00",
+  "updated_at": "2026-12-08T23:30:36.049575+00:00",
   "national": [
+    {
+      "title": "Tiga Skenario Mekanisme Pemilihan Wakil Presiden di MPR",
+      "summary": "MPR mengungkapkan tiga skenario pemilihan wakil presiden pengganti Gibran Rakabuming pada 11 Desember mendatang.",
+      "url": "https://www.cnnindonesia.com/nasional/20261208202941-32-1436513/tiga-skenario-mekanisme-pemilihan-wakil-presiden-di-mpr",
+      "source": "CNN Indonesia",
+      "published": "2026-12-08T23:17:11+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/08/16/pidato-prabowo-di-sidang-mpr-1786865300545_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Di Balik Penolakan Trump Angkat Telepon dari Netanyahu",
       "summary": "Hubungan Donald Trump dan Benjamin Netanyahu merenggang. Trump dilaporkan menolak panggilan telepon dari Perdana Menteri Israel tersebut. Kenapa?",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-08T23:05:11+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/06/20/netanyahu-dan-trump-saat-bertemu-di-mar-a-lago-di-florida-as-pada-desember-2025-1781941433824_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "DPR Target Sahkan UU Perlindungan dan Sistem Peradilan Anak Awal 2027",
-      "summary": "Ketua DPR Puan Maharani menyatakan RUU Perlindungan Anak dan RUU Sistem Peradilan Anak akan disahkan awal 2027, menunggu mekanisme sidang berikutnya.",
-      "url": "https://www.cnnindonesia.com/nasional/20261208210942-20-1436522/dpr-target-sahkan-uu-perlindungan-dan-sistem-peradilan-anak-awal-2027",
-      "source": "CNN Indonesia",
-      "published": "2026-12-08T22:15:06+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/11/10/rapat-paripurna-pembukaan-masa-sidang-1794294204936_169.jpeg?w=360&q=90"
     },
     {
       "title": "Pemerintah siapkan empat strategi kejar pertumbuhan ekonomi 6 persen",
@@ -27,6 +27,14 @@
     }
   ],
   "international": [
+    {
+      "title": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – US politics live",
+      "summary": "Gavin Newsom, Zohran Mamdani and Abdul El-Sayed among Democrats welcoming New York congresswoman’s announcement Alexandria Ocasio-Cortez announces run for US Senate in 2028 Sign up for the Breaking News US email One quick note, as we continue to bring you the latest on Alexandria Ocasio-Cortez’s announcement to run for US Senate in 2028. Progressive strategist Adam Wren points to what this could mean for the age profile of the 2028 field. At 37, Ocasio-Cortez was the youngest Democrat regularly mentioned as a potential contender. With her attention now focused on another federal office, former transportation secretary Pete Buttigieg , 44, could become the youngest Democrat to mount a second presidential campaign. On the Republican side, vice-president JD Vance , 42, is the youngest of the party’s expected contenders. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
+      "source": "The Guardian",
+      "published": "2026-12-08T23:13:12+00:00",
+      "image": "https://i.guim.co.uk/img/media/851279ecb157a53faccedaef660fed2dce323d68/322_0_3001_2402/master/3001.jpg?width=140&quality=85&auto=format&fit=max&s=37075a72e77e409aaecebf093073c0cd"
+    },
     {
       "title": "What we know about New York subway killing of chef Liang Jie Cai",
       "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
@@ -42,15 +50,11 @@
       "source": "Al Jazeera",
       "published": "2026-12-08T22:58:28+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-08T215427Z_1776072701_UP1EMC81O6MO0_RTRMADP_3_SOCCER-CHAMPIONS-BAR-MCI-1796767213.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – US politics live",
-      "summary": "Gavin Newsom, Zohran Mamdani and Abdul El-Sayed among Democrats welcoming New York congresswoman’s announcement Alexandria Ocasio-Cortez announces run for US Senate in 2028 Sign up for the Breaking News US email One quick note, as we continue to bring you the latest on Alexandria Ocasio-Cortez’s announcement to run for US Senate in 2028. Progressive strategist Adam Wren points to what this could mean for the age profile of the 2028 field. At 37, Ocasio-Cortez was the youngest Democrat regularly mentioned as a potential contender. With her attention now focused on another federal office, former transportation secretary Pete Buttigieg , 44, could become the youngest Democrat to mount a second presidential campaign. On the Republican side, vice-president JD Vance , 42, is the youngest of the party’s expected contenders. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
-      "source": "The Guardian",
-      "published": "2026-12-08T22:55:38+00:00",
-      "image": "https://i.guim.co.uk/img/media/851279ecb157a53faccedaef660fed2dce323d68/322_0_3001_2402/master/3001.jpg?width=140&quality=85&auto=format&fit=max&s=37075a72e77e409aaecebf093073c0cd"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
