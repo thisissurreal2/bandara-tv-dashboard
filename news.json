@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-08T05:09:49.153965+00:00",
+  "updated_at": "2026-12-08T05:15:29.191695+00:00",
   "national": [
+    {
+      "title": "Pramono Minta Gelandangan Tidur di Trotoar Depan Hotel Jakpus Ditertibkan",
+      "summary": "Viral di media sosial, keluarga tidur di trotoar Pecenongan, Jakarta. Gubernur Pramono Anung minta penertiban dengan pendekatan humanis.",
+      "url": "https://news.detik.com/berita/d-8788279/pramono-minta-gelandangan-tidur-di-trotoar-depan-hotel-jakpus-ditertibkan",
+      "source": "Detik",
+      "published": "2026-12-08T05:06:33+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/08/gubernur-dki-jakarta-pramono-anung-1796704013754_169.jpeg?w=360&q=90"
+    },
     {
       "title": "SBY: Pemilihan Wapres di MPR Kedaulatan Anggota, Bukan Partai",
       "summary": "Presiden keenam RI Susilo Bambang Yudhoyono (SBY) ikut angkat suara soal proses atau mekanisme pemilihan wakil presiden pada Paripurna MPR 11 Desember 2026.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-08T05:00:46+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/08/16/presiden-ke-6-susilo-bambang-yudhoyono-sby-1786861843476_169.png?w=360&q=90"
-    },
-    {
-      "title": "Auto Panik! Ular Gede Tiba-tiba Nimbrung Saat Warga Asyik Ngobrol Dini Hari",
-      "summary": "Ular sanca berukuran besar tiba-tiba muncul di atas pohon dekat pos ronda di Pakansari, Cibinong, Bogor, Jawa Barat (Jabar).",
-      "url": "https://news.detik.com/berita/d-8788261/auto-panik-ular-gede-tiba-tiba-nimbrung-saat-warga-asyik-ngobrol-dini-hari",
-      "source": "Detik",
-      "published": "2026-12-08T04:53:10+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/08/damkar-saat-mengevakuasi-ular-sanca-yang-muncul-di-dekat-pos-ronda-warga-di-bogor-dok-istimewa-1796705548015_169.jpeg?w=360&q=90"
     },
     {
       "title": "Bank Dunia sebut sistem pangan berpotensi jadi mesin pertumbuhan RI",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
-      "summary": "Resumption of fighting has endangered vulnerable refugees and changed migration and smuggling routes In mid-August, Daniel* and three relatives left their home in Ethiopia for Somalia, where a smuggler with a boat was waiting for them. The smuggler brought them to the Shabwah governorate and told them to get out. They would have to walk the rest of the way. It took Daniel, 25, and his relatives a week to reach Aden after walking hundreds of miles, their only rest given by the occasional lorry driver who would pick up hitchhikers. Once in Aden Daniel was surprised to find there was no work for him – and the friends he knew from Ethiopia were sleeping in the streets. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
+      "title": "Alan Jones introduced young athlete he allegedly assaulted to high-profile people such as John Howard, court hears",
+      "summary": "Judge hears closing arguments in trial of former 2GB host, who has pleaded not guilty to 19 counts of indecent assault and two counts of sexual touching Alan Jones sponsored a young athlete from “number 1 struggle street”, introducing him to luminaries including former prime minister John Howard, but the “unequal” relationship included nine indecent assaults, a Sydney court has heard. Prosecutor Georgina Wright SC said in closing submissions on Tuesday that the court should find the promising sportsman, known as complainant J, did not consent to any sexual contact with the much older man despite returning his declarations of love. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/08/alan-jones-introduced-young-athlete-he-allegedly-assaulted-to-high-profile-people-such-as-john-howard-court-hears-ntwnfb",
       "source": "The Guardian",
-      "published": "2026-12-08T05:00:51+00:00",
-      "image": "https://i.guim.co.uk/img/media/4b82f76d83b8591dcfe3a03dc3e821758f37d868/300_0_3556_2845/master/3556.jpg?width=140&quality=85&auto=format&fit=max&s=ee30f13ee47863f0dcf5c5cac5cdff3a"
+      "published": "2026-12-08T04:59:41+00:00",
+      "image": "https://i.guim.co.uk/img/media/e9d99967f20cd9e4c9f83727cd95ac3ab2a93e2d/242_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=835abec5f02be689c4191a33a9615cd4"
     },
     {
       "title": "Pakistani air strike kills three Afghan soldiers in Nimroz, official says",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc9e/live/fcdb04b0-f255-11f1-a7b6-7f8dac36caa4.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
