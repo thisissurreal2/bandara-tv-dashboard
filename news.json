@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-08T04:00:41.906266+00:00",
+  "updated_at": "2026-12-08T04:15:28.932575+00:00",
   "national": [
     {
-      "title": "PSI Ungkap Alasan Tak Ikut Pertemuan Sekjen KIM di Rumah Sugiono",
-      "summary": "Sekjen partai Koalisi Indonesia Maju (KIM) bertemu tanpa PSI di rumah dinas Sugiono. Ketua PSI menjelaskan partainya absen karena tak punya kursi di parlemen.",
-      "url": "https://www.cnnindonesia.com/nasional/20261208101815-32-1436182/psi-ungkap-alasan-tak-ikut-pertemuan-sekjen-kim-di-rumah-sugiono",
+      "title": "Menko Dudung Imbau Pemda Tak Buru-buru Jemput Warga Keluar Papua",
+      "summary": "Menko Polkam Dudung Abdurachman mengimbau pemerintah daerah di berbagai wilayah agar tidak terburu-buru menjemput warganya untuk keluar dari Papua.",
+      "url": "https://www.cnnindonesia.com/nasional/20261208105751-12-1436197/menko-dudung-imbau-pemda-tak-buru-buru-jemput-warga-keluar-papua",
       "source": "CNN Indonesia",
-      "published": "2026-12-08T03:57:29+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2025/09/28/bingkai-sepekan-edisi-29-september-2025-1759058477658_169.jpeg?w=360&q=90"
+      "published": "2026-12-08T04:11:44+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/10/14/rakor-penanganan-karhutla-di-sumatera-selatan-1791985093446_169.jpeg?w=360&q=90"
     },
     {
       "title": "Cegah Banjir, Ketua DPRD Jateng Ajak Warga Karanganyar Tanam Pohon",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "New York subway teens face murder over Chinese immigrant death",
+      "summary": "New York’s Brooklyn District Attorney is charging a 17-year-old with murder in the fatal beating of chef ‘Jacky’.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/new-york-subway-teens-face-murder-over-chinese-immigrant-death?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-08T04:08:12+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796702789.jpg?resize=1620%2C1080&quality=80"
+    },
+    {
       "title": "Anti-Islam onslaught by bacon-wearing Sky News guest breached TV code, Australian media regulator finds",
       "summary": "Acma finds September 2025 episode of Freya Fires Up included offensive statements about Muslims by Scottish guest Ryan Williams Get our breaking news email , free app or daily news podcast An anti-Islam diatribe by a guest wearing bacon rashers on a Sky After Dark program has breached a television code of practice. The Australian Communications and Media Authority (Acma) said a September 2025 episode of Freya Fires Up included offensive statements about Islam after guest Ryan Williams, a Scottish national, used inflammatory language to link Islam to acts of violence against women and children. Continue reading...",
       "url": "https://www.theguardian.com/media/2026/dec/08/islam-rant-by-bacon-wearing-sky-news-guest-ryan-williams-breached-tv-code-acma-ntwnfb",
       "source": "The Guardian",
       "published": "2026-12-08T03:29:31+00:00",
       "image": "https://i.guim.co.uk/img/media/284fe6fe17e9d8a1579805cff43c0e16ed842d24/184_92_1306_1045/master/1306.jpg?width=140&quality=85&auto=format&fit=max&s=8d5da5fceacfa83fd1aafe1152d57e28"
-    },
-    {
-      "title": "UK to enforce under-16 social media ban from May 2027",
-      "summary": "Government says non-compliant platforms face fines of up to 10 percent of qualifying global revenue.",
-      "url": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-08T03:26:32+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/reuters_6ad9b938-1792653624.jpg?resize=1920%2C1440"
     },
     {
       "title": "Nvidia shares fall further as Huang's affair delays financial filing",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc9e/live/fcdb04b0-f255-11f1-a7b6-7f8dac36caa4.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
