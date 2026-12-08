@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-08T14:15:29.799763+00:00",
+  "updated_at": "2026-12-08T14:30:42.135893+00:00",
   "national": [
+    {
+      "title": "Pria Bawa Tongkat Ngamuk di Subway Manhattan New York, Usir Penumpang Asia",
+      "summary": "Aksi intimidasi kembali terjadi di subway New York. Seorang pria mengancam penumpang Asia dengan tongkat kayu.",
+      "url": "https://news.detik.com/internasional/d-8789279/pria-bawa-tongkat-ngamuk-di-subway-manhattan-new-york-usir-penumpang-asia",
+      "source": "Detik",
+      "published": "2026-12-08T14:20:48+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2022/04/12/new-york-shooting-3_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Pemerintah siapkan empat strategi kejar pertumbuhan ekonomi 6 persen",
       "summary": "Kementerian Koordinator Bidang Perekonomian menyatakan, Pemerintah menyiapkan empat strategi utama untuk mengejar ...",
@@ -16,17 +24,17 @@
       "source": "CNN Indonesia",
       "published": "2026-12-08T13:41:26+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/11/30/presiden-prabowo-subianto-hadiri-hut-ke-62-partai-golkar-1796005968207_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "MPR Matangkan Persiapan Pemilihan Wapres, Utamakan Kekeluargaan-Musyawarah",
-      "summary": "MPR RI siap gelar sidang paripurna pemilihan Wakil Presiden pada 11 Desember 2026. Kesepakatan dicapai setelah rapat gabungan pimpinan fraksi dan DPD.",
-      "url": "https://news.detik.com/berita/d-8789238/mpr-matangkan-persiapan-pemilihan-wapres-utamakan-kekeluargaan-musyawarah",
-      "source": "Detik",
-      "published": "2026-12-08T13:41:08+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/08/ketua-mpr-ri-ahmad-muzani-1796737127346_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
+    {
+      "title": "FTSE 100 hits new all-time high; US trade deficit widens – business live",
+      "summary": "Rolling coverage of the latest economic and financial news AI is raising concerns over digital security: tell us how you are responding Other European stock indices are also higher this morning, lifting the pan-European Stoxx 600 up 0.45%. Dan Coatsworth, head of markets at AJ Bell , says European and Asian markets have a spring in their step: “This suggests investors are embracing the festive spirit and not dwelling on the multitude of concerns around AI that have dogged the tech sector in recent months. Whether this positivity is sustained remains an unknown, particularly as futures prices imply another bad day on Wall Street. “The FTSE 100 enjoyed broad-based gains, with consumer-facing stocks being the exception. British American Tobacco fell on a disappointing update, while supermarkets fell after Worldpanel data implied sluggish sales volumes in the lead up to Christmas. The prospect of a sharp rise in energy prices next month is likely to be weighing on consumers’ minds and they might be tightening their purse strings in advance. Continue reading...",
+      "url": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
+      "source": "The Guardian",
+      "published": "2026-12-08T14:19:59+00:00",
+      "image": "https://i.guim.co.uk/img/media/d94b469c1981cebf947e7879da7b35be43372d0b/0_0_4873_3899/master/4873.jpg?width=140&quality=85&auto=format&fit=max&s=b44a4fd6525d6b8dbe3db3b4ba89b527"
+    },
     {
       "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
       "summary": "The announcement comes after Senate Minority Leader Chuck Schumer announced he will retire.",
@@ -34,14 +42,6 @@
       "source": "BBC",
       "published": "2026-12-08T14:10:15+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ffd3/live/be2fceb0-f30b-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
-      "title": "Labor unions representing 200 million workers issue report calling for AI regulation and policymaking",
-      "summary": "AI increases productivity, but its adoption to manage workers harms them and their employers, report says The world’s largest trade union federation representing 200 million workers around the world is calling for vigorous AI regulations and worker protections, arguing that the technology could rapidly become a threat to worker rights. The International Trade Union Confederation (ITUC), whose 349 global affiliates include the AFL-CIO in the US, said in a new report released on Tuesday that governments must adopt “robust, well-enforced” regulations that ensure AI is used to support rather than harm workers. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/08/labor-union-issue-ai-regulation-report",
-      "source": "The Guardian",
-      "published": "2026-12-08T14:00:41+00:00",
-      "image": "https://i.guim.co.uk/img/media/a94b9a7f63e83572ebebd7031a316f12ecfb23d4/1097_0_2382_1907/master/2382.jpg?width=140&quality=85&auto=format&fit=max&s=9cff44267d10360058e628e795a555f1"
     },
     {
       "title": "Zelenskyy says he hopes US will not suspend aid to Ukraine",
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-08T115851Z_153456808_RC2N3PAITP40_RTRMADP_3_UKRAINE-CRISIS-FINLAND-1796731721.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
