@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-12-08T00:30:33.255353+00:00",
+  "updated_at": "2026-12-08T00:45:34.421752+00:00",
   "national": [
     {
-      "title": "Peta Dukungan Cawapres di MPR, Sugiono Sementara Unggul",
-      "summary": "Dukungan fraksi di MPR beberapa mengarah pada nama Sugiono sebagai calon wakil presiden Prabowo pengganti Gibran. Selebihnya masih gamang.",
-      "url": "https://www.cnnindonesia.com/nasional/20261207210609-32-1436061/peta-dukungan-cawapres-di-mpr-sugiono-sementara-unggul",
+      "title": "Kabareskrim soal Peluang Periksa Jokowi Kasus Makar: Selama Ada Bukti",
+      "summary": "Kabareskrim membuka peluang memeriksa Presiden ke-7 RI Joko Widodo terkait kasus dugaan makar terhadap Prabowo apabila penyidik menemukan bukti dan petunjuk.",
+      "url": "https://www.cnnindonesia.com/nasional/20261208072146-12-1436106/kabareskrim-soal-peluang-periksa-jokowi-kasus-makar-selama-ada-bukti",
       "source": "CNN Indonesia",
-      "published": "2026-12-08T00:24:21+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/02/penetapan-nomor-urut-cawapres-di-mpr-1796211670768_169.jpeg?w=360&q=90"
+      "published": "2026-12-08T00:43:39+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/02/11/jokowi-diperiksa-kembali-di-polresta-surakarta-1770800845403_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Ngeri Ojol Lansia Tewas Ditikam Begal di Bekasi",
+      "summary": "Kawanan begal di Bekasi merampas motor dan membunuh seorang driver ojol berusia 61 tahun. Polisi masih menyelidiki kasus ini dan mencari pelaku.",
+      "url": "https://news.detik.com/berita/d-8787920/ngeri-ojol-lansia-tewas-ditikam-begal-di-bekasi",
+      "source": "Detik",
+      "published": "2026-12-08T00:32:30+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2015/08/07/9def71f1-1c47-4d30-8a60-a8c3521d9475_169.jpg?w=360&q=90"
     },
     {
       "title": "ASDP perkuat Ketapang-Gilimanuk hadapi Nataru dengan tambah kapal",
@@ -16,14 +24,6 @@
       "source": "ANTARA",
       "published": "2026-12-08T00:07:19+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/08/8ECE681A-80A0-4B4D-87EF-514D69EFDC90.jpeg"
-    },
-    {
-      "title": "TPA Burangkeng Bekasi Ditutup Tiga Hari, Antisipasi Longsor Timbunan Sampah",
-      "summary": "TPA Burangkeng, Bekasi, ditutup sementara pada 7-9 Desember 2026. Penutupan dilakukan untuk menata timbunan sampah yang bergeser dan mencegah longsor.",
-      "url": "https://news.detik.com/foto-news/d-8787762/tpa-burangkeng-bekasi-ditutup-tiga-hari-antisipasi-longsor-timbunan-sampah",
-      "source": "Detik",
-      "published": "2026-12-08T00:00:43+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/07/tpa-burangkeng-bekasi-ditutup-tiga-hari-antisipasi-longsor-timbunan-sampah-1796655202925_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
@@ -32,7 +32,7 @@
       "summary": "Connecticut senator Richard Blumenthal said on Monday that records show Nvidia boosted its donation just weeks before the president agreed to let the company sell advanced AI chips to China Sign up for the Breaking News US email Since its founding days, the United States has been a story of growth, welcoming immigrants and expanding frontiers. But a report published last week suggested it may have reached a turning point, with a forecast that the US population is set to decline for only the second time since census records began in 1970. Researchers at the Brookings Institution and the American Enterprise Institute attributed the decline largely to Donald Trump’s policies toward legal and illegal immigration. The Brookings study found a potential drop of 340,000 to 890,000 people this year , and a further 700,000 in 2027 and 2028. The current population of the US is around 342 million. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-08T00:14:49+00:00",
+      "published": "2026-12-08T00:17:18+00:00",
       "image": "https://i.guim.co.uk/img/media/2d3832750b4e0b3435ab9c1da113cb94cdd8b8cf/509_0_3290_2633/master/3290.jpg?width=140&quality=85&auto=format&fit=max&s=1f0dacddcf47f9efe77b04e15d8bfcd1"
     },
     {
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc9e/live/fcdb04b0-f255-11f1-a7b6-7f8dac36caa4.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
