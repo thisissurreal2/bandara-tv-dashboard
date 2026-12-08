@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T10:00:44.062363+00:00",
+  "updated_at": "2026-12-08T10:15:27.800033+00:00",
   "national": [
     {
       "title": "Wabup Aceh Tengah Tinjau Desa Terdampak, Pastikan Pemulihan Akses Warga",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "MPs to vote on spending £3bn as first step towards multi-billion Palace of Westminster repair project – UK politics live",
-      "summary": "Free vote on renewal project will take place later this evening Good morning. It is a relatively busy day at Westminster, and that is in part because the government is trying to clear the decks ahead of the Christmas recess. Normally that means everything happens in the final week, but Andy Burnham is at the G20 summit in Miami at the start of next week, and he is expected to publish his 10-year plan when he returns on Thursday week, which is the final sitting day before recess. And so other announcements are being squeezed in this week. The big one today is confirmation of details of the social media ban for teenagers, which will be more extensive than expected when Keir Starmer first announced it shortly before he resigned as PM. Dan Milmo has the story here. It says up to £3bn should be spent over the next seven years on repairs that would be a foundation for the main Restoration and Renewal project. It says a final decision should be taken by the summer of 2030 between one of just two options: the “full decant”, or a plan (enhanced maintenance and improvement plus, or EMI+) that would cost more, take longer, but let MPs stay in the Palace of Westminster (although they would spend some time debating in the Lords chamber). Continue reading...",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
+      "title": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
+      "summary": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-08T10:06:54+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9150/live/353a5380-f2ea-11f1-9540-23dedee026a3.jpg"
+    },
+    {
+      "title": "No decision in first round of voting in Saxony-Anhalt as Germany’s far-right AfD bids for state government – Europe live",
+      "summary": "AfD’s Ulrich Siegmund narrowly misses required majority in first vote for new state premier Far-right AfD on verge of governing first German state as vote for premier looms Berlin correspondent As well as the protests taking place outside the parliament building in Magdeburg, there have been disturbances inside the chamber, with a member of the far-left Die Linke party producing a loudspeaker from a black briefcase, with which he started shouting into the room. The items were immediately confiscated from him. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-08T09:44:58+00:00",
-      "image": "https://i.guim.co.uk/img/media/b192a7433628278c5387c4c6b811e6b87e924fbd/1150_0_4619_3695/master/4619.jpg?width=140&quality=85&auto=format&fit=max&s=880660e112abf76a19fa46f7e4c55fc8"
+      "published": "2026-12-08T09:59:07+00:00",
+      "image": "https://i.guim.co.uk/img/media/1957c51d1589629b276759c9f78cb3f08d87e247/410_0_3340_2672/master/3340.jpg?width=140&quality=85&auto=format&fit=max&s=02c7e87a142f692d7c73c1e85293b416"
     },
     {
       "title": "Bangladesh and India face a Ganges dilemma as water treaty nears expiry",
@@ -42,15 +50,11 @@
       "source": "Al Jazeera",
       "published": "2026-12-08T09:43:52+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-05-04T123303Z_350500428_RC2C2LA53QNT_RTRMADP_3_BANGLADESH-DAILYLIFE-1796717792.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
-      "summary": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-08T09:33:08+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9150/live/353a5380-f2ea-11f1-9540-23dedee026a3.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
