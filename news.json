@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T20:15:30.039429+00:00",
+  "updated_at": "2026-12-09T20:30:34.498216+00:00",
   "national": [
     {
       "title": "Eks Pejabat China Dihukum Mati Usai Korupsi Rp 5,4 Triliun",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "House passes stopgap spending bill but Rubio says White House prefers rival Senate proposal as shutdown looms – live",
+      "summary": "Secretary of state tells reporters the White House prefers Senate effort to bundle several legislative priorities into a short-term funding package US House approves stopgap funding measure Sign up to the Breaking News US email At 10am ET we’ll bring you the latest from the supreme court, when oral arguments begin in a case that will determine the legality of the Trump administration’s so called “third country” deportations. The justices will now consider whether the lower court judges who initially halted the administration’s deportation flights had the authority to do so, and if the policy itself violated the constitution. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
+      "source": "The Guardian",
+      "published": "2026-12-09T20:17:39+00:00",
+      "image": "https://i.guim.co.uk/img/media/ffdc8c167ec9670edf3c6b75e41378d3d6876afa/1029_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=c50de0fd85fa278de07662cc8fb9a34a"
+    },
+    {
       "title": "US House passes stopgap funding bill as government shutdown looms",
       "summary": "Unclear if measure, which does not include limits on Iran war funding, will proceed in Senate before Friday deadline.",
       "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-09T20:02:41+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b19ac0f84c2-1796844559.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "House passes stopgap spending bill but Rubio says White House prefers rival Senate proposal as shutdown looms – live",
-      "summary": "Secretary of state tells reporters the White House prefers Senate effort to bundle several legislative priorities into a short-term funding package US House approves stopgap funding measure Sign up to the Breaking News US email At 10am ET we’ll bring you the latest from the supreme court, when oral arguments begin in a case that will determine the legality of the Trump administration’s so called “third country” deportations. The justices will now consider whether the lower court judges who initially halted the administration’s deportation flights had the authority to do so, and if the policy itself violated the constitution. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
-      "source": "The Guardian",
-      "published": "2026-12-09T19:42:10+00:00",
-      "image": "https://i.guim.co.uk/img/media/ffdc8c167ec9670edf3c6b75e41378d3d6876afa/1029_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=c50de0fd85fa278de07662cc8fb9a34a"
     },
     {
       "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e06c/live/b8bc9810-f404-11f1-a443-271e54337b63.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
