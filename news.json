@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-09T04:45:27.200660+00:00",
+  "updated_at": "2026-12-09T05:00:39.310355+00:00",
   "national": [
+    {
+      "title": "Prabowo tiba di peresmian pabrik ekosistem baterai EV",
+      "summary": "Presiden Prabowo Subianto tiba di Kawasan Artha Industrial Hills (AIH), Kabupaten Karawang, Jawa Barat, Rabu untuk ...",
+      "url": "https://www.antaranews.com/berita/5908891/prabowo-tiba-di-peresmian-pabrik-ekosistem-baterai-ev",
+      "source": "ANTARA",
+      "published": "2026-12-09T04:50:41+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/09/IMG_5321.jpeg"
+    },
+    {
+      "title": "BNPB Siapkan Modifikasi Cuaca Antisipasi Bencana Saat Libur Nataru",
+      "summary": "BNPB siapkan operasi modifikasi cuaca untuk antisipasi bencana saat libur Natal 2026 dan Tahun Baru 2027. Fokus pada transportasi dan destinasi wisata.",
+      "url": "https://www.cnnindonesia.com/nasional/20261209112117-20-1436668/bnpb-siapkan-modifikasi-cuaca-antisipasi-bencana-saat-libur-nataru",
+      "source": "CNN Indonesia",
+      "published": "2026-12-09T04:46:57+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2025/10/27/operasi-modifikasi-cuaca-di-wilayah-semarang-1761551825692_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Viral Jambret di Jakpus, Dikejar Warga hingga Lawan Arus lalu Tabrak Ojol",
       "summary": "Warga Jakarta menangkap dua pelaku jambret bersenjata pistol mainan. Kejadian viral ini terjadi di Gunung Sahari, saat pelaku mencuri iPhone 18 Pro Max.",
@@ -8,22 +24,6 @@
       "source": "Detik",
       "published": "2026-12-09T04:41:29+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2022/04/27/ilustrasi-penjambretan_169.png?w=360&q=90"
-    },
-    {
-      "title": "Iman Bantah Markas Makar di Cibinong: Pos Pemenangan Prabowo-Gibran",
-      "summary": "Mantan Kombes Iman Imanuddin bantah posko di Cibinong untuk makar. Posko digunakan untuk pemenangan Prabowo-Gibran dan sebagai rumah transit pasca Pilpres.",
-      "url": "https://www.cnnindonesia.com/nasional/20261209111143-12-1436654/iman-bantah-markas-makar-di-cibinong-pos-pemenangan-prabowo-gibran",
-      "source": "CNN Indonesia",
-      "published": "2026-12-09T04:27:50+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/11/21/bareskrim-polri-geledah-rumah-di-bogor-terkait-dugaan-makar-1795238683646_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Menkum sebut pengesahan UU Perampasan Aset kemenangan bagi rakyat",
-      "summary": "Menteri Hukum Supratman Andi Agtas menyebutkan pengesahan Undang-Undang (UU) tentang Perampasan Aset merupakan ...",
-      "url": "https://www.antaranews.com/berita/5908847/menkum-sebut-pengesahan-uu-perampasan-aset-kemenangan-bagi-rakyat",
-      "source": "ANTARA",
-      "published": "2026-12-09T04:03:37+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/04/1000680796.jpg"
     }
   ],
   "international": [
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a97e/live/860b8f00-f325-11f1-99b6-a35a62fa4264.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
