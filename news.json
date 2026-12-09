@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-09T23:15:28.473063+00:00",
+  "updated_at": "2026-12-09T23:30:34.524495+00:00",
   "national": [
+    {
+      "title": "Parpol Koalisi Masih Tunggu Arahan Prabowo: Amran atau Sugiono?",
+      "summary": "Partai koalisi pemerintah menunggu arahan Prabowo Subianto untuk memilih calon wakil presiden antara Amran Sulaiman atau Sugiono pada 11 Desember.",
+      "url": "https://www.cnnindonesia.com/nasional/20261210061649-32-1437003/parpol-koalisi-masih-tunggu-arahan-prabowo-amran-atau-sugiono",
+      "source": "CNN Indonesia",
+      "published": "2026-12-09T23:28:09+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/02/penetapan-nomor-urut-cawapres-di-mpr-1796211670364_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Belasan Bangunan Terdampak Banjir Bandang di Padang",
       "summary": "Warga membersihkan rumah terkena material banjir bandang di Bukik Lantiak, Padang, Rabu (9/12/2026). Banjir terjadi Selasa (8/12) dan merusak lima rumah.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-09T23:00:45+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/09/belasan-bangunan-terdampak-banjir-bandang-di-padang-1796801250878.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Khofifah Bakal Jemput Langsung Ratusan Warga Jatim dari Papua",
-      "summary": "Gubernur Jatim Khofifah terbang ke Papua untuk menjemput ratusan warga Jatim yang terdampak kerusuhan. Pemprov siapkan pesawat untuk pemulangan.",
-      "url": "https://www.cnnindonesia.com/nasional/20261209215239-20-1436979/khofifah-bakal-jemput-langsung-ratusan-warga-jatim-dari-papua",
-      "source": "CNN Indonesia",
-      "published": "2026-12-09T22:50:31+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/10/21/khofifah-instruksikan-masyarakat-jatim-gelar-salat-istisqa-minta-hujan-1792563163309_169.jpeg?w=360&q=90"
     },
     {
       "title": "Dua gol dalam sembilan menit, Porto bungkam Liverpool di Anfield",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "US attorney general claims New York City needs ‘surge’ of federal officers",
+      "summary": "Todd Blanche sends letter to Zohran Mamdani echoing offer from Trump and citing string of ‘major crime incidents’ on the subway Todd Blanche has claimed a surge of federal law enforcement officers is “the only path forward” for New York City as Donald Trump’s administration attempts to exert pressure on Zohran Mamdani. In a letter to the New York City mayor on Wednesday, the US attorney general claimed crime on the city’s subway system had increased sharply – and echoed an offer the US president made this weekend to send in federal agents. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/todd-blanche-new-york-police-mamdani-trump",
+      "source": "The Guardian",
+      "published": "2026-12-09T23:20:17+00:00",
+      "image": "https://i.guim.co.uk/img/media/0c84798605287c545c805c72ce1519c8971a46d5/333_0_3333_2668/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=8428950a33b61449e19ba34798421087"
+    },
+    {
       "title": "One year on, has Australia’s social media ban for under-16s worked?",
       "summary": "In a world-first social media ban, countries globally pattern after Australia's move.",
       "url": "https://www.aljazeera.com/news/2026/12/9/one-year-on-has-australias-social-media-ban-for-under-16s-worked?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-09T22:59:20+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b19c4f464b6-1796850932.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Sexual strangulation targeted in $5.4m plan as Plibersek says people ‘don’t know how dangerous this is’",
-      "summary": "Social services minister launches campaign against practice, which is being ‘fed to young people through violent pornography’ The government has launched a multimillion-dollar campaign to raise awareness and protect young people against sexual strangulation, which the social services minister warns is being “fed to young people” through violent pornography. Tanya Plibersek announced $5.8m to help young people understand the risks of strangulation, including permanent brain damage or death, and fund frontline workers to identify and respond to “early signs of signs of serious harm of sexual strangulation”. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/10/sexual-strangulation-targeted-in-54m-plan-as-plibersek-says-people-dont-know-how-dangerous-this-is-ntwnfb",
-      "source": "The Guardian",
-      "published": "2026-12-09T22:55:49+00:00",
-      "image": "https://i.guim.co.uk/img/media/702655d81f50ffc82cd1a885e8a1a28c7b98b695/1207_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=3dcd81ea040b770ebbfeb661f5a1baed"
     },
     {
       "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
