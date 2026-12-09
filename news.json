@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-09T21:00:46.082105+00:00",
+  "updated_at": "2026-12-09T21:15:29.173559+00:00",
   "national": [
     {
-      "title": "Eks Pejabat China Dihukum Mati Usai Korupsi Rp 5,4 Triliun",
-      "summary": "Mantan pejabat China, Yang Youlin, dieksekusi mati setelah terbukti korupsi Rp 5,4 triliun. Kasus ini langka dan menunjukkan ketegasan pemerintah.",
-      "url": "https://news.detik.com/internasional/d-8791091/eks-pejabat-china-dihukum-mati-usai-korupsi-rp-5-4-triliun",
+      "title": "Warga di Mojokerto Alami Buta Permanen Usai Dikeroyok Kelompok Pesilat",
+      "summary": "Konvoi pesilat di Mojokerto menganiaya tiga warga, satu mengalami buta permanen. Polisi tangkap enam pelaku terkait penganiayaan tersebut.",
+      "url": "https://news.detik.com/berita/d-8791093/warga-di-mojokerto-alami-buta-permanen-usai-dikeroyok-kelompok-pesilat",
       "source": "Detik",
-      "published": "2026-12-09T20:03:06+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2023/02/14/ilustrasi-hukum_169.jpeg?w=360&q=90"
+      "published": "2026-12-09T21:02:36+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/09/pesilat-mojokerto-1796824348507_169.jpeg?w=360&q=90"
     },
     {
       "title": "Gubernur Papua Minta Operasi TNI-Polri Tak Timbulkan Korban Jiwa",
@@ -32,16 +32,16 @@
       "summary": "Secretary of state tells reporters the White House prefers Senate effort to bundle several legislative priorities into a short-term funding package US House approves stopgap funding measure Sign up to the Breaking News US email At 10am ET we’ll bring you the latest from the supreme court, when oral arguments begin in a case that will determine the legality of the Trump administration’s so called “third country” deportations. The justices will now consider whether the lower court judges who initially halted the administration’s deportation flights had the authority to do so, and if the policy itself violated the constitution. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-09T20:46:19+00:00",
+      "published": "2026-12-09T21:04:27+00:00",
       "image": "https://i.guim.co.uk/img/media/ffdc8c167ec9670edf3c6b75e41378d3d6876afa/1029_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=c50de0fd85fa278de07662cc8fb9a34a"
     },
     {
-      "title": "What a US soldier’s Maduro betting trial could mean for prediction markets",
-      "summary": "US soldier faces insider trading charges allegedly pocketing more than $400,000 on Maduro's abduction via Polymarket.",
-      "url": "https://www.aljazeera.com/news/2026/12/9/what-a-us-soldiers-maduro-betting-trial-could-mean-for-prediction-markets?traffic_source=rss",
+      "title": "Trump’s cyber chief pick bought Oracle shares before announcing $7bn deal",
+      "summary": "US President Trump’s cyber director pick Kirsten Davies bought Oracle shares months before announcing a nearly $7bn deal",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/trumps-cyber-chief-pick-bought-oracle-shares-before-announcing-7bn-deal-2?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-09T20:37:18+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b19add2a84c-1796845010.jpg?resize=1920%2C1440"
+      "published": "2026-12-09T21:00:51+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796849957.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e06c/live/b8bc9810-f404-11f1-a443-271e54337b63.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
