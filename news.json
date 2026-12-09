@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-09T16:15:25.686603+00:00",
+  "updated_at": "2026-12-09T16:30:42.679859+00:00",
   "national": [
+    {
+      "title": "Peringatan Cuaca Ekstrem Sepekan di Banten, Waspada Banjir hingga Longsor",
+      "summary": "BMKG mengeluarkan peringatan cuaca ekstrem di Banten dari 10-17 Desember 2026. Waspadai potensi banjir dan longsor, serta lakukan langkah antisipatif.",
+      "url": "https://news.detik.com/berita/d-8791053/peringatan-cuaca-ekstrem-sepekan-di-banten-waspada-banjir-hingga-longsor",
+      "source": "Detik",
+      "published": "2026-12-09T16:11:31+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2025/11/04/ilustrasi-hujan-petir-1762239904688_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Hakordia 2026, Advokat Desak Pengembalian Uang Negara dari Koruptor",
       "summary": "Hari Anti Korupsi Dunia, advokat mendorong pemerintah fokus pada pemulihan aset negara dari korupsi, bukan hanya memenjarakan pelaku.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-09T15:45:51+00:00",
       "image": "https://akcdn.detik.net.id/visual/2021/02/26/ilustrasi-korupsi-bansos-1_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "18 Jembatan di Aceh Tengah Putus Imbas Banjir Bandang, 5 Ribu Warga Terisolir",
-      "summary": "Banjir bandang di Aceh Tengah putuskan 18 jembatan, isolasi 5.034 warga di 12 desa. Akses darat terhambat, tim gabungan dikerahkan untuk pemulihan.",
-      "url": "https://news.detik.com/berita/d-8790998/18-jembatan-di-aceh-tengah-putus-imbas-banjir-bandang-5-ribu-warga-terisolir",
-      "source": "Detik",
-      "published": "2026-12-09T15:06:17+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/09/jalan-dan-jembatan-di-aceh-tengah-putus-akibat-bencana-foto-bpbd-aceh-tengah-1796815028075_169.jpeg?w=360&q=90"
     },
     {
       "title": "Gubernur Papua minta pemerintah pusat bantu pemulihan pascakerusuhan",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Supreme court hears case over Trump’s policy of deporting migrants to third countries",
-      "summary": "More than 29,000 immigrants have been sent to at least 31 countries that are not their home, according to advocates The supreme court is hearing oral arguments on one of Donald Trump ’s most controversial immigration policies on Wednesday, as his administration continues to defend deporting migrants to third countries . Since returning to office in January 2025, the Trump administration has deported tens of thousands of migrants, refugees and asylum seekers to a “third country”, or a country other than their own, without providing them an opportunity to object to the decision. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/09/supreme-court-trump-third-country-deportations",
+      "title": "Merz denies rebels from his party helped far-right AfD to victory in German state – Europe live",
+      "summary": "Chancellor says there is ‘no evidence’ that CDU members supported Ulrich Siegmund in vote that will see far-right party lead Saxony-Anhalt We are just getting a line that Ukraine and US negotiating teams will hold talks on ending the war later today, which will also include Europeans. Kyiv’s ‌top negotiator Kyrylo ​Budanov ⁠told ​that to Ukraine’s Suspilne public ​broadcaster, Reuters reported. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-09T16:02:55+00:00",
-      "image": "https://i.guim.co.uk/img/media/7a2e8c33beecb11afbe6ed9663db299129dbdc45/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=3100c5a6b2d302941a7615fa2b4695d8"
+      "published": "2026-12-09T16:13:56+00:00",
+      "image": "https://i.guim.co.uk/img/media/982cc3e1d935bad2fbe85de60b5f87c43870614c/451_0_3568_2855/master/3568.jpg?width=140&quality=85&auto=format&fit=max&s=04ebfca013a720d7c12c29a9079626c0"
     },
     {
       "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2025-07-09T125623Z_660841667_RC20JFAYOZ3A_RTRMADP_3_OIL-OPEC-1796830854.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
