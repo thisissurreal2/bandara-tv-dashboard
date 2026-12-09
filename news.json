@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T17:30:31.423822+00:00",
+  "updated_at": "2026-12-09T17:45:26.978586+00:00",
   "national": [
     {
       "title": "52 Warga Jatim Terdampak Kerusuhan Wamena Tiba di Lanud Malang",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Fed expected to raise interest rates despite Trump pressure – US politics live",
-      "summary": "President posts on Truth Social complaining current rates are too high amid reports his aide has written to Fed officials urging a cut Trump aide ‘emailed Fed officials urging them to cut interest rates’ Sign up to the Breaking News US email At 10am ET we’ll bring you the latest from the supreme court, when oral arguments begin in a case that will determine the legality of the Trump administration’s so called “third country” deportations. The justices will now consider whether the lower court judges who initially halted the administration’s deportation flights had the authority to do so, and if the policy itself violated the constitution. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
+      "title": "Knesset to vote on installing new Israeli government on Thursday",
+      "summary": "Opposition tables vote as it repeals key parts of Benjamin Netanyahu’s reforms attacking independence of judiciary Israel’s opposition has repealed key parts of Benjamin Netanyahu’s attack on the independence of the judicial system and tabled a vote to install a new government for 2pm (local time) on Thursday. Prime minister-in-waiting Gadi Eisenkot sealed his path to power by persuading an ultra-Orthodox party to break its long-term alliance with Netanyahu, in a deal finalised on Wednesday. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu",
       "source": "The Guardian",
-      "published": "2026-12-09T17:19:27+00:00",
-      "image": "https://i.guim.co.uk/img/media/e31e77cf1534fd85c1ce5df27310666e42f43006/1075_259_3806_3046/master/3806.jpg?width=140&quality=85&auto=format&fit=max&s=c6f5f389c7fad39b39d2e6198c0ed629"
+      "published": "2026-12-09T17:28:04+00:00",
+      "image": "https://i.guim.co.uk/img/media/d8858c9bafa76923999f03c7f18a91a30bd510da/421_70_2782_2226/master/2782.jpg?width=140&quality=85&auto=format&fit=max&s=d83b32ecaf0683937cac982884192623"
     },
     {
       "title": "The 1980s in the Arab World: Politics, Economy and Society",
@@ -49,8 +49,12 @@
       "url": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-09T16:55:04+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/168a/live/928d9950-f3f0-11f1-8195-9b194497d3ab.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/806a/live/3eb68750-f3f6-11f1-a11e-7d1d67700488.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
