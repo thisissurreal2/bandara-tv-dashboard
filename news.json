@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T10:15:28.598039+00:00",
+  "updated_at": "2026-12-09T10:30:30.535368+00:00",
   "national": [
     {
       "title": "Tren Anak Muda Ogah Nikah Meningkat, Menag Khawatir Menular ke Indonesia",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "‘Highly likely’ Iran behind summer cyberattack on UK firm, says security minister – politics live",
+      "summary": "Dan Jarvis details moves to ‘confront the UK’s adversaries’ as part of more than 40 measures in government’s cyber plan Nigel Farage , the Reform UK leader, is speaking at a press conference now. In their op note about the speech, the party said Farage would “accuse Kemi Badenoch of planning her own surrender deal with the EU” and that is what he is doing. He says that the Conservative party’s approach to Labour’s European partnership bill showed this. This, of course, follows on from the farce of the Kemi covenant , which has totally collapsed given that 21 of the first 30 adopted parliamentary prospective candidates have been advocates of net zero, of support for the European convention on human rights, for remaining in the European Union, or in some cases for all three. It’s quite noticeable also that a number of our own current MPs didn’t seem overly keen to sign it, let alone the House of Lords, because she can’t really sack any of them, can she? Continue reading...",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/09/andy-burnham-kemi-badenoch-pmqs-cyber-attacks-social-care-bbc-education-reforms-latest-news-updates",
+      "source": "The Guardian",
+      "published": "2026-12-09T10:09:15+00:00",
+      "image": "https://i.guim.co.uk/img/media/782dc31cdc1b27bd2f36e54d29315aa85b452723/701_0_4949_3961/master/4949.jpg?width=140&quality=85&auto=format&fit=max&s=0ca20390484e96e5381a26344829c218"
+    },
+    {
       "title": "Why Pakistan is battling a wheat crisis despite being a major producer",
       "summary": "Despite a bigger harvest, Pakistan faces rising flour prices, depleted reserves and a growing reliance on imports.",
       "url": "https://www.aljazeera.com/news/2026/12/9/why-pakistan-is-battling-a-wheat-crisis-despite-being-a-major-producer?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-09T10:03:46+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2018-01-15T140324Z_974821408_RC1EEDF8E240_RTRMADP_3_PAKISTAN-DAILYLIFE-1796729309.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "White House does not want Ukraine to win war, suggests Zelenskyy – Europe live",
-      "summary": "Comments from Ukrainian president are latest sign of hardening language towards Trump administration Zelenskyy urges US to keep troops in Europe after Trump threat The installation of the AfD’s Ulrich Siegmund as premier of Saxony-Anhalt marks the first time the far right has taken power in a German state since the second world war , in what Chancellor Friedrich Merz called a “profound turning point” for the country. We would like to hear from people living in Germany and other countries in Europe about your thoughts on this moment. What impact do you think it will have? Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
-      "source": "The Guardian",
-      "published": "2026-12-09T09:59:45+00:00",
-      "image": "https://i.guim.co.uk/img/media/40c27ca29bf2cc04a8e15fad97365a6f66285a67/620_0_6201_4961/master/6201.jpg?width=140&quality=85&auto=format&fit=max&s=80fada74567c6df2a578ae77db97b1cf"
     },
     {
       "title": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc50/live/7950e570-f33f-11f1-bf02-8d4190b3cf30.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: TimeoutError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
