@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-09T15:15:31.642517+00:00",
+  "updated_at": "2026-12-09T15:24:14.213903+00:00",
   "national": [
+    {
+      "title": "Naik Hercules, 50 Warga Jatim Dievakuasi dari Papua Tiba di Malang",
+      "summary": "Sebanyak 50 warga Jawa Timur dievakuasi dari Papua setelah kerusuhan. Pemprov Jatim siapkan layanan kesehatan dan rencanakan pemulangan lebih lanjut.",
+      "url": "https://www.cnnindonesia.com/nasional/20261209205110-20-1436959/naik-hercules-50-warga-jatim-dievakuasi-dari-papua-tiba-di-malang",
+      "source": "CNN Indonesia",
+      "published": "2026-12-09T15:14:28+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/09/kedatangan-pengungsi-papua-asal-jawa-timur-1796818882915_169.jpeg?w=360&q=90"
+    },
     {
       "title": "18 Jembatan di Aceh Tengah Putus Imbas Banjir Bandang, 5 Ribu Warga Terisolir",
       "summary": "Banjir bandang di Aceh Tengah putuskan 18 jembatan, isolasi 5.034 warga di 12 desa. Akses darat terhambat, tim gabungan dikerahkan untuk pemulihan.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-09T15:06:17+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/09/jalan-dan-jembatan-di-aceh-tengah-putus-akibat-bencana-foto-bpbd-aceh-tengah-1796815028075_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "FOTO: Pengungsi Kerusuhan Wamena Tembus 14.855 Jiwa",
-      "summary": "Jumlah pengungsi kerusuhan Wamena yang masih berada di posko pengungsian hingga kini mencapai 14.855 jiwa.",
-      "url": "https://www.cnnindonesia.com/nasional/20261209140503-22-1436758/foto-pengungsi-kerusuhan-wamena-tembus-14855-jiwa",
-      "source": "CNN Indonesia",
-      "published": "2026-12-09T14:46:58+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/09/pengungsi-kerusuhan-wamena-tembus-14855-jiwa-1796799323064_169.jpeg?w=360&q=90"
     },
     {
       "title": "KPK: Pencegahan korupsi yang efektif untuk saat ini adalah penindakan",
@@ -32,7 +32,7 @@
       "summary": "President posts on Truth Social complaining current rates are too high amid reports his aide has written to Fed officials urging a cut Trump aide ‘emailed Fed officials urging them to cut interest rates’ Sign up to the Breaking News US email At 10am ET we’ll bring you the latest from the supreme court, when oral arguments begin in a case that will determine the legality of the Trump administration’s so called “third country” deportations. The justices will now consider whether the lower court judges who initially halted the administration’s deportation flights had the authority to do so, and if the policy itself violated the constitution. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-09T15:09:42+00:00",
+      "published": "2026-12-09T15:10:28+00:00",
       "image": "https://i.guim.co.uk/img/media/e31e77cf1534fd85c1ce5df27310666e42f43006/1075_259_3806_3046/master/3806.jpg?width=140&quality=85&auto=format&fit=max&s=c6f5f389c7fad39b39d2e6198c0ed629"
     },
     {
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4843/live/d2db9050-f3de-11f1-a11e-7d1d67700488.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
