@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-09T04:00:38.270829+00:00",
+  "updated_at": "2026-12-09T04:15:28.231152+00:00",
   "national": [
     {
-      "title": "Mendagri Simak Aspirasi Warga, Beri Bantuan Pascakonflik Sosial Papua",
-      "summary": "Saat ini, pemerintah disebut tengah mempertimbangkan berbagai langkah pemulihan infrastruktur seperti sekolah dan rumah dengan menyimak langsung aspirasi warga.",
-      "url": "https://www.cnnindonesia.com/nasional/20261209095250-25-1436630/mendagri-simak-aspirasi-warga-beri-bantuan-pascakonflik-sosial-papua",
+      "title": "Antisipasi Macet Libur Nataru, Ada 13 Buffer Zone Pelabuhan Ketapang",
+      "summary": "Polda Jatim siapkan 13 buffer zone untuk antisipasi kemacetan menuju Pelabuhan Ketapang saat Nataru 2026-2027. Pelabuhan Ketapang adalah gerbang Jawa ke Bali.",
+      "url": "https://www.cnnindonesia.com/nasional/20261209104230-20-1436645/antisipasi-macet-libur-nataru-ada-13-buffer-zone-pelabuhan-ketapang",
       "source": "CNN Indonesia",
-      "published": "2026-12-09T03:57:50+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/09/kemendagri-1796780833225_169.jpeg?w=360&q=90"
+      "published": "2026-12-09T04:06:02+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/05/22/antrean-kendaraan-angkutan-barang-di-pelabuhan-ketapang-1779433647772_169.jpeg?w=360&q=90"
     },
     {
       "title": "Polisi Bersama Masyarakat, Polres Bener Meriah Gotong-Royong Bersihkan Banjir",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Houthis hit Saudi Arabia’s landmark Kingdom Tower in latest attack on Riyadh",
-      "summary": "Thirteen people were injured in the attack, which is the third strike on a major skyscraper in the Saudi capital in a week Saudi Arabia’s Kingdom Tower, a skyscraper famous for its bottle-opener-shaped inverted arch, was damaged in a Houthi attack in yet another strike by the Iran-aligned ⁠group on a Saudi landmark. Thirteen people ⁠were injured when a ​projectile launched by Yemen’s Houthis struck the tower in Riyadh, Saudi Arabia’s civil defence authority said in the early hours of Wednesday. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
+      "title": "Alan Jones’s graphic texts about alleged victim’s genitals were not ‘just meaningless banter’, prosecutor says",
+      "summary": "Crown tells trial messages from veteran broadcaster appear to be ‘implicit invitation to sexual activity’ Alan Jones’s graphic texts about the genitals of a man he allegedly indecently assaulted are not banter but a sign of sexual attraction, prosecutors have argued. The former top-rating radio host, 85, is accused of acting on sexual interest in men significantly younger than himself by kissing and groping them without invitation or consent. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/09/alan-jones-trial-graphic-texts-genitals-ntwnfb",
       "source": "The Guardian",
-      "published": "2026-12-09T03:08:29+00:00",
-      "image": "https://i.guim.co.uk/img/media/45d7539c1271b4c48ed03fb3d38000077c30eaca/333_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=5772c6f6627229cf72b578999627d9de"
+      "published": "2026-12-09T03:51:07+00:00",
+      "image": "https://i.guim.co.uk/img/media/d2bddf37cbae7773a50360c24b68b7cfa3f26ac1/1210_0_7857_6286/master/7857.jpg?width=140&quality=85&auto=format&fit=max&s=ce55ff624def54b72d47ac6ca7ea24e5"
     },
     {
       "title": "AI is ‘slipping beyond our control’, top Microsoft executive warns",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a97e/live/860b8f00-f325-11f1-99b6-a35a62fa4264.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
