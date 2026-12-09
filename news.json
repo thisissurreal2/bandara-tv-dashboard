@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T12:00:38.453943+00:00",
+  "updated_at": "2026-12-09T12:15:34.425665+00:00",
   "national": [
     {
       "title": "Pendeta Papua Minta Warga Hormati Penegakan Hukum Bentrok Kendari",
@@ -32,16 +32,16 @@
       "summary": "Farage, Davey and the Greens’ Chowns also to attend meeting to discuss reform of sector PM’s plan for care overhaul will not fix system, official review to say At his press conference, Nigel Farage also announced what he described as 10 “golden rules” that Reform UK candidates would have to endorse. They are all about enforcing a hard Brexit (going beyond the hard Brexit negotiated by Boris Johnson that is being partially eased by Andy Burnham). The Conservatives also want to preserve a hard version of Brexit, but in some respects (such as the treatment of EU nationals with settled status, or on fishing policy) these rules go beyond Tory policy. For the record, they are: 1) The UK must not rejoin the European Union; its single market or its customs union. 2) The UK must regain and retain control over its own laws. There is no place in the UK for EU law or the jurisdiction of the European courts, including the EU’s ECJ and the ECHR. If you support an independent UK that respects the Brexit vote and all the promises made, but crucially wants to forge ahead with the 21st-century industries without which we will fall into deeper and deeper poverty compared to the growing parts of the world, there is only one party you can trust. It’s called Reform UK. Its previous name was the Brexit party. This, of course, follows on from the farce of the Kemi covenant , which has totally collapsed given that 21 of the first 30 adopted parliamentary prospective candidates have been advocates of net zero, of support for the European convention on human rights, for remaining in the European Union, or in some cases for all three. It’s quite noticeable also that a number of our own current MPs didn’t seem overly keen to sign it, let alone the House of Lords, because she can’t really sack any of them, can she? Continue reading...",
       "url": "https://www.theguardian.com/politics/live/2026/dec/09/andy-burnham-kemi-badenoch-pmqs-cyber-attacks-social-care-bbc-education-reforms-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-09T11:47:32+00:00",
+      "published": "2026-12-09T12:00:34+00:00",
       "image": "https://i.guim.co.uk/img/media/452c47598e9e85f3864c395bb81254f14d4f2c0e/116_0_4709_3766/master/4709.jpg?width=140&quality=85&auto=format&fit=max&s=b39ed7388f51c4abdb347bec397d8c76"
     },
     {
-      "title": "Nepal: Rebuilding After Disaster",
-      "summary": "An ice-rock avalanche sent floods that wiped out Nepali villages. Al Jazeera visits a community fighting to recover.",
-      "url": "https://www.aljazeera.com/video/featured-documentaries/2026/12/9/nepal-rebuilding-after-disaster?traffic_source=rss",
+      "title": "Israel’s Knesset overturns Netanyahu’s judicial reforms",
+      "summary": "This is a breaking news story.",
+      "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-overturns-netanyahus-judicial-reforms?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-09T11:36:42+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796816192.jpg?resize=1920%2C1080&quality=80"
+      "published": "2026-12-09T11:49:56+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1941bb1239-1796817339.jpg?resize=1920%2C1440"
     },
     {
       "title": "TikTok first company to be fined under Australia's social media ban",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de64/live/a181b090-f3b4-11f1-a20d-45780e565f8f.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
