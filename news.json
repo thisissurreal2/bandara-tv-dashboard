@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-09T00:30:30.252703+00:00",
+  "updated_at": "2026-12-09T00:45:27.158954+00:00",
   "national": [
+    {
+      "title": "Persepsi Respons Listyo Sigit Pakai Lembaga Survei di Kasus Makar",
+      "summary": "Ketua Persepi Djayadi Hanan menanggapi temuan Bareskrim soal dugaan makar. Ia menyebut pertanyaan survei terkait pemilu adalah hal yang wajar dan standar.",
+      "url": "https://www.cnnindonesia.com/nasional/20261208220850-20-1436540/persepsi-respons-listyo-sigit-pakai-lembaga-survei-di-kasus-makar",
+      "source": "CNN Indonesia",
+      "published": "2026-12-09T00:33:33+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2019/11/03/99d85b0c-2999-4858-bc9d-905488b4e680_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Polisi Sita 3 Set Cellebrite di Kasus Makar Listyo Sigit dkk",
       "summary": "Polri menyita barang bukti dari kasus dugaan makar, termasuk 86 senjata api dan 21.832 peluru. Dari deretan barang bukti, ada tiga set cellebrite.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-09T00:19:33+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/07/penampakan-puluhan-senpi-barbuk-kasus-makar-listyo-sigit-dkk-1796654714037_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Kecam Praktik Bisnis Lintah Darat, PKB Desak Pemerintah Setop Pinjol",
-      "summary": "Fraksi PKB desak pemerintah setop praktik pinjol yang dianggap merugikan rakyat. Sebelumnya, Cak Imin sebut Presiden Prabowo juga sudah suruh setop.",
-      "url": "https://www.cnnindonesia.com/nasional/20261209064454-32-1436556/kecam-praktik-bisnis-lintah-darat-pkb-desak-pemerintah-setop-pinjol",
-      "source": "CNN Indonesia",
-      "published": "2026-12-09T00:14:44+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2022/01/10/ilustrasi-penipuan-transaksi-online_169.jpeg?w=360&q=90"
     },
     {
       "title": "Rabu, Samsat Keliling tersedia 14 lokasi Jadetabek",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails",
-      "summary": "Vote all but clears the way for deal with Mohammed bin Salman, who has said kingdom would match any Iranian bomb The US Senate on Tuesday all but cleared the way for Donald Trump to share nuclear technology with Saudi Arabia, brushing aside warnings about a kingdom whose de facto ruler has said it would match any Iranian bomb. An effort to take up a joint resolution blocking the 30-year agreement failed to win a simple majority in the 100-member chamber. Republican senators Susan Collins of Maine, John Kennedy of Louisiana and Rand Paul of Kentucky joined Democrats in supporting the motion, known as a joint resolution of disapproval. Democratic senator Chris Murphy, who is recovering from a stroke, did not vote. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
+      "title": "Bleeding from heavy periods responsible for nearly 35,000 hospitalisations in Australia in a single year, new report reveals",
+      "summary": "Landmark report on sexual and reproductive health shows half of Australian women aged 18 to 54 struggle with daily tasks during painful menstruation Get our breaking news email , free app or daily news podcast Heavy menstrual bleeding was the primary reason for almost 35,000 hospitalisations of 10- to 54-year-olds in Australia over a single year, a new report shows. One quarter of women in their 50s said menopause symptoms made it difficult to work or study, while more than half of women aged under 54 found it difficult to carry out regular tasks while experiencing period symptoms. Continue reading...",
+      "url": "https://www.theguardian.com/society/2026/dec/09/heavy-periods-responsible-for-nearly-35000-hospitalisations-in-australia-in-a-single-year-new-report-reveals",
       "source": "The Guardian",
-      "published": "2026-12-09T00:07:34+00:00",
-      "image": "https://i.guim.co.uk/img/media/05db27ca64676952868baacd405b7c5d5715f4db/125_0_1250_1000/master/1250.jpg?width=140&quality=85&auto=format&fit=max&s=4aad2fff3d3a84520cd698e6f6bf8494"
+      "published": "2026-12-09T00:32:15+00:00",
+      "image": "https://i.guim.co.uk/img/media/cc932cb19b9197242508605de75808689bc45f93/474_0_4741_3793/master/4741.jpg?width=140&quality=85&auto=format&fit=max&s=da99b1d8838e2a5ab61755beddc2ee76"
     },
     {
       "title": "Ports, gold and power: Inside the UAE’s expanding role in Africa",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
