@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-09T10:45:28.851515+00:00",
+  "updated_at": "2026-12-09T11:00:42.057191+00:00",
   "national": [
     {
-      "title": "Hari HAM Besok, TNI-Polri Siagakan 15 Ribu Personel di Papua",
-      "summary": "Sekitar 15.000 personel TNI-Polri disiagakan untuk mengantisipasi potensi gangguan keamanan pada peringatan hari HAM di wilayah Papua, Kamis, 10 Desember 2026.",
-      "url": "https://www.cnnindonesia.com/nasional/20261209172752-20-1436871/hari-ham-besok-tni-polri-siagakan-15-ribu-personel-di-papua",
+      "title": "Prabowo Dikabarkan Kumpulkan Ketum Partai Koalisi Hari Ini",
+      "summary": "Jelang pemilihan wapres baru, Presiden Prabowo disebut memanggil seluruh ketua umum partai koalisi hari ini.",
+      "url": "https://www.cnnindonesia.com/nasional/20261209174457-32-1436885/prabowo-dikabarkan-kumpulkan-ketum-partai-koalisi-hari-ini",
       "source": "CNN Indonesia",
-      "published": "2026-12-09T10:38:47+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/04/warga-pendatang-di-wamena-mengungsi-dikawal-aparat-1796367050718_169.jpeg?w=360&q=90"
+      "published": "2026-12-09T10:56:31+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/06/presiden-prabowo-hadiri-sidang-senat-terbuka-wisuda-ukri-1796545224021_169.jpeg?w=360&q=90"
     },
     {
       "title": "Tren Anak Muda Ogah Nikah Meningkat, Menag Khawatir Menular ke Indonesia",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Dengue outbreak strains hospitals in Bangladesh amid unusual weather",
+      "summary": "Bangladesh has recorded nearly 200,000 dengue cases and at least 538 deaths this year.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-sv-bangladesh-dengue-outbreak-hospitals-climate-weather?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-09T10:38:43+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796812649.jpg?resize=1620%2C1080&quality=80"
+    },
+    {
       "title": "White House does not want Ukraine to win war, suggests Zelenskyy – Europe live",
       "summary": "Comments from Ukrainian president are latest sign of hardening language towards Trump administration Zelenskyy urges US to keep troops in Europe after Trump threat in Ukrainka In the thermal imaging footage, the Russian strike on the Trypillia power plant south of Kyiv swims in vivid colours. Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
@@ -42,14 +50,6 @@
       "source": "BBC",
       "published": "2026-12-09T10:33:42+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ceb/live/cfec2740-f38b-11f1-9e7d-d1c719f0455f.jpg"
-    },
-    {
-      "title": "Why Pakistan is battling a wheat crisis despite being a major producer",
-      "summary": "Despite a bigger harvest, Pakistan faces rising flour prices, depleted reserves and a growing reliance on imports.",
-      "url": "https://www.aljazeera.com/news/2026/12/9/why-pakistan-is-battling-a-wheat-crisis-despite-being-a-major-producer?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-09T10:03:46+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2018-01-15T140324Z_974821408_RC1EEDF8E240_RTRMADP_3_PAKISTAN-DAILYLIFE-1796729309.jpg?resize=1920%2C1440"
     }
   ],
   "feed_warnings": [
