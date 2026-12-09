@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-09T08:30:37.376644+00:00",
+  "updated_at": "2026-12-09T08:45:28.020048+00:00",
   "national": [
     {
-      "title": "KPK Periksa Sekjen dan Dirjen Usut Kasus di Kementerian ATR/BPN",
-      "summary": "KPK memeriksa delapan (8) orang saksi dalam penyidikan kasus dugaan suap pengurusan HGB PT Summarecon Agung Tbk dan penerimaan lainnya di Kementerian ATR/BPN.",
-      "url": "https://www.cnnindonesia.com/nasional/20261209151936-12-1436795/kpk-periksa-sekjen-dan-dirjen-usut-kasus-di-kementerian-atr-bpn",
+      "title": "Gelombang Evakuasi Warga Perantau dari Papua Masih Berlangsung",
+      "summary": "Gelombang evakuasi warga perantau dari Papua terus berlanjut pascakerusuhan. Pemerintah daerah memfasilitasi pemulangan warga ke kampung halaman mereka.",
+      "url": "https://www.cnnindonesia.com/nasional/20261209143806-20-1436778/gelombang-evakuasi-warga-perantau-dari-papua-masih-berlangsung",
       "source": "CNN Indonesia",
-      "published": "2026-12-09T08:27:01+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/09/17/kpk-geledah-atrbpn-1789643272243_169.jpeg?w=360&q=90"
+      "published": "2026-12-09T08:37:22+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/09/pengungsi-kerusuhan-wamena-tembus-14855-jiwa-1796799323064_169.jpeg?w=360&q=90"
     },
     {
       "title": "Viral 2 Pedagang Adu Jotos di Pasar Induk Kemang Bogor",
@@ -44,13 +44,17 @@
       "image": "https://i.guim.co.uk/img/media/b3ccd425b125b2748a99b638f980b805674ad23e/382_0_3333_2668/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=91a851196816118e514028eff9fb5db5"
     },
     {
-      "title": "Cyberattacks hit Australia’s top grocer as AI-enabled hacks mount",
-      "summary": "Woolworths shuts online shopping after hackers breached a customer database with 14 million customer records.",
-      "url": "https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount?traffic_source=rss",
+      "title": "British Palestinian filmmaker dedicates Best British Short award to Gaza",
+      "summary": "British Palestinian filmmaker Said Zagha dedicated the Best British Short Film award for Coyotes at the BIFA.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-clip-bifa-award-to-children-of-gaza?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-09T07:58:31+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T041420Z_731767238_RC244PAX5X9D_RTRMADP_3_AUSTRALIA-CYBER-1796796837.jpg?resize=1920%2C1440"
+      "published": "2026-12-09T08:09:37+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796803463.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
