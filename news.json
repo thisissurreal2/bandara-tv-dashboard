@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-09T20:00:44.580151+00:00",
+  "updated_at": "2026-12-09T20:15:30.039429+00:00",
   "national": [
     {
-      "title": "Warga Kebumen Jadi Tentara Bayaran Rusia Dibayar Rp 540 Juta Sebulan",
-      "summary": "Warga Kebumen, Heri Suranto, tewas sebagai tentara bayaran di Rusia. Ia dibayar Rp 540 juta sebulan dan meninggalkan sisa bonus.",
-      "url": "https://news.detik.com/berita/d-8791085/warga-kebumen-jadi-tentara-bayaran-rusia-dibayar-rp-540-juta-sebulan",
+      "title": "Eks Pejabat China Dihukum Mati Usai Korupsi Rp 5,4 Triliun",
+      "summary": "Mantan pejabat China, Yang Youlin, dieksekusi mati setelah terbukti korupsi Rp 5,4 triliun. Kasus ini langka dan menunjukkan ketegasan pemerintah.",
+      "url": "https://news.detik.com/internasional/d-8791091/eks-pejabat-china-dihukum-mati-usai-korupsi-rp-5-4-triliun",
       "source": "Detik",
-      "published": "2026-12-09T19:07:15+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/27/keluarga-menunjukkan-foto-heri-suranto-38-pria-asal-kebumen-yang-dikabarkan-tewas-saat-menjadi-tentara-rusia-dipotret-jumat-27-1795766531697_169.jpeg?w=360&q=90"
+      "published": "2026-12-09T20:03:06+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2023/02/14/ilustrasi-hukum_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Forum Jalan Tol Minta Pemerintah Evaluasi Skema Tarif dan Pelayanan",
-      "summary": "Forum Ekosistem Jaringan Jalan Tol meminta evaluasi tarif dan pelayanan jalan tol hingga fokus pada kepentingan ekonomi masyarakat.",
-      "url": "https://www.cnnindonesia.com/nasional/20261209203222-20-1436956/forum-jalan-tol-minta-pemerintah-evaluasi-skema-tarif-dan-pelayanan",
+      "title": "Gubernur Papua Minta Operasi TNI-Polri Tak Timbulkan Korban Jiwa",
+      "summary": "Gubernur Papua, Mathius D Fakhiri, meminta TNI-Polri untuk menghindari korban sipil dalam operasi.",
+      "url": "https://www.cnnindonesia.com/nasional/20261209214800-20-1436977/gubernur-papua-minta-operasi-tni-polri-tak-timbulkan-korban-jiwa",
       "source": "CNN Indonesia",
-      "published": "2026-12-09T18:00:54+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2020/11/01/tol-layang-jakarta-cikampek-2_169.jpeg?w=360&q=90"
+      "published": "2026-12-09T20:00:56+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/09/pengungsi-kerusuhan-wamena-tembus-14855-jiwa-1796799322862_169.jpeg?w=360&q=90"
     },
     {
       "title": "Gubernur Papua minta pemerintah pusat bantu pemulihan pascakerusuhan",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Nipah virus outbreak kills five people in southern India",
-      "summary": "Authorities believe the outbreak may have been caused by people consuming a contaminated alcoholic drink at a gathering.",
-      "url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india?traffic_source=rss",
+      "title": "US House passes stopgap funding bill as government shutdown looms",
+      "summary": "Unclear if measure, which does not include limits on Iran war funding, will proceed in Senate before Friday deadline.",
+      "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-09T19:48:54+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b19ab9d-1796844445.jpg?resize=1920%2C1440"
+      "published": "2026-12-09T20:02:41+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b19ac0f84c2-1796844559.jpg?resize=1920%2C1440"
     },
     {
       "title": "House passes stopgap spending bill but Rubio says White House prefers rival Senate proposal as shutdown looms – live",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e06c/live/b8bc9810-f404-11f1-a443-271e54337b63.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
