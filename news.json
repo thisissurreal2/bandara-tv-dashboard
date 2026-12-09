@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-09T03:45:25.819496+00:00",
+  "updated_at": "2026-12-09T04:00:38.270829+00:00",
   "national": [
     {
-      "title": "Mahasiswa UPN dan Amikom Jogja Jadi Tersangka Ricuh 10 November",
-      "summary": "Dua mahasiswa UPN dan Amikom Yogyakarta ditetapkan sebagai tersangka ricuh pasca-demo 10 November. Kampus berkomitmen mendampingi dan menjaga hak akademik.",
-      "url": "https://www.cnnindonesia.com/nasional/20261209100822-12-1436635/mahasiswa-upn-dan-amikom-jogja-jadi-tersangka-ricuh-10-november",
+      "title": "Mendagri Simak Aspirasi Warga, Beri Bantuan Pascakonflik Sosial Papua",
+      "summary": "Saat ini, pemerintah disebut tengah mempertimbangkan berbagai langkah pemulihan infrastruktur seperti sekolah dan rumah dengan menyimak langsung aspirasi warga.",
+      "url": "https://www.cnnindonesia.com/nasional/20261209095250-25-1436630/mendagri-simak-aspirasi-warga-beri-bantuan-pascakonflik-sosial-papua",
       "source": "CNN Indonesia",
-      "published": "2026-12-09T03:43:37+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/08/10-tersangka-ricuh-10-november-jogja-susun-rencana-sejak-aksi-oktober-1796704021388_169.jpeg?w=360&q=90"
+      "published": "2026-12-09T03:57:50+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/09/kemendagri-1796780833225_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Deklarasi Kongres Perempuan di Semarang Soroti Kekerasan-Demokrasi",
-      "summary": "Kongres Perempuan Nasional 2026 di Semarang menghasilkan deklarasi penting. Wali Kota Agustina menegaskan dukungan untuk kepentingan perempuan dan demokrasi.",
-      "url": "https://news.detik.com/berita/d-8789682/deklarasi-kongres-perempuan-di-semarang-soroti-kekerasan-demokrasi",
+      "title": "Polisi Bersama Masyarakat, Polres Bener Meriah Gotong-Royong Bersihkan Banjir",
+      "summary": "Banjir bandang dan longsor yang melanda Kabupaten Bener Meriah membuat 20 desa terisolir. Jajaran Polres Bener Meriah turut turun ke lapangan membantu warga.",
+      "url": "https://news.detik.com/berita/d-8789793/polisi-bersama-masyarakat-polres-bener-meriah-gotong-royong-bersihkan-banjir",
       "source": "Detik",
-      "published": "2026-12-09T02:54:13+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/09/kongres-perempuan-semarang-1796784820125_169.jpeg?w=360&q=90"
+      "published": "2026-12-09T03:52:16+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/09/jajaran-polres-bener-meriah-gotong-royong-membersihkan-dampak-banjir-instagram-polres-bener-meriah-1796788185471_43.jpeg?w=360&q=90"
     },
     {
       "title": "KPK: Hari ini acara puncak peringatan Hakordia 2026 di lima provinsi",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a97e/live/860b8f00-f325-11f1-99b6-a35a62fa4264.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
