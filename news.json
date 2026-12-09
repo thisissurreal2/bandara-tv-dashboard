@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T19:15:23.907234+00:00",
+  "updated_at": "2026-12-09T19:30:36.659198+00:00",
   "national": [
     {
       "title": "Warga Kebumen Jadi Tentara Bayaran Rusia Dibayar Rp 540 Juta Sebulan",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
-      "title": "Man who who killed himself after police questioning was let down by police, say friends",
+      "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+      "summary": "The late princess wore the evening dress to a dinner after then-Prince Charles publicly admitted to an affair during their marriage. Its auction just broke a record.",
+      "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-09T19:29:10+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e06c/live/b8bc9810-f404-11f1-a443-271e54337b63.jpg"
+    },
+    {
+      "title": "Man who killed himself after questioning was let down by police, say friends",
       "summary": "Adrian Smith had history of mental illness and jumped from M4 bridge within hours of release A man who killed himself after being accused of being a sex offender by an online “child protection team” was denied the chance to try to clear his name by the actions of the group and by the police, friends and family have said. Adrian Smith, 48, who had a history of mental illness and a form of dementia, jumped from a motorway bridge within an hour of being released by police after being questioned over the allegations. Continue reading...",
       "url": "https://www.theguardian.com/uk-news/2026/dec/09/man-who-who-killed-himself-after-police-questioning-was-let-down-by-police-say-friends",
       "source": "The Guardian",
-      "published": "2026-12-09T18:59:59+00:00",
+      "published": "2026-12-09T19:11:13+00:00",
       "image": "https://i.guim.co.uk/img/media/d482265171e5adf0aa73a352a0992e8366265d0f/0_64_147_118/master/147.jpg?width=140&quality=85&auto=format&fit=max&s=b54f0cc6629375ec21a3d20a456619a9"
     },
     {
-      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-      "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
-      "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-09T18:53:01+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e598/live/d39fd210-f3db-11f1-a11e-7d1d67700488.jpg"
-    },
-    {
-      "title": "Rubio backs Trump’s troop, Ukraine aid threats: ‘Makes all the sense’",
-      "summary": "The top US diplomat doubles down on remarks by President Donald Trump as the country veers towards a shutdown.",
-      "url": "https://www.aljazeera.com/news/2026/12/9/rubio-backs-trumps-troop-ukraine-aid-threats-makes-all-the?traffic_source=rss",
+      "title": "US Federal Reserve raises interest rates in final meeting of the year",
+      "summary": "The decision comes amid growing rhetorical pressure from the White House to cut rates.",
+      "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-09T18:52:51+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b199c912093-1796840593.jpg?resize=1920%2C1440"
+      "published": "2026-12-09T19:07:51+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1978f4-1796831476.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
