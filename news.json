@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-09T03:00:47.159726+00:00",
+  "updated_at": "2026-12-09T03:15:28.698786+00:00",
   "national": [
     {
-      "title": "21 Gudang di Surabaya Terbakar selama 12 Jam, Sempat Terdengar Ledakan",
-      "summary": "Sebanyak 21 bangunan gudang di kawasan Sentral Margomulyo Permai, Surabaya dilalap api lebih dari 12 jam sejak Selasa (8/12) malam hingga Rabu (9/12) dini hari.",
-      "url": "https://www.cnnindonesia.com/nasional/20261209094746-20-1436619/21-gudang-di-surabaya-terbakar-selama-12-jam-sempat-terdengar-ledakan",
+      "title": "Rayakan Hari Ibu ke-98, TP PKK Gelar Operasi Katarak Gratis di Jateng",
+      "summary": "Kesehatan mata jadi semakin penting bagi sekitar 30 juta jiwa lansia di Indonesia untuk menopang kualitas hidup dan kemandirian.",
+      "url": "https://www.cnnindonesia.com/nasional/20261209091857-25-1436613/rayakan-hari-ibu-ke-98-tp-pkk-gelar-operasi-katarak-gratis-di-jateng",
       "source": "CNN Indonesia",
-      "published": "2026-12-09T02:57:50+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/11/09/pascakebakaran-bus-damri-di-bandung-1794190661105_169.jpeg?w=360&q=90"
+      "published": "2026-12-09T03:14:57+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/09/kemendagri-1796780513430_169.jpeg?w=360&q=90"
     },
     {
       "title": "Deklarasi Kongres Perempuan di Semarang Soroti Kekerasan-Demokrasi",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – US politics live",
+      "summary": "Jon Ossoff, Gavin Newsom, Zohran Mamdani and Abdul El-Sayed among Democrats welcoming New York congresswoman’s announcement Alexandria Ocasio-Cortez announces run for US Senate in 2028 Sign up for the Breaking News US email One quick note, as we continue to bring you the latest on Alexandria Ocasio-Cortez’s announcement to run for US Senate in 2028. Progressive strategist Adam Wren points to what this could mean for the age profile of the 2028 field. At 37, Ocasio-Cortez was the youngest Democrat regularly mentioned as a potential contender. With her attention now focused on another federal office, former transportation secretary Pete Buttigieg , 44, could become the youngest Democrat to mount a second presidential campaign. On the Republican side, vice-president JD Vance , 42, is the youngest of the party’s expected contenders. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
+      "source": "The Guardian",
+      "published": "2026-12-09T02:59:59+00:00",
+      "image": "https://i.guim.co.uk/img/media/851279ecb157a53faccedaef660fed2dce323d68/322_0_3001_2402/master/3001.jpg?width=140&quality=85&auto=format&fit=max&s=37075a72e77e409aaecebf093073c0cd"
+    },
+    {
       "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
       "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
       "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-09T02:54:35+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a97e/live/860b8f00-f325-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
-      "title": "Woolworths cyber-attack: customers refunded for online orders amid second data breach in a week",
-      "summary": "Minister for cyber security says it used to take years for bad actors to find and exploit vulnerabilities, but now it can be done in just 31 minutes Get our breaking news email , free app or daily news podcast Tony Burke has warned cyber-attackers have access to tools that were previously “unheard of” as Woolworths’ website and apps remain offline from a second cyber-attack in less than a week. Woolworths on Wednesday assured customers they could still make purchases in-person as all stores remained open and its Everyday Rewards service was still operational after the breach, which it first reported on Tuesday. Sign up for the Breaking News Australia email Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month",
-      "source": "The Guardian",
-      "published": "2026-12-09T02:18:19+00:00",
-      "image": "https://i.guim.co.uk/img/media/db5f34658eedd1f991f58606442f3214db770673/670_0_3350_2680/master/3350.jpg?width=140&quality=85&auto=format&fit=max&s=96f93413c5e4549bbd4593ac38a9027f"
     },
     {
       "title": "US Supreme Court weighs Arizona’s proof-of-citizenship voter requirements",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b18b766a7f7-1796781926.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
