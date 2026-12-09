@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-09T02:00:39.267779+00:00",
+  "updated_at": "2026-12-09T02:15:29.091184+00:00",
   "national": [
+    {
+      "title": "Mulai 1 Januari 2027, Pendamping Disabilitas Gratis Naik Transum Jakarta",
+      "summary": "Gubernur DKI Jakarta Pramono Anung mengumumkan fasilitas gratis transportasi umum bagi pendamping penyandang disabilitas mulai 1 Januari 2027.",
+      "url": "https://news.detik.com/berita/d-8789619/mulai-1-januari-2027-pendamping-disabilitas-gratis-naik-transum-jakarta",
+      "source": "Detik",
+      "published": "2026-12-09T02:09:22+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/04/gubernur-pramono-anung-1796357637126_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Sosiolog soal Kerusuhan Papua: Buah Trauma, Ketidakadilan, dan Hoaks",
       "summary": "Profesor sosiologi ungkap kajian akar masalah dari persoalan kerusuhan Papua dan peristiwa di Kendari, serta pentingnya literasi informasi mencegah konflik.",
@@ -16,24 +24,16 @@
       "source": "ANTARA",
       "published": "2026-12-09T01:19:45+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2025/06/29/IMG_0549.jpeg"
-    },
-    {
-      "title": "Bamsoet Tegaskan Presiden Berwenang Tentukan Jumlah Anggota Wantimpres",
-      "summary": "Bamsoet menegaskan kewenangan Presiden dalam menentukan jumlah anggota Wantimpres memiliki landasan konstitusional yang kuat.",
-      "url": "https://news.detik.com/berita/d-8789574/bamsoet-tegaskan-presiden-berwenang-tentukan-jumlah-anggota-wantimpres",
-      "source": "Detik",
-      "published": "2026-12-09T01:19:11+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/10/21/bambang-soesatyo-1792567716682_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
     {
-      "title": "PSG endure one of their ‘worst matches’ says Luis Enrique after Villa draw",
-      "summary": "Holders Paris Saint-Germain rescue last 1-1 draw with Aston Villa in league phase of the UEFA Champions League.",
-      "url": "https://www.aljazeera.com/sports/2026/12/9/psg-endure-one-of-their-worst-matches-says-luis-enrique-after-villa-draw?traffic_source=rss",
+      "title": "Brazilian crime boss expelled by Bolivia after hospital shootout",
+      "summary": "Bolivia has expelled alleged Brazilian crime boss Engir Junior de Almeida Maia a day after a brazen hospital shootout.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/brazilian-crime-boss-expelled-by-bolivia-after-hospital-shootout?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-09T01:36:16+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261208__D9WG29T__v1__HighRes__FblEurC1AstonVillaPsg-1796777169.jpg?resize=1920%2C1440"
+      "published": "2026-12-09T01:55:43+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796781315.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – US politics live",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
