@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-09T17:45:26.978586+00:00",
+  "updated_at": "2026-12-09T18:00:41.992519+00:00",
   "national": [
     {
-      "title": "52 Warga Jatim Terdampak Kerusuhan Wamena Tiba di Lanud Malang",
-      "summary": "Sebanyak 52 warga Jawa Timur dievakuasi dari kerusuhan Wamena dan tiba di Lanud Malang. Tim medis langsung melakukan pemeriksaan kesehatan.",
-      "url": "https://news.detik.com/berita/d-8791071/52-warga-jatim-terdampak-kerusuhan-wamena-tiba-di-lanud-malang",
+      "title": "PKB Bentuk Posko Reforma Agraria di Seluruh Indonesia, Kawal Hak Lahan Rakyat",
+      "summary": "PKB membentuk Posko Reforma Agraria di seluruh Indonesia untuk mengawal hak lahan rakyat sesuai UU PRA.",
+      "url": "https://news.detik.com/berita/d-8791077/pkb-bentuk-posko-reforma-agraria-di-seluruh-indonesia-kawal-hak-lahan-rakyat",
       "source": "Detik",
-      "published": "2026-12-09T17:04:44+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/09/kedatangan-pengungsi-papua-asal-jawa-timur-1796827647433_169.jpeg?w=360&q=90"
+      "published": "2026-12-09T17:53:02+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/10/pkb-membentuk-posko-reforma-agraria-di-seluruh-indonesia-untuk-mengawal-hak-lahan-rakyat-sesuai-uu-pra-1796836900435_169.jpeg?w=360&q=90"
     },
     {
       "title": "Polda Jatim Antisipasi Macet di Pelabuhan Ketapang saat Nataru",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Knesset to vote on installing new Israeli government on Thursday",
-      "summary": "Opposition tables vote as it repeals key parts of Benjamin Netanyahu’s reforms attacking independence of judiciary Israel’s opposition has repealed key parts of Benjamin Netanyahu’s attack on the independence of the judicial system and tabled a vote to install a new government for 2pm (local time) on Thursday. Prime minister-in-waiting Gadi Eisenkot sealed his path to power by persuading an ultra-Orthodox party to break its long-term alliance with Netanyahu, in a deal finalised on Wednesday. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu",
+      "title": "Fed expected to raise interest rates despite Trump pressure – US politics live",
+      "summary": "President posts on Truth Social complaining current rates are too high amid reports his aide has written to Fed officials urging a cut Trump aide ‘emailed Fed officials urging them to cut interest rates’ Sign up to the Breaking News US email At 10am ET we’ll bring you the latest from the supreme court, when oral arguments begin in a case that will determine the legality of the Trump administration’s so called “third country” deportations. The justices will now consider whether the lower court judges who initially halted the administration’s deportation flights had the authority to do so, and if the policy itself violated the constitution. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-09T17:28:04+00:00",
-      "image": "https://i.guim.co.uk/img/media/d8858c9bafa76923999f03c7f18a91a30bd510da/421_70_2782_2226/master/2782.jpg?width=140&quality=85&auto=format&fit=max&s=d83b32ecaf0683937cac982884192623"
+      "published": "2026-12-09T17:41:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/e31e77cf1534fd85c1ce5df27310666e42f43006/1075_259_3806_3046/master/3806.jpg?width=140&quality=85&auto=format&fit=max&s=c6f5f389c7fad39b39d2e6198c0ed629"
     },
     {
-      "title": "The 1980s in the Arab World: Politics, Economy and Society",
-      "summary": "A pivotal decade in the Arab world: war, new Islamic movements and social change.",
-      "url": "https://www.aljazeera.com/video/al-jazeera-world/2026/12/9/the-1980s-in-the-arab-world-politics-economy-and-society?traffic_source=rss",
+      "title": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
+      "summary": "Air strikes reportedly hit Sanaa, Taiz, Saada as Yemeni government forces intensify attacks on Houthis.",
+      "url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-09T17:00:00+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796739961.jpg?resize=1920%2C1080&quality=80"
+      "published": "2026-12-09T17:40:01+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1983782bbf-1796834168.jpg?resize=1920%2C1440"
     },
     {
       "title": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/806a/live/3eb68750-f3f6-11f1-a11e-7d1d67700488.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
