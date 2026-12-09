@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-09T23:30:34.524495+00:00",
+  "updated_at": "2026-12-09T23:45:29.851659+00:00",
   "national": [
     {
-      "title": "Parpol Koalisi Masih Tunggu Arahan Prabowo: Amran atau Sugiono?",
-      "summary": "Partai koalisi pemerintah menunggu arahan Prabowo Subianto untuk memilih calon wakil presiden antara Amran Sulaiman atau Sugiono pada 11 Desember.",
-      "url": "https://www.cnnindonesia.com/nasional/20261210061649-32-1437003/parpol-koalisi-masih-tunggu-arahan-prabowo-amran-atau-sugiono",
+      "title": "Habiburokhman: Hilal Sugiono Terpilih Jadi Wapres Semakin Jelas",
+      "summary": "Ketua Fraksi Gerindra di MPR, Habiburokhman, menyatakan peluang Sugiono sebagai wapres semakin besar. Dukungan terus mengalir dari MPR dan pimpinan negara.",
+      "url": "https://www.cnnindonesia.com/nasional/20261210063735-32-1437008/habiburokhman-hilal-sugiono-terpilih-jadi-wapres-semakin-jelas",
       "source": "CNN Indonesia",
-      "published": "2026-12-09T23:28:09+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/02/penetapan-nomor-urut-cawapres-di-mpr-1796211670364_169.jpeg?w=360&q=90"
+      "published": "2026-12-09T23:43:26+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/02/cawapres-sugiono-tiba-di-kompleks-parlemen-1796204418094_169.jpeg?w=360&q=90"
     },
     {
       "title": "Belasan Bangunan Terdampak Banjir Bandang di Padang",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "US attorney general claims New York City needs ‘surge’ of federal officers",
-      "summary": "Todd Blanche sends letter to Zohran Mamdani echoing offer from Trump and citing string of ‘major crime incidents’ on the subway Todd Blanche has claimed a surge of federal law enforcement officers is “the only path forward” for New York City as Donald Trump’s administration attempts to exert pressure on Zohran Mamdani. In a letter to the New York City mayor on Wednesday, the US attorney general claimed crime on the city’s subway system had increased sharply – and echoed an offer the US president made this weekend to send in federal agents. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/09/todd-blanche-new-york-police-mamdani-trump",
+      "title": "Jensen Huang to be paid $1 a year, Nvidia says in delayed filing",
+      "summary": "Quarterly report reveals new pay structure for CEO and retention bonuses for executives handling the scandal Nvidia filed its delayed quarterly report with the US securities regulator on Wednesday, meeting an extended deadline. The filings reveal a new pay structure for Jensen Huang and list several known government investigations into the company, after revelations that the CEO had an affair with a woman that US intelligence believes is a Chinese spy. The report says that Huang will now be paid $1 annually after relinquishing unvested equity awards valued at $189m. (Bloomberg estimates Huang’s net worth at $111bn.) Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/09/jensen-huang-paid-1-a-year-nvidia-delayed-filing",
       "source": "The Guardian",
-      "published": "2026-12-09T23:20:17+00:00",
-      "image": "https://i.guim.co.uk/img/media/0c84798605287c545c805c72ce1519c8971a46d5/333_0_3333_2668/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=8428950a33b61449e19ba34798421087"
+      "published": "2026-12-09T23:38:18+00:00",
+      "image": "https://i.guim.co.uk/img/media/a1b43c836560f7d0f025e7e43e37d7472e9ef9bf/648_0_6481_5185/master/6481.jpg?width=140&quality=85&auto=format&fit=max&s=e0876a6c46dabff584a23a72af65b571"
     },
     {
       "title": "One year on, has Australia’s social media ban for under-16s worked?",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e598/live/d39fd210-f3db-11f1-a11e-7d1d67700488.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
