@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-09T02:30:31.040657+00:00",
+  "updated_at": "2026-12-09T02:45:24.849569+00:00",
   "national": [
+    {
+      "title": "Kingdom Tower di Saudi Kena Serangan Rudal Houthi, 13 Orang Terluka",
+      "summary": "Kingdom Tower di Riyadh rusak akibat serangan kelompok Houthi, melukai 13 orang. Ini adalah serangan keenam pada gedung tinggi sejak November.",
+      "url": "https://news.detik.com/internasional/d-8789672/kingdom-tower-di-saudi-kena-serangan-rudal-houthi-13-orang-terluka",
+      "source": "Detik",
+      "published": "2026-12-09T02:42:01+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/09/gedung-pencakar-langit-kingdom-tower-di-arab-saudi-1796781096349_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Prabowo Dijadwalkan Resmikan Pabrik Baterai EV di Karawang Hari Ini",
       "summary": "Presiden Prabowo Subianto akan meresmikan pabrik baterai kendaraan listrik terintegrasi di Karawang hari ini, Rabu (9/12).",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-09T02:23:00+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/04/09/presiden-resmikan-pabrik-perakitan-kendaraan-listrik-1775742195249_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Polisi Tangkap 14 Pemuda Hendak Tawuran di Bogor, Sita Celurit hingga Pedang",
-      "summary": "Polisi di Cileungsi, Bogor, menggelar patroli untuk mencegah tawuran. Menangkap 14 pemuda dan menyita senjata tajam.",
-      "url": "https://news.detik.com/berita/d-8789644/polisi-tangkap-14-pemuda-hendak-tawuran-di-bogor-sita-celurit-hingga-pedang",
-      "source": "Detik",
-      "published": "2026-12-09T02:15:15+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2016/07/01/2d548fb1-d866-48f7-807f-5f32ee205693_169.jpg?w=360&q=90"
     },
     {
       "title": "Menaker: Data-riset jadi dasar kebijakan ketenagakerjaan tepat sasaran",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Australian man accused of murdering Thai teenager to take stand after chaotic day in court",
-      "summary": "Simon Peter Carman appeared confused as he faced court accused of murdering Tunchanok Donhomla, 17, and stuffing her body in a suitcase The Australian man accused of murdering a Thai teenager found dumped in a suitcase has voiced deep concerns about his defence case, arguing with his lawyers in court and asking a translator to change parts of his statement. Simon Peter Carman, from Perth, appeared confused by the case and started delivering his version of events from the sidelines of his three-day trial in Pattaya Provincial Court on Tuesday. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/09/australian-simon-carman-thailand-suitcase-murder-trial-tunchanok-donhomla-ntwnfb",
+      "title": "Woolworths cyber-attack: customers refunded for online orders amid second data breach in a week",
+      "summary": "Minister for cyber security says it used to take years for bad actors to find and exploit vulnerabilities, but now it can be done in just 31 minutes Get our breaking news email , free app or daily news podcast Tony Burke has warned cyber-attackers have access to tools that were previously “unheard of” as Woolworths’ website and apps remain offline from a second cyber-attack in less than a week. Woolworths on Wednesday assured customers they could still make purchases in-person as all stores remained open and its Everyday Rewards service was still operational after the breach, which it first reported on Tuesday. Sign up for the Breaking News Australia email Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month",
       "source": "The Guardian",
-      "published": "2026-12-09T02:14:23+00:00",
-      "image": "https://i.guim.co.uk/img/media/1d943a1ff1a9a80c485a7414c6ebda4da29b7885/250_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=8c36bcc3738ae7e07baa4d0c13c50c82"
+      "published": "2026-12-09T02:18:19+00:00",
+      "image": "https://i.guim.co.uk/img/media/db5f34658eedd1f991f58606442f3214db770673/670_0_3350_2680/master/3350.jpg?width=140&quality=85&auto=format&fit=max&s=96f93413c5e4549bbd4593ac38a9027f"
     },
     {
       "title": "US Supreme Court weighs Arizona’s proof-of-citizenship voter requirements",
