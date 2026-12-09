@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T21:30:45.626533+00:00",
+  "updated_at": "2026-12-09T21:45:29.154146+00:00",
   "national": [
     {
       "title": "Warga di Mojokerto Alami Buta Permanen Usai Dikeroyok Kelompok Pesilat",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+      "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
+      "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-09T21:41:34+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e598/live/d39fd210-f3db-11f1-a11e-7d1d67700488.jpg"
+    },
+    {
       "title": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
       "summary": "Board hikes rates by quarter-percentage point despite pressure from Trump and signals more hikes next year The US Federal Reserve voted to raise interest rates for the second time this year and signaled more rate hikes next year as the central bank attempts to curb inflation that has accelerated in recent months. In a unanimous decision, members of the central bank’s rate-setting board on Wednesday raised interest rates by a quarter-percentage point, up to a range of 4% to 4.25%. Continue reading...",
       "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
@@ -42,14 +50,6 @@
       "source": "Al Jazeera",
       "published": "2026-12-09T21:00:51+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796849957.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
-      "summary": "The late princess wore the evening dress to a dinner after then-Prince Charles publicly admitted to an affair during their marriage. Its auction just broke a record.",
-      "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-09T19:29:10+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e06c/live/b8bc9810-f404-11f1-a443-271e54337b63.jpg"
     }
   ],
   "feed_warnings": []
