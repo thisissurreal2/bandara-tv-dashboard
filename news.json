@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-09T01:30:34.681461+00:00",
+  "updated_at": "2026-12-09T01:45:25.310163+00:00",
   "national": [
+    {
+      "title": "Polda Sultra Bantah Isu Penyekapan Perempuan dan Anak Papua di Kendari",
+      "summary": "Polda Sultra membantah info yang beredar di media sosial terkait dugaan penyekapan terhadap perempuan dan anak dalam proses penanganan konflik di Kota Kendari.",
+      "url": "https://www.cnnindonesia.com/nasional/20261209082859-12-1436597/polda-sultra-bantah-isu-penyekapan-perempuan-dan-anak-papua-di-kendari",
+      "source": "CNN Indonesia",
+      "published": "2026-12-09T01:33:19+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/03/gejolak-di-papua-korban-tewas-capai-10-orang-di-jayapura-dan-nduga-1796270059335_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Prabowo dijadwalkan resmikan pabrik baterai di Karawang hari ini",
       "summary": "Presiden Prabowo Subianto dijadwalkan meresmikan pabrik ekosistem baterai kendaraan listrik terintegrasi di Kabupaten ...",
@@ -16,17 +24,17 @@
       "source": "Detik",
       "published": "2026-12-09T01:19:11+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/10/21/bambang-soesatyo-1792567716682_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "9 Hakim MK Dilaporkan Lagi ke MKMK atas Putusan Terkait Ijazah Gibran",
-      "summary": "Imam Westanto Priambodo laporkan 9 hakim MK ke MKMK atas putusan terkait ijazah Gibran. Sebelumnya sudah ada tujuh laporan terkait yang kandas di MKMK.",
-      "url": "https://www.cnnindonesia.com/nasional/20261209071400-12-1436564/9-hakim-mk-dilaporkan-lagi-ke-mkmk-atas-putusan-terkait-ijazah-gibran",
-      "source": "CNN Indonesia",
-      "published": "2026-12-09T01:09:19+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/10/07/mk-nyatakan-gugatan-ijazah-gibran-tidak-dapat-diterima-1791331202049_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
+    {
+      "title": "PSG endure one of their ‘worst matches’ says Luis Enrique after Villa draw",
+      "summary": "Holders Paris Saint-Germain rescue last 1-1 draw with Aston Villa in league phase of the UEFA Champions League.",
+      "url": "https://www.aljazeera.com/sports/2026/12/9/psg-endure-one-of-their-worst-matches-says-luis-enrique-after-villa-draw?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-09T01:36:16+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261208__D9WG29T__v1__HighRes__FblEurC1AstonVillaPsg-1796777169.jpg?resize=1920%2C1440"
+    },
     {
       "title": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – US politics live",
       "summary": "Jon Ossoff, Gavin Newsom, Zohran Mamdani and Abdul El-Sayed among Democrats welcoming New York congresswoman’s announcement Alexandria Ocasio-Cortez announces run for US Senate in 2028 Sign up for the Breaking News US email One quick note, as we continue to bring you the latest on Alexandria Ocasio-Cortez’s announcement to run for US Senate in 2028. Progressive strategist Adam Wren points to what this could mean for the age profile of the 2028 field. At 37, Ocasio-Cortez was the youngest Democrat regularly mentioned as a potential contender. With her attention now focused on another federal office, former transportation secretary Pete Buttigieg , 44, could become the youngest Democrat to mount a second presidential campaign. On the Republican side, vice-president JD Vance , 42, is the youngest of the party’s expected contenders. Continue reading...",
@@ -34,14 +42,6 @@
       "source": "The Guardian",
       "published": "2026-12-09T01:02:20+00:00",
       "image": "https://i.guim.co.uk/img/media/851279ecb157a53faccedaef660fed2dce323d68/322_0_3001_2402/master/3001.jpg?width=140&quality=85&auto=format&fit=max&s=37075a72e77e409aaecebf093073c0cd"
-    },
-    {
-      "title": "Batman and Sin City comic book writer Frank Miller dies at 69",
-      "summary": "Miller is known for Sin City, 300 and Batman: The Dark Knight Returns, blending noir and manga.",
-      "url": "https://www.aljazeera.com/news/2026/12/9/batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-09T00:54:28+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b188ac5a956a-1796770501.jpg?resize=1920%2C1440"
     },
     {
       "title": "What we know about New York subway killing of chef Liang Jie Cai",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
