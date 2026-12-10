@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-10T18:45:27.437256+00:00",
+  "updated_at": "2026-12-10T19:00:43.998921+00:00",
   "national": [
     {
-      "title": "KPAI Ingin Ada Kerjasama Lintas Lembaga Perkuat Perlindungan Anak",
-      "summary": "KPAI dorong kolaborasi lintas lembaga untuk perlindungan anak di Indonesia, termasuk keluarga dan media diharapkan terlibat aktif.",
-      "url": "https://www.cnnindonesia.com/nasional/20261210205616-20-1437410/kpai-ingin-ada-kerjasama-lintas-lembaga-perkuat-perlindungan-anak",
+      "title": "Kubu Silmy Karim Nilai Keterangan Saksi Tak Buktikan Adanya Pemerasan",
+      "summary": "Kuasa hukum Silmy Karim menyatakan keterangan saksi di sidang tidak membuktikan pemerasan. Silmy didakwa memeras dokumen keimigrasian senilai Rp168,9 miliar.",
+      "url": "https://www.cnnindonesia.com/nasional/20261210232009-12-1437424/kubu-silmy-karim-nilai-keterangan-saksi-tak-buktikan-adanya-pemerasan",
       "source": "CNN Indonesia",
-      "published": "2026-12-10T18:27:35+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2019/01/29/e28a65d7-9dca-400f-9ab8-04ca0c68bcc8_169.jpeg?w=360&q=90"
+      "published": "2026-12-10T18:55:12+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/10/sidang-lanjutan-kasus-pemerasan-izin-tinggal-wna-1796894291524_169.jpeg?w=360&q=90"
     },
     {
       "title": "Luhut: Perlinsos Digital Buatan Anak Muda RI, Tak Pakai Konsultan Asing",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "‘Gap is being filled’: Canada’s Carney to launch foreign spy service",
-      "summary": "Prime minister says expanded intelligence on foreign diplomacy, trade will help Canada to determine its 'own destiny'.",
-      "url": "https://www.aljazeera.com/news/2026/12/10/gap-is-being-filled-canadas-carney-to-launch-foreign-spy-service?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-10T18:20:23+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1ae33aa5cf-1796924218.jpg?resize=1920%2C1440"
-    },
-    {
       "title": "Eisenkot pledges to ‘heal the wounds’ in Israel amid vote on new government that could oust Netanyahu – live",
       "summary": "Netanyahu, who faces being replaced as PM, says a government run by Eisenkot will collapse ‘sooner than you think’ About an hour after Netanyahu’s arrival at the Knesset , Gadi Eisenkot has been pictured walking into the Israeli parliament. He is on course to pull off a narrow victory in a confidence vote for a new minority government. in Jerusalem Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-10T18:08:09+00:00",
+      "published": "2026-12-10T18:43:15+00:00",
       "image": "https://i.guim.co.uk/img/media/677c443297af1c23b97d3076903e68b85a2cde6c/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=8d58dd2e0cf47dd4eaae7539571d6f01"
+    },
+    {
+      "title": "Gulf economies signal ‘business as usual’ despite regional storm clouds",
+      "summary": "Amid US-Israel-Iran war and regional tensions, GCC countries are not retreating, but recalibrating in 2027 budgets.",
+      "url": "https://www.aljazeera.com/news/2026/12/10/gulf-economies-signal-business-as-usual-despite-regional-storm-clouds?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-10T18:26:24+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-19.47.08-1-1796921857.jpg?resize=1200%2C630"
     },
     {
       "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b619/live/66e486c0-f480-11f1-8195-9b194497d3ab.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
