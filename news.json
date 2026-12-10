@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-10T00:30:36.973370+00:00",
+  "updated_at": "2026-12-10T00:45:30.035157+00:00",
   "national": [
     {
-      "title": "Warga Alami Buta Permanen Usai Dihantam Pesilat Mojokerto",
-      "summary": "Rizky (19) yang tengah dalam perjalanan pulang bersama pacarnya itu tiba-tiba dihantam kayu oleh rombongan pesilat Mojokerto tanpa alasan jelas.",
-      "url": "https://www.cnnindonesia.com/nasional/20261210065008-12-1437020/rombongan-pesilat-mojokerto-keroyok-warga-hingga-buta-permanen",
+      "title": "Listyo Ngaku Tak Terkait Arif Kurniawan, Iman Bantah Terlibat Makar",
+      "summary": "Bekas Kapolri Listyo Sigit Prabowo membantah terlibat dalam dugaan makar terhadap Presiden Prabowo Subianto, menegaskan tidak ada aliran dana dari bos nikel.",
+      "url": "https://www.cnnindonesia.com/nasional/20261210072741-12-1437024/listyo-ngaku-tak-terkait-arif-kurniawan-iman-bantah-terlibat-makar",
       "source": "CNN Indonesia",
-      "published": "2026-12-10T00:25:49+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/10/6-pesilat-diringkus-usai-keroyok-warga-mojokerto-hingga-buta-permanen-1796862107281_169.jpeg?w=360&q=90"
+      "published": "2026-12-10T00:39:38+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/30/listyo-sigit-prabowo-di-tahanan-1796036217218_169.jpeg?w=360&q=90"
     },
     {
       "title": "KAI catat tiket terjual capai 45 persen pada masa angkutan Nataru",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Firefighter dies after ‘driving car full of accelerants’ into a unit block in domestic violence incident",
+      "summary": "Christopher Sherring, a NSW firefighter, drove the car into a Gold Coast unit block that had two women and children inside, police say A firefighter has died after deliberately driving a car full of accelerants into a unit complex, in what police say is a suspected act of domestic violence. Christopher Sherring, 37, was taken to hospital with serious injuries after the incident at 4am on Wednesday in the Gold Coast suburb of Tugun, but died later that day. In Australia, the crisis support service Lifeline is on 13 11 14 and the national family violence counselling service is on 1800 737 732. Continue reading...",
+      "url": "https://www.theguardian.com/society/2026/dec/10/firefighter-dead-car-domestic-violence-fire-gold-coast-tugun-ntwnfb",
+      "source": "The Guardian",
+      "published": "2026-12-10T00:39:58+00:00",
+      "image": "https://i.guim.co.uk/img/media/b8b988017597e55d62df278f88c1ff3bd08af512/0_0_2362_1890/master/2362.jpg?width=140&quality=85&auto=format&fit=max&s=741c501c3f9818c474b9433c1af1decf"
+    },
+    {
       "title": "Who are the foreign military contractors operating in eastern DRC?",
       "summary": "UN experts have documented the involvement of foreign contractors in military operations alongside Congolese forces.",
       "url": "https://www.aljazeera.com/news/2026/12/10/who-are-the-foreign-military-contractors-operating-in-eastern-drc?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-10T00:06:18+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2025/06/getty_685be0d24a-1750851794.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Fiji and Papua New Guinea droughts caused by El Niño, say scientists",
-      "summary": "Rainfall has fallen by more than a quarter leaving about 2 million people in need of humanitarian assistance The devastating droughts afflicting Fiji and Papua New Guinea are caused by this year’s record-breaking El Niño, which has reduced rainfall by more than a quarter, a team of international scientists has found. About 2 million people are in need of humanitarian assistance in Melanesia, a subregion of Oceania in the south Pacific, due to plunging water levels, which have affected drinking supplies, food production and hydroelectric power output. Continue reading...",
-      "url": "https://www.theguardian.com/environment/2026/dec/10/fiji-papua-new-guinea-droughts-el-nino-climate-change",
-      "source": "The Guardian",
-      "published": "2026-12-10T00:01:12+00:00",
-      "image": "https://i.guim.co.uk/img/media/94244caca07562c1f44c28d6af262126143a87f4/171_170_6131_4905/master/6131.jpg?width=140&quality=85&auto=format&fit=max&s=ff8a6b2a882eea0674e7fd49ac42a47e"
     },
     {
       "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e598/live/d39fd210-f3db-11f1-a11e-7d1d67700488.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
