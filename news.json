@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-10T04:00:46.385025+00:00",
+  "updated_at": "2026-12-10T04:15:30.607551+00:00",
   "national": [
     {
-      "title": "6.653 Aparat Gabungan Kawal Aksi Peringatan Hari HAM di Jakarta",
-      "summary": "Sebanyak 6.653 personel dikerahkan untuk amankan aksi demo Hari HAM di Jakarta. Kapolres menekankan pendekatan humanis dan profesional dalam pengamanan.",
-      "url": "https://www.cnnindonesia.com/nasional/20261210102217-20-1437091/6653-aparat-gabungan-kawal-aksi-peringatan-hari-ham-di-jakarta",
+      "title": "Tamsil Linrung Klaim 132 Anggota DPD Dukung Amran Jadi Wapres",
+      "summary": "Wakil Ketua DPD RI Tamsil Linrung klaim 132 anggota DPD dukung Amran Sulaiman sebagai calon wakil presiden ketimbang Sugiono.",
+      "url": "https://www.cnnindonesia.com/nasional/20261210103726-32-1437109/tamsil-linrung-klaim-132-anggota-dpd-dukung-amran-jadi-wapres",
       "source": "CNN Indonesia",
-      "published": "2026-12-10T03:57:05+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2014/08/21/568a9aea-b843-49ec-9649-0623cfd63148_169.jpg?w=360&q=90"
+      "published": "2026-12-10T04:00:41+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/03/senator-menyapa-1796272217344_169.jpeg?w=360&q=90"
     },
     {
       "title": "Menlu AS Marah Zelensky Sindir Trump: Tak Tahu Terima Kasih!",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Australia cyber-attack live news: Woolworths, AusPost hack; 4WD Supacentre data breach; ; NAB online banking services return after outage – latest updates",
+      "summary": "Woolworths’ website and apps remain offline due to a major security breach, a day after NAB also suffered an online banking outage. Follow live updates Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Federal crisis management group to meet again today The National Coordination Mechanism (NCM) will meet again this afternoon in response to the wave of cyber-attacks across the country, as the federal government steps up its role in the incidents. Continue reading...",
+      "url": "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks",
+      "source": "The Guardian",
+      "published": "2026-12-10T03:55:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/1a8784442535682957178411b57700b6377c9827/1365_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=77bd243de9bbc87372a36858d9d4a4cd"
+    },
+    {
       "title": "Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows",
       "summary": "Government forces said 133 air strikes had been carried out against the Houthis in Sanaa over a 24-hour period.",
       "url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-10T03:42:56+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1a03bf8c87-1796867007.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Australia cyber-attack live news: Woolworths, AusPost hack; 4WD Supacentre data breach; ; NAB online banking services return after outage – latest updates",
-      "summary": "Woolworths’ website and apps remain offline due to a major security breach, a day after NAB also suffered an online banking outage. Follow live updates Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Federal crisis management group to meet again today The National Coordination Mechanism (NCM) will meet again this afternoon in response to the wave of cyber-attacks across the country, as the federal government steps up its role in the incidents. Continue reading...",
-      "url": "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks",
-      "source": "The Guardian",
-      "published": "2026-12-10T03:41:38+00:00",
-      "image": "https://i.guim.co.uk/img/media/1a8784442535682957178411b57700b6377c9827/1365_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=77bd243de9bbc87372a36858d9d4a4cd"
     },
     {
       "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b19d/live/75a18410-f426-11f1-98bd-7b8833281694.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
