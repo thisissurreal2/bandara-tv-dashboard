@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-10T21:15:28.769025+00:00",
+  "updated_at": "2026-12-10T21:30:32.187143+00:00",
   "national": [
+    {
+      "title": "Kapolda Metro Minta Respons Layanan 110 Maksimal 10 Menit",
+      "summary": "Kapolda Metro Jaya perintahkan respons laporan masyarakat lewat layanan 110 dalam 10 menit. Polda siapkan kanal pengaduan dan tingkatkan patroli keamanan.",
+      "url": "https://www.cnnindonesia.com/nasional/20261210232859-12-1437427/kapolda-metro-minta-respons-layanan-110-maksimal-10-menit",
+      "source": "CNN Indonesia",
+      "published": "2026-12-10T21:20:41+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/19/polda-metro-seleksi-116-personel-jaring-penyidik-berintegritas-1795075175615_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Pria di Asahan Tewas Ditembak Adik Kandung gegara Cekcok Masalah Es Batu",
       "summary": "Pria berinisial HS tewas ditembak adiknya, AS, setelah percekcokan terkait es batu. Insiden terjadi di Asahan, Sumut, saat konflik memuncak.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-10T20:53:39+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/10/adik-tembak-abang-hingga-tewas-1796904196176_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Cak Imin Ajak Dudung sampai OJK Rapatkan Wacana Setop Pinjol",
-      "summary": "Menko PM Muhaimin mengatakan pemerintah siapkan langkah konkret setop pinjol yang merugikan masyarakat. Bagaimana caranya?",
-      "url": "https://www.cnnindonesia.com/nasional/20261210104645-20-1437113/cak-imin-ajak-dudung-sampai-ojk-rapatkan-wacana-setop-pinjol",
-      "source": "CNN Indonesia",
-      "published": "2026-12-10T20:15:17+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2025/07/08/rtm-pelaksanaan-sekolah-rakyat-1751972889755_169.jpeg?w=360&q=90"
     },
     {
       "title": "KemenHAM beri penghargaanempat pejuang HAM akar rumput",
@@ -32,16 +32,16 @@
       "summary": "Eisenkot appeared emotional as he read and signed a pledge of allegiance, officially swearing him in as Israel’s 15th prime minister Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu Explained: is this the end of Netanyahu’s political career? About an hour after Netanyahu’s arrival at the Knesset , Gadi Eisenkot has been pictured walking into the Israeli parliament. He is on course to pull off a narrow victory in a confidence vote for a new minority government. in Jerusalem Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-10T20:56:26+00:00",
+      "published": "2026-12-10T21:14:06+00:00",
       "image": "https://i.guim.co.uk/img/media/e8171e12db79f7bf29699531e235ad871489ca98/246_0_3041_2433/master/3041.jpg?width=140&quality=85&auto=format&fit=max&s=e8747e67ea9bbc5d8419fffa5bfea2fc"
     },
     {
-      "title": "Sindarov beats Gukesh to become world chess champion",
-      "summary": "Uzbek grandmaster Javokhir Sindarov has defeated India's Gukesh Dommaraju to become world chess champion.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-clip-javokhir-sindarov-world-chess-champion?traffic_source=rss",
+      "title": "Gadi Eisenkot wins vote to become new prime minister of Israel",
+      "summary": "Opposition leader and former military chief Gadi Eisenkot has become the new prime minister of Israel.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-10T20:42:20+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796935264.jpg?resize=1620%2C1080&quality=80"
+      "published": "2026-12-10T21:08:34+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796936851.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Gunmen kill teacher and abduct students in Nigeria school raid",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1eba/live/8dcb8ab0-f46f-11f1-a84a-317f12e8f123.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
