@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T12:45:27.123993+00:00",
+  "updated_at": "2026-12-10T13:00:43.533704+00:00",
   "national": [
     {
       "title": "Prabowo Pamer Kapolri-BPKP: Kita Akan Hemat Uang Banyak",
@@ -10,12 +10,12 @@
       "image": "https://akcdn.detik.net.id/visual/2026/12/09/prabowo-di-peresmian-pabrik-baterai-kendaraan-listrik-groundbreaking-smelter-hpal-9-desember-2026-1796795087280_169.png?w=360&q=90"
     },
     {
-      "title": "BPBA: Tujuh daerah di Aceh kembali dilanda bencana hidrometeorologi",
-      "summary": "Badan Penanggulangan Bencana Aceh (BPBA) melaporkan sebanyak tujuh kabupaten/kota di Aceh kembali terdampak bencana ...",
-      "url": "https://www.antaranews.com/berita/5912943/bpba-tujuh-daerah-di-aceh-kembali-dilanda-bencana-hidrometeorologi",
+      "title": "Pesan Presiden di Hari HAM, bumikan HAM hapus ketidakadilan",
+      "summary": "Menteri Hak Asasi Manusia Natalius Pigai mengatakan Presiden Prabowo Subianto mengarahkan agar peringatan Hari Hak ...",
+      "url": "https://www.antaranews.com/berita/5913039/pesan-presiden-di-hari-ham-bumikan-ham-hapus-ketidakadilan",
       "source": "ANTARA",
-      "published": "2026-12-10T11:58:14+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/10/345161.jpg"
+      "published": "2026-12-10T12:26:37+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/10/1001482652.jpg"
     },
     {
       "title": "Kakorlantas Targetkan Kecelakaan Saat Nataru Turun, Siagakan Posko di Titik Rawan",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Israel’s parliament to vote on new government with Eisenkot poised to replace Netanyahu as PM – live",
+      "summary": "The Knesset will vote at 8.30pm local time. If it passes, the new government will be sworn in immediately Hello and welcome to our live coverage of a potentially historic day in Israeli politics, as Gadi Eisenkot is expected to replace Benjamin Netanyahu as Israel’s prime minister this evening, after a vote of confidence. The Knesset session will start at 5.30pm local time (3.30pm GMT), to meet a legal requirement that the public must have 24 hours to scrutinise all coalition deals published Wednesday afternoon. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+      "source": "The Guardian",
+      "published": "2026-12-10T12:44:38+00:00",
+      "image": "https://i.guim.co.uk/img/media/d8858c9bafa76923999f03c7f18a91a30bd510da/421_70_2782_2226/master/2782.jpg?width=140&quality=85&auto=format&fit=max&s=d83b32ecaf0683937cac982884192623"
+    },
+    {
       "title": "South Korea parliament votes to impeach Supreme Court chief justice",
       "summary": "Chaos unfolds in parliament, as top judge Jo Hee-de impeached over martial law cases, a first in South Korea's history.",
       "url": "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-10T12:31:02+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1a74b7-1796895927.jpg?resize=1200%2C675"
-    },
-    {
-      "title": "Hospital flu cases in England jump 50% in a week, NHS figures show – UK politics live",
-      "summary": "An average of 5,793 flu patients were in beds in England each day last week, including 212 in critical care The government has issued a statement saying that Stephen Kinnock, the Welsh secretary, has declared relevant interests. (See 10.35am .) A government spokesperson said: There is an established process in place for the declaration and management of interests held by ministers. This ensures that steps are taken to avoid or mitigate any actual or perceived conflicts of interest. The secretary of state’s interests have been declared in accordance with the process set out in the ministerial code. Continue reading...",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/10/uk-politics-latest-news-labour-andy-burnham-conservatives",
-      "source": "The Guardian",
-      "published": "2026-12-10T12:25:34+00:00",
-      "image": "https://i.guim.co.uk/img/media/01e96ace9336d4d93536b1595f794756877e5658/665_0_5122_4098/master/5122.jpg?width=140&quality=85&auto=format&fit=max&s=cfc44d8cd944262fd099055d2f8f3229"
     },
     {
       "title": "Nigeria demands justice after citizen is shot dead by South African police",
@@ -53,7 +53,7 @@
     }
   ],
   "feed_warnings": [
-    "Detik: TimeoutError",
+    "Detik: URLError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
