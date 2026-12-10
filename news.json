@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T18:30:37.207419+00:00",
+  "updated_at": "2026-12-10T18:45:27.437256+00:00",
   "national": [
     {
       "title": "KPAI Ingin Ada Kerjasama Lintas Lembaga Perkuat Perlindungan Anak",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b619/live/66e486c0-f480-11f1-8195-9b194497d3ab.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
