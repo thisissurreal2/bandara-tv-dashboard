@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T15:45:36.981684+00:00",
+  "updated_at": "2026-12-10T16:00:43.215764+00:00",
   "national": [
     {
       "title": "4 Satker Kejaksaan Raih Penghargaan Zona Integritas dari KemenpanRB",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Burnham says BBC funding leaks ‘unfortunate’ but public reaction to them will influence final decision – UK politics live",
-      "summary": "‘I wish we hadn’t had all of this stuff come out early,’ PM says of public debate about options for funding the BBC Home Office bans all Eritreans from visiting UK in unprecedented move The government has issued a statement saying that Stephen Kinnock, the Welsh secretary, has declared relevant interests. (See 10.35am .) A government spokesperson said: There is an established process in place for the declaration and management of interests held by ministers. This ensures that steps are taken to avoid or mitigate any actual or perceived conflicts of interest. The secretary of state’s interests have been declared in accordance with the process set out in the ministerial code. Continue reading...",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/10/uk-politics-latest-news-labour-andy-burnham-conservatives",
+      "title": "Israel’s parliament to vote on new government with Eisenkot poised to replace Netanyahu as PM – live",
+      "summary": "The Knesset will vote at 8.30pm local time. If it passes, the new government will be sworn in immediately About an hour after Netanyahu’s arrival at the Knesset , Gadi Eisenkot has been pictured walking into the Israeli parliament. He is on course to pull off a narrow victory in a confidence vote for a new minority government. in Jerusalem Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-10T15:27:44+00:00",
-      "image": "https://i.guim.co.uk/img/media/484ed2d166167333878df238625c35922bcb1139/0_0_5846_4676/master/5846.jpg?width=140&quality=85&auto=format&fit=max&s=6b0c4b37964b1e13fa093b9fdea668d7"
+      "published": "2026-12-10T15:42:45+00:00",
+      "image": "https://i.guim.co.uk/img/media/d8858c9bafa76923999f03c7f18a91a30bd510da/421_70_2782_2226/master/2782.jpg?width=140&quality=85&auto=format&fit=max&s=d83b32ecaf0683937cac982884192623"
+    },
+    {
+      "title": "How Assad weaponised sport",
+      "summary": "Two years since Assad’s fall: how the regime weaponised sport over more than half a century of rule.",
+      "url": "https://www.aljazeera.com/video/game-theory/2026/12/10/how-assad-weaponised-sport?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-10T15:28:27+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Game_Theory_S02_EP07_Thumbnail_16x9_V01_00-1796916400.png?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
@@ -42,15 +50,11 @@
       "source": "BBC",
       "published": "2026-12-10T15:21:37+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cb7/live/12b4aec0-f478-11f1-a177-cdd300155b36.jpg"
-    },
-    {
-      "title": "EU delays budget talks to January as Spain unable to negotiate",
-      "summary": "⁠Discussions on EU long-term budget and 2027 Ukraine financing were expected at a summit planned for December 17-18.",
-      "url": "https://www.aljazeera.com/news/2026/12/10/eu-delays-budget-talks-to-january-as-spain-unable-to-negotiate?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-10T15:00:26+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/08/reuters_6a90383f-1787836479.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
