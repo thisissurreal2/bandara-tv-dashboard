@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-10T04:45:27.778070+00:00",
+  "updated_at": "2026-12-10T05:00:41.147334+00:00",
   "national": [
+    {
+      "title": "Truk Gagal Nanjak di TPST Bantargebang, Petugas Tewas Terjepit",
+      "summary": "Kecelakaan tragis di TPST Bantargebang, Bekasi, mengakibatkan seorang sekuriti tewas terjepit dump truck. Insiden terjadi saat truk gagal menanjak.",
+      "url": "https://www.cnnindonesia.com/nasional/20261210095851-20-1437082/truk-gagal-nanjak-di-tpst-bantargebang-petugas-tewas-terjepit",
+      "source": "CNN Indonesia",
+      "published": "2026-12-10T04:53:45+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2020/01/09/a28ab6ca-1b65-4fca-a27e-49c23aa27e64_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Usai Pelantikan Wapres, Prabowo Akan Bertolak ke Miami Hadiri KTT G20",
       "summary": "Presiden Prabowo Subianto akan menghadiri Konferensi Tingkat Tinggi (KTT) G20 di Miami, Amerika Serikat (AS).",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-10T04:38:06+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/03/presiden-prabowo-subianto-1796278420083_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "TP PKK Gelar Kegiatan Sosial dalam Peringatan Hari Ibu ke-98 di Jateng",
-      "summary": "TP PKK Jateng merayakan Hari Ibu ke-98 dengan kegiatan sosial, termasuk pemeriksaan kesehatan gratis dan bazar UMKM, untuk pemberdayaan keluarga.",
-      "url": "https://www.cnnindonesia.com/nasional/20261210112932-20-1437133/tp-pkk-gelar-kegiatan-sosial-dalam-peringatan-hari-ibu-ke-98-di-jateng",
-      "source": "CNN Indonesia",
-      "published": "2026-12-10T04:34:01+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/10/tim-penggerak-pemberdayaan-dan-kesejahteraan-keluarga-tp-pkk-menggelar-sejumlah-kegiatan-sosial-bagi-masyarakat-dalam-rangka-m-1796876962364_169.jpeg?w=360&q=90"
     },
     {
       "title": "Kemendikdasmen siap revitalisasi 100 ribu sekolah per Januari 2027",
@@ -29,10 +29,10 @@
   "international": [
     {
       "title": "Australia cyber-attack live news: Woolworths, AusPost hack; 4WD Supacentre data breach; ; NAB online banking services return after outage – latest updates",
-      "summary": "Woolworths’ website and apps remain offline due to a major security breach, a day after NAB also suffered an online banking outage. Follow live updates Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Federal crisis management group to meet again today The National Coordination Mechanism (NCM) will meet again this afternoon in response to the wave of cyber-attacks across the country, as the federal government steps up its role in the incidents. Continue reading...",
+      "summary": "Woolworths website and apps remain offline due to security breach, a day after NAB also suffered an online banking outage. Follow live updates Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Federal crisis management group to meet again today The National Coordination Mechanism (NCM) will meet again this afternoon in response to the wave of cyber-attacks across the country, as the federal government steps up its role in the incidents. Continue reading...",
       "url": "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks",
       "source": "The Guardian",
-      "published": "2026-12-10T04:18:30+00:00",
+      "published": "2026-12-10T04:41:18+00:00",
       "image": "https://i.guim.co.uk/img/media/1a8784442535682957178411b57700b6377c9827/1365_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=77bd243de9bbc87372a36858d9d4a4cd"
     },
     {
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b19d/live/75a18410-f426-11f1-98bd-7b8833281694.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
