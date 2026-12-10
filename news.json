@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-10T01:45:28.975157+00:00",
+  "updated_at": "2026-12-10T02:00:48.733376+00:00",
   "national": [
     {
-      "title": "Peringatan Hari HAM, 15 Ribu Aparat TNI-Polri Siaga di Papua Hari Ini",
-      "summary": "Kodam XVII/Cenderawasih dan Polda Papua siagakan 15.000 personel untuk menjaga ketertiban peringatan Hari HAM di Papua.",
-      "url": "https://www.cnnindonesia.com/nasional/20261210075039-12-1437030/peringatan-hari-ham-15-ribu-aparat-tni-polri-siaga-di-papua-hari-ini",
+      "title": "PDIP Peringatkan Kader Tak Main Politik Uang Saat Pilih Wapres di MPR",
+      "summary": "Ketua DPP PDIP, Komaruddin Watubun, mengingatkan anggota MPR dari fraksinya untuk tidak bermain politik dalam pemilihan wapres.",
+      "url": "https://www.cnnindonesia.com/nasional/20261210081737-32-1437042/pdip-peringatkan-kader-tak-main-politik-uang-saat-pilih-wapres-di-mpr",
       "source": "CNN Indonesia",
-      "published": "2026-12-10T01:34:11+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/03/kapolri-dan-panglima-tni-turun-ke-wamena-1796272740310_169.jpeg?w=360&q=90"
+      "published": "2026-12-10T01:44:46+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2016/01/13/374b9b53-86cf-40aa-8b08-66d62582b5f8_169.jpg?w=360&q=90"
     },
     {
       "title": "Wamensos Dorong Transformasi Bansos untuk Pengentasan Kemiskinan",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Australia cyber-attacks live updates: Banks and regulators to hold emergency meeting with cybersecurity agency as PM says ‘no indication’ foreign actor behind hacks",
-      "summary": "Woolworths’ website and apps remain offline due to a major security breach, a day after NAB also suffered an online banking outage. Follow live updates Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Health products company McPherson’s is one of the latest to disclose a cybersecurity incident, which it said had stopped it fulfilling orders made yesterday and today. The company told investors in a statement it detected the event yesterday and engaged “external cyber security and forensic specialists”. Use strong, unique passwords , ideally a passphrase. Turn on multi-factor authentication . Keep your devices updated . Check your financial accounts regularly and turn on transaction notifications if you can. Watch for suspicious messages . Continue reading...",
-      "url": "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks",
+      "title": "Coal billionaire announced as preferred buyer of embattled Whyalla steelworks",
+      "summary": "Anthony Albanese says he hopes Matt Latimore’s resource firm can help the South Australian plant, and ‘nothing is more important than making steel’ Anthony Albanese has named coal billionaire Matt Latimore as the preferred buyer for the troubled Whyalla steelworks, declaring the deal vital to Australia’s manufacturing future. The prime minister said on Thursday he was pleased to make the announcement before Christmas to give comfort to workers. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/10/whyalla-steelworks-south-australia-buyer-matt-latimore",
       "source": "The Guardian",
-      "published": "2026-12-10T01:34:17+00:00",
-      "image": "https://i.guim.co.uk/img/media/1a8784442535682957178411b57700b6377c9827/1365_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=77bd243de9bbc87372a36858d9d4a4cd"
+      "published": "2026-12-10T01:43:39+00:00",
+      "image": "https://i.guim.co.uk/img/media/58b25b789e3f47c95da162e83cfe9da9c8418df2/1548_0_5255_4210/master/5255.jpg?width=140&quality=85&auto=format&fit=max&s=5426b1e68a111b23c0ace26d45fd5826"
     },
     {
       "title": "Hezbollah supporters clash with riot police on ninth day of protests",
@@ -53,7 +53,7 @@
     }
   ],
   "feed_warnings": [
-    "Detik: TimeoutError",
+    "Detik: URLError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
