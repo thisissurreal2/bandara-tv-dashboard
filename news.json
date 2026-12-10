@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T10:45:27.929329+00:00",
+  "updated_at": "2026-12-10T11:00:43.531856+00:00",
   "national": [
     {
       "title": "Polres Kampar Salurkan 200 Calon Pekerja Lewat Poliran",
@@ -32,7 +32,7 @@
       "summary": "Russia’s president is facing questions from the media in televised event that often runs for hours Meanwhile, just as the Q&A session gets under way, we are getting the news that a ⁠Russian court sentenced Oleg Roldugin, an ⁠investigative ⁠journalist for ​independent newspaper Novaya Gazeta, ⁠to 5 years and 10 months ⁠in prison, ​ the newspaper’s ‌spokesperson said in comments reported by Reuters. Roldugin was ‌detained on Thursday in a case involving alleged misuse of personal ‌data following a search of ​his home and a raid by masked security ⁠agents on the ​offices of ​Novaya Gazeta, ​one of Russia’s ​best-known ‌investigative ​outlets. “Before you threaten us, … you should compare the potentials. Otherwise it looks like layman conversation who are dragging their countries and nations into a destructive war without any reason a foundation for that, because we’re not going to attack Europe. Everyone should think about that.” Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-10T10:26:20+00:00",
+      "published": "2026-12-10T10:43:59+00:00",
       "image": "https://i.guim.co.uk/img/media/8981f009d2a2179e694aef519590eb449ae2a0bb/2156_2609_3447_2759/master/3447.jpg?width=140&quality=85&auto=format&fit=max&s=53ad91266826e4ddb3bd111190b5a176"
     },
     {
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796897538.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
