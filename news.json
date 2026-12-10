@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-10T19:30:41.225432+00:00",
+  "updated_at": "2026-12-10T19:45:28.261798+00:00",
   "national": [
     {
-      "title": "Duta Palma Soroti Tuntutan Rp12,2 Triliun untuk Kebun 900 Hektare",
-      "summary": "Kuasa hukum Duta Palma respons tuntutan Rp12,2 triliun untuk PT Seberida Subur dalam kasus korupsi dan pencucian uang terkait sawit ilegal.",
-      "url": "https://www.cnnindonesia.com/nasional/20261210203400-12-1437405/duta-palma-soroti-tuntutan-rp122-triliun-untuk-kebun-900-hektare",
+      "title": "Gubernur Sulsel Evakuasi Warganya di Papua, Siapkan Rp2 Miliar",
+      "summary": "Pemerintah Sulsel siapkan 1.000 tiket evakuasi untuk warga terdampak kerusuhan di Papua. Anggaran Rp2 miliar disiapkan untuk kebutuhan pengungsi.",
+      "url": "https://www.cnnindonesia.com/nasional/20261210140227-20-1437220/gubernur-sulsel-evakuasi-warganya-di-papua-siapkan-rp2-miliar",
       "source": "CNN Indonesia",
-      "published": "2026-12-10T19:30:02+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/08/26/pemadaman-karhutla-di-lahan-gambut-jambi-1787731247904_169.jpeg?w=360&q=90"
+      "published": "2026-12-10T19:40:10+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/09/pengungsi-kerusuhan-wamena-tembus-14855-jiwa-1796799322921_169.jpeg?w=360&q=90"
     },
     {
       "title": "Bambang Pacul Harap Pemilihan Cawapres Draw: Ujungnya Kembali ke Presiden",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Trump says House and Senate should ‘fight it out’ over funding impasse; US to extend China trade truce – US politics live",
-      "summary": "President refuses to endorse either stopgap proposal a day after White House supported Senate; trade comment comes ahead of G20 meeting with Xi Sign up for the Breaking News US email Trump also gave faint and rare praise to Alexandria Ocasio-Cortez, the progressive congresswoman who announced she would run for US Senate in 2028. “I give her a lot of credit, she came from a different place in life, she was a bartender, we all know a lot of bartenders, and now she’ll be a senator most likely, so I give her a lot of credit,” Trump said. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
+      "title": "Eisenkot pledges to ‘heal the wounds’ in Israel amid vote on new government that could oust Netanyahu – live",
+      "summary": "Netanyahu, who faces being replaced as PM, says a government run by Eisenkot will collapse ‘sooner than you think’ About an hour after Netanyahu’s arrival at the Knesset , Gadi Eisenkot has been pictured walking into the Israeli parliament. He is on course to pull off a narrow victory in a confidence vote for a new minority government. in Jerusalem Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-10T19:08:50+00:00",
-      "image": "https://i.guim.co.uk/img/media/965c50aaf817ef9afac688137705d05c450456c7/850_0_6712_5373/master/6712.jpg?width=140&quality=85&auto=format&fit=max&s=84709488f6dfd086866028cc3a830f78"
+      "published": "2026-12-10T19:29:58+00:00",
+      "image": "https://i.guim.co.uk/img/media/677c443297af1c23b97d3076903e68b85a2cde6c/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=8d58dd2e0cf47dd4eaae7539571d6f01"
     },
     {
-      "title": "What’s the impact of renewed violence in Somalia?",
-      "summary": "Fighting is centred around Baidoa, where many displaced people have fled.",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/10/whats-the-impact-of-renewed-violence-in-somalia?traffic_source=rss",
+      "title": "How an expired surveillance law became a defining fight in US Congress",
+      "summary": "US spy chief Jay Clayton is urging Congress to renew Section 702 by year’s end as lawmakers press for reform.",
+      "url": "https://www.aljazeera.com/news/2026/12/10/how-an-expired-surveillance-law-became-a-defining-fight-in-us-congress?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-10T19:03:48+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b16d8ec-1796659436.jpg?resize=1200%2C675"
+      "published": "2026-12-10T19:13:06+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1ae870040b-1796925552.jpg?resize=1920%2C1440"
     },
     {
       "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b619/live/66e486c0-f480-11f1-8195-9b194497d3ab.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
