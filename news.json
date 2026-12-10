@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-10T12:00:47.029877+00:00",
+  "updated_at": "2026-12-10T12:15:28.458225+00:00",
   "national": [
+    {
+      "title": "Prabowo Ngaku Tak Tahan Lihat Rakyat RI Hidup Susah",
+      "summary": "Presiden RI Prabowo Subianto mengaku tidak tahan melihat rakyat Indonesia hidup susah.",
+      "url": "https://www.cnnindonesia.com/nasional/20261210183105-24-1437360/prabowo-ngaku-tak-tahan-lihat-rakyat-ri-hidup-susah",
+      "source": "CNN Indonesia",
+      "published": "2026-12-10T12:08:36+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/10/thumbnail-video-1796902454227_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Kakorlantas Targetkan Kecelakaan Saat Nataru Turun, Siagakan Posko di Titik Rawan",
       "summary": "Kakorlantas Brigjen Aries Syahbudin menargetkan kecelakaan lalu lintas selama libur Natal 2026 dan Tahun Baru 2027 menurun jika dibanding tahun sebelumnya.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-10T11:52:47+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/10/kakorlantas-brigjen-aries-syahbudin-dok-istimewa-1796902014324_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Tito Tekankan 3 Peran Inspektorat: Foresight, Insight, dan Oversight",
-      "summary": "Mendagri Tito Karnavian menekankan penguatan peran inspektorat dalam pemerintahan daerah: foresight, insight, dan oversight untuk mencegah penyimpangan.",
-      "url": "https://www.cnnindonesia.com/nasional/20261210184452-20-1437364/tito-tekankan-3-peran-inspektorat-foresight-insight-dan-oversight",
-      "source": "CNN Indonesia",
-      "published": "2026-12-10T11:52:39+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/10/menteri-dalam-negeri-mendagri-muhammad-tito-karnavian-1796903001086_169.jpeg?w=360&q=90"
     },
     {
       "title": "Prabowo: Perlinsos digital sebagai revolusi dalam pemerintahan",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
-      "title": "Russia to deploy upgraded military ‘assets’ in Kaliningrad: Putin",
-      "summary": "Russian president will not give timeline for end of Ukraine war, but says Russia is ready to sign security guarantees.",
-      "url": "https://www.aljazeera.com/news/2026/12/10/russia-to-deploy-upgraded-military-assets-in-kaliningrad-putin?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-10T11:49:09+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1a7a5db652-1796897373.jpg?resize=1920%2C1440"
+      "title": "Nigeria demands justice after citizen is shot dead by South African police",
+      "summary": "Xenophobic attacks targeting foreign nationals, including Nigerians, have risen in South Africa",
+      "url": "https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-10T12:14:04+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb94/live/29229900-f46a-11f1-8bf9-7390056e8750.jpg"
     },
     {
       "title": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – Europe live",
       "summary": "Russia’s president is facing questions from the media in televised event that often runs for hours Meanwhile, just as the Q&A session gets under way, we are getting the news that a ⁠Russian court sentenced Oleg Roldugin, an ⁠investigative ⁠journalist for ​independent newspaper Novaya Gazeta, ⁠to 5 years and 10 months ⁠in prison, ​ the newspaper’s ‌spokesperson said in comments reported by Reuters. Roldugin was ‌detained on Thursday in a case involving alleged misuse of personal ‌data following a search of ​his home and a raid by masked security ⁠agents on the ​offices of ​Novaya Gazeta, ​one of Russia’s ​best-known ‌investigative ​outlets. “Before you threaten us, … you should compare the potentials. Otherwise it looks like layman conversation who are dragging their countries and nations into a destructive war without any reason a foundation for that, because we’re not going to attack Europe. Everyone should think about that.” Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-10T11:39:32+00:00",
+      "published": "2026-12-10T11:59:52+00:00",
       "image": "https://i.guim.co.uk/img/media/8981f009d2a2179e694aef519590eb449ae2a0bb/2156_2609_3447_2759/master/3447.jpg?width=140&quality=85&auto=format&fit=max&s=53ad91266826e4ddb3bd111190b5a176"
     },
     {
-      "title": "ChatGPT spots man is having stroke in chat about tech support",
-      "summary": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.",
-      "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-10T11:32:50+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/42b9/live/4c941d10-f48c-11f1-8195-9b194497d3ab.jpg"
+      "title": "Russia to deploy upgraded military ‘assets’ in Kaliningrad: Putin",
+      "summary": "Russian president will not give timeline for end of Ukraine war, but says Russia is ready to sign security guarantees.",
+      "url": "https://www.aljazeera.com/news/2026/12/10/russia-to-deploy-upgraded-military-assets-in-kaliningrad-putin?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-10T11:49:09+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1a7a5db652-1796897373.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
