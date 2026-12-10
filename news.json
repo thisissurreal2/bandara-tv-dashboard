@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-10T10:15:28.875090+00:00",
+  "updated_at": "2026-12-10T10:30:35.791538+00:00",
   "national": [
+    {
+      "title": "OJK minta industri keuangan proaktif hadapi ancaman siber",
+      "summary": "Otoritas Jasa Keuangan (OJK) meminta pelaku industri jasa keuangan mengambil langkah proaktif dalam menghadapi ancaman ...",
+      "url": "https://www.antaranews.com/berita/5912555/ojk-minta-industri-keuangan-proaktif-hadapi-ancaman-siber",
+      "source": "ANTARA",
+      "published": "2026-12-10T10:13:56+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/10/tempImageL9SiZl.jpg"
+    },
     {
       "title": "Pengajuan Bansos Kini Cukup 10 Menit via Perlinsos Digital, Cair dalam 48 Jam",
       "summary": "Sistem ini memangkas tahapan pengajuan hingga pencairan bantuan yang sebelumnya membutuhkan waktu berbulan-bulan.",
@@ -16,41 +24,37 @@
       "source": "CNN Indonesia",
       "published": "2026-12-10T09:55:14+00:00",
       "image": "https://akcdn.detik.net.id/visual/2025/08/15/presiden-prabowo-subianto-saat-dalam-sidang-tahunan-2025-di-gedung-mprdpr-ri-puan-maharani-1755225219216_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Prabowo dan Sugiono duduk bersebelahan di peluncuran Perlinsos Digital",
-      "summary": "Presiden Prabowo Subianto duduk bersebelahan dengan Menteri Koordinator Bidang Pembangunan Manusia dan Kebudayaan ...",
-      "url": "https://www.antaranews.com/berita/5912387/prabowo-dan-sugiono-duduk-bersebelahan-di-peluncuran-perlinsos-digital",
-      "source": "ANTARA",
-      "published": "2026-12-10T09:22:15+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/10/1000046866.jpg"
     }
   ],
   "international": [
     {
-      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-      "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
-      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "title": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
+      "summary": "Ecuador's government launched a long-running security operation against gangs after murder rates soared.",
+      "url": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-10T10:10:25+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/320f/live/d064dfd0-f432-11f1-a177-cdd300155b36.jpg"
+      "published": "2026-12-10T10:18:59+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a1f8/live/7949d580-f47c-11f1-a84a-317f12e8f123.jpg"
     },
     {
-      "title": "Foreign prison officers in England and Wales to keep jobs as government steps in",
-      "summary": "Source confirms immigration paperwork will be issued to hundreds of foreign prison staff by 31 December deadline UK politics live – latest updates Hundreds of prison officers from overseas in England and Wales hoping to find out of they will be given permission to continue working beyond the end of this month are to be told that the government will step in to help. The Prison Officers’ Association (POA) has been inundated with requests for help from foreign staff waiting to receive the necessary documentation from HM Prison and Probation Service before 31 December. Continue reading...",
-      "url": "https://www.theguardian.com/society/2026/dec/10/overseas-prison-officers-england-wales-keep-jobs",
-      "source": "The Guardian",
-      "published": "2026-12-10T09:59:02+00:00",
-      "image": "https://i.guim.co.uk/img/media/597b0c471f88401abced95003a2517cbbffb9ddb/186_78_1818_1455/master/1818.jpg?width=140&quality=85&auto=format&fit=max&s=5027f12747a021e3f0c0bf6a141acefd"
-    },
-    {
-      "title": "Ahead of Eisenkot’s vote of confidence, who stands where in the Knesset?",
-      "summary": "Eisenkot's coalition of right, centrist and left-wing parties aims to end Netanyahu’s time in office.",
-      "url": "https://www.aljazeera.com/news/2026/12/10/ahead-of-eisenkots-vote-of-confidence-who-stands-where-in-the-knesset?traffic_source=rss",
+      "title": "UK social media ban: child protection or surveillance?",
+      "summary": "UK social media ban: child protection or surveillance?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/uk-social-media-ban-child-protection-or-surveillance?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-10T09:40:43+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1a631a3cb3-1796891418_8da318-1796892188.jpg?resize=1200%2C630&quality=80"
+      "published": "2026-12-10T10:12:26+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796897538.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
+      "title": "Hospital flu cases in England jump 50% in a week, NHS figures show – UK politics live",
+      "summary": "An average of 5,793 flu patients were in beds in England each day last week, including 212 in critical care The number of people in hospital in England with flu has jumped more than 50% in a week and is close to the highest level seen since the pandemic, the Press Association reports. PA says: An average of 5,793 flu patients were in beds in England each day last week, including 212 in critical care. This is up by 51% from 3,834 in the previous week, when 139 were in critical beds. Continue reading...",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/10/uk-politics-latest-news-labour-andy-burnham-conservatives",
+      "source": "The Guardian",
+      "published": "2026-12-10T10:07:09+00:00",
+      "image": "https://i.guim.co.uk/img/media/01e96ace9336d4d93536b1595f794756877e5658/665_0_5122_4098/master/5122.jpg?width=140&quality=85&auto=format&fit=max&s=cfc44d8cd944262fd099055d2f8f3229"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
