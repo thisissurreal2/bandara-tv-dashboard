@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T14:00:47.831066+00:00",
+  "updated_at": "2026-12-10T14:15:27.473131+00:00",
   "national": [
     {
       "title": "Kemenbud Tetapkan 7.515 Objek Cagar Budaya Nasional dari 29 Provinsi",
@@ -10,23 +10,31 @@
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/10/kementerian-kebudayaan-tetapkan-7515-objek-cagar-budaya-nasional-2026-1796911131010_169.jpeg?w=360&q=90"
     },
     {
+      "title": "Ketua MA: UU Perampasan Aset tonggak pembaharuan sistem hukum",
+      "summary": "Ketua Mahkamah Agung Sunarto mengatakan pengesahan Undang-Undang Perampasan Aset oleh DPR RI beberapa waktu lalu ...",
+      "url": "https://www.antaranews.com/berita/5913287/ketua-ma-uu-perampasan-aset-tonggak-pembaharuan-sistem-hukum",
+      "source": "ANTARA",
+      "published": "2026-12-10T13:46:32+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/10/1000047887.jpg"
+    },
+    {
       "title": "Pramono Bakal Perluas Jalan dan Tertibkan Bangunan Liar Cakung-Cilincing",
       "summary": "Gubernur DKI Jakarta Pramono Anung rencanakan perluasan Jalan Cakung-Cilincing untuk atasi kemacetan.",
       "url": "https://www.cnnindonesia.com/nasional/20261210202217-20-1437401/pramono-bakal-perluas-jalan-tertibkan-bangunan-liar-cakung-cilincing",
       "source": "CNN Indonesia",
       "published": "2026-12-10T13:27:49+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/10/gubernur-dki-jakarta-pramono-anung-1796891917566_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Fajar/Fikri jaga asa ke semifinal World Tour Finals 2026",
-      "summary": "Ganda putra Indonesia Fajar Alfian/Muhammad Shohibul Fikri menjaga asa ke babak semifinal setelah membungkam ganda ...",
-      "url": "https://www.antaranews.com/berita/5913167/fajar-fikri-jaga-asa-ke-semifinal-world-tour-finals-2026",
-      "source": "ANTARA",
-      "published": "2026-12-10T13:02:26+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/10/9573a8b4-ceab-4c2a-b276-133eeda22418.jpeg"
     }
   ],
   "international": [
+    {
+      "title": "UK suffers worst ever harvest after record heat and drought devastate crops",
+      "summary": "Extreme heat killed plants and made some farms economically unviable, with total losses of up to £322m according to the ECIU The UK has suffered its worst harvest since records began, analysis shows, with the summer’s record heat and drought to blame. Four of the five worst harvests on record have taken place since 2020, according to analysis of government figures by the Energy and Climate Intelligence Unit (ECIU). Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/10/uk-worst-ever-harvest-record-heat-drought-devastate-crops",
+      "source": "The Guardian",
+      "published": "2026-12-10T13:53:57+00:00",
+      "image": "https://i.guim.co.uk/img/media/a91b19bbcb32b3c9f0d0ea719fedd044ec1d0f7b/329_0_3288_2631/master/3288.jpg?width=140&quality=85&auto=format&fit=max&s=915db1673b952ea02afe61d040444624"
+    },
     {
       "title": "FIA confirms Formula One return of V8 engines for 2030",
       "summary": "The engines, much louder ⁠⁠and simpler than current V6 turbo hybrids, will still feature ​hybrid technology.",
@@ -34,14 +42,6 @@
       "source": "Al Jazeera",
       "published": "2026-12-10T13:41:51+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1aa0de478e-1796907230.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – Europe live",
-      "summary": "Russia’s president is facing questions from the media in televised event that often runs for hours Meanwhile, just as the Q&A session gets under way, we are getting the news that a ⁠Russian court sentenced Oleg Roldugin, an ⁠investigative ⁠journalist for ​independent newspaper Novaya Gazeta, ⁠to 5 years and 10 months ⁠in prison, ​ the newspaper’s ‌spokesperson said in comments reported by Reuters. Roldugin was ‌detained on Thursday in a case involving alleged misuse of personal ‌data following a search of ​his home and a raid by masked security ⁠agents on the ​offices of ​Novaya Gazeta, ​one of Russia’s ​best-known ‌investigative ​outlets. “Before you threaten us, … you should compare the potentials. Otherwise it looks like layman conversation who are dragging their countries and nations into a destructive war without any reason a foundation for that, because we’re not going to attack Europe. Everyone should think about that.” Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
-      "source": "The Guardian",
-      "published": "2026-12-10T13:37:00+00:00",
-      "image": "https://i.guim.co.uk/img/media/8981f009d2a2179e694aef519590eb449ae2a0bb/2156_2609_3447_2759/master/3447.jpg?width=140&quality=85&auto=format&fit=max&s=53ad91266826e4ddb3bd111190b5a176"
     },
     {
       "title": "Nigeria demands justice after citizen is shot dead by South African police",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb94/live/29229900-f46a-11f1-8bf9-7390056e8750.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
