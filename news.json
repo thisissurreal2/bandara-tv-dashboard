@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-10T06:00:49.258582+00:00",
+  "updated_at": "2026-12-10T06:15:26.433695+00:00",
   "national": [
+    {
+      "title": "Khofifah Evakuasi 282 Warga Jatim Terdampak Kerusuhan Wamena",
+      "summary": "Gubernur Jawa Timur, Khofifah Indar Parawansa, mengevakuasi langsung 282 warganya yang terdampak kerusuhan di Wamena, Provinsi Papua Pegunungan.",
+      "url": "https://www.cnnindonesia.com/nasional/20261210123611-20-1437167/khofifah-evakuasi-282-warga-jatim-terdampak-kerusuhan-wamena",
+      "source": "CNN Indonesia",
+      "published": "2026-12-10T06:05:32+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/10/khofifah-evakuasi-282-warga-jatim-terdampak-kerusuhan-wamena-1796881953634_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Jelang Pemilihan Wapres, Habiburokhman Beri Gestur Dua Jari",
       "summary": "Pemilihan wapres pengganti Gibran Rakabuming Raka akan digelar besok di sidang MPR. Habiburokhman memberi gestur dua jari usai seminar di MA.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-10T05:57:50+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/10/ketua-fraksi-partai-gerindra-mpr-ri-habiburokhman-1796882225528_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Yusril Soroti Ramai Kepala Daerah Fasilitasi Eksodus Warga dari Papua",
-      "summary": "Menko Kumham Yusril Ihza Mahendra soroti evakuasi warga perantau di Papua pascakerusuhan. Ia menekankan tanggung jawab bersama dalam menjaga kesatuan negara.",
-      "url": "https://www.cnnindonesia.com/nasional/20261210114922-20-1437154/yusril-soroti-ramai-kepala-daerah-fasilitasi-eksodus-warga-dari-papua",
-      "source": "CNN Indonesia",
-      "published": "2026-12-10T05:50:46+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/11/30/menko-kumham-imipas-sebut-kasus-dugaan-makar-terindikasi-terkait-penindakan-pembalakan-dan-tambang-liar-1796042222241_169.jpeg?w=360&q=90"
     },
     {
       "title": "Kabakom sebut Presiden Prabowo akan hadiri pelantikan wapres di MPR RI",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Israeli who lost parents on October 7 holds government accountable",
+      "summary": "Gadi Eisenkot’s pledge to investigate the October 7 attacks would be a relief for victims’ families.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/israeli-who-lost-parents-on-october-7-holds-government-accountable?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-10T05:57:38+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796882130.jpg?resize=1620%2C1080&quality=80"
+    },
+    {
       "title": "Australia cyber-attack live news: Woolworths, AusPost hack; 4WD Supacentre data breach; ; NAB online banking services return after outage – latest updates",
       "summary": "Woolworths website and apps remain offline due to security breach, a day after NAB also suffered an online banking outage. Follow live updates Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Federal crisis management group to meet again today The National Coordination Mechanism (NCM) will meet again this afternoon in response to the wave of cyber-attacks across the country, as the federal government steps up its role in the incidents. Continue reading...",
       "url": "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks",
       "source": "The Guardian",
-      "published": "2026-12-10T05:42:59+00:00",
+      "published": "2026-12-10T05:52:39+00:00",
       "image": "https://i.guim.co.uk/img/media/1a8784442535682957178411b57700b6377c9827/1365_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=77bd243de9bbc87372a36858d9d4a4cd"
-    },
-    {
-      "title": "Is Lebanon’s political system reaching breaking point?",
-      "summary": "The confrontation over Hezbollah’s weapons is testing a decades-old formula for resolving crises.",
-      "url": "https://www.aljazeera.com/opinions/2026/12/10/is-lebanons-political-system-reaching-breaking-point?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-10T05:24:44+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1a378b9477-1796880267.jpg?resize=1920%2C1440"
     },
     {
       "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/320f/live/d064dfd0-f432-11f1-a177-cdd300155b36.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
