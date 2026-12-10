@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-10T18:00:47.479418+00:00",
+  "updated_at": "2026-12-10T18:15:30.249561+00:00",
   "national": [
+    {
+      "title": "Luhut: Perlinsos Digital Buatan Anak Muda RI, Tak Pakai Konsultan Asing",
+      "summary": "Luhut Binsar Pandjaitan ungkap pengembangan sistem perlindungan sosial digital oleh anak muda Indonesia tanpa konsultan asing.",
+      "url": "https://news.detik.com/berita/d-8792734/luhut-perlinsos-digital-buatan-anak-muda-ri-tak-pakai-konsultan-asing",
+      "source": "Detik",
+      "published": "2026-12-10T18:11:57+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/11/luhut-binsar-pandjaitan-1796926167619_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Kemenkum Gandeng 17 Kementerian-Lembaga Dongkrak Peringkat Inovasi RI",
       "summary": "DJKI menggandeng 17 kementerian untuk memperkuat ekosistem inovasi nasional dan meningkatkan posisi Indonesia dalam Global Innovation Index (GII) 2026.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-10T18:00:11+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/06/12/dialog-pasti-ada-solusi-kementerian-hukum-1781244601889_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Perampokan Toko Emas di Bogor Digagalkan Warga, 1 Pelaku Ditangkap",
-      "summary": "Aksi perampokan toko emas di Gunung Putri, Bogor, Jawa Barat, digagalkan warga. Satu orang terduga pelaku berhasil ditangkap.",
-      "url": "https://news.detik.com/berita/d-8792723/perampokan-toko-emas-di-bogor-digagalkan-warga-1-pelaku-ditangkap",
-      "source": "Detik",
-      "published": "2026-12-10T16:58:03+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2018/02/13/3fd3fd17-31e3-4d03-ae4d-4837cd8534c7_169.jpeg?w=360&q=90"
     },
     {
       "title": "KemenHAM beri penghargaanempat pejuang HAM akar rumput",
@@ -32,7 +32,7 @@
       "summary": "Tory candidate attacks incumbent amid news Khan plans to seek fourth term as London mayor Sadiq Khan plans to seek fourth term as London mayor The government has issued a statement saying that Stephen Kinnock, the Welsh secretary, has declared relevant interests. (See 10.35am .) A government spokesperson said: There is an established process in place for the declaration and management of interests held by ministers. This ensures that steps are taken to avoid or mitigate any actual or perceived conflicts of interest. The secretary of state’s interests have been declared in accordance with the process set out in the ministerial code. Continue reading...",
       "url": "https://www.theguardian.com/politics/live/2026/dec/10/uk-politics-latest-news-labour-andy-burnham-conservatives",
       "source": "The Guardian",
-      "published": "2026-12-10T17:44:20+00:00",
+      "published": "2026-12-10T17:56:45+00:00",
       "image": "https://i.guim.co.uk/img/media/609f088f199b89ade0e841748c2a795bfaac4bea/376_633_1017_813/master/1017.jpg?width=140&quality=85&auto=format&fit=max&s=7c185bf42abd099d67e828f86c0d074b"
     },
     {
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796922538.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
