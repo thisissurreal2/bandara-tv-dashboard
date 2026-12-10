@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-10T15:00:43.518455+00:00",
+  "updated_at": "2026-12-10T15:15:36.446655+00:00",
   "national": [
+    {
+      "title": "Saksikan Live Streaming Pemilihan dan Pelantikan Wapres di detikcom",
+      "summary": "MPR RI akan menggelar pemilihan wapres sisa masa jabatan 2024-2029. Dua calon, Andi Amran dan Sugiono, diusulkan Prabowo. Saksikan live di detikcom!",
+      "url": "https://news.detik.com/berita/d-8792658/saksikan-live-streaming-pemilihan-dan-pelantikan-wapres-di-detikcom",
+      "source": "Detik",
+      "published": "2026-12-10T15:11:57+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/02/mpr-tetapkan-amran-dan-sugiono-sebagai-cawapres-tanpa-visi-misi-1796206227634_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Wamendagri Ribka Temui dan Dengarkan Aspirasi Mahasiswa Papua",
       "summary": "Wamendagri Ribka Haluk bertemu mahasiswa Papua dalam aksi memperingati Hari HAM. Ia mendorong perhatian serius terhadap tuntutan pelanggaran HAM di Papua.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-10T14:48:06+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/10/bnr-kemendagri-1796913723607_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Modus Temuan Duit di Bunker, Warga Pati Kena Tipu Rp 225 Juta",
-      "summary": "Komplotan penipu di Nganjuk menipu EK dari Pati hingga rugi Rp 225 juta dengan modus uang bunker. Dua pelaku ditangkap, satu masih buron.",
-      "url": "https://news.detik.com/berita/d-8792636/modus-temuan-duit-di-bunker-warga-pati-kena-tipu-rp-225-juta",
-      "source": "Detik",
-      "published": "2026-12-10T14:38:03+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/10/penipu-nganjuk-yang-membawa-kabur-uang-rp-225-juta-milik-warga-pati-1796890818459_169.jpeg?w=360&q=90"
     },
     {
       "title": "Ketua MA: UU Perampasan Aset tonggak pembaharuan sistem hukum",
@@ -28,33 +28,29 @@
   ],
   "international": [
     {
+      "title": "EU delays budget talks to January as Spain unable to negotiate",
+      "summary": "⁠Discussions on EU long-term budget and 2027 Ukraine financing were expected at a summit planned for December 17-18.",
+      "url": "https://www.aljazeera.com/news/2026/12/10/eu-delays-budget-talks-to-january-as-spain-unable-to-negotiate?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-10T15:00:26+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/08/reuters_6a90383f-1787836479.jpg?resize=1920%2C1440"
+    },
+    {
+      "title": "BBC warns MPs of ‘spiral of decline’ without new funding deal",
+      "summary": "Corporation says ministers face ‘hard choices’ as Andy Burnham acknowledges leaks have probably hampered debate over the licence fee Why the BBC and licence fee are under pressure, in six charts The BBC has written directly to MPs pleading with them not to abandon the corporation, as Andy Burnham conceded that leaks about how to fund the broadcaster had damaged the public debate. The Guardian understands that every MP received a letter from the BBC last week, stating that the government had to make “hard choices” if it wanted the corporation to maintain the level of output it currently produces. Continue reading...",
+      "url": "https://www.theguardian.com/media/2026/dec/10/bbc-warns-mps-of-spiral-of-decline-without-new-funding-deal",
+      "source": "The Guardian",
+      "published": "2026-12-10T14:57:37+00:00",
+      "image": "https://i.guim.co.uk/img/media/f0a0880161b3540141292a1aa47fa5a582630cb9/0_616_5268_4216/master/5268.jpg?width=140&quality=85&auto=format&fit=max&s=a2c32eb8132b69cbb6256d0b3aa433c6"
+    },
+    {
       "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
       "summary": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.",
       "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-10T14:49:33+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b619/live/66e486c0-f480-11f1-8195-9b194497d3ab.jpg"
-    },
-    {
-      "title": "Swedish academic deported by France, rejected by the UK: ‘It’s ridiculous’",
-      "summary": "Andreas Malm, who supports Palestine, calls France's move an infringement of academic freedom.",
-      "url": "https://www.aljazeera.com/news/2026/12/10/swedish-academic-deported-by-france-rejected-by-the-uk-its-ridiculous?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-10T14:46:46+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1a93e0f1b4-1796903905-1-1796912035.jpg?resize=1200%2C630"
-    },
-    {
-      "title": "Three men charged as Scottish police investigate 18 cases of alleged drug-facilitated sexual assault",
-      "summary": "Senior officer describes scale of offending as ‘industrial’ with investigations going back to at least November 2025 Three men have been charged amid investigations into 18 cases of organised drug-facilitated sexual assault that Police Scotland warned was on an “industrial” scale. DCS Sarah Taylor said police had identified 18 female victims so far, all living in Scotland. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/10/three-men-charged-scottish-police-investigate-alleged-drug-facilitated-sexual-assaults",
-      "source": "The Guardian",
-      "published": "2026-12-10T14:42:54+00:00",
-      "image": "https://i.guim.co.uk/img/media/e2d0fb798f43db0038fae8135b64df889b02bbe4/579_350_2583_2066/master/2583.jpg?width=140&quality=85&auto=format&fit=max&s=4eaceefaec6f7ddc2ad64113c32bc02a"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
