@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T19:00:43.998921+00:00",
+  "updated_at": "2026-12-10T19:15:29.083689+00:00",
   "national": [
     {
       "title": "Kubu Silmy Karim Nilai Keterangan Saksi Tak Buktikan Adanya Pemerasan",
@@ -10,12 +10,12 @@
       "image": "https://akcdn.detik.net.id/visual/2026/12/10/sidang-lanjutan-kasus-pemerasan-izin-tinggal-wna-1796894291524_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Luhut: Perlinsos Digital Buatan Anak Muda RI, Tak Pakai Konsultan Asing",
-      "summary": "Luhut Binsar Pandjaitan ungkap pengembangan sistem perlindungan sosial digital oleh anak muda Indonesia tanpa konsultan asing.",
-      "url": "https://news.detik.com/berita/d-8792734/luhut-perlinsos-digital-buatan-anak-muda-ri-tak-pakai-konsultan-asing",
+      "title": "Bambang Pacul Harap Pemilihan Cawapres Draw: Ujungnya Kembali ke Presiden",
+      "summary": "Wakil Ketua MPR, Bambang Wuryanto, berharap pemilihan cawapres 2024-2029 berlangsung sengit dan berimbang, dengan penunjukan akhir oleh Presiden Prabowo.",
+      "url": "https://news.detik.com/berita/d-8792740/bambang-pacul-harap-pemilihan-cawapres-draw-ujungnya-kembali-ke-presiden",
       "source": "Detik",
-      "published": "2026-12-10T18:11:57+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/11/luhut-binsar-pandjaitan-1796926167619_169.jpeg?w=360&q=90"
+      "published": "2026-12-10T18:55:09+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/09/05/wakil-ketua-mpr-bambang-wuryanto-1788619443488_169.jpeg?w=360&q=90"
     },
     {
       "title": "KemenHAM beri penghargaanempat pejuang HAM akar rumput",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Eisenkot pledges to ‘heal the wounds’ in Israel amid vote on new government that could oust Netanyahu – live",
-      "summary": "Netanyahu, who faces being replaced as PM, says a government run by Eisenkot will collapse ‘sooner than you think’ About an hour after Netanyahu’s arrival at the Knesset , Gadi Eisenkot has been pictured walking into the Israeli parliament. He is on course to pull off a narrow victory in a confidence vote for a new minority government. in Jerusalem Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
-      "source": "The Guardian",
-      "published": "2026-12-10T18:43:15+00:00",
-      "image": "https://i.guim.co.uk/img/media/677c443297af1c23b97d3076903e68b85a2cde6c/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=8d58dd2e0cf47dd4eaae7539571d6f01"
+      "title": "What’s the impact of renewed violence in Somalia?",
+      "summary": "Fighting is centred around Baidoa, where many displaced people have fled.",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/10/whats-the-impact-of-renewed-violence-in-somalia?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-10T19:03:48+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b16d8ec-1796659436.jpg?resize=1200%2C675"
     },
     {
-      "title": "Gulf economies signal ‘business as usual’ despite regional storm clouds",
-      "summary": "Amid US-Israel-Iran war and regional tensions, GCC countries are not retreating, but recalibrating in 2027 budgets.",
-      "url": "https://www.aljazeera.com/news/2026/12/10/gulf-economies-signal-business-as-usual-despite-regional-storm-clouds?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-10T18:26:24+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-19.47.08-1-1796921857.jpg?resize=1200%2C630"
+      "title": "France to spend €100bn on nuclear power as EDF gives projects green light",
+      "summary": "State-owned utility committed to investing in first phase of six nuclear power plants to operate from 2038 Europe’s biggest nuclear power renaissance of this century is to move ahead as France prepares to spend €100bn (£83bn) on the first phase of its most ambitious atomic programme of the last two decades. The French state-owned utility EDF committed on Thursday to investing in six nuclear power plants that will start operating from 2038, launching Emmanuel Macron’s plans for an ambitious decades-long nuclear revival. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/10/france-spend-100bn-nuclear-power-edf-gives-projects-green-light",
+      "source": "The Guardian",
+      "published": "2026-12-10T18:59:41+00:00",
+      "image": "https://i.guim.co.uk/img/media/fd05cd23af9221afca1bb350ab5d9175b2e6ca4f/303_0_6713_5370/master/6713.jpg?width=140&quality=85&auto=format&fit=max&s=3e8c1c96acc6de1bffa01e3d907cd1ba"
     },
     {
       "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b619/live/66e486c0-f480-11f1-8195-9b194497d3ab.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
