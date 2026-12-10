@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-10T15:15:36.446655+00:00",
+  "updated_at": "2026-12-10T15:30:37.255732+00:00",
   "national": [
+    {
+      "title": "Jenazah Pilot Helikopter Jatuh di Jayawijaya Berhasil Dievakuasi",
+      "summary": "Tim SAR gabungan berhasil mengevakuasi jenazah pilot helikopter yang jatuh di Jayawijaya ke Wamena.",
+      "url": "https://www.cnnindonesia.com/nasional/20261210214326-20-1437416/jenazah-pilot-helikopter-jatuh-di-jayawijaya-berhasil-dievakuasi",
+      "source": "CNN Indonesia",
+      "published": "2026-12-10T15:15:17+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/08/heli-bawa-5-penumpang-jatuh-usai-baling-baling-kena-pohon-di-jayawijaya-1796715409309_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Saksikan Live Streaming Pemilihan dan Pelantikan Wapres di detikcom",
       "summary": "MPR RI akan menggelar pemilihan wapres sisa masa jabatan 2024-2029. Dua calon, Andi Amran dan Sugiono, diusulkan Prabowo. Saksikan live di detikcom!",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-10T15:11:57+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/02/mpr-tetapkan-amran-dan-sugiono-sebagai-cawapres-tanpa-visi-misi-1796206227634_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Wamendagri Ribka Temui dan Dengarkan Aspirasi Mahasiswa Papua",
-      "summary": "Wamendagri Ribka Haluk bertemu mahasiswa Papua dalam aksi memperingati Hari HAM. Ia mendorong perhatian serius terhadap tuntutan pelanggaran HAM di Papua.",
-      "url": "https://www.cnnindonesia.com/nasional/20261210214005-25-1437415/wamendagri-ribka-temui-dan-dengarkan-aspirasi-mahasiswa-papua",
-      "source": "CNN Indonesia",
-      "published": "2026-12-10T14:48:06+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/10/bnr-kemendagri-1796913723607_169.jpeg?w=360&q=90"
     },
     {
       "title": "Ketua MA: UU Perampasan Aset tonggak pembaharuan sistem hukum",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
-      "title": "EU delays budget talks to January as Spain unable to negotiate",
-      "summary": "⁠Discussions on EU long-term budget and 2027 Ukraine financing were expected at a summit planned for December 17-18.",
-      "url": "https://www.aljazeera.com/news/2026/12/10/eu-delays-budget-talks-to-january-as-spain-unable-to-negotiate?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-10T15:00:26+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/08/reuters_6a90383f-1787836479.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "BBC warns MPs of ‘spiral of decline’ without new funding deal",
-      "summary": "Corporation says ministers face ‘hard choices’ as Andy Burnham acknowledges leaks have probably hampered debate over the licence fee Why the BBC and licence fee are under pressure, in six charts The BBC has written directly to MPs pleading with them not to abandon the corporation, as Andy Burnham conceded that leaks about how to fund the broadcaster had damaged the public debate. The Guardian understands that every MP received a letter from the BBC last week, stating that the government had to make “hard choices” if it wanted the corporation to maintain the level of output it currently produces. Continue reading...",
-      "url": "https://www.theguardian.com/media/2026/dec/10/bbc-warns-mps-of-spiral-of-decline-without-new-funding-deal",
-      "source": "The Guardian",
-      "published": "2026-12-10T14:57:37+00:00",
-      "image": "https://i.guim.co.uk/img/media/f0a0880161b3540141292a1aa47fa5a582630cb9/0_616_5268_4216/master/5268.jpg?width=140&quality=85&auto=format&fit=max&s=a2c32eb8132b69cbb6256d0b3aa433c6"
-    },
-    {
-      "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
-      "summary": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
+      "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
+      "summary": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.",
+      "url": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-10T14:49:33+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b619/live/66e486c0-f480-11f1-8195-9b194497d3ab.jpg"
+      "published": "2026-12-10T15:21:37+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cb7/live/12b4aec0-f478-11f1-a177-cdd300155b36.jpg"
+    },
+    {
+      "title": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures",
+      "summary": "Nvidia-backed company’s ‘temporary pause’ at West Virginia site in US adds to fears about AI buildout funds A London-based AI datacentre company has stopped construction work at a key US site, raising fears that an important plank of the global AI buildout is on shaky ground. Nscale, which is backed by the chip firm Nvidia, said it would “temporarily pause” work on a huge datacentre cluster in the hills of West Virginia. The datacentre was to be built for Anthropic, which in August said it would spend up to $45bn using the site to power its AI models. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing",
+      "source": "The Guardian",
+      "published": "2026-12-10T15:14:45+00:00",
+      "image": "https://i.guim.co.uk/img/media/8a901eef5ae46b9b1841212ae0befd3de3db8597/336_0_1339_1071/master/1339.jpg?width=140&quality=85&auto=format&fit=max&s=071bd0042a3d82cfd8efd4ec5206d68c"
+    },
+    {
+      "title": "US consumer inflation eases slightly in November, but stays stubbornly high",
+      "summary": "Consumer price index report in line with expectations, comes as federal reserve defied Trump to raise interest rates.",
+      "url": "https://www.aljazeera.com/news/2026/12/10/us-consumer-inflation-eases-slightly-in-november-but-stays-stubbornly-high?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-10T15:12:50+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1ab625-1796912677.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
