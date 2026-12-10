@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-10T00:00:42.574515+00:00",
+  "updated_at": "2026-12-10T00:15:28.845401+00:00",
   "national": [
     {
-      "title": "Habiburokhman: Hilal Sugiono Terpilih Jadi Wapres Semakin Jelas",
-      "summary": "Ketua Fraksi Gerindra di MPR, Habiburokhman, menyatakan peluang Sugiono sebagai wapres semakin besar. Dukungan terus mengalir dari MPR dan pimpinan negara.",
-      "url": "https://www.cnnindonesia.com/nasional/20261210063735-32-1437008/habiburokhman-hilal-sugiono-terpilih-jadi-wapres-semakin-jelas",
-      "source": "CNN Indonesia",
-      "published": "2026-12-09T23:43:26+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/02/cawapres-sugiono-tiba-di-kompleks-parlemen-1796204418094_169.jpeg?w=360&q=90"
+      "title": "Sudah 12 Jam Kebakaran Biji Plastik di Tangerang Belum Padam",
+      "summary": "Kebakaran pabrik biji plastik di Kosambi, Tangerang, telah berlangsung 12 jam. Damkar menghadapi kendala pemadaman akibat bahan mudah terbakar.",
+      "url": "https://news.detik.com/berita/d-8791137/sudah-12-jam-kebakaran-biji-plastik-di-tangerang-belum-padam",
+      "source": "Detik",
+      "published": "2026-12-10T00:10:03+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/10/kebakaran-pabrik-biji-plastik-di-kosambi-tangerang-telah-berlangsung-12-jam-1796861254108_169.png?w=360&q=90"
     },
     {
-      "title": "Belasan Bangunan Terdampak Banjir Bandang di Padang",
-      "summary": "Warga membersihkan rumah terkena material banjir bandang di Bukik Lantiak, Padang, Rabu (9/12/2026). Banjir terjadi Selasa (8/12) dan merusak lima rumah.",
-      "url": "https://news.detik.com/foto-news/d-8790201/belasan-bangunan-terdampak-banjir-bandang-di-padang",
-      "source": "Detik",
-      "published": "2026-12-09T23:00:45+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/09/belasan-bangunan-terdampak-banjir-bandang-di-padang-1796801250878.jpeg?w=360&q=90"
+      "title": "Musyawarah Mufakat Aklamasi Wapres Diputuskan Lewat Ragab Paripurna",
+      "summary": "MPR RI akan menggelar rapat gabungan selepas salat Jumat besok untuk putuskan mekanisme pemilihan wakil presiden, apakah melalui musyawarah mufakat atau voting.",
+      "url": "https://www.cnnindonesia.com/nasional/20261210062445-32-1437005/musyawarah-mufakat-aklamasi-wapres-diputuskan-lewat-ragab-paripurna",
+      "source": "CNN Indonesia",
+      "published": "2026-12-10T00:02:02+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/02/penetapan-nomor-urut-cawapres-di-mpr-1796211670768_169.jpeg?w=360&q=90"
     },
     {
       "title": "Dua gol dalam sembilan menit, Porto bungkam Liverpool di Anfield",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Andy Burnham expected to publish dossier of Man City links on Thursday",
-      "summary": "Report is expected to disclose meetings and events the PM attended while mayor of Greater Manchester Andy Burnham is expected to publish a dossier of his links to Manchester City, including meetings, dinners and free tickets. The prime minister will publish a report on Thursday of meetings and events he attended while serving as mayor of Greater Manchester, according to the Times. Continue reading...",
-      "url": "https://www.theguardian.com/politics/2026/dec/09/andy-burnham-expected-to-publish-dossier-into-man-city-links-on-thursday",
+      "title": "Fiji and Papua New Guinea droughts caused by El Niño, say scientists",
+      "summary": "Rainfall has fallen by more than a quarter leaving about 2 million people in need of humanitarian assistance The devastating droughts afflicting Fiji and Papua New Guinea are caused by this year’s record-breaking El Niño, which has reduced rainfall by more than a quarter, a team of international scientists has found. About 2 million people are in need of humanitarian assistance in Melanesia, a subregion of Oceania in the south Pacific, due to plunging water levels, which have affected drinking supplies, food production and hydroelectric power output. Continue reading...",
+      "url": "https://www.theguardian.com/environment/2026/dec/10/fiji-papua-new-guinea-droughts-el-nino-climate-change",
       "source": "The Guardian",
-      "published": "2026-12-09T23:41:22+00:00",
-      "image": "https://i.guim.co.uk/img/media/c278668a9e0a3804d04677a7b01dec0fd838ca4b/394_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=16fa6418733f5efeae70156efb22ddad"
+      "published": "2026-12-10T00:01:12+00:00",
+      "image": "https://i.guim.co.uk/img/media/94244caca07562c1f44c28d6af262126143a87f4/171_170_6131_4905/master/6131.jpg?width=140&quality=85&auto=format&fit=max&s=ff8a6b2a882eea0674e7fd49ac42a47e"
     },
     {
       "title": "Porto rally to stun Liverpool in 2-1 Champions League comeback win",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e598/live/d39fd210-f3db-11f1-a11e-7d1d67700488.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
