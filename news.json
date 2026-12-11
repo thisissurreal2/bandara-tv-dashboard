@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-11T06:15:30.985533+00:00",
+  "updated_at": "2026-12-11T06:30:36.335325+00:00",
   "national": [
     {
-      "title": "Senator Interupsi Paripurna Wapres, Kecewa Tak Singgung Kondisi Papua",
-      "summary": "Ketua Komite 3 DPD RI, Filep Wamafma menginterupsi Sidang Paripurna MPR untuk memilih wakil presiden pengganti Gibran Rakabuming, Jumat (11/12).",
-      "url": "https://www.cnnindonesia.com/nasional/20261211125139-36-1437643/senator-interupsi-paripurna-wapres-kecewa-tak-singgung-kondisi-papua",
+      "title": "Momen Sugiono dan Amran Salat Jumat Bareng",
+      "summary": "Calon Wapres Amran dan Sugiono salat Jumat bersama di Masjid Baiturrrahman, Jakarta. Ketua MPR berharap doa mereka dikabulkan.",
+      "url": "https://www.cnnindonesia.com/nasional/20261208171303-20-1436435/momen-sugiono-dan-amran-salat-jumat-bareng",
       "source": "CNN Indonesia",
-      "published": "2026-12-11T06:11:49+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/11/thumbnail-video-1796968470946_169.jpeg?w=360&q=90"
+      "published": "2026-12-11T06:24:39+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/11/sugiono-dan-amran-salat-jumat-bareng-di-tengah-pemilihan-wapres-1796969773873_169.jpeg?w=360&q=90"
     },
     {
       "title": "Warga Israel Turun ke Jalan Rayakan Lengsernya Netanyahu",
@@ -23,7 +23,7 @@
       "url": "https://www.antaranews.com/berita/5914347/prabowo-akan-pimpin-sidang-kabinet-di-istana-negara-jumat-sore",
       "source": "ANTARA",
       "published": "2026-12-11T04:35:00+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/10/IMG_9792.jpg"
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/11/Sidang-Kabinet-Paripurna-20072026-gp-11.jpg"
     }
   ],
   "international": [
@@ -32,8 +32,16 @@
       "summary": "Attorney general’s department confirms cyber incident with unauthorised access to personal information held in family dispute resolution register Exclusive: Woolworths cyber-attack was far greater than reported Australian attorney general’s department hit by cyber-attack as Woolworths remains offline Albo said that “we are in an active conflict” and that fighting modern threats “is a shared responsibility”. “We are being tested constantly. Whether it be by foreign state actors or organised crime. So the threat is very real. I think the instances that we’ve seen reinforce that everybody faces that threat, and that there are vulnerabilities right across the board. But we don’t stand alone. This is a shared responsibility. Government and business are working together.” We know that there’s pressures on but we’re dealing with it calmly, in a coordinated way, in order to get things done. We’re also doing it strategically, which is why we’re engaged through one of the things that the national coordination mechanism does, [which] is to bring in state and territory governments as well. I’m leaving to do my work. It has the support of the business community, who want me to engage. This is a global issue. The idea that you solve it without engaging is, quite frankly, putting politics before effectiveness. That’s something I won’t do. I will do my job. My job is to represent Australia and to be a strong advocate for Australia’s national interests. That’s why I engage. Continue reading...",
       "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-11T05:54:22+00:00",
+      "published": "2026-12-11T06:16:00+00:00",
       "image": "https://i.guim.co.uk/img/media/04378f6e2f5179fdacf9e821b29fa83b5a20e882/295_0_2952_2363/master/2952.jpg?width=140&quality=85&auto=format&fit=max&s=84448f8fb1a3e249fce28ae652bc51b6"
+    },
+    {
+      "title": "Cubans' mental health at breaking point as US blockade bites",
+      "summary": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis.",
+      "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-11T06:03:06+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f026/live/280ecc60-f3d8-11f1-a177-cdd300155b36.jpg"
     },
     {
       "title": "Modi’s Canada visit signals sharp break from Trudeau-era tensions",
@@ -42,15 +50,11 @@
       "source": "Al Jazeera",
       "published": "2026-12-11T05:20:11+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/02/2026-02-27T110155Z_1951935329_RC2C4FAUJTEB_RTRMADP_3_CANADA-INDIA-1772206825.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Africa's $10bn startup boom in question as firms close shop",
-      "summary": "Since 2022, some of Africa's most heavily funded businesses have shut down leaving thousands out of jobs.",
-      "url": "https://www.bbc.co.uk/news/articles/cw2030nv7e46o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-11T04:57:17+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/755e/live/5ee1a8a0-de90-11f1-9afe-1f03bfe02283.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
