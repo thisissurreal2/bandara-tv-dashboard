@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T12:30:38.014603+00:00",
+  "updated_at": "2026-12-11T12:45:30.790779+00:00",
   "national": [
     {
       "title": "Perdana Sidang Kabinet Prabowo dan Amran, Singgung Pergantian Wapres",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Reform’s leader on Bolton council calls disabled resident a ‘scrounger’",
-      "summary": "Trevor Jones got into verbal altercation while driving a byelection battlebus through Westhoughton The leader of the Reform UK group on Bolton council called a disabled resident a “scrounger” and questioned his disability as he drove the party’s battlebus through the man’s street. Trevor Jones was driving the Reform-branded battlebus around Westhoughton in Bolton, Greater Manchester, where a council byelection was taking place on Thursday. Continue reading...",
-      "url": "https://www.theguardian.com/politics/2026/dec/11/reforms-leader-on-bolton-council-calls-disabled-resident-a-scrounger",
+      "title": "Car bomb kills Ukrainian general in centre of Kyiv",
+      "summary": "Sources tell the BBC that Brig Gen Serhi Sirchenko was killed and the bombing is being classed as a \"terrorist act\".",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-11T12:37:28+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41b4/live/59d8fbd0-f54f-11f1-a3b0-edb0cfb0b68a.jpg"
+    },
+    {
+      "title": "Explosion in central Kyiv provisionally classified as terrorist act – Europe live",
+      "summary": "At least four people were killed in a blast in central Kyiv on Friday Pivoting to Ukraine, the office of the country’s prosecutor general said that this morning’s explosion in central Kyiv has been provisionally classified as a terrorist act as it opened an investigation into the case. “The circumstances of the explosion are being established. The pre-trial investigation is being conducted by investigators from the Main Directorate of the Security Service of Ukraine (SBU) for the city of Kyiv and the Kyiv region,” it said. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-11T12:13:03+00:00",
-      "image": "https://i.guim.co.uk/img/media/aa63094ab7980d97c42f1abf6d1572f7ab602a56/2352_465_6288_5031/master/6288.jpg?width=140&quality=85&auto=format&fit=max&s=5a46d6ee7dcb0605872d386e881b20f2"
+      "published": "2026-12-11T12:32:14+00:00",
+      "image": "https://i.guim.co.uk/img/media/7789afcb8a38d15519831781b665b443db135738/504_0_5040_4032/master/5040.jpg?width=140&quality=85&auto=format&fit=max&s=2b05ee42e0c43cc5a249d7f4bc749ae0"
     },
     {
       "title": "Rise of Eisenkot, Israel’s first Mizrahi premier, not an ‘Obama moment’",
@@ -42,15 +50,11 @@
       "source": "Al Jazeera",
       "published": "2026-12-11T12:07:58+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1bdf23f0037-1796988707.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Car bomb rocks central Kyiv, killing four in apparent targeted attack",
-      "summary": "Officials say the explosion in central Kyiv is being classed as a \"terrorist act\" and the circumstances are under investigation.",
-      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-11T12:07:21+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41b4/live/59d8fbd0-f54f-11f1-a3b0-edb0cfb0b68a.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
