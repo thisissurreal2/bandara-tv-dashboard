@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-11T07:00:42.037469+00:00",
+  "updated_at": "2026-12-11T07:15:30.075413+00:00",
   "national": [
     {
-      "title": "Kemensos Raih Predikat Sangat Baik Anugerah KPAI 2026 Kategori SIMEP-PA",
-      "summary": "Kemensos raih penghargaan KPAI 2026 untuk kategori SIMEP-PA. Penghargaan ini menunjukkan komitmen dalam perlindungan anak di Indonesia.",
-      "url": "https://news.detik.com/berita/d-8793427/kemensos-raih-predikat-sangat-baik-anugerah-kpai-2026-kategori-simep-pa",
+      "title": "Netanyahu Lengser, Apa Kata Hamas?",
+      "summary": "Kelompok Hamas menegaskan akan melanjutkan perlawanan setelah lengsernya Netanyahu.",
+      "url": "https://news.detik.com/internasional/d-8793487/netanyahu-lengser-apa-kata-hamas",
       "source": "Detik",
-      "published": "2026-12-11T06:41:20+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/11/kemensos-raih-predikat-sangat-baik-anugerah-kpai-2026-kategori-simep-pa-1796971268261_169.jpeg?w=360&q=90"
+      "published": "2026-12-11T07:09:14+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2025/02/01/para-petempur-hamas-mengamankan-lokasi-pembebasan-dua-sandera-israel-di-jalur-gaza-yang-diserahkan-kepada-tim-palang-merah-int_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Pernyataan Lengkap Interupsi Senator soal Papua di Paripurna Wapres",
-      "summary": "Ketua Komite III DPD RI, Filep Wamafma, menyampaikan interupsi untuk mengangkat isu perihal kondisi kemanusiaan di tanah Papua pada Sidang Paripurna MPR.",
-      "url": "https://www.cnnindonesia.com/nasional/20261211131845-32-1437661/pernyataan-lengkap-interupsi-senator-soal-papua-di-paripurna-wapres",
+      "title": "MPR Mulai Proses Musyawarah Pemilihan Wapres Baru secara Tertutup",
+      "summary": "MPR RI melanjutkan kembali musyawarah dalam rangka pemilihan wakil presiden (wapres) baru. Musyawarah dilakukan secara tertutup.",
+      "url": "https://www.cnnindonesia.com/nasional/20261211132827-32-1437678/mpr-mulai-proses-musyawarah-pemilihan-wapres-baru-secara-tertutup",
       "source": "CNN Indonesia",
-      "published": "2026-12-11T06:38:49+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/11/filep-wamafma-anggota-dpd-ri-1796959777508_169.png?w=360&q=90"
+      "published": "2026-12-11T06:59:36+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/11/sidang-paripurna-pengisian-kekosongan-jabatan-wakil-presiden-1796967472937_169.jpeg?w=360&q=90"
     },
     {
       "title": "Prabowo akan pimpin sidang kabinet di Istana Negara Jumat sore",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f026/live/280ecc60-f3d8-11f1-a177-cdd300155b36.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
