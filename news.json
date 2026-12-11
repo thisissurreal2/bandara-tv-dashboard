@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T17:45:27.085842+00:00",
+  "updated_at": "2026-12-11T18:00:41.196556+00:00",
   "national": [
     {
       "title": "PPHKI Dorong Perubahan Aturan Pendirian Rumah Ibadah",
@@ -32,16 +32,16 @@
       "summary": "Hopes grow shutdown can be avoided after Republican leaders ditch plans to push through broader spending package; bill to support farmers passes House 376-43 Sign up for the Breaking News US email A federal appeals court has blocked Donald Trump ’s administration from punishing Democratic senator Mark Kelly over his remarks urging service members to refuse unlawful orders, finding the move probably violated constitutional free speech protections . The ⁠US court of ⁠appeals for ​the District of Columbia circuit upheld a lower court’s order that barred the US defense department from censuring and ⁠demoting the retired navy captain. Our laws are clear: You can refuse illegal orders. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-11T17:34:17+00:00",
+      "published": "2026-12-11T17:49:48+00:00",
       "image": "https://i.guim.co.uk/img/media/799becb610bfadfac7aa385b024cd612648bc3a7/503_0_5010_4010/master/5010.jpg?width=140&quality=85&auto=format&fit=max&s=66baa3398af86ccc3b2ad118ff089bc0"
     },
     {
-      "title": "Pentagon blocked by US appeals court from punishing Senator Mark Kelly",
-      "summary": "The ruling reinforces free-speech protections for retired US military personnel who criticise government policy.",
-      "url": "https://www.aljazeera.com/news/2026/12/11/pentagon-blocked-by-us-appeals-court-from-punishing-senator-mark-kelly?traffic_source=rss",
+      "title": "UK watchdog opens probe into BDO audits of Manchester City",
+      "summary": "BDO LLP's ‌audits of Man ​City and four individual accountants investigated by UK's ⁠Financial Reporting Council.",
+      "url": "https://www.aljazeera.com/sports/2026/12/11/uk-watchdog-opens-probe-into-bdo-audits-of-manchester-city?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-11T17:28:49+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2024/07/2024-06-04T200033Z_489569809_RC2C48AWXWUN_RTRMADP_3_MIGRATION-USA-BORDER-1722928833.jpg?resize=1920%2C1440"
+      "published": "2026-12-11T17:22:09+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-09-26T125342Z_383629377_UP1EM9Q0Z2NGE_RTRMADP_3_SOCCER-ENGLAND-MCI-1797003115.jpg?resize=1920%2C1440"
     },
     {
       "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/86db/live/00417380-f50f-11f1-bf2b-fbca60bc3727.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
