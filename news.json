@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-11T23:00:43.338916+00:00",
+  "updated_at": "2026-12-11T23:15:28.592168+00:00",
   "national": [
     {
-      "title": "Prabowo Duga Ada Keterkaitan LSP dan Keracunan MBG",
-      "summary": "Presiden Prabowo mengklaim kasus keracunan program MBG menurun setelah mantan Kapolri Listyo Sigit ditangkap terkait kasus penyadapan ilegal dan makar.",
-      "url": "https://www.cnnindonesia.com/nasional/20261211200646-36-1437894/prabowo-duga-ada-keterkaitan-lsp-dan-keracunan-mbg",
+      "title": "Isi Lengkap TAP MPR Pemberhentian Gibran dari Wapres",
+      "summary": "MPR resmi mengeluarkan ketetapan pemberhentian Gibran Rakabuming Raka sebagai Wakil Presiden atas permintaan sendiri.",
+      "url": "https://www.cnnindonesia.com/nasional/20261211230615-32-1437953/isi-lengkap-tap-mpr-pemberhentian-gibran-dari-wapres",
       "source": "CNN Indonesia",
-      "published": "2026-12-11T22:50:42+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/11/thumbnail-video-1796994518376_169.jpeg?w=360&q=90"
+      "published": "2026-12-11T23:10:41+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/11/gibran-rakabuming-raka-hadiri-pelantikan-wapres-1796982261242_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Atlet Basket Palestina Tewas dalam Serangan Israel ke Gaza",
-      "summary": "Serangan udara Israel menewaskan 10 orang, termasuk pemain basket Palestina, Musa Khaled.",
-      "url": "https://news.detik.com/internasional/d-8794548/atlet-basket-palestina-tewas-dalam-serangan-israel-ke-gaza",
+      "title": "Rangkuman Momen Penting Amran Sulaiman Jadi Wapres Baru Prabowo",
+      "summary": "Amran Sulaiman terpilih sebagai Wakil Presiden RI menggantikan Gibran. Berikut sejumlah momen Amran usai terpilih sebagai wapres.",
+      "url": "https://news.detik.com/berita/d-8794555/rangkuman-momen-penting-amran-sulaiman-jadi-wapres-baru-prabowo",
       "source": "Detik",
-      "published": "2026-12-11T22:08:00+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2024/10/28/ilustrasi-orang-meninggal_169.jpeg?w=360&q=90"
+      "published": "2026-12-11T23:04:14+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/11/pelantikan-wapres-amran-sulaiman-dihadiri-presiden-prabowo-subianto-1796989526750_169.jpeg?w=360&q=90"
     },
     {
       "title": "Jelang hadapi Chelsea, Maresca enggan ungkap alasan kepergiannya",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
-      "summary": "Governor Wes Moore declares emergency as state shut down unemployment insurance portal Maryland ’s governor, Wes Moore, declared a state of emergency on Friday in response to a wave of cyber-attacks that have forced multiple states across the US to shut down government websites in the preceding days. Moore, a Democrat, became the first governor to issue an emergency declaration in response to the attacks, clearing the way for Maryland to rapidly implement regulatory changes and deploy state resources to confront the cybersecurity threat. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
+      "title": "Milwaukee Islamic center shooting latest updates: one person killed and shooter also dead after ‘targeted attack on the Muslim community’, police chief says",
+      "summary": "Police chief says armed security guard ‘prevented multiple casualties’ by stopping 19-year-old shooter from entering mosque during Friday prayers Full report: One person dead and another injured after shooting at Milwaukee Islamic Da’wa Center The Council on American-Islamic Relations (CAIR), the nation’s largest Muslim civil rights and advocacy organization, had on Wednesday called on federal law enforcement to investigate threatening emails sent to dozens of mosques and Islamic private schools across at least 14 states. An unidentified sender claiming affiliation with a self-described “terrorist group” distributed the threats to institutions nationwide, prompting several schools to enter lockdown and forcing the precautionary cancellation of religious activities. In response, CAIR urged affected communities to report the messages to local authorities and bolster their on-site security measures. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/11/milwaukee-shooting-islamic-center-updates",
       "source": "The Guardian",
-      "published": "2026-12-11T22:48:21+00:00",
-      "image": "https://i.guim.co.uk/img/media/7fa9f0d670721e0a02f94741471ea13e6cf0bad1/1733_54_5897_4718/master/5897.jpg?width=140&quality=85&auto=format&fit=max&s=d1955b0903febf713bde9fe2360d671f"
+      "published": "2026-12-11T23:04:05+00:00",
+      "image": "https://i.guim.co.uk/img/media/4eb92fa0525ec9a775168e79ed519d0a43d07587/60_0_3360_2688/master/3360.jpg?width=140&quality=85&auto=format&fit=max&s=ae47bc028dd17e4ed4f47d70a7b9a110"
     },
     {
       "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_1106-1797021416.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
