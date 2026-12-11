@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-11T07:15:30.075413+00:00",
+  "updated_at": "2026-12-11T07:30:33.511721+00:00",
   "national": [
+    {
+      "title": "450 Rumah di Pagedangan Tangerang Terendam Banjir, Warga Mengungsi",
+      "summary": "Banjir merendam 450 rumah di Desa Karang Tengah, Tangerang, akibat luapan Kali Cimanceri. Warga butuh bantuan makanan dan obat-obatan.",
+      "url": "https://www.cnnindonesia.com/nasional/20261211141437-20-1437696/450-rumah-di-pagedangan-tangerang-terendam-banjir-warga-mengungsi",
+      "source": "CNN Indonesia",
+      "published": "2026-12-11T07:28:55+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/11/450-rumah-di-pagedangan-tangerang-terendam-banjir-1796973347804_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Netanyahu Lengser, Apa Kata Hamas?",
       "summary": "Kelompok Hamas menegaskan akan melanjutkan perlawanan setelah lengsernya Netanyahu.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-11T07:09:14+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2025/02/01/para-petempur-hamas-mengamankan-lokasi-pembebasan-dua-sandera-israel-di-jalur-gaza-yang-diserahkan-kepada-tim-palang-merah-int_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "MPR Mulai Proses Musyawarah Pemilihan Wapres Baru secara Tertutup",
-      "summary": "MPR RI melanjutkan kembali musyawarah dalam rangka pemilihan wakil presiden (wapres) baru. Musyawarah dilakukan secara tertutup.",
-      "url": "https://www.cnnindonesia.com/nasional/20261211132827-32-1437678/mpr-mulai-proses-musyawarah-pemilihan-wapres-baru-secara-tertutup",
-      "source": "CNN Indonesia",
-      "published": "2026-12-11T06:59:36+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/11/sidang-paripurna-pengisian-kekosongan-jabatan-wakil-presiden-1796967472937_169.jpeg?w=360&q=90"
     },
     {
       "title": "Prabowo akan pimpin sidang kabinet di Istana Negara Jumat sore",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "The NSW Liberals are cash-strapped and depleted but can ‘Kell-yeah’ stick?",
-      "summary": "Kellie Sloane says momentum is building for the party with 100 days to the state election – but it faces an exodus of MPs and a serious lack of cash Get our daily political email , free app or daily news podcast Last week the New South Wales opposition leader, Kellie Sloane, welcomed 100 days until the state election with breezy confidence: “NSW, I can feel a change in the air,” she told reporters. An email sent to members by the NSW Liberal party on the same day by the campaign director, Mark Neeham, told a different story. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/11/nsw-liberals-kellie-sloane-coalition-state-election-polls",
+      "title": "UK economy stalled in October as consumers faced higher energy costs",
+      "summary": "ONS figures show Britain’s GDP remained flat after modest increase in previous month Britain’s economy unexpectedly stalled in October as households come under mounting pressure from energy costs amid the fallout from the war in the Middle East. Figures from the Office for National Statistics showed monthly growth in gross domestic product (GDP) slowed from 0.2% in September to 0% in that month, falling short of City economists’ forecasts for growth of 0.1%. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs",
       "source": "The Guardian",
-      "published": "2026-12-11T06:45:24+00:00",
-      "image": "https://i.guim.co.uk/img/media/684142c00b887aaee29394360b156ac40a0784a1/250_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=61b52ea295ba240bc7f6d367f9acc462"
+      "published": "2026-12-11T07:01:21+00:00",
+      "image": "https://i.guim.co.uk/img/media/6d7fabdc1e534f27e695f1c3721f1889a11237a6/818_0_2710_2169/master/2710.jpg?width=140&quality=85&auto=format&fit=max&s=ad3ee71786b70fbe2e84d65180ed81f8"
     },
     {
       "title": "Thousands of migrant children were detained in Europe, some alone",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f026/live/280ecc60-f3d8-11f1-a177-cdd300155b36.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
