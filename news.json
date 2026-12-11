@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-11T07:45:36.848704+00:00",
+  "updated_at": "2026-12-11T08:00:43.021500+00:00",
   "national": [
     {
-      "title": "Musyawarah MPR Pemilihan Wapres Rampung, Amran dan Sugiono Tersenyum",
-      "summary": "Pimpinan fraksi MPR dan DPD RI telah menyelesaikan musyawarah pemilihan wapres baru. Sidang kembali diskors untuk konsolidasi fraksi.",
-      "url": "https://www.cnnindonesia.com/nasional/20261211143038-32-1437711/musyawarah-mpr-pemilihan-wapres-rampung-amran-sugiono-tersenyum",
+      "title": "Amran Sulaiman Resmi Terpilih Jadi Wapres Baru",
+      "summary": "MPR menggelar sidang paripurna pemilihan wapres baru RI, Jumat (11/12). Wapres baru itu menggantikan Gibran yang mundur di sisa masa jabatan periode 2024-2029.",
+      "url": "https://www.cnnindonesia.com/nasional/20261209224348-32-1436988/amran-sulaiman-resmi-terpilih-jadi-wapres-baru",
       "source": "CNN Indonesia",
-      "published": "2026-12-11T07:42:03+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/11/sidang-paripurna-mpr-pemilihan-wakil-presiden-1796970859126_169.jpeg?w=360&q=90"
+      "published": "2026-12-11T07:59:27+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/11/sidang-paripurna-mpr-ri-pemilihan-dan-pelantikan-wakil-presiden-ri-amran-dan-sugiono-1796956581986_169.png?w=360&q=90"
     },
     {
       "title": "Pemilihan Wapres Sisa Masa Jabatan 2024-2029 Mengacu Pasal 8 UUD 1945",
@@ -18,18 +18,18 @@
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/11/sidang-paripurna-mpr-ri-pemilihan-dan-pelantikan-wakil-presiden-ri-ketua-mpr-ri-ahmad-muzani-1796957542218.png?w=360&q=90"
     },
     {
-      "title": "Prabowo akan pimpin sidang kabinet di Istana Negara Jumat sore",
-      "summary": "Presiden Prabowo Subianto dijadwalkan memimpin Sidang Kabinet Paripurna di Istana Negara, Jakarta, Jumat sore, setelah ...",
-      "url": "https://www.antaranews.com/berita/5914347/prabowo-akan-pimpin-sidang-kabinet-di-istana-negara-jumat-sore",
+      "title": "Puan: Jika satu saja tak setuju musyawarah wapres, harus voting",
+      "summary": "Ketua DPR Puan Maharani mengatakan apabila ada satu orang saja yang tidak setuju dalam musyawarah menentukan wakil ...",
+      "url": "https://www.antaranews.com/berita/5914703/puan-jika-satu-saja-tak-setuju-musyawarah-wapres-harus-voting",
       "source": "ANTARA",
-      "published": "2026-12-11T04:35:00+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/11/Sidang-Kabinet-Paripurna-20072026-gp-11.jpg"
+      "published": "2026-12-11T07:13:11+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/11/1001457527.jpg"
     }
   ],
   "international": [
     {
       "title": "UK economy stalled in October as consumers faced higher energy costs",
-      "summary": "ONS figures show Britain’s GDP remained flat after modest increase in previous month Business live – latest updates Britain’s economy unexpectedly stalled in October as households come under mounting pressure from energy costs amid the fallout from the war in the Middle East. Figures from the Office for National Statistics showed monthly growth in gross domestic product (GDP) slowed from 0.2% in September to 0% in that month, falling short of City economists’ forecasts for growth of 0.1%. Continue reading...",
+      "summary": "ONS figures show Britain’s GDP remained flat after modest increase in previous month Business live – latest updates Britain’s economy unexpectedly stalled in October as households come under mounting pressure from energy costs amid the fallout from the war in the Middle East. Figures from the Office for National Statistics (ONS) showed monthly growth in gross domestic product (GDP) slowed from 0.2% in September to 0% in that month, falling short of City economists’ forecasts for growth of 0.1%. Continue reading...",
       "url": "https://www.theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs",
       "source": "The Guardian",
       "published": "2026-12-11T07:01:21+00:00",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f026/live/280ecc60-f3d8-11f1-a177-cdd300155b36.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
