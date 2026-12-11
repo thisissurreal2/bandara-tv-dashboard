@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T11:44:53.181934+00:00",
+  "updated_at": "2026-12-11T11:45:29.762387+00:00",
   "national": [
     {
       "title": "Cegah Banjir, Pohon Tumbang di Sungai Kalibaru Dievakuasi",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796987420.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
