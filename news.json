@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-11T05:15:30.772609+00:00",
+  "updated_at": "2026-12-11T05:30:36.024396+00:00",
   "national": [
+    {
+      "title": "Pidato Lengkap Amran Sulaiman di Paripurna MPR Pemilihan Wapres",
+      "summary": "Andi Amran Sulaiman memaparkan visi dan misi sebagai calon Wapres, menyoroti pengalaman hidupnya dan komitmennya mendampingi Prabowo Subianto.",
+      "url": "https://www.cnnindonesia.com/nasional/20261211113017-32-1437602/pidato-lengkap-amran-sulaiman-di-paripurna-mpr-pemilihan-wapres",
+      "source": "CNN Indonesia",
+      "published": "2026-12-11T05:25:13+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/11/sidang-paripurna-pengisian-kekosongan-jabatan-wakil-presiden-1796962244209_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Doli soal Golkar Dukung Amran Jadi Wapres: Bahlil Bilang Ini Arahan",
       "summary": "Partai Golkar dukung Andi Amran Sulaiman sebagai calon wakil presiden. Ahmad Doli Kurnia mengungkap alasan dukungan itu.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-11T05:07:39+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/09/waketum-partai-golkar-ahmad-doli-kurnia-1794216302141_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "FOTO: Momen Cawapres Amran-Sugiono Adu Visi Misi di MPR RI",
-      "summary": "Dua calon Wakil Presiden (Wapres) RI Andi Amran Sulaiman dan Sugiono saling sapa sebagai tetangga saat pidato Cawapres di podium MPR, Jakarta, Jumat (11/12).",
-      "url": "https://www.cnnindonesia.com/nasional/20261211111209-34-1437583/foto-momen-cawapres-amran-sugiono-adu-visi-misi-di-mpr-ri",
-      "source": "CNN Indonesia",
-      "published": "2026-12-11T05:01:30+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/11/sidang-paripurna-pengisian-kekosongan-jabatan-wakil-presiden-1796962244082_169.jpeg?w=360&q=90"
     },
     {
       "title": "Sidang Paripurna MPR diskor dan dimulai lagi pukul 14.00 WIB",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Can a government-backed telecoms company weaken Yemen’s Houthis?",
-      "summary": "Yemen's government aims to challenge Houthi control of telecoms with a new $810m Saudi-backed company.",
-      "url": "https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-11T05:04:56+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/0S7A9046-1796959467.jpg?resize=1920%2C1440"
-    },
-    {
       "title": "Figs and night-time gardening in vogue as climate heats up, says RHS",
       "summary": "Annual report by Royal Horticultural Society predicts trend to continue as temperatures rise Traditional English orchards generally contain apples and pears, but now fig trees are all the rage as the climate heats up, making it easier to grow the jammy fruit. Gardening for night-time, with flowers whose sweet scent carries better in the evening, is also predicted to become a major trend for 2027, the Royal Horticultural Society (RHS) has said in its annual report. This is because hot summer evenings caused many to spill into their gardens into the late hours. Continue reading...",
       "url": "https://www.theguardian.com/environment/2026/dec/11/figs-night-time-gardening-climate-heats-royal-horticultural-society",
       "source": "The Guardian",
       "published": "2026-12-11T05:01:47+00:00",
       "image": "https://i.guim.co.uk/img/media/0c6bd8e951cc274dbcbc7bbb79112981c7cb10db/0_217_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=43a2d28c313454d088e77bad0c9192df"
+    },
+    {
+      "title": "Can Eisenkot match Netanyahu’s closeness to Trump?",
+      "summary": "Al Jazeera’s Alan Fisher explains what Gadi Eisenkot’s leadership could mean for US-Israel ties.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/can-eisenkot-match-netanyahus-closeness-to?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-11T04:59:58+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-thumb-1210-1796965144.png?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Africa's $10bn startup boom in question as firms close shop",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/755e/live/5ee1a8a0-de90-11f1-9afe-1f03bfe02283.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
