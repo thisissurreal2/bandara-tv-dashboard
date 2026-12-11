@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T21:00:47.072810+00:00",
+  "updated_at": "2026-12-11T21:15:27.872654+00:00",
   "national": [
     {
       "title": "Ibu dan Anak Tewas Usai Motor Gagal Salip Truk di Bekasi",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
-      "title": "Police respond to shooting at the Milwaukee Islamic Da’wa Center",
-      "summary": "Spokesperson for the mayor of the Wisconsin city says ‘there appear to be multiple victims’ Milwaukee Islamic center shooting – latest updates Police are responding to a shooting at the Milwaukee Islamic Da’wa Center, with the local mayor saying there could be “multiple victims”. Officers responded to shooting at the Islamic center. “There appear to be multiple victims of a shooting,” said Jeff Fleming, spokesperson for Cavalier Johnson, mayor of the Wisconsin city. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
-      "source": "The Guardian",
-      "published": "2026-12-11T20:49:41+00:00",
-      "image": "https://i.guim.co.uk/img/media/aedca8ce0289177fe90606cba9a33f49c7f55eb9/234_0_1833_1467/master/1833.jpg?width=140&quality=85&auto=format&fit=max&s=a61a07b6da4817c08332302c65461a2a"
-    },
-    {
-      "title": "Netflix wins US broadcasting rights for men’s World Cup as Fox loses deal",
-      "summary": "Netflix is paying| FIFA between $3.5-$4bn for the World Cup broadcast rights, according to sources cited by US media.",
-      "url": "https://www.aljazeera.com/sports/2026/12/11/netflix-wins-us-broadcasting-rights-for-world-cup-as-fox-loses-deal?traffic_source=rss",
+      "title": "Mamdani welcomes Netanyahu’s exit, calls for end to Gaza genocide",
+      "summary": "New York Mayor Zohran Mamdani welcomed Benjamin Netanyahu’s departure as Israeli prime minister.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-clip-mamdani-netanyahu-israel-gaza?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-11T20:36:31+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-25T190543Z_154700131_MT1USATODAY30447159_RTRMADP_3_NFL-GREEN-BAY-PACKERS-AT-LOS-ANGELES-RAMS-1797019889.jpg?resize=1920%2C1440"
+      "published": "2026-12-11T21:11:36+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797023461.jpg?resize=1920%2C1080&quality=80"
     },
     {
-      "title": "Eritreans flee to the mountains as military call-up intensifies",
-      "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
-      "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+      "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-11T18:56:18+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d004/live/4f6cacb0-f535-11f1-a11e-7d1d67700488.png"
+      "published": "2026-12-11T21:09:39+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7e4/live/56e2c9a0-f578-11f1-bfbb-f7af3aca34ba.jpg"
+    },
+    {
+      "title": "Milwaukee Islamic center shooting latest updates: police respond to incident as official says ‘multiple victims’ possible",
+      "summary": "Milwaukee police said there was a large police presence at the center and described it as an active scene Police respond to shooting at the Milwaukee Islamic Da’wa Center Aerial footage shows a heavy police presence, where officers have put up crime scene tape and a number of evidence markers. At least one person was killed and another injured in the shooting at the Milwaukee Islamic Dawah Center, ABC News has reported. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/11/milwaukee-shooting-islamic-center-updates",
+      "source": "The Guardian",
+      "published": "2026-12-11T21:04:42+00:00",
+      "image": "https://i.guim.co.uk/img/media/aedca8ce0289177fe90606cba9a33f49c7f55eb9/234_0_1833_1467/master/1833.jpg?width=140&quality=85&auto=format&fit=max&s=a61a07b6da4817c08332302c65461a2a"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
