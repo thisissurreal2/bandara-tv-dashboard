@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-11T08:45:27.035952+00:00",
+  "updated_at": "2026-12-11T09:00:45.192384+00:00",
   "national": [
     {
-      "title": "MPR Minta Amran Beri Perhatian Serius terhadap Masalah Papua",
-      "summary": "MPR RI meminta Andi Amran Sulaiman sebagai wakil presiden terpilih sisa masa jabatan 2024-2029 untuk memberi perhatian serius terhadap persoalan di tanah Papua.",
-      "url": "https://www.cnnindonesia.com/nasional/20261211151844-32-1437730/mpr-minta-amran-beri-perhatian-serius-terhadap-masalah-papua",
+      "title": "Amran Sulaiman Resmi Terpilih Jadi Wapres Baru",
+      "summary": "Musyawarah mufakat dalam rapat gabungan MPR RI telah sepakat memilih Andi Amran Sulaiman sebagai wakil presiden (wapres) baru.",
+      "url": "https://www.cnnindonesia.com/nasional/20261211152757-36-1437734/amran-sulaiman-resmi-terpilih-jadi-wapres-baru",
       "source": "CNN Indonesia",
-      "published": "2026-12-11T08:38:04+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/11/sidang-paripurna-mpr-pemilihan-wakil-presiden-1796967798255_169.jpeg?w=360&q=90"
+      "published": "2026-12-11T08:46:41+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/11/thumbnail-video-1796978063109_169.jpeg?w=360&q=90"
     },
     {
       "title": "Prabowo hadiri pelantikan Wakil Presiden terpilih Andi Amran Sulaiman",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "UK urgently investigating claims passport details of royals and ex-PMs have been exposed",
-      "summary": "Security researcher says he gained access to information of world leaders and royals including Harry and Meghan The UK government is urgently investigating claims a security researcher accessed the personal information of world leaders – including passports and visa information of prime ministers and royals – after finding security holes in the systems of six nations. The security flaws in immigration systems exposed the sensitive travel and passport details of millions of ⁠people, including Prince Harry and Meghan, Prince Edward, Boris Johnson Tony Blair and business executives including OpenAI CEO Sam Altman, according to the independent security researcher Eaton Zveare. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/11/uk-urgently-investigating-claims-passport-details-royals-world-leaders-exposed",
+      "title": "Watch: The woman erasing 250 tattoos on her body",
+      "summary": "Joke is in the process of removing around 250 tattoos, which she says were a result of coercion.",
+      "url": "https://www.bbc.co.uk/news/videos/c54gnyklpjkvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-11T08:58:59+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c33/live/804ccb00-f4cf-11f1-a11e-7d1d67700488.jpg"
+    },
+    {
+      "title": "French PM faces no-confidence motions over social security budget plans for 2027 – Europe live",
+      "summary": "Sébastien Lecornu has made a concession to Marine Le Pen’s National Rally in a bid to win their support French prime minister Sébastien Lecornu is facing two no-confidence votes this morning over his social security budget plans, although he is expected to survive after making concessions to the far-right National Rally, led by Marine Le Pen. As Reuters put it, “Lecornu has been trying to steer the ⁠budget through a deeply divided ⁠parliament, where ​jockeying ahead of next April-May’s presidential election has snuffed out any residual spirit of cooperation. He is also seeking to convince jittery investors that his government ⁠is serious about narrowing a gaping deficit.” Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-11T08:34:21+00:00",
-      "image": "https://i.guim.co.uk/img/media/6dc1d900193a04d85525a2744aec5cfa29cb3d07/1052_0_6195_4956/master/6195.jpg?width=140&quality=85&auto=format&fit=max&s=c38feaf3abb029138a69b62527bcbb9a"
+      "published": "2026-12-11T08:39:06+00:00",
+      "image": "https://i.guim.co.uk/img/media/ab3bb35b4b7847fa19695a9ca90b8dd2b8248121/1173_0_5611_4491/master/5611.jpg?width=140&quality=85&auto=format&fit=max&s=4924c2f3820145bc2ca126671a7cb6b7"
     },
     {
       "title": "US chip controls are alienating allies rather than containing China",
@@ -42,15 +50,11 @@
       "source": "Al Jazeera",
       "published": "2026-12-11T08:30:44+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b1bb47f7639-1796977791.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Cubans' mental health at breaking point as US blockade bites",
-      "summary": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis.",
-      "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-11T06:03:06+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f026/live/280ecc60-f3d8-11f1-a177-cdd300155b36.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
