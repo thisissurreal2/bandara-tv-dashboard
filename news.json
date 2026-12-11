@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-11T22:15:34.998347+00:00",
+  "updated_at": "2026-12-11T22:30:35.102840+00:00",
   "national": [
+    {
+      "title": "Pramono Sebut LPDP DKI Sudah Final, Segera Diumumkan Bersama Pusat",
+      "summary": "Pemprov DKI Jakarta dan LPDP Pusat akan segera umumkan finalisasi program beasiswa LPDP Jakarta. fokus pada masyarakat tidak mampu untuk pendidikan S2 dan S3.",
+      "url": "https://www.cnnindonesia.com/nasional/20261211131425-20-1437663/pramono-sebut-lpdp-dki-sudah-final-segera-diumumkan-bersama-pusat",
+      "source": "CNN Indonesia",
+      "published": "2026-12-11T22:15:54+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/11/pemprov-dki-dan-lpdp-pusat-segera-umumkan-finalisasi-lpdp-jakarta-1796969604576_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Atlet Basket Palestina Tewas dalam Serangan Israel ke Gaza",
       "summary": "Serangan udara Israel menewaskan 10 orang, termasuk pemain basket Palestina, Musa Khaled.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-11T22:08:00+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2024/10/28/ilustrasi-orang-meninggal_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Ibu dan Anak Tewas Usai Motor Gagal Salip Truk di Bekasi",
-      "summary": "Seorang ibu dan anaknya meninggal setelah kecelakaan motor di Cikarang. Mereka jatuh dan terlindas truk saat mencoba menyalip.",
-      "url": "https://www.cnnindonesia.com/nasional/20261211142919-20-1437708/ibu-dan-anak-tewas-usai-motor-gagal-salip-truk-di-bekasi",
-      "source": "CNN Indonesia",
-      "published": "2026-12-11T20:30:01+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2025/01/12/ilustrasi-kecelakaan-lalu-lintas_169.png?w=360&q=90"
     },
     {
       "title": "Prabowo paparkan capaian ekonomi RI sepanjang 2026",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Senate advances short-term funding bill to avert shutdown; Trump and Putin discuss Ukraine ceasefire – US politics live",
-      "summary": "Senate takes key step towards passing bill, with final vote expected later today; Trump says Russian president agreed to ‘holiday ceasefire’ in war with Ukraine Sign up for the Breaking News US email A federal appeals court has blocked Donald Trump ’s administration from punishing Democratic senator Mark Kelly over his remarks urging service members to refuse unlawful orders, finding the move probably violated constitutional free speech protections . The ⁠US court of ⁠appeals for ​the District of Columbia circuit upheld a lower court’s order that barred the US defense department from censuring and ⁠demoting the retired navy captain. Our laws are clear: You can refuse illegal orders. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
+      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+      "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-11T22:21:56+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7e4/live/56e2c9a0-f578-11f1-bfbb-f7af3aca34ba.jpg"
+    },
+    {
+      "title": "Milwaukee Islamic center shooting latest updates: reports say one person killed and suspect also shot",
+      "summary": "Security guard reportedly stopped suspect from entering mosque during Friday prayers Police respond to shooting at the Milwaukee Islamic Da’wa Center The Council on American-Islamic Relations (CAIR), the nation’s largest Muslim civil rights and advocacy organization, had on Wednesday called on federal law enforcement to investigate threatening emails sent to dozens of mosques and Islamic private schools across at least 14 states. An unidentified sender claiming affiliation with a self-described “terrorist group” distributed the threats to institutions nationwide, prompting several schools to enter lockdown and forcing the precautionary cancellation of religious activities. In response, CAIR urged affected communities to report the messages to local authorities and bolster their on-site security measures. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/11/milwaukee-shooting-islamic-center-updates",
       "source": "The Guardian",
-      "published": "2026-12-11T22:04:18+00:00",
-      "image": "https://i.guim.co.uk/img/media/799becb610bfadfac7aa385b024cd612648bc3a7/503_0_5010_4010/master/5010.jpg?width=140&quality=85&auto=format&fit=max&s=66baa3398af86ccc3b2ad118ff089bc0"
+      "published": "2026-12-11T22:19:27+00:00",
+      "image": "https://i.guim.co.uk/img/media/4eb92fa0525ec9a775168e79ed519d0a43d07587/60_0_3360_2688/master/3360.jpg?width=140&quality=85&auto=format&fit=max&s=ae47bc028dd17e4ed4f47d70a7b9a110"
     },
     {
       "title": "Outside Modi rally in Canada, Sikh protesters demand accountability",
@@ -42,15 +50,11 @@
       "source": "Al Jazeera",
       "published": "2026-12-11T21:57:05+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_1106-1797021416.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-      "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
-      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-11T21:09:39+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7e4/live/56e2c9a0-f578-11f1-bfbb-f7af3aca34ba.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
