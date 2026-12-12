@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-12T04:15:36.529065+00:00",
+  "updated_at": "2026-12-12T04:30:34.869433+00:00",
   "national": [
     {
-      "title": "Tetangga di Makassar Bangga Amran Sulaiman Terpilih Jadi Wapres",
-      "summary": "Pengakuan para tetangga di Makassar turut bangga Amran Sulaiman terpilih jadi wakil presiden.",
-      "url": "https://www.cnnindonesia.com/nasional/20261212104705-32-1438006/tetangga-di-makassar-bangga-amran-sulaiman-terpilih-jadi-wapres",
+      "title": "Amran ke Makassar dan Bone usai Jadi Wapres, Warga Mulai Menanti",
+      "summary": "Wapres Andi Amran Sulaiman dijadwalkan berkunjung ke Makassar dan Kabupaten Bone, Sulsel. Warga berharap perubahan positif dari kepemimpinannya.",
+      "url": "https://www.cnnindonesia.com/nasional/20261212111117-20-1438009/amran-ke-makassar-bone-usai-jadi-wapres-warga-mulai-menanti",
       "source": "CNN Indonesia",
-      "published": "2026-12-12T04:10:00+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/11/andi-amran-sulaiman-bersiap-jelang-pemilihan-wakil-presiden-1796951241897_169.jpeg?w=360&q=90"
+      "published": "2026-12-12T04:21:12+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/12/kunjungan-wapres-andi-amran-sulaiman-1797048251366_169.jpeg?w=360&q=90"
     },
     {
       "title": "Polda Banten Tangkap Pengedar Vape Narkoba di Tangsel, Sita 15 Cartridge",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Russia, Ukraine agree to Trump-mediated holiday ceasefires",
+      "summary": "US President Donald Trump says Russia has agreed to two holiday ceasefires. Ukraine has backed the proposals.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-12T04:05:40+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-THUMB-UKRAINE-1112-1797048235.png?resize=1920%2C1080&quality=80"
+    },
+    {
       "title": "Senate passes funding bill to avert US government shutdown",
       "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
       "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-12T03:54:14+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg"
-    },
-    {
-      "title": "Milwaukee mosque shooting: What to know about gunman",
-      "summary": "US media identify 19-year-old shooter as Kaiden Fitterer, citing law enforcement officials.",
-      "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-12T03:41:25+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1cb531e2398-1797043505.jpg?resize=1920%2C1440"
     },
     {
       "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/7fa9f0d670721e0a02f94741471ea13e6cf0bad1/1733_54_5897_4718/master/5897.jpg?width=140&quality=85&auto=format&fit=max&s=d1955b0903febf713bde9fe2360d671f"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
