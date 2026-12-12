@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-12T11:15:29.096086+00:00",
+  "updated_at": "2026-12-12T11:30:31.960923+00:00",
   "national": [
+    {
+      "title": "Remaja Perempuan Berhasil Kabur dari KKB Usai Disandera 4 Bulan",
+      "summary": "Satgas Operasi Damai Cartenz mengevakuasi remaja perempuan bernama Novita Aim (14) berhasil melarikan diri setelah hampir empat bulan disandera KKB di Papua",
+      "url": "https://www.cnnindonesia.com/nasional/20261212181541-12-1438128/remaja-perempuan-berhasil-kabur-dari-kkb-usai-disandera-4-bulan",
+      "source": "CNN Indonesia",
+      "published": "2026-12-12T11:22:04+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/12/sempat-disandera-kkb-selama-hampir-4-bulan-remaja-14-tahun-berhasil-kabur-1797074122161_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Detik-detik Penangkapan 2 Orang Terkait Pembunuhan Wanita di Bogor",
       "summary": "Polisi menangkap dua tersangka terkait pembunuhan wanita berinisial N (37) di Bogor. Penangkapan dilakukan di Jakarta dan Samarinda.",
@@ -10,23 +18,23 @@
       "image": "https://akcdn.detik.net.id/community/media/visual/2024/10/28/ilustrasi-orang-meninggal_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Tetap Menko PMK, Sugiono Tegaskan Terus Beri yang Terbaik",
-      "summary": "Menko PMK, Sugiono, menegaskan akan terus memberikan yang terbaik untuk membantu pemerintahan Presiden Prabowo Subianto.",
-      "url": "https://www.cnnindonesia.com/nasional/20261212161121-32-1438093/tetap-menko-pmk-sugiono-tegaskan-terus-beri-yang-terbaik",
-      "source": "CNN Indonesia",
-      "published": "2026-12-12T10:55:00+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/11/pelantikan-wapres-baru-andi-amran-sulaiman-1796987438426_169.jpeg?w=360&q=90"
-    },
-    {
       "title": "Rencana ke Wamena, Amran pakai pendekatan holistik gerakkan ekonomi",
       "summary": "Wakil Presiden (Wapres) Andi Amran Sulaiman memastikan Papua menjadi tujuan kunjungan kerja pertamanya setelah resmi ...",
       "url": "https://www.antaranews.com/berita/5917303/rencana-ke-wamena-amran-pakai-pendekatan-holistik-gerakkan-ekonomi",
       "source": "ANTARA",
       "published": "2026-12-12T10:17:29+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/12/WhatsApp-Image-2026-12-12-at-16.33.23.jpeg"
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/12/WhatsApp-Image-2026-12-12-at-16.33.23.jpg"
     }
   ],
   "international": [
+    {
+      "title": "‘They’re not fascists’: Some welcome AfD win in Germany, amid disdain",
+      "summary": "The far-right Alternative for Germany party has won control of the state of Saxony-Anhalt.",
+      "url": "https://www.aljazeera.com/news/2026/12/12/theyre-not-fascists-some-welcome-afd-win-in-germany-amid-disdain?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-12T11:21:42+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/OSS-2-1797068624.jpg?resize=1920%2C1440"
+    },
     {
       "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
       "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
@@ -42,15 +50,11 @@
       "source": "The Guardian",
       "published": "2026-12-12T11:00:37+00:00",
       "image": "https://i.guim.co.uk/img/media/bcb42e80498ce4584408c4ca5cef1b858895e86a/259_0_4529_3624/master/4529.jpg?width=140&quality=85&auto=format&fit=max&s=8692b9db988ce313a5d19cb801b565c2"
-    },
-    {
-      "title": "David Alston, victim in US’s Milwaukee shooting, remembered as ‘true hero’",
-      "summary": "Police officials have called the shooting a 'targeted attack' on the Muslim community in the US state of Wisconsin.",
-      "url": "https://www.aljazeera.com/news/2026/12/12/david-alston-victim-in-uss-milwaukee-shooting-remembered-as-true-hero?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-12T10:42:58+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1cd9922ee8-1797052818.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
