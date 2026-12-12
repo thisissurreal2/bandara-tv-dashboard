@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T21:15:27.068957+00:00",
+  "updated_at": "2026-12-12T21:30:33.264907+00:00",
   "national": [
     {
       "title": "Ethel Caterham, Orang Tertua di Dunia Meninggal pada Usia 117 Tahun",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "‘Our victory and their defeat,’ Catalan separatist leader upon return",
+      "summary": "Hundreds of people welcomed former Catalan President Carles Puigdemont following his return to Spain.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/our-victory-and-their-defeat-catalan-separatist-leader-upon-return?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-12T21:24:37+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797110665.jpg?resize=1323%2C1080&quality=80"
+    },
+    {
       "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-      "summary": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
+      "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
       "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-12T21:08:28+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3991/live/2af04c00-f64a-11f1-a177-cdd300155b36.jpg"
-    },
-    {
-      "title": "Italian police fire water cannon as clashes erupt at Rome protest",
-      "summary": "Thousands demand higher wages, affordable housing and the resignation of Prime Minister Giorgia Meloni’s government.",
-      "url": "https://www.aljazeera.com/news/2026/12/12/italian-police-fire-water-cannon-as-clashes-erupt-at-rome-protest?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-12T20:55:33+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-12T161540Z_2070699948_RC2E6PA86BRF_RTRMADP_3_ITALY-PROTEST-1797107092.jpg?resize=1920%2C1440"
     },
     {
       "title": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/9af550fc5cb01bb1d5d3def43295e1ff45902af1/213_0_2563_2051/master/2563.jpg?width=140&quality=85&auto=format&fit=max&s=bbfc77172dc2dc93126ddbdac59a4774"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
