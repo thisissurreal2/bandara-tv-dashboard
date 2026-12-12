@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-12T08:00:38.446792+00:00",
+  "updated_at": "2026-12-12T08:15:28.638758+00:00",
   "national": [
     {
-      "title": "Polisi Bakal Amankan Pelajar Bandung yang Masih Nongkrong Jam 12 Lewat",
-      "summary": "Polrestabes Bandung akan mengamankan pelajar yang berkumpul setelah pukul 00.00 WIB untuk mencegah tawuran dan balap liar.",
-      "url": "https://www.cnnindonesia.com/nasional/20261212141036-20-1438050/pelajar-di-bandung-nongkrong-lewat-jam-12-malam-bakal-diamankan-polisi",
+      "title": "PBNU Minta Wapres Amran Dorong Swasembada Pangan dan Perhatikan Papua",
+      "summary": "PBNU berharap Wapres Andi Amran Sulaiman dapat mendorong kebijakan swasembada pangan dan memberi perhatian terhadap persoalan di Papua.",
+      "url": "https://www.cnnindonesia.com/nasional/20261212145357-32-1438068/pbnu-minta-wapres-amran-dorong-swasembada-pangan-dan-perhatikan-papua",
       "source": "CNN Indonesia",
-      "published": "2026-12-12T07:58:45+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/09/10/ilustrasi-remaja-ditangkap-polisi-1789010399601_169.jpeg?w=360&q=90"
+      "published": "2026-12-12T08:08:15+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/08/31/ketua-umum-pengurus-besar-nahdlatul-ulama-pbnu-terpilih-kh-abdul-hakim-mahfudz-atau-gus-kikin-1788147936997_169.png?w=360&q=90"
     },
     {
-      "title": "Wapres Amran Buka Suara soal Penggantinya di Posisi Mentan",
-      "summary": "Amran lalu ditanya soal sosok yang pantas mengisi jabatan Mentan. Kendati begitu, dia enggan berspekulasi lebih jauh.",
-      "url": "https://news.detik.com/berita/d-8794990/wapres-amran-buka-suara-soal-penggantinya-di-posisi-mentan",
+      "title": "Truk Keluar Jalur Tabrak Pengendara Motor hingga Tewas di Bogor",
+      "summary": "Kecelakaan tragis terjadi di Bogor saat truk menabrak sepeda motor, mengakibatkan pengendara meninggal dunia. Investigasi sedang dilakukan oleh pihak berwenang.",
+      "url": "https://news.detik.com/berita/d-8795046/truk-keluar-jalur-tabrak-pengendara-motor-hingga-tewas-di-bogor",
       "source": "Detik",
-      "published": "2026-12-12T07:24:42+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/12/wakil-presiden-wapres-ri-andi-amran-sulaiman-1797058358462_169.jpeg?w=360&q=90"
+      "published": "2026-12-12T08:01:25+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2022/05/04/ilustrasi-kecelakaan-tunggal-di-sanur_169.jpeg?w=360&q=90"
     },
     {
       "title": "MotoGP umumkan jadwal musim 2027",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
