@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-12T01:00:42.098555+00:00",
+  "updated_at": "2026-12-12T01:15:37.322323+00:00",
   "national": [
+    {
+      "title": "Siswa SMP di Medan Diduga Jadi Korban Perundungan, Orang Tua Lapor Polisi",
+      "summary": "Seorang siswa SMP di Medan, BJT, diduga jadi korban perundungan fisik dan verbal. Dinas Pendidikan melakukan mediasi, namun keluarga korban tidak hadir.",
+      "url": "https://news.detik.com/berita/d-8794604/siswa-smp-di-medan-diduga-jadi-korban-perundungan-orang-tua-lapor-polisi",
+      "source": "Detik",
+      "published": "2026-12-12T01:13:52+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2023/12/12/ilustrasi-anak-di-bully_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Mantan Ketua MA Muhammad Syarifuddin Meninggal Dunia",
       "summary": "Ketua Mahkamah Agung periode 2020-2024 Muhammad Syarifuddin meninggal dunia pada Sabtu (12/12) pagi.",
       "url": "https://www.cnnindonesia.com/nasional/20261212075327-20-1437973/mantan-ketua-ma-muhammad-syarifuddin-meninggal-dunia",
       "source": "CNN Indonesia",
       "published": "2026-12-12T00:55:01+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2022/04/12/ilustrasi-meninggal-dunia-1_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Kapal Nelayan Tenggelam di Pantai Brasil, 15 Orang Masih Hilang",
-      "summary": "Sebuah kapal nelayan tenggelam di lepas pantai Brasil. 10 orang selamat, 15 masih hilang. Angkatan Laut Brasil melakukan pencarian dan penyelidikan.",
-      "url": "https://news.detik.com/internasional/d-8794574/kapal-nelayan-tenggelam-di-pantai-brasil-15-orang-masih-hilang",
-      "source": "Detik",
-      "published": "2026-12-12T00:13:02+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2022/05/02/ilustrasi-orang-tenggelam-1_169.jpeg?w=360&q=90"
+      "image": "https://akcdn.detik.net.id/visual/2026/12/12/muhammad-syarifuddin-1797037629844_169.jpeg?w=360&q=90"
     },
     {
       "title": "Jelang hadapi Chelsea, Maresca enggan ungkap alasan kepergiannya",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Senate advances short-term funding bill to avert shutdown; Trump and Putin discuss Ukraine ceasefire – US politics live",
-      "summary": "Senate takes key step towards passing bill, with final vote expected later today; Trump says Russian president agreed to ‘holiday ceasefire’ in war with Ukraine Sign up for the Breaking News US email A federal appeals court has blocked Donald Trump ’s administration from punishing Democratic senator Mark Kelly over his remarks urging service members to refuse unlawful orders, finding the move probably violated constitutional free speech protections . The ⁠US court of ⁠appeals for ​the District of Columbia circuit upheld a lower court’s order that barred the US defense department from censuring and ⁠demoting the retired navy captain. Our laws are clear: You can refuse illegal orders. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
+      "title": "Judge declines to release 15-year-old girl involved in fatal subway attack of Jacky Jie Cai Liang",
+      "summary": "She stands accused for jumping a turnstile to board the train without paying, menacing and attempted assault The 15-year-old girl at the center of a confrontation that led to the fatal beating of a Chinese chef in New York City will remain in custody, a family court judge ruled Friday, leaving open the possibility that she could still go home before her trial. One of three juveniles allegedly involved in the violent attack at a subway station in Brooklyn last month that ended in the death of 42-year-old Jacky Jie Cai Liang, the girl stands accused of jumping a turnstile to board the train without paying, as well as menacing and attempted assault – all misdemeanors. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/11/girl-custody-jacky-jie-cai-liang-attack",
       "source": "The Guardian",
-      "published": "2026-12-12T00:47:35+00:00",
-      "image": "https://i.guim.co.uk/img/media/799becb610bfadfac7aa385b024cd612648bc3a7/503_0_5010_4010/master/5010.jpg?width=140&quality=85&auto=format&fit=max&s=66baa3398af86ccc3b2ad118ff089bc0"
+      "published": "2026-12-12T01:03:36+00:00",
+      "image": "https://i.guim.co.uk/img/media/189b4da76ce829692a8162cfc69768b04cb50f8e/669_0_6667_5337/master/6667.jpg?width=140&quality=85&auto=format&fit=max&s=ecc87317b613ade2b63e814db0b388cf"
     },
     {
       "title": "Police: Milwaukee shooting a ‘targeted attack on Muslim community’",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
