@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T05:00:40.199249+00:00",
+  "updated_at": "2026-12-12T05:15:37.634668+00:00",
   "national": [
     {
       "title": "Nataru 2026 di DKI: Tarif Transum Rp1 dan Pesta Diskon Akhir Tahun",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Who is David Lisnard, the hardline libertarian emerging as a challenger to Marine Le Pen?",
+      "summary": "The rightwing mayor of Cannes, who is rising in presidential polls, wants to cut public spending and has been likened to Argentina’s Javier Milei He styles himself as a marathon-running, punk-loving, anti-woke and free-market radical who believes he can hold back the rise of the French far-right leader Marine Le Pen. David Lisnard, the conservative mayor of Cannes, will hold his first big presidential election rally on Sunday as he tries to build on a sudden rise in the polls and his belief that the “French welfare state is dead”. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen",
+      "source": "The Guardian",
+      "published": "2026-12-12T05:00:25+00:00",
+      "image": "https://i.guim.co.uk/img/media/86b5bb83dfbdc0fdbb3d146a926ae710d93172e0/366_0_3663_2930/master/3663.jpg?width=140&quality=85&auto=format&fit=max&s=fa160e5a7907f7a45ed16b0b9aee1d94"
+    },
+    {
       "title": "US agents search Shen Yun headquarters in New York",
       "summary": "Federal officers raid the Falun Gong-linked dance group in upstate New York, its lawyer says.",
       "url": "https://www.aljazeera.com/news/2026/12/12/us-agents-search-shen-yun-headquarters-in-new-york?traffic_source=rss",
@@ -42,18 +50,10 @@
       "source": "BBC",
       "published": "2026-12-12T03:54:14+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg"
-    },
-    {
-      "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
-      "summary": "Governor Wes Moore declares emergency as state shut down unemployment insurance portal Maryland ’s governor, Wes Moore, declared a state of emergency on Friday in response to a wave of cyber-attacks that have forced multiple states across the US to shut down government websites in the preceding days. Moore, a Democrat, became the first governor to issue an emergency declaration in response to the attacks, clearing the way for Maryland to rapidly implement regulatory changes and deploy state resources to confront the cybersecurity threat. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
-      "source": "The Guardian",
-      "published": "2026-12-12T03:13:27+00:00",
-      "image": "https://i.guim.co.uk/img/media/7fa9f0d670721e0a02f94741471ea13e6cf0bad1/1733_54_5897_4718/master/5897.jpg?width=140&quality=85&auto=format&fit=max&s=d1955b0903febf713bde9fe2360d671f"
     }
   ],
   "feed_warnings": [
-    "Detik: URLError",
+    "Detik: TimeoutError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
