@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T21:45:29.230139+00:00",
+  "updated_at": "2026-12-12T22:00:39.130428+00:00",
   "national": [
     {
       "title": "Trump Akan Jamu Xi Jinping Makan Malam di Akhir KTT G20 Miami",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Belgrade rallies to help victims of deadly factory explosions",
-      "summary": "Residents across Belgrade are donating blood and organising emergency supplies after a series of explosions.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/belgrade-rallies-to-help-victims-of-deadly-factory-explosions?traffic_source=rss",
+      "title": "World leaders arrive in Miami for G20 summit hosted by an embattled Trump",
+      "summary": "Representatives from about 35 countries to discuss issues including wars in Iran and Ukraine, trade, AI governance and tariffs World leaders are arriving in Florida this weekend for the G20 as a defiant Donald Trump hosts an international summit overshadowed by a l ack of concrete trade deals and the prospect of a Democrat-controlled Congress . Preparatory negotiations began on Friday for the end-of-year economic summit, and leaders or senior officials from about 35 countries will begin to arrive ahead of a summit at Trump National Doral Miami resort on Monday followed by a dinner at his Mar-a-Lago club in Palm Beach. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
+      "source": "The Guardian",
+      "published": "2026-12-12T21:48:48+00:00",
+      "image": "https://i.guim.co.uk/img/media/ad5376446d64dc943560addba5249be69f3ccb05/416_0_4521_3616/master/4521.jpg?width=140&quality=85&auto=format&fit=max&s=ce99850d93a0ce1ea469e9483aea30ac"
+    },
+    {
+      "title": "Milwaukee Muslim leaders speak out after shooting: ‘Faiths are in danger’",
+      "summary": "Local Muslim leaders say anti-Muslim rhetoric helped fuel the attack and call for elected officials to act.",
+      "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-muslim-leaders-speak-out-after-shooting-faiths-are-in-danger?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-12T21:38:38+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-12-at-21.34.29-1797111383.png?resize=1200%2C675"
+      "published": "2026-12-12T21:41:21+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26346730448590-1797108804.jpg?resize=1920%2C1440"
     },
     {
       "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
@@ -42,15 +50,11 @@
       "source": "BBC",
       "published": "2026-12-12T21:08:28+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3991/live/2af04c00-f64a-11f1-a177-cdd300155b36.jpg"
-    },
-    {
-      "title": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
-      "summary": "US president reportedly questions Ukrainian president’s commitment to ending war Russia is waging in his country Donald Trump’s turbulent relationship with Volodymyr ⁠Zelenskyy has again hit trouble, with the US president reportedly raising his voice at his Ukrainian counterpart and questioning whether he was committed to ending the war being waged by Russia in his country. In a tense 50-minute phone call, reported by the Financial Times, Trump pressed Zelenskyy to “go to Moscow” to strike a deal with Vladimir Putin, the Russian president who instigated the attempted, ongoing invasion of Ukraine in 2022. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia",
-      "source": "The Guardian",
-      "published": "2026-12-12T20:15:54+00:00",
-      "image": "https://i.guim.co.uk/img/media/9af550fc5cb01bb1d5d3def43295e1ff45902af1/213_0_2563_2051/master/2563.jpg?width=140&quality=85&auto=format&fit=max&s=bbfc77172dc2dc93126ddbdac59a4774"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
