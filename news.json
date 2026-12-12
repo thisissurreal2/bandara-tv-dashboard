@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-12T05:15:37.634668+00:00",
+  "updated_at": "2026-12-12T05:30:36.267393+00:00",
   "national": [
     {
-      "title": "Nataru 2026 di DKI: Tarif Transum Rp1 dan Pesta Diskon Akhir Tahun",
-      "summary": "Kebijakan ini berlaku pada 24, 25, dan 31 Desember 2026 serta 1 Januari 2027 untuk seluruh warga Indonesia, tak hanya bagi warga DKI.",
-      "url": "https://www.cnnindonesia.com/nasional/20261212115448-25-1438022/nataru-2026-di-dki-tarif-transum-rp1-dan-pesta-diskon-akhir-tahun",
+      "title": "Ikatan Pedagang Pasar Minta Wapres Amran Benahi Harga Pangan",
+      "summary": "IKAPPI titipkan pembenahan harga pangan dan pemulihan daya beli kepada Wapres Andi Amran Sulaiman. Tantangan berat menjelang Nataru dihadapi.",
+      "url": "https://www.cnnindonesia.com/nasional/20261212114208-32-1438021/ikatan-pedagang-pasar-minta-wapres-amran-benahi-harga-pangan",
       "source": "CNN Indonesia",
-      "published": "2026-12-12T04:57:38+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/12/pemprov-dki-1797051432691_169.png?w=360&q=90"
+      "published": "2026-12-12T05:22:01+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/11/pelantikan-wakil-presiden-terpilih-andi-amran-sulaiman-1796980776981_169.png?w=360&q=90"
     },
     {
       "title": "Airlangga: RI perjuangkan ruang kebijakan negara berkembang di G20",
@@ -36,12 +36,12 @@
       "image": "https://i.guim.co.uk/img/media/86b5bb83dfbdc0fdbb3d146a926ae710d93172e0/366_0_3663_2930/master/3663.jpg?width=140&quality=85&auto=format&fit=max&s=fa160e5a7907f7a45ed16b0b9aee1d94"
     },
     {
-      "title": "US agents search Shen Yun headquarters in New York",
-      "summary": "Federal officers raid the Falun Gong-linked dance group in upstate New York, its lawyer says.",
-      "url": "https://www.aljazeera.com/news/2026/12/12/us-agents-search-shen-yun-headquarters-in-new-york?traffic_source=rss",
+      "title": "Why Israel’s closure of UNRWA schools continues despite UN demands",
+      "summary": "A UN resolution demands Israel lift restrictions on UNRWA, but six schools in occupied East Jerusalem remain closed.",
+      "url": "https://www.aljazeera.com/news/2026/12/12/why-israels-closure-of-unrwa-schools-continues-despite-un-demands?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-12T04:25:13+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1cc8583cd90-1797048408.jpg?resize=1920%2C1440"
+      "published": "2026-12-12T04:48:51+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26161383278763-1797000459.jpg?resize=1920%2C1440"
     },
     {
       "title": "Senate passes funding bill to avert US government shutdown",
@@ -53,7 +53,7 @@
     }
   ],
   "feed_warnings": [
-    "Detik: TimeoutError",
+    "Detik: URLError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
