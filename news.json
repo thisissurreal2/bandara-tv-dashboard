@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T19:30:38.009634+00:00",
+  "updated_at": "2026-12-12T19:45:28.908078+00:00",
   "national": [
     {
       "title": "50 Anak Terindikasi Terpapar Ekstremisme, Densus 88 Gandeng Pemda DKI",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Trump signs spending bill, averting last-minute government shutdown",
-      "summary": "The stopgap measure will only extend government funding for three months.",
-      "url": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss",
+      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+      "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+      "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-12T19:36:43+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b761/live/43d8cad0-f64a-11f1-a11e-7d1d67700488.jpg"
+    },
+    {
+      "title": "Who should be responsible for ISIL-linked detainees?",
+      "summary": "US wants countries to repatriate their citizens from Syria and Iraq.",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/12/who-should-be-responsible-for-isil-linked-detainees?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-12T19:21:06+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1d981add90-1797101594.jpg?resize=1920%2C1440"
+      "published": "2026-12-12T19:31:28+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1d9c2d6d-1797102637.jpg?resize=1920%2C1440"
     },
     {
       "title": "JD Vance to urge executives to expand profit-sharing amid AI boom to avert ‘revolution’",
@@ -42,18 +50,10 @@
       "source": "The Guardian",
       "published": "2026-12-12T19:12:24+00:00",
       "image": "https://i.guim.co.uk/img/media/5de22e5f748510a17090372b8fb2169e43ec9dc1/0_0_2530_2024/master/2530.jpg?width=140&quality=85&auto=format&fit=max&s=b8eafe9d63fe7a3b9c34a48a9763445f"
-    },
-    {
-      "title": "Belgium's prime minister resigns after failed budget negotiations",
-      "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
-      "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-12T19:03:04+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg"
     }
   ],
   "feed_warnings": [
-    "Detik: TimeoutError",
+    "Detik: URLError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
