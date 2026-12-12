@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-12T22:00:39.130428+00:00",
+  "updated_at": "2026-12-12T22:15:24.962694+00:00",
   "national": [
     {
-      "title": "Trump Akan Jamu Xi Jinping Makan Malam di Akhir KTT G20 Miami",
-      "summary": "Presiden Trump akan jamuan makan malam dengan Xi Jinping di Miami di akhir KTT G20.",
-      "url": "https://news.detik.com/internasional/d-8795650/trump-akan-jamu-xi-jinping-makan-malam-di-akhir-ktt-g20-miami",
+      "title": "Ayah di Labuan Bajo Perkosa Anak Usia 7 Tahun, Terancam 20 Tahun Bui",
+      "summary": "Polres Manggarai Barat menetapkan L (52) sebagai tersangka pemerkosaan anak kandungnya, M (7). Pelaku terancam hukuman 20 tahun penjara.",
+      "url": "https://news.detik.com/berita/d-8795652/ayah-di-labuan-bajo-perkosa-anak-usia-7-tahun-terancam-20-tahun-bui",
       "source": "Detik",
-      "published": "2026-12-12T21:36:32+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/18/trump-menyapa-xi-jinping-yang-menyambutnya-langsung-di-bandara-shenzhen-china-1794994779910_169.jpeg?w=360&q=90"
+      "published": "2026-12-12T22:04:57+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2016/05/02/4d8fd792-4c9c-4013-be1b-b4e2848de55c_169.jpg?w=360&q=90"
     },
     {
       "title": "50 Anak Terindikasi Terpapar Ekstremisme, Densus 88 Gandeng Pemda DKI",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3991/live/2af04c00-f64a-11f1-a177-cdd300155b36.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
