@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T20:00:28.288909+00:00",
+  "updated_at": "2026-12-12T20:15:26.011162+00:00",
   "national": [
     {
       "title": "Pengakuan Sopir Trans Jogja yang Tabrak 7 Kendaraan di Bantul",
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/5de22e5f748510a17090372b8fb2169e43ec9dc1/0_0_2530_2024/master/2530.jpg?width=140&quality=85&auto=format&fit=max&s=b8eafe9d63fe7a3b9c34a48a9763445f"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
