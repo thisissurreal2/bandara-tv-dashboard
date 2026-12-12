@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T07:30:33.271227+00:00",
+  "updated_at": "2026-12-12T07:45:25.299574+00:00",
   "national": [
     {
       "title": "Jokowi: Semoga Papua Kembali Bangkit",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
