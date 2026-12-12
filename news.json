@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-12T20:30:31.963362+00:00",
+  "updated_at": "2026-12-12T20:45:25.175909+00:00",
   "national": [
     {
-      "title": "Pengakuan Sopir Trans Jogja yang Tabrak 7 Kendaraan di Bantul",
-      "summary": "Polisi menyelidiki kecelakaan beruntun di Bantul yang melibatkan bus Trans Jogja. Ini pengakuan sopir.",
-      "url": "https://news.detik.com/berita/d-8795633/pengakuan-sopir-trans-jogja-yang-tabrak-7-kendaraan-di-bantul",
+      "title": "PM Belgia De Wever Mundur Usai Gagal Tangani Masalah Anggaran",
+      "summary": "Perdana Menteri Belgia Bart De Wever mengundurkan diri setelah gagal memecahkan kebuntuan anggaran. Raja Philippe menerima pengunduran dirinya.",
+      "url": "https://news.detik.com/internasional/d-8795639/pm-belgia-de-wever-mundur-usai-gagal-tangani-masalah-anggaran",
       "source": "Detik",
-      "published": "2026-12-12T19:47:16+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/12/trans-jogja-1797073841154_169.jpeg?w=360&q=90"
+      "published": "2026-12-12T20:22:44+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/13/belgium-governmentde-wever-1797105128947_169.jpeg?w=360&q=90"
     },
     {
       "title": "50 Anak Terindikasi Terpapar Ekstremisme, Densus 88 Gandeng Pemda DKI",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Mourning Jacky Liang, Asian New Yorkers grapple with what justice means",
+      "summary": "Community leaders warn that Liang Jie Cai's death should not be used to fuel anti-Black sentiment.",
+      "url": "https://www.aljazeera.com/news/2026/12/12/mourning-jacky-liang-asian-new-yorkers-grapple-with-what-justice-means?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-12T20:28:26+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-11T041511Z_1024768817_RC265PA45YDB_RTRMADP_3_USA-CRIME-NEW-YORK-1797023597.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
       "summary": "US president reportedly questions Ukrainian president’s commitment to ending war Russia is waging in his country Donald Trump’s turbulent relationship with Volodymyr ⁠Zelenskyy has again hit trouble, with the US president reportedly raising his voice at his Ukrainian counterpart and questioning whether he was committed to ending the war being waged by Russia in his country. In a tense 50-minute phone call, reported by the Financial Times, Trump pressed Zelenskyy to “go to Moscow” to strike a deal with Vladimir Putin, the Russian president who instigated the attempted, ongoing invasion of Ukraine in 2022. Continue reading...",
       "url": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia",
       "source": "The Guardian",
       "published": "2026-12-12T20:15:54+00:00",
       "image": "https://i.guim.co.uk/img/media/9af550fc5cb01bb1d5d3def43295e1ff45902af1/213_0_2563_2051/master/2563.jpg?width=140&quality=85&auto=format&fit=max&s=bbfc77172dc2dc93126ddbdac59a4774"
-    },
-    {
-      "title": "Why is Trump ramping up pressure on Cuba – and where does Turkiye fit in?",
-      "summary": "Trump’s push for regime change in Cuba revives a longstanding confrontation, with Turkiye as a potential mediator.",
-      "url": "https://www.aljazeera.com/news/2026/12/12/why-is-trump-ramping-up-pressure-on-cuba-and-where-does-turkiye-fit?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-12T20:08:25+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6af48e21aa3a3-1794412065.jpg?resize=1920%2C1440"
     },
     {
       "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b761/live/43d8cad0-f64a-11f1-a11e-7d1d67700488.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
