@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T17:15:28.571283+00:00",
+  "updated_at": "2026-12-12T17:30:35.090029+00:00",
   "national": [
     {
       "title": "50 Anak Terindikasi Terpapar Ekstremisme, Densus 88 Gandeng Pemda DKI",
@@ -10,12 +10,12 @@
       "image": "https://akcdn.detik.net.id/visual/2024/08/01/densus-88-antiteror-mabes-polri-menangkap-tiga-orang-terduga-teroris-di-kota-batu-4_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Kabadiklat Kejaksaan: Berantas Korupsi Tak Cukup Pidana Badan, Rampas Aset",
-      "summary": "Kabadiklat Kejaksaan Harli Siregar menekankan pentingnya penelusuran dan pengembalian aset dalam pemberantasan korupsi, bukan hanya pemidanaan.",
-      "url": "https://news.detik.com/berita/d-8795617/kabadiklat-kejaksaan-berantas-korupsi-tak-cukup-pidana-badan-rampas-aset",
+      "title": "Bertambah, Tersangka Kerusuhan di Papua Jadi 14 Orang",
+      "summary": "Polda Papua menetapkan 14 tersangka kerusuhan 2 Desember. Penahanan telah dilakukan terhadap semua tersangka.",
+      "url": "https://news.detik.com/berita/d-8795627/bertambah-tersangka-kerusuhan-di-papua-jadi-14-orang",
       "source": "Detik",
-      "published": "2026-12-12T16:03:13+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/12/kabadiklat-kejaksaan-harli-siregar-1797090249150_169.jpeg?w=360&q=90"
+      "published": "2026-12-12T16:45:23+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/10/polda-papua-dan-jajaran-melakukan-olah-tkp-kerusuhan-yang-terjadi-pada-2-desember-2026-1796895498593_169.jpeg?w=360&q=90"
     },
     {
       "title": "Janice Tjen taklukkan Sawangkaew dalam laga ekshibisi di Jakarta",
@@ -36,25 +36,21 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg"
     },
     {
+      "title": "Eleven dead and 1,770 injured after huge blasts at Serbian explosives factory – live",
+      "summary": "Authorities say they are investigating all possible causes, including ‘sabotage’ Full report from Serbia In pictures: scenes of devastation after the blasts ‘We lost everything’: survivors recount explosions This drone footage shows the aftermath of the explosion in Barič this morning: Serbia’s health ministry said more than 1,000 people have been injured in the blasts at an explosives factory in Barič. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
+      "source": "The Guardian",
+      "published": "2026-12-12T17:15:15+00:00",
+      "image": "https://i.guim.co.uk/img/media/438e6ef45486b8c4206bc4b6f733d6231e04545b/265_0_3327_2661/master/3327.jpg?width=140&quality=85&auto=format&fit=max&s=f5f234bde79ec692018d91d6ac569cd8"
+    },
+    {
       "title": "Iran shuts down schools, offices as energy shortage bites",
       "summary": "Authorities in Iran closed schools and government offices for the second time in a week.",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/iran-shuts-down-schools-offices-as-energy-shortage-bites?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-12T17:02:40+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797094937.jpg?resize=1200%2C675"
-    },
-    {
-      "title": "Par for the course: Burnham swings into Miami to discuss priorities at G20",
-      "summary": "The summit may be taking place at a Trump golf course, but the PM is likely to find it anything but relaxing When the prime minister travels to Miami on Sunday, his three days of winter sun at Donald Trump’s golf resort are likely to be anything but relaxing. Andy Burnham joked this week he was practising his golf swing in preparation for the G20 summit, which begins next week. For that – and for much during the trip – he can take tips from the national security adviser, Jonathan Powell, who is a keen golfer. Continue reading...",
-      "url": "https://www.theguardian.com/politics/2026/dec/12/andy-burnham-g20-donald-trump-ai",
-      "source": "The Guardian",
-      "published": "2026-12-12T17:00:40+00:00",
-      "image": "https://i.guim.co.uk/img/media/e0f396214eee36167d6dc43043c9013803feb65b/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=052a36b1fb39e45986db705f668c7766"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
