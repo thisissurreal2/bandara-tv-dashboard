@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-12T00:15:33.537197+00:00",
+  "updated_at": "2026-12-12T00:30:33.865491+00:00",
   "national": [
+    {
+      "title": "Kapal Nelayan Tenggelam di Pantai Brasil, 15 Orang Masih Hilang",
+      "summary": "Sebuah kapal nelayan tenggelam di lepas pantai Brasil. 10 orang selamat, 15 masih hilang. Angkatan Laut Brasil melakukan pencarian dan penyelidikan.",
+      "url": "https://news.detik.com/internasional/d-8794574/kapal-nelayan-tenggelam-di-pantai-brasil-15-orang-masih-hilang",
+      "source": "Detik",
+      "published": "2026-12-12T00:13:02+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2022/05/02/ilustrasi-orang-tenggelam-1_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Andi Amran Sulaiman, Wapres Ketiga RI dari Sulawesi Selatan",
       "summary": "MPR resmi menetapkan Andi Amran Sulaiman sebagai Wakil Presiden 2024-2029. Ia sosok wapres RI ketiga berasal dari Sulsel.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-11T23:50:03+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/11/pelantikan-wapres-baru-andi-amran-sulaiman-1796987438846_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Rangkuman Momen Penting Amran Sulaiman Jadi Wapres Baru Prabowo",
-      "summary": "Amran Sulaiman terpilih sebagai Wakil Presiden RI menggantikan Gibran. Berikut sejumlah momen Amran usai terpilih sebagai wapres.",
-      "url": "https://news.detik.com/berita/d-8794555/rangkuman-momen-penting-amran-sulaiman-jadi-wapres-baru-prabowo",
-      "source": "Detik",
-      "published": "2026-12-11T23:04:14+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/11/pelantikan-wapres-amran-sulaiman-dihadiri-presiden-prabowo-subianto-1796989526750_169.jpeg?w=360&q=90"
     },
     {
       "title": "Jelang hadapi Chelsea, Maresca enggan ungkap alasan kepergiannya",
@@ -32,16 +32,16 @@
       "summary": "Senate takes key step towards passing bill, with final vote expected later today; Trump says Russian president agreed to ‘holiday ceasefire’ in war with Ukraine Sign up for the Breaking News US email A federal appeals court has blocked Donald Trump ’s administration from punishing Democratic senator Mark Kelly over his remarks urging service members to refuse unlawful orders, finding the move probably violated constitutional free speech protections . The ⁠US court of ⁠appeals for ​the District of Columbia circuit upheld a lower court’s order that barred the US defense department from censuring and ⁠demoting the retired navy captain. Our laws are clear: You can refuse illegal orders. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-12T00:04:51+00:00",
+      "published": "2026-12-12T00:15:06+00:00",
       "image": "https://i.guim.co.uk/img/media/799becb610bfadfac7aa385b024cd612648bc3a7/503_0_5010_4010/master/5010.jpg?width=140&quality=85&auto=format&fit=max&s=66baa3398af86ccc3b2ad118ff089bc0"
     },
     {
-      "title": "Why some Sikhs say Modi isn’t welcome in Canada",
-      "summary": "Indian PM Narendra Modi is visiting Canada, but activists say he’s not welcome after the 2023 killing of a Sikh leader.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/why-some-sikhs-say-modi-isnt-welcome-in-canada?traffic_source=rss",
+      "title": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates",
+      "summary": "Houthi ballistic missiles are downed near Riyadh while fighting rises in Yemen and pressure tightens on besieged Taiz.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-11T23:49:15+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797032936.jpg?resize=1920%2C1080&quality=80"
+      "published": "2026-12-12T00:00:00+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T091652Z_984486472_RC264PACWLOF_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN-1797026434.jpg?resize=1920%2C1440"
     },
     {
       "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7e4/live/56e2c9a0-f578-11f1-bfbb-f7af3aca34ba.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
