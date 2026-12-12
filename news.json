@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-12T15:30:33.577681+00:00",
+  "updated_at": "2026-12-12T15:45:37.016015+00:00",
   "national": [
+    {
+      "title": "GP Ansor Dorong Pemberantasan Tambang dan Sawit Ilegal",
+      "summary": "GP Ansor meluncurkan gagasan Parinama Indonesia yang memuat delapan ranah transformasi, termasuk pemberantasan tambang dan perkebunan sawit ilegal.",
+      "url": "https://www.cnnindonesia.com/nasional/20261212214224-20-1438162/gp-ansor-dorong-pemberantasan-tambang-dan-sawit-ilegal",
+      "source": "CNN Indonesia",
+      "published": "2026-12-12T15:35:24+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2024/02/03/sertijab-ketua-umum-gp-ansor-di-pelabuhan-semarang_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Polda Riau Razia 6 Tempat Hiburan di Pekanbaru, Pengunjung Dites Urine",
       "summary": "Polda Riau melakukan razia di tempat hiburan malam Pekanbaru. Satu pengunjung positif narkoba, 49 negatif. Operasi rutin ini untuk memberantas narkoba.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-12T15:00:07+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/12/polda-riau-merazia-6-tempat-hiburan-malam-di-kota-pekanbaru-dan-melakukan-tes-urine-terhadap-pengunjung-1797087593068_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Bandar Narkoba Bad Boy Rekrut Anak Muda Jadi 'Sniper'",
-      "summary": "Faturahman alias Fatur alias Boy Mayer Edward alias Bad Boy, bandar besar narkoba di Kalimantan Timur, disebut merekrut anak-anak muda untuk menjadi 'sniper'.",
-      "url": "https://www.cnnindonesia.com/nasional/20261212200400-12-1438148/bandar-narkoba-bad-boy-rekrut-anak-muda-jadi-sniper",
-      "source": "CNN Indonesia",
-      "published": "2026-12-12T14:35:23+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2015/04/10/2bc765eb-f542-47b9-97c8-b0ff3d85592e_169.jpg?w=360&q=90"
     },
     {
       "title": "Janice Tjen taklukkan Sawangkaew dalam laga ekshibisi di Jakarta",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Eleven dead and 1,600 injured after huge blasts at Serbian explosives factory – live",
-      "summary": "Authorities say they are investigating all possible causes, including ‘sabotage’ Full report from Serbia In pictures: scenes of devastation after the blasts This drone footage shows the aftermath of the explosion in Barič this morning: Serbia’s health ministry said more than 1,000 people have been injured in the blasts at an explosives factory in Barič. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
+      "title": "Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards",
+      "summary": "Police said attack would have been far deadlier if not for the response of guards, who confronted and killed gunman At least 150 men, women and children were inside a Milwaukee mosque that was targeted by a 19-year-old man who shot and killed a person and wounded a second before himself being shot dead. Police said that the attack on Friday would have been deadly for far more people had an onlooker not intervened by shooting the suspect, who died from his injuries and has yet to be officially named. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/12/milwaukee-dawa-mosque-shooting",
       "source": "The Guardian",
-      "published": "2026-12-12T15:09:10+00:00",
-      "image": "https://i.guim.co.uk/img/media/438e6ef45486b8c4206bc4b6f733d6231e04545b/265_0_3327_2661/master/3327.jpg?width=140&quality=85&auto=format&fit=max&s=f5f234bde79ec692018d91d6ac569cd8"
+      "published": "2026-12-12T15:26:45+00:00",
+      "image": "https://i.guim.co.uk/img/media/1162950da4872861241ecab6e93bb5d73aee9521/446_0_4458_3566/master/4458.jpg?width=140&quality=85&auto=format&fit=max&s=1f59e49a5e26f87cf4501884ba9d3157"
     },
     {
       "title": "Why are tensions between Hezbollah and Lebanon’s government escalating?",
@@ -53,7 +53,7 @@
     }
   ],
   "feed_warnings": [
-    "Detik: URLError",
+    "Detik: TimeoutError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
