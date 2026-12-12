@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T17:45:28.907047+00:00",
+  "updated_at": "2026-12-12T18:00:39.964538+00:00",
   "national": [
     {
       "title": "50 Anak Terindikasi Terpapar Ekstremisme, Densus 88 Gandeng Pemda DKI",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Eleven dead and 1,770 injured after huge blasts at Serbian explosives factory – live",
+      "summary": "Authorities say they are investigating all possible causes, including ‘sabotage’ Full report from Serbia In pictures: scenes of devastation after the blasts ‘We lost everything’: survivors recount explosions This drone footage shows the aftermath of the explosion in Barič this morning: Serbia’s health ministry said more than 1,000 people have been injured in the blasts at an explosives factory in Barič. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
+      "source": "The Guardian",
+      "published": "2026-12-12T17:34:57+00:00",
+      "image": "https://i.guim.co.uk/img/media/438e6ef45486b8c4206bc4b6f733d6231e04545b/265_0_3327_2661/master/3327.jpg?width=140&quality=85&auto=format&fit=max&s=f5f234bde79ec692018d91d6ac569cd8"
+    },
+    {
       "title": "Belgium's prime minister resigns after failed budget negotiations",
       "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
       "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-12T17:15:24+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg"
-    },
-    {
-      "title": "Eleven dead and 1,770 injured after huge blasts at Serbian explosives factory – live",
-      "summary": "Authorities say they are investigating all possible causes, including ‘sabotage’ Full report from Serbia In pictures: scenes of devastation after the blasts ‘We lost everything’: survivors recount explosions This drone footage shows the aftermath of the explosion in Barič this morning: Serbia’s health ministry said more than 1,000 people have been injured in the blasts at an explosives factory in Barič. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
-      "source": "The Guardian",
-      "published": "2026-12-12T17:15:15+00:00",
-      "image": "https://i.guim.co.uk/img/media/438e6ef45486b8c4206bc4b6f733d6231e04545b/265_0_3327_2661/master/3327.jpg?width=140&quality=85&auto=format&fit=max&s=f5f234bde79ec692018d91d6ac569cd8"
     },
     {
       "title": "Iran shuts down schools, offices as energy shortage bites",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797094937.jpg?resize=1200%2C675"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
