@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-12T02:00:45.064882+00:00",
+  "updated_at": "2026-12-12T02:15:26.697745+00:00",
   "national": [
     {
-      "title": "Bakom: Ekonomi Tak Bisa Sepenuhnya Diserahkan ke Pasar",
-      "summary": "Bakom RI menegaskan peran negara dalam memastikan pasar berfungsi adil. Intervensi diperlukan untuk mencegah oligarki dan menjaga kedaulatan ekonomi nasional.",
-      "url": "https://www.cnnindonesia.com/nasional/20261212074733-20-1437971/bakom-ekonomi-tak-bisa-sepenuhnya-diserahkan-ke-pasar",
+      "title": "Ramzi Digugat ke MK, Ini Respons Dedi Mulyadi",
+      "summary": "Gubernur Jabar Dedi Mulyadi menghormati gugatan warga Cianjur ke MK terkait posisi Wakil Bupati Ramzi yang masih aktif sebagai pembawa acara TV.",
+      "url": "https://www.cnnindonesia.com/nasional/20261212090032-20-1437978/ramzi-digugat-ke-mk-ini-respons-dedi-mulyadi",
       "source": "CNN Indonesia",
-      "published": "2026-12-12T01:29:59+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2025/07/21/fithra-faisal-1753099175958_169.jpeg?w=360&q=90"
+      "published": "2026-12-12T02:07:58+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/10/ramzi-1796886579632_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Sabtu Pagi, Wapres Amran ke Kementan Lalu Terbang ke Makassar-Wamena",
-      "summary": "Wakil Presiden Andi Amran Sulaiman mengunjungi Kementan sebelum terbang ke Makassar. Agenda di Kementan belum jelas, namun Amran memastikan ada acara.",
-      "url": "https://news.detik.com/berita/d-8794612/sabtu-pagi-wapres-amran-ke-kementan-lalu-terbang-ke-makassar-wamena",
+      "title": "Punch, Monyet Pemeluk Boneka Orangutan Mati Usai Sempat Dirawat",
+      "summary": "Bayi monyet Punch, yang terkenal karena kisahnya yang menyentuh, meninggal. Kesedihan melanda banyak orang.",
+      "url": "https://news.detik.com/berita/d-8794636/punch-monyet-pemeluk-boneka-orangutan-mati-usai-sempat-dirawat",
       "source": "Detik",
-      "published": "2026-12-12T01:27:27+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/12/wakil-presiden-andi-amran-sulaiman-1797038827132_169.jpeg?w=360&q=90"
+      "published": "2026-12-12T01:49:03+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/02/24/bayi-monyet-punch-1771913348194_169.jpeg?w=360&q=90"
     },
     {
       "title": "Kejari Pasaman Barat tahan lima tersangka korupsi KUR Bank Mandiri",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Mark Kelly says he is considering presidential run and his wife, Gabby Giffords, ‘gets a say in this’ – US politics live",
-      "summary": "Democratic senator from Arizona has been a staunch critic of Trump’s Iran war and faced ire of Pete Hegseth after telling soldiers to refuse unconstitutional orders Sign up for the Breaking News US email A federal appeals court has blocked Donald Trump ’s administration from punishing Democratic senator Mark Kelly over his remarks urging service members to refuse unlawful orders, finding the move probably violated constitutional free speech protections . The ⁠US court of ⁠appeals for ​the District of Columbia circuit upheld a lower court’s order that barred the US defense department from censuring and ⁠demoting the retired navy captain. Our laws are clear: You can refuse illegal orders. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
+      "title": "US Senate passes short-term measure to avoid government shutdown",
+      "summary": "Bill continuing government operations until March passed Senate by a bipartisan 82-14 vote after House approved it earlier this week The US government narrowly dodged a shutdown on Friday, after the Senate passed a short-term measure that will keep funding flowing for the next three months and hand future spending battles off to the Democrats who will soon take control of Congress. The bill continuing government operations until 19 March passed the Senate by a bipartisan 82-14 vote. The House of Representatives approved the bill on Wednesday, and Donald Trump is expected to quickly sign it. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown",
       "source": "The Guardian",
-      "published": "2026-12-12T01:46:18+00:00",
-      "image": "https://i.guim.co.uk/img/media/152b267de63dc765bfdc82fce9a3a82b732a38c3/331_0_2500_2001/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=0bd16c2518688d432323927215def698"
+      "published": "2026-12-12T02:00:15+00:00",
+      "image": "https://i.guim.co.uk/img/media/713666469202aed2426347c9688c34dbde8b22eb/841_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=0aa74488ebdb1937d63f3719d6066a7d"
     },
     {
       "title": "Harry, Meghan, Altman: What we know about the global passport data exposure",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
