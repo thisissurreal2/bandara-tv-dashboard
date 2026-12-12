@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-12T09:45:26.445534+00:00",
+  "updated_at": "2026-12-12T10:00:43.184281+00:00",
   "national": [
+    {
+      "title": "Sewa Penginapan di Bali, Musisi Rusia Bikin Lab Narkoba Pasta Gel",
+      "summary": "Seorang musisi Rusia ditangkap di Bali karena memproduksi narkotika jenis baru, Alpha-PVP, di apartemen yang disewa di Seminyak, Kuta.",
+      "url": "https://www.cnnindonesia.com/nasional/20261212145305-12-1438066/sewa-penginapan-di-bali-musisi-rusia-bikin-lab-narkoba-pasta-gel",
+      "source": "CNN Indonesia",
+      "published": "2026-12-12T09:55:10+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/12/musisi-asal-rusia-bikin-lab-narkoba-berbentuk-pasta-gel-1797059420048_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Menhub: Truk sumbu tiga angkut BBM-sembako tetap beroperasi di Nataru",
+      "summary": "Menteri Perhubungan Dudy Purwagandhi memastikan truk sumbu tiga atau lebih yang mengangkut bahan bakar minyak (BBM) ...",
+      "url": "https://www.antaranews.com/berita/5917251/menhub-truk-sumbu-tiga-angkut-bbm-sembako-tetap-beroperasi-di-nataru",
+      "source": "ANTARA",
+      "published": "2026-12-12T09:36:25+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/12/C684BD52-36CB-4225-ACB0-CFC228DACF72.jpeg"
+    },
     {
       "title": "HUT Ke-77 Polda Metro, Kapolres Kepulauan Seribu Dampingi 380 Warga Terima Bansos",
       "summary": "Kapolres Kepulauan Seribu AKBP Wikha Ardilestanto dampingi 380 orang warga dalam rangkaian acara bakti sosial peringatan HUT ke-77 Polda Metro Jaya tahun 2026.",
@@ -8,22 +24,6 @@
       "source": "Detik",
       "published": "2026-12-12T09:28:19+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/12/kapolres-kepulauan-seribu-akbp-wikha-ardilestanto-mendampingi-380-orang-warga-dalam-rangkaian-acara-bakti-sosial-peringatan-hu-1797067577448_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Amran Akui Dapat Wejangan dan Masukan dari JK di Gedung MPR",
-      "summary": "Wapres Amran mengaku dapat wejangan berharga dari JK kala bertemu di MPR saat pelantikan Wapres. Amran menghargai masukan JK, namun enggan berbagi detail.",
-      "url": "https://www.cnnindonesia.com/nasional/20261212140749-32-1438047/amran-akui-dapat-wejangan-dan-masukan-dari-jk-di-gedung-mpr",
-      "source": "CNN Indonesia",
-      "published": "2026-12-12T09:25:16+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/12/amran-ziarah-makam-orang-tua-di-bone-usai-dilantik-jadi-wapres-1797055333260_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "DKI alokasi 10 persen kuota LPDP Jakarta untuk studi ke Timur Tengah",
-      "summary": "Pemerintah Provinsi (Pemprov) DKI Jakarta mengalokasikan 10 persen kuota program Beasiswa Jakarta Unggul atau LPDP ...",
-      "url": "https://www.antaranews.com/berita/5917235/dki-alokasi-10-persen-kuota-lpdp-jakarta-untuk-studi-ke-timur-tengah",
-      "source": "ANTARA",
-      "published": "2026-12-12T09:22:10+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/12/105625_1.jpg"
     }
   ],
   "international": [
@@ -32,7 +32,7 @@
       "summary": "‘There is almost no house [in the area] that has not been damaged,’ local official says Ursula von der Leyen, president of the European Commission, said the EU was ready to help after the Serbia blast. Writing on X, she said: Deeply affected by the devastating explosion in Barič this morning. My thoughts are with the victims, their families and all those affected. Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-12T09:33:23+00:00",
+      "published": "2026-12-12T09:36:07+00:00",
       "image": "https://i.guim.co.uk/img/media/40a90be94d466c4c19149b083bc2440b0cc143a9/310_0_4167_3333/master/4167.jpg?width=140&quality=85&auto=format&fit=max&s=7803dd40d25a02a8c8cf5e4241934927"
     },
     {
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6220/live/84d6cd00-f5ed-11f1-8981-cf290249d81b.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
