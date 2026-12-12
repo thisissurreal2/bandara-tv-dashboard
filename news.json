@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-12T03:15:36.819772+00:00",
+  "updated_at": "2026-12-12T03:30:31.975542+00:00",
   "national": [
+    {
+      "title": "Ahmad Luthfi Ucapkan Selamat kepada Amran, Siap Perkuat Sinergi Pangan",
+      "summary": "Ahmad Luthfi ucapkan selamat kepada Andi Amran Sulaiman sebagai Wapres. Ia menegaskan komitmen untuk swasembada pangan dan kolaborasi dengan pemerintah pusat.",
+      "url": "https://news.detik.com/bangun-indonesia/d-8794731/ahmad-luthfi-ucapkan-selamat-kepada-amran-siap-perkuat-sinergi-pangan",
+      "source": "Detik",
+      "published": "2026-12-12T03:29:42+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/12/pemprov-jateng-1797046160091_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Setumpuk Pekerjaan Rumah Wapres Baru Amran",
       "summary": "Direktur Trias Politika Agung Baskoro menjelaskan tanggung jawab wapres baru, termasuk memperkuat eksekutif dan mengatasi penurunan kepercayaan publik.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-12T03:10:10+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/11/presiden-prabowo-pimpin-skp-usai-pelantikan-wapres-1796990273203_169.png?w=360&q=90"
-    },
-    {
-      "title": "Bakom RI Tegaskan Peran Negara Jaga Mekanisme Pasar Bekerja Adil & Sehat",
-      "summary": "Bakom RI menegaskan peran negara dalam jaga mekanisme pasar agar adil dan sehat. Intervensi negara penting untuk cegah oligarki dan menjaga kedaulatan ekonomi.",
-      "url": "https://news.detik.com/berita/d-8794718/bakom-ri-tegaskan-peran-negara-jaga-mekanisme-pasar-bekerja-adil-sehat",
-      "source": "Detik",
-      "published": "2026-12-12T03:08:00+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/12/pelaksana-tugas-plt-deputi-i-bidang-sistem-dan-strategi-komunikasi-bakom-ri-fithra-faisal-hastiadi-1797044697493_169.jpeg?w=360&q=90"
     },
     {
       "title": "Pertama dalam sejarah, Kemenhut buka 70.000 formasi CPNS polhut",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Senate passes short-term spending bill to avert government shutdown – as it happened",
-      "summary": "This live blog is now closed. US Senate passes short-term measure to avoid government shutdown Sign up for the Breaking News US email A federal appeals court has blocked Donald Trump ’s administration from punishing Democratic senator Mark Kelly over his remarks urging service members to refuse unlawful orders, finding the move probably violated constitutional free speech protections . The ⁠US court of ⁠appeals for ​the District of Columbia circuit upheld a lower court’s order that barred the US defense department from censuring and ⁠demoting the retired navy captain. Our laws are clear: You can refuse illegal orders. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
+      "title": "Maryland declares State of Emergency over cyberattacks",
+      "summary": "Maryland Governor Wes Moore declared a state of emergency after cyberattacks shut down government sites across the US.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_maryland-declares-state-of-emergency-cyberattacks-111226?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-12T03:14:14+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797045246.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
+      "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
+      "summary": "Governor Wes Moore declares emergency as state shut down unemployment insurance portal Maryland ’s governor, Wes Moore, declared a state of emergency on Friday in response to a wave of cyber-attacks that have forced multiple states across the US to shut down government websites in the preceding days. Moore, a Democrat, became the first governor to issue an emergency declaration in response to the attacks, clearing the way for Maryland to rapidly implement regulatory changes and deploy state resources to confront the cybersecurity threat. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
       "source": "The Guardian",
-      "published": "2026-12-12T02:59:35+00:00",
-      "image": "https://i.guim.co.uk/img/media/16a8413977cac8d83457d9d79af027f63c217c73/226_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=005fdcee22253f557616170452d5e41c"
+      "published": "2026-12-12T03:13:27+00:00",
+      "image": "https://i.guim.co.uk/img/media/7fa9f0d670721e0a02f94741471ea13e6cf0bad1/1733_54_5897_4718/master/5897.jpg?width=140&quality=85&auto=format&fit=max&s=d1955b0903febf713bde9fe2360d671f"
     },
     {
       "title": "Senate passes funding bill to avert US government shutdown",
@@ -42,14 +50,6 @@
       "source": "BBC",
       "published": "2026-12-12T02:16:56+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg"
-    },
-    {
-      "title": "Ryanair confirms data breach affecting 500,000 customers",
-      "summary": "Irish airline claims no payment details exposed, as other businesses report similar cyberattack incidents.",
-      "url": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-12T02:05:27+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1c9bc88e87e-1797037000.jpg?resize=1920%2C1440"
     }
   ],
   "feed_warnings": []
