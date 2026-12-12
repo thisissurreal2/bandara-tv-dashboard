@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-12T14:30:33.656286+00:00",
+  "updated_at": "2026-12-12T14:45:25.116863+00:00",
   "national": [
+    {
+      "title": "Bandar Narkoba Bad Boy Rekrut Anak Muda Jadi 'Sniper'",
+      "summary": "Faturahman alias Fatur alias Boy Mayer Edward alias Bad Boy, bandar besar narkoba di Kalimantan Timur, disebut merekrut anak-anak muda untuk menjadi 'sniper'.",
+      "url": "https://www.cnnindonesia.com/nasional/20261212200400-12-1438148/bandar-narkoba-bad-boy-rekrut-anak-muda-jadi-sniper",
+      "source": "CNN Indonesia",
+      "published": "2026-12-12T14:35:23+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2015/04/10/2bc765eb-f542-47b9-97c8-b0ff3d85592e_169.jpg?w=360&q=90"
+    },
     {
       "title": "Detik-detik 'Bang Jago' Ngamuk Rusak Mobil di Tengah Macet Jaktim",
       "summary": "Video viral menunjukkan aksi 'Bang Jago' mengamuk di Cililitan, Jakarta Timur, merusak mobil dengan senjata tajam. Perselisihan berujung mediasi.",
@@ -10,23 +18,23 @@
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/12/tangkapan-layar-video-viral-bang-jago-rusak-mobil-di-cililitan-jakarta-timur-1797064356578_169.png?w=360&q=90"
     },
     {
-      "title": "Amran Jadi Wapres, Bobby Berharap Sumut Makin Diperhatikan",
-      "summary": "Gubernur Sumut Bobby Nasution merespons terpilihnya Andi Amran Sulaiman sebagai Wakil Presiden RI menggantikan Gibran Rakabuming Raka.",
-      "url": "https://www.cnnindonesia.com/nasional/20261212204451-20-1438152/amran-jadi-wapres-bobby-berharap-sumut-makin-diperhatikan",
-      "source": "CNN Indonesia",
-      "published": "2026-12-12T14:10:27+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/08/gubernur-sumatera-utara-bobby-nasution-1796696582875_169.png?w=360&q=90"
-    },
-    {
       "title": "Janice Tjen taklukkan Sawangkaew dalam laga ekshibisi di Jakarta",
       "summary": "Petenis putri Indonesia Janice Tjen memenangi pertandingan ekshibisi melawan petenis Thailand Mananchaya Sawangkaew ...",
       "url": "https://www.antaranews.com/berita/5917507/janice-tjen-taklukkan-sawangkaew-dalam-laga-ekshibisi-di-jakarta",
       "source": "ANTARA",
       "published": "2026-12-12T13:30:35+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/12/IMG_7372.jpeg"
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/12/IMG_7372-1.jpg"
     }
   ],
   "international": [
+    {
+      "title": "Eleven dead and 1,600 injured after huge blasts at Serbian explosives factory – live",
+      "summary": "Authorities say they are investigating all possible causes, including ‘sabotage’ Full report from Serbia This drone footage shows the aftermath of the explosion in Barič this morning: Serbia’s health ministry said more than 1,000 people have been injured in the blasts at an explosives factory in Barič. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
+      "source": "The Guardian",
+      "published": "2026-12-12T14:33:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/438e6ef45486b8c4206bc4b6f733d6231e04545b/265_0_3327_2661/master/3327.jpg?width=140&quality=85&auto=format&fit=max&s=f5f234bde79ec692018d91d6ac569cd8"
+    },
     {
       "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
       "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
@@ -34,14 +42,6 @@
       "source": "BBC",
       "published": "2026-12-12T14:21:38+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg"
-    },
-    {
-      "title": "Huge blast at Serbian explosives factory kills at least 11 people",
-      "summary": "More than 1,600 injured after explosion rips through homes in industrial area near Belgrade Europe live – latest updates A powerful blast at a Serbian explosives factory has killed at least 11 people and injured more than 1,600 , ripping through homes in an industrial area near Belgrade. The explosion occurred at about 3am local time at the Prva Iskra defence industry factory that produced TNT and other high explosives in Barič, a town with a population of about 6,600. The explosion could be heard for several kilometres, lighting up the sky and triggering several smaller explosions. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
-      "source": "The Guardian",
-      "published": "2026-12-12T14:17:52+00:00",
-      "image": "https://i.guim.co.uk/img/media/094f5bc9fcf490e9be907df8d0d584a68594c5c9/836_0_4164_3333/master/4164.jpg?width=140&quality=85&auto=format&fit=max&s=c85702d46220357eb900f79406a90d8d"
     },
     {
       "title": "UK downplays China’s suggestions of new military ties: What that means",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2025/08/13249940-1755931504.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
