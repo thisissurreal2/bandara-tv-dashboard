@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T13:45:27.965119+00:00",
+  "updated_at": "2026-12-12T14:00:40.712315+00:00",
   "national": [
     {
       "title": "FOTO: Masjid Kuno Lempur Mudik Jadi Cagar Budaya",
@@ -23,10 +23,18 @@
       "url": "https://www.antaranews.com/berita/5917471/kemenperin-fasilitasi-restrukturisasi-mesin-agro-pacu-daya-saing",
       "source": "ANTARA",
       "published": "2026-12-12T12:55:21+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/12/2-27.jpg"
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/12/2-27_1.jpg"
     }
   ],
   "international": [
+    {
+      "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+      "summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
+      "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-12T13:56:31+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b316/live/1c2f5120-f622-11f1-a177-cdd300155b36.jpg"
+    },
     {
       "title": "‘Sense of betrayal’ for some Sikhs as Canada seeks to improve India ties",
       "summary": "Indo-Canadians in Surrey renew debate over the security and the safety of people who criticise the Indian government.",
@@ -42,18 +50,10 @@
       "source": "The Guardian",
       "published": "2026-12-12T13:34:43+00:00",
       "image": "https://i.guim.co.uk/img/media/438e6ef45486b8c4206bc4b6f733d6231e04545b/265_0_3327_2661/master/3327.jpg?width=140&quality=85&auto=format&fit=max&s=f5f234bde79ec692018d91d6ac569cd8"
-    },
-    {
-      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-      "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
-      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-12T12:44:39+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2707/live/b8e27460-f619-11f1-86ec-f5133ef2b269.jpg"
     }
   ],
   "feed_warnings": [
-    "Detik: URLError",
+    "Detik: TimeoutError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
