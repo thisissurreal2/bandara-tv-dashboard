@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-12T21:30:33.264907+00:00",
+  "updated_at": "2026-12-12T21:45:29.230139+00:00",
   "national": [
     {
-      "title": "Ethel Caterham, Orang Tertua di Dunia Meninggal pada Usia 117 Tahun",
-      "summary": "Ethel Caterham, wanita tertua di dunia, meninggal pada usia 117 tahun 111 hari. Ia adalah orang terakhir yang lahir di dekade 1900-an.",
-      "url": "https://news.detik.com/internasional/d-8795644/ethel-caterham-orang-tertua-di-dunia-meninggal-pada-usia-117-tahun",
+      "title": "Trump Akan Jamu Xi Jinping Makan Malam di Akhir KTT G20 Miami",
+      "summary": "Presiden Trump akan jamuan makan malam dengan Xi Jinping di Miami di akhir KTT G20.",
+      "url": "https://news.detik.com/internasional/d-8795650/trump-akan-jamu-xi-jinping-makan-malam-di-akhir-ktt-g20-miami",
       "source": "Detik",
-      "published": "2026-12-12T21:02:13+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2022/08/29/ilustrasi-karangan-bunga-di-makam-orang-meninggal-1_169.jpeg?w=360&q=90"
+      "published": "2026-12-12T21:36:32+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/18/trump-menyapa-xi-jinping-yang-menyambutnya-langsung-di-bandara-shenzhen-china-1794994779910_169.jpeg?w=360&q=90"
     },
     {
       "title": "50 Anak Terindikasi Terpapar Ekstremisme, Densus 88 Gandeng Pemda DKI",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "‘Our victory and their defeat,’ Catalan separatist leader upon return",
-      "summary": "Hundreds of people welcomed former Catalan President Carles Puigdemont following his return to Spain.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/our-victory-and-their-defeat-catalan-separatist-leader-upon-return?traffic_source=rss",
+      "title": "Belgrade rallies to help victims of deadly factory explosions",
+      "summary": "Residents across Belgrade are donating blood and organising emergency supplies after a series of explosions.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/belgrade-rallies-to-help-victims-of-deadly-factory-explosions?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-12T21:24:37+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797110665.jpg?resize=1323%2C1080&quality=80"
+      "published": "2026-12-12T21:38:38+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-12-at-21.34.29-1797111383.png?resize=1200%2C675"
     },
     {
       "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
@@ -52,9 +52,5 @@
       "image": "https://i.guim.co.uk/img/media/9af550fc5cb01bb1d5d3def43295e1ff45902af1/213_0_2563_2051/master/2563.jpg?width=140&quality=85&auto=format&fit=max&s=bbfc77172dc2dc93126ddbdac59a4774"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
