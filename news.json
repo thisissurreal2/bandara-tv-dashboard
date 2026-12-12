@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T22:45:24.978644+00:00",
+  "updated_at": "2026-12-12T23:00:44.364135+00:00",
   "national": [
     {
       "title": "Pelaku Penembakan di Masjid Milwaukee AS Pakai Rompi Berlogo Swastika",
@@ -10,20 +10,20 @@
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/13/usa-shootingmilwaukee-1797110355464_169.jpeg?w=360&q=90"
     },
     {
+      "title": "PSG menangi Derby de Paris kontra Paris FC 2-0",
+      "summary": "Paris Saint-Germain (PSG) memenangi Derby de Paris setelah menaklukkan Paris FC dengan skor 2-0 pada pekan ke-14 Liga ...",
+      "url": "https://www.antaranews.com/berita/5917691/psg-menangi-derby-de-paris-kontra-paris-fc-2-0",
+      "source": "ANTARA",
+      "published": "2026-12-12T18:34:43+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/13/image-2026-12-13T012542.415.jpg"
+    },
+    {
       "title": "50 Anak Terindikasi Terpapar Ekstremisme, Densus 88 Gandeng Pemda DKI",
       "summary": "Densus 88 Antiteror Polri mengungkap 50 anak di Jakarta terindikasi terpapar paham ekstremisme kekerasan berbasis campuran (COVE).",
       "url": "https://www.cnnindonesia.com/nasional/20261212191351-12-1438143/50-anak-terindikasi-terpapar-ekstremisme-densus-88-gandeng-pemda-dki",
       "source": "CNN Indonesia",
       "published": "2026-12-12T16:50:29+00:00",
       "image": "https://akcdn.detik.net.id/visual/2024/08/01/densus-88-antiteror-mabes-polri-menangkap-tiga-orang-terduga-teroris-di-kota-batu-4_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Menhub sebut potensi pergerakan 20,95 juta orang puncak mudik Nataru",
-      "summary": "Menteri Perhubungan (Menhub) Dudy Purwagandhi menyebut puncak keberangkatan mudik angkutan Natal dan Tahun Baru ...",
-      "url": "https://ramadhan.antaranews.com/berita/5917535/menhub-sebut-potensi-pergerakan-2095-juta-orang-puncak-mudik-nataru",
-      "source": "ANTARA",
-      "published": "2026-12-12T13:46:10+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/12/D1272B1C-6407-4CFD-8CEC-EB6D483D322D.jpeg"
     }
   ],
   "international": [
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3991/live/2af04c00-f64a-11f1-a177-cdd300155b36.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
