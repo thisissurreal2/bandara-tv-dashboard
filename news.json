@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-12T19:45:28.908078+00:00",
+  "updated_at": "2026-12-12T20:00:28.288909+00:00",
   "national": [
+    {
+      "title": "Pengakuan Sopir Trans Jogja yang Tabrak 7 Kendaraan di Bantul",
+      "summary": "Polisi menyelidiki kecelakaan beruntun di Bantul yang melibatkan bus Trans Jogja. Ini pengakuan sopir.",
+      "url": "https://news.detik.com/berita/d-8795633/pengakuan-sopir-trans-jogja-yang-tabrak-7-kendaraan-di-bantul",
+      "source": "Detik",
+      "published": "2026-12-12T19:47:16+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/12/trans-jogja-1797073841154_169.jpeg?w=360&q=90"
+    },
     {
       "title": "50 Anak Terindikasi Terpapar Ekstremisme, Densus 88 Gandeng Pemda DKI",
       "summary": "Densus 88 Antiteror Polri mengungkap 50 anak di Jakarta terindikasi terpapar paham ekstremisme kekerasan berbasis campuran (COVE).",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-12T16:50:29+00:00",
       "image": "https://akcdn.detik.net.id/visual/2024/08/01/densus-88-antiteror-mabes-polri-menangkap-tiga-orang-terduga-teroris-di-kota-batu-4_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Bertambah, Tersangka Kerusuhan di Papua Jadi 14 Orang",
-      "summary": "Polda Papua menetapkan 14 tersangka kerusuhan 2 Desember. Penahanan telah dilakukan terhadap semua tersangka.",
-      "url": "https://news.detik.com/berita/d-8795627/bertambah-tersangka-kerusuhan-di-papua-jadi-14-orang",
-      "source": "Detik",
-      "published": "2026-12-12T16:45:23+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/10/polda-papua-dan-jajaran-melakukan-olah-tkp-kerusuhan-yang-terjadi-pada-2-desember-2026-1796895498593_169.jpeg?w=360&q=90"
     },
     {
       "title": "Janice Tjen taklukkan Sawangkaew dalam laga ekshibisi di Jakarta",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Paris protesters demand French news channel CNews be taken off air",
+      "summary": "Thousands have protested in Paris, calling on France's media regulator to revoke CNews's broadcasting licence.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/paris-protesters-demand-french-news-channel-cnews-be-taken-off-air?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-12T19:40:31+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-12-at-19.36.50-1797104315.png?resize=1200%2C675"
+    },
+    {
       "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
       "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
       "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-12T19:36:43+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b761/live/43d8cad0-f64a-11f1-a11e-7d1d67700488.jpg"
-    },
-    {
-      "title": "Who should be responsible for ISIL-linked detainees?",
-      "summary": "US wants countries to repatriate their citizens from Syria and Iraq.",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/12/who-should-be-responsible-for-isil-linked-detainees?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-12T19:31:28+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1d9c2d6d-1797102637.jpg?resize=1920%2C1440"
     },
     {
       "title": "JD Vance to urge executives to expand profit-sharing amid AI boom to avert ‘revolution’",
@@ -52,9 +52,5 @@
       "image": "https://i.guim.co.uk/img/media/5de22e5f748510a17090372b8fb2169e43ec9dc1/0_0_2530_2024/master/2530.jpg?width=140&quality=85&auto=format&fit=max&s=b8eafe9d63fe7a3b9c34a48a9763445f"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
