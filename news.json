@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-12T23:00:44.364135+00:00",
+  "updated_at": "2026-12-12T23:15:30.778878+00:00",
   "national": [
     {
-      "title": "Pelaku Penembakan di Masjid Milwaukee AS Pakai Rompi Berlogo Swastika",
-      "summary": "Seorang pria bersenjata menyerang masjid di Milwaukee, menewaskan satu orang dan melukai lainnya. Pelaku memakai rompi antipeluru dengan logo swastika.",
-      "url": "https://news.detik.com/internasional/d-8795662/pelaku-penembakan-di-masjid-milwaukee-as-pakai-rompi-berlogo-swastika",
+      "title": "Akhir Kisah Monyet Punch yang Memikat Hati Dunia",
+      "summary": "Kisah sedih Punch, monyet makaka Jepang yang viral karena ditelantarkan induknya. Usai berjuang, Punch tiada, meninggalkan kenangan mendalam bagi penggemarnya.",
+      "url": "https://news.detik.com/internasional/d-8795666/akhir-kisah-monyet-punch-yang-memikat-hati-dunia",
       "source": "Detik",
-      "published": "2026-12-12T22:34:27+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/13/usa-shootingmilwaukee-1797110355464_169.jpeg?w=360&q=90"
+      "published": "2026-12-12T23:01:05+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/02/19/bayi-monyet-bernama-punch-menjadi-viral-setelah-video-dan-fotonya-menentang-boneka-orangutan-memikat-hati-orang-orang-di-selur-1771487619639_169.jpeg?w=360&q=90"
     },
     {
-      "title": "PSG menangi Derby de Paris kontra Paris FC 2-0",
-      "summary": "Paris Saint-Germain (PSG) memenangi Derby de Paris setelah menaklukkan Paris FC dengan skor 2-0 pada pekan ke-14 Liga ...",
-      "url": "https://www.antaranews.com/berita/5917691/psg-menangi-derby-de-paris-kontra-paris-fc-2-0",
+      "title": "Drama enam gol warnai laga Manchester City vs Chelsea",
+      "summary": "Drama enam gol mewarnai laga sengit antara Manchester City menghadapi Chelsea yang berakhir imbang 3-3 pada pekan ke-15 ...",
+      "url": "https://www.antaranews.com/berita/5917715/drama-enam-gol-warnai-laga-manchester-city-vs-chelsea",
       "source": "ANTARA",
-      "published": "2026-12-12T18:34:43+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/13/image-2026-12-13T012542.415.jpg"
+      "published": "2026-12-12T20:48:53+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/13/image-2026-12-13T033815.010.jpg"
     },
     {
       "title": "50 Anak Terindikasi Terpapar Ekstremisme, Densus 88 Gandeng Pemda DKI",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3991/live/2af04c00-f64a-11f1-a177-cdd300155b36.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
