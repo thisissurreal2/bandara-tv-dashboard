@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-12T14:00:40.712315+00:00",
+  "updated_at": "2026-12-12T14:15:28.166191+00:00",
   "national": [
     {
-      "title": "FOTO: Masjid Kuno Lempur Mudik Jadi Cagar Budaya",
-      "summary": "Masjid Kuno Lempur Mudik berada di kawasan adat Lekuk Lima Puluh Tumbi Lempur, Jambi, telah ditetapkan berstatus cagar budaya.",
-      "url": "https://www.cnnindonesia.com/nasional/20261212182706-22-1438131/foto-masjid-kuno-lempur-mudik-jadi-cagar-budaya",
+      "title": "Amran Jadi Wapres, Bobby Berharap Sumut Makin Diperhatikan",
+      "summary": "Gubernur Sumut Bobby Nasution merespons terpilihnya Andi Amran Sulaiman sebagai Wakil Presiden RI menggantikan Gibran Rakabuming Raka.",
+      "url": "https://www.cnnindonesia.com/nasional/20261212204451-20-1438152/amran-jadi-wapres-bobby-berharap-sumut-makin-diperhatikan",
       "source": "CNN Indonesia",
-      "published": "2026-12-12T13:40:38+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/12/masjid-kuno-lempur-mudik-jadi-cagar-budaya-1797074691899_169.jpeg?w=360&q=90"
+      "published": "2026-12-12T14:10:27+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/08/gubernur-sumatera-utara-bobby-nasution-1796696582875_169.png?w=360&q=90"
     },
     {
       "title": "Ledakan Dahsyat di Pabrik Bahan Peledak Serbia, 700 Orang Terluka",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Eleven dead and 1,600 injured after huge blasts at Serbian explosives factory – live",
+      "summary": "Authorities say they are investigating all possible causes, including ‘sabotage’ Full report from Serbia This drone footage shows the aftermath of the explosion in Barič this morning: Serbia’s health ministry said more than 1,000 people have been injured in the blasts at an explosives factory in Barič. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
+      "source": "The Guardian",
+      "published": "2026-12-12T14:01:16+00:00",
+      "image": "https://i.guim.co.uk/img/media/438e6ef45486b8c4206bc4b6f733d6231e04545b/265_0_3327_2661/master/3327.jpg?width=140&quality=85&auto=format&fit=max&s=f5f234bde79ec692018d91d6ac569cd8"
+    },
+    {
       "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
       "summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
       "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
@@ -36,24 +44,16 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b316/live/1c2f5120-f622-11f1-a177-cdd300155b36.jpg"
     },
     {
-      "title": "‘Sense of betrayal’ for some Sikhs as Canada seeks to improve India ties",
-      "summary": "Indo-Canadians in Surrey renew debate over the security and the safety of people who criticise the Indian government.",
-      "url": "https://www.aljazeera.com/economy/2026/12/12/sense-of-betrayal-for-some-sikhs-as-canada-seeks-to-improve-india-ties?traffic_source=rss",
+      "title": "Palestinian triathlete Abdelrahman Tantish sets sights on 2028 Olympics",
+      "summary": "'I don't want to be famous; I just want to be an Olympian,' Abdelrahman Tantish, from Gaza, tells Al Jazeera.",
+      "url": "https://www.aljazeera.com/sports/2026/12/12/palestinian-triathlete-abdelrahman-tantish?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-12T13:42:38+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Al-Jazeera-Carney-Modi-7-1797018031.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Eleven dead and 1,600 injured after huge blasts at Serbian explosives factory – live",
-      "summary": "Authorities say they are investigating all possible causes, including ‘sabotage’ Full report from Serbia This drone footage shows the aftermath of the explosion in Barič this morning: Serbia’s health ministry said more than 1,000 people have been injured in the blasts at an explosives factory in Barič. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
-      "source": "The Guardian",
-      "published": "2026-12-12T13:34:43+00:00",
-      "image": "https://i.guim.co.uk/img/media/438e6ef45486b8c4206bc4b6f733d6231e04545b/265_0_3327_2661/master/3327.jpg?width=140&quality=85&auto=format&fit=max&s=f5f234bde79ec692018d91d6ac569cd8"
+      "published": "2026-12-12T13:25:42+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Abelrahman-Tantish-Palestinian-triathlete-2-1797081061.jpg?resize=1800%2C1075"
     }
   ],
   "feed_warnings": [
-    "Detik: TimeoutError",
+    "Detik: URLError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
