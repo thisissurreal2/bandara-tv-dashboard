@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T20:15:26.011162+00:00",
+  "updated_at": "2026-12-12T20:30:31.963362+00:00",
   "national": [
     {
       "title": "Pengakuan Sopir Trans Jogja yang Tabrak 7 Kendaraan di Bantul",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Paris protesters demand French news channel CNews be taken off air",
-      "summary": "Thousands have protested in Paris, calling on France's media regulator to revoke CNews's broadcasting licence.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/paris-protesters-demand-french-news-channel-cnews-be-taken-off-air?traffic_source=rss",
+      "title": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
+      "summary": "US president reportedly questions Ukrainian president’s commitment to ending war Russia is waging in his country Donald Trump’s turbulent relationship with Volodymyr ⁠Zelenskyy has again hit trouble, with the US president reportedly raising his voice at his Ukrainian counterpart and questioning whether he was committed to ending the war being waged by Russia in his country. In a tense 50-minute phone call, reported by the Financial Times, Trump pressed Zelenskyy to “go to Moscow” to strike a deal with Vladimir Putin, the Russian president who instigated the attempted, ongoing invasion of Ukraine in 2022. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia",
+      "source": "The Guardian",
+      "published": "2026-12-12T20:15:54+00:00",
+      "image": "https://i.guim.co.uk/img/media/9af550fc5cb01bb1d5d3def43295e1ff45902af1/213_0_2563_2051/master/2563.jpg?width=140&quality=85&auto=format&fit=max&s=bbfc77172dc2dc93126ddbdac59a4774"
+    },
+    {
+      "title": "Why is Trump ramping up pressure on Cuba – and where does Turkiye fit in?",
+      "summary": "Trump’s push for regime change in Cuba revives a longstanding confrontation, with Turkiye as a potential mediator.",
+      "url": "https://www.aljazeera.com/news/2026/12/12/why-is-trump-ramping-up-pressure-on-cuba-and-where-does-turkiye-fit?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-12T19:40:31+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-12-at-19.36.50-1797104315.png?resize=1200%2C675"
+      "published": "2026-12-12T20:08:25+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6af48e21aa3a3-1794412065.jpg?resize=1920%2C1440"
     },
     {
       "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
@@ -42,14 +50,6 @@
       "source": "BBC",
       "published": "2026-12-12T19:36:43+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b761/live/43d8cad0-f64a-11f1-a11e-7d1d67700488.jpg"
-    },
-    {
-      "title": "JD Vance to urge executives to expand profit-sharing amid AI boom to avert ‘revolution’",
-      "summary": "In prepared remarks for Business Roundtable, US vice-president further embraces rhetoric of economic populism JD Vance is expected to call on corporate executives Saturday to ensure workers benefit financially from advances in artificial intelligence ( AI ), warning that widening economic inequality could trigger a “revolution” in the US, as part of his latest swerve towards populist messaging. According to prepared remarks obtained by Axios , the US vice-president will address the Business Roundtable (BRT) and outline how AI could generate substantial economic growth. He will caution, however, that increased productivity without corresponding wage growth could put the country at risk of an uprising, the outlet reported. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/12/jd-vance-ai-worker-benefits",
-      "source": "The Guardian",
-      "published": "2026-12-12T19:12:24+00:00",
-      "image": "https://i.guim.co.uk/img/media/5de22e5f748510a17090372b8fb2169e43ec9dc1/0_0_2530_2024/master/2530.jpg?width=140&quality=85&auto=format&fit=max&s=b8eafe9d63fe7a3b9c34a48a9763445f"
     }
   ],
   "feed_warnings": [
