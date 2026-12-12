@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T18:45:28.849811+00:00",
+  "updated_at": "2026-12-12T19:00:46.187876+00:00",
   "national": [
     {
       "title": "50 Anak Terindikasi Terpapar Ekstremisme, Densus 88 Gandeng Pemda DKI",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Belgian government resigns after failure to agree cost-cutting budget",
+      "summary": "Political crisis deepens as Bart De Wever’s five-party coalition fails to reach austerity savings deal The Belgian prime minister, Bart De Wever, has resigned and expressed “profound” disappointment after his five-party coalition government failed to agree a cost-cutting budget after months of negotiations. Despite earlier setting an end-of-year deadline for a deal, the Flemish conservative handed in his government’s resignation to King Philippe of Belgium in an audience at the royal palace in Brussels. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget",
+      "source": "The Guardian",
+      "published": "2026-12-12T18:38:29+00:00",
+      "image": "https://i.guim.co.uk/img/media/cb5e4118b7fcb26a793221cf70d2632005ef2d8d/318_14_2833_2266/master/2833.jpg?width=140&quality=85&auto=format&fit=max&s=c7cee01a8dfc26e47cba9cfb52d5b562"
+    },
+    {
       "title": "Senate passes funding bill to avert US government shutdown",
       "summary": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\".",
       "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
@@ -42,14 +50,6 @@
       "source": "Al Jazeera",
       "published": "2026-12-12T18:12:54+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-10-12T053240Z_1494683600_RC2RZNAPD7LP_RTRMADP_3_BRITAIN-ENERGY-NUCLEARPOWER-1797092657.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Belgian government resigns after failure to agree cost-cutting budget",
-      "summary": "Political crisis deepens as Bart De Wever’s five-party coalition fails to reach austerity savings deal The Belgian prime minister, Bart De Wever, has resigned after his five-party coalition government failed to agree a cost-cutting budget following months of negotiations. Despite earlier setting an end-of-year deadline for a deal, the Flemish conservative handed in his government’s resignation to King Philippe of Belgium in an audience at the royal palace in Brussels. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget",
-      "source": "The Guardian",
-      "published": "2026-12-12T18:07:17+00:00",
-      "image": "https://i.guim.co.uk/img/media/cb5e4118b7fcb26a793221cf70d2632005ef2d8d/318_14_2833_2266/master/2833.jpg?width=140&quality=85&auto=format&fit=max&s=c7cee01a8dfc26e47cba9cfb52d5b562"
     }
   ],
   "feed_warnings": []
