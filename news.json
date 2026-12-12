@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-12T00:30:33.865491+00:00",
+  "updated_at": "2026-12-12T00:45:28.677117+00:00",
   "national": [
+    {
+      "title": "Fakta-fakta Amran Sulaiman Terpilih Jadi Wapres",
+      "summary": "Andi Amran Sulaiman resmi terpilih sebagai Wakil Presiden (Wapres) pendamping Presiden Prabowo Subianto untuk sisa masa jabatan 2024-2029.",
+      "url": "https://www.cnnindonesia.com/nasional/20261212072758-32-1437970/fakta-fakta-amran-sulaiman-terpilih-jadi-wapres",
+      "source": "CNN Indonesia",
+      "published": "2026-12-12T00:40:01+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/11/presiden-prabowo-pimpin-skp-usai-pelantikan-wapres-1796993637474_169.png?w=360&q=90"
+    },
     {
       "title": "Kapal Nelayan Tenggelam di Pantai Brasil, 15 Orang Masih Hilang",
       "summary": "Sebuah kapal nelayan tenggelam di lepas pantai Brasil. 10 orang selamat, 15 masih hilang. Angkatan Laut Brasil melakukan pencarian dan penyelidikan.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-12T00:13:02+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2022/05/02/ilustrasi-orang-tenggelam-1_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Andi Amran Sulaiman, Wapres Ketiga RI dari Sulawesi Selatan",
-      "summary": "MPR resmi menetapkan Andi Amran Sulaiman sebagai Wakil Presiden 2024-2029. Ia sosok wapres RI ketiga berasal dari Sulsel.",
-      "url": "https://www.cnnindonesia.com/nasional/20261211181759-32-1437844/andi-amran-sulaiman-wapres-ketiga-ri-dari-sulawesi-selatan",
-      "source": "CNN Indonesia",
-      "published": "2026-12-11T23:50:03+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/11/pelantikan-wapres-baru-andi-amran-sulaiman-1796987438846_169.jpeg?w=360&q=90"
     },
     {
       "title": "Jelang hadapi Chelsea, Maresca enggan ungkap alasan kepergiannya",
@@ -32,25 +32,29 @@
       "summary": "Senate takes key step towards passing bill, with final vote expected later today; Trump says Russian president agreed to ‘holiday ceasefire’ in war with Ukraine Sign up for the Breaking News US email A federal appeals court has blocked Donald Trump ’s administration from punishing Democratic senator Mark Kelly over his remarks urging service members to refuse unlawful orders, finding the move probably violated constitutional free speech protections . The ⁠US court of ⁠appeals for ​the District of Columbia circuit upheld a lower court’s order that barred the US defense department from censuring and ⁠demoting the retired navy captain. Our laws are clear: You can refuse illegal orders. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-12T00:15:06+00:00",
+      "published": "2026-12-12T00:34:15+00:00",
       "image": "https://i.guim.co.uk/img/media/799becb610bfadfac7aa385b024cd612648bc3a7/503_0_5010_4010/master/5010.jpg?width=140&quality=85&auto=format&fit=max&s=66baa3398af86ccc3b2ad118ff089bc0"
     },
     {
-      "title": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates",
-      "summary": "Houthi ballistic missiles are downed near Riyadh while fighting rises in Yemen and pressure tightens on besieged Taiz.",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss",
+      "title": "Police: Milwaukee shooting a ‘targeted attack on Muslim community’",
+      "summary": "A gunman killed one person at a mosque in Milwaukee in what police described as a targeted attack on Muslims.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-12T00:00:00+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T091652Z_984486472_RC264PACWLOF_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN-1797026434.jpg?resize=1920%2C1440"
+      "published": "2026-12-12T00:12:08+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-thumb-milwaukee-1112-clip_-1797034281.png?resize=1920%2C1080&quality=80"
     },
     {
-      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-      "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
-      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-11T22:21:56+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7e4/live/56e2c9a0-f578-11f1-bfbb-f7af3aca34ba.jpg"
+      "published": "2026-12-11T23:53:09+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
