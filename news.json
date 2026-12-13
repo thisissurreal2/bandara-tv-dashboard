@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-13T09:15:27.256221+00:00",
+  "updated_at": "2026-12-13T09:30:37.877000+00:00",
   "national": [
     {
-      "title": "Geger Mayat Wanita Ditemukan dalam Kabin Truk Kontainer di Cilincing Jakut",
-      "summary": "Mayat wanita berinisial NN ditemukan di kabin truk kontainer di Cilincing, Jakarta Utara. Diduga meninggal karena sakit, tanpa tanda penganiayaan.",
-      "url": "https://news.detik.com/berita/d-8796271/geger-mayat-wanita-ditemukan-dalam-kabin-truk-kontainer-di-cilincing-jakut",
+      "title": "3 Ayah di Pekanbaru Dapat Hadiah Umrah, 1.734 Pasangan Pecahkan Rekor",
+      "summary": "Pemko Pekanbaru menghargai tiga ayah luar biasa dengan hadiah umrah. Peringatan Hari Ayah ini dorong peran ayah dalam pendidikan anak dan keluarga.",
+      "url": "https://news.detik.com/berita/d-8796316/3-ayah-di-pekanbaru-dapat-hadiah-umrah-1-734-pasangan-pecahkan-rekor",
       "source": "Detik",
-      "published": "2026-12-13T08:56:16+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2018/01/15/7ff9ba66-19aa-406d-afc7-3a151bdb1158_169.jpeg?w=360&q=90"
+      "published": "2026-12-13T09:24:02+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/13/pemko-pekanbaru-1797153823827_169.jpeg?w=360&q=90"
     },
     {
       "title": "Ramzi Masih Jadi Host TV, Pakar Soroti Aktivitas Ngonten Dedi Mulyadi",
@@ -18,15 +18,23 @@
       "image": "https://akcdn.detik.net.id/visual/2026/12/13/wakil-bupati-cianjur-ramzi-dan-gubernur-jawa-barat-dedi-mulyadi-1797148291024_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Wamena bersiap sambut kunjungan perdana Wapres Amran",
-      "summary": "Pemerintah Kabupaten Jayawijaya, Papua Pegunungan, mematangkan persiapan kunjungan kerja Wakil Presiden Andi Amran ...",
-      "url": "https://www.antaranews.com/berita/5918239/wamena-bersiap-sambut-kunjungan-perdana-wapres-amran",
+      "title": "Polisi kedepankan pendekatan persuasif dalam kawal aksi massa Papua",
+      "summary": "Polsek Metro Menteng tetap mengedepankan pendekatan persuasif dalam mengawal aksi unjuk rasa massa Papua di sekitar ...",
+      "url": "https://www.antaranews.com/berita/5918255/polisi-kedepankan-pendekatan-persuasif-dalam-kawal-aksi-massa-papua",
       "source": "ANTARA",
-      "published": "2026-12-13T08:28:30+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/13/WhatsApp-Image-2026-12-13-at-13.42.38.jpeg"
+      "published": "2026-12-13T08:46:25+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/13/1000940619.jpg"
     }
   ],
   "international": [
+    {
+      "title": "Teen female driver targeting Formula 1 history",
+      "summary": "The road to F1 starts in junior racing series, that’s where a new generation of women racers look to breakthrough.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/teen-female-driver-targeting-formula-1-history?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-13T09:14:02+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797153228.jpg?resize=1920%2C1080&quality=80"
+    },
     {
       "title": "UK and Denmark exploring youth mobility scheme to get round exclusion from EU deal",
       "summary": "Young Britons face restrictions on studying in Denmark unless separate agreement is reached Plans to allow British and Danish young people to travel, work or study in each other’s countries are to be discussed at talks between the UK and Denmark after the Scandinavian state was omitted from Andy Burnham’s recent reset with the EU . Under the current deal young Danes cannot come to the UK when the new youth experience scheme (YES) comes into force because of a special opt-out obtained by Denmark after the Maastricht treaty in 1992. Continue reading...",
@@ -34,14 +42,6 @@
       "source": "The Guardian",
       "published": "2026-12-13T08:40:09+00:00",
       "image": "https://i.guim.co.uk/img/media/176146f4d443c492b86e041067380be588dd0528/1025_41_4816_3853/master/4816.jpg?width=140&quality=85&auto=format&fit=max&s=abd57648c2fcee583ee5ee54678a404a"
-    },
-    {
-      "title": "US’s Vance tells CEOs that ‘era of globalism is over’",
-      "summary": "US vice president urges CEOs to share prosperity with workers, warns that economic inequality will lead to socialism.",
-      "url": "https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-13T08:24:53+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26346817997174-1797142108.jpg?resize=1920%2C1440"
     },
     {
       "title": "What we know about the deadly Serbia factory blast",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a655/live/968e8880-f6ab-11f1-825e-613b42714aa6.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
