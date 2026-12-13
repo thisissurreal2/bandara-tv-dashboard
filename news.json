@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-13T04:15:28.002227+00:00",
+  "updated_at": "2026-12-13T04:30:32.282953+00:00",
   "national": [
+    {
+      "title": "Trump soal Penembakan di Masjid Milwaukee AS: Mengerikan!",
+      "summary": "Penembakan fatal di Islamic Dawah Center, Milwaukee, menewaskan satu orang. Trump sebut peristiwa tersebut mengerikan dan puji keberanian petugas keamanan.",
+      "url": "https://news.detik.com/internasional/d-8795910/trump-soal-penembakan-di-masjid-milwaukee-as-mengerikan",
+      "source": "Detik",
+      "published": "2026-12-13T04:03:39+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/21/presiden-as-donald-trump-1795229365310_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Ditugaskan Prabowo, Wapres Amran Kunjungi Papua Hari Ini",
       "summary": "Wapres Andi Amran Sulaiman kunjungi Papua untuk meninjau kondisi masyarakat atas perintah Presiden Prabowo. Fokus pada pembangunan dan kesejahteraan masyarakat.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-13T03:55:00+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/12/sidang-kabinet-paripurna-di-istana-negara-1797051490233_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Atasi Macet Sawangan 'Kubro', Jalan Enggram Depok Bakal Dibuka Besok",
-      "summary": "Pemkot Depok akan membuka Jalan Enggram dan Jalan Pemuda untuk mengatasi kemacetan. Layanan BisKita Trans Depok juga diluncurkan.",
-      "url": "https://news.detik.com/berita/d-8795894/atasi-macet-sawangan-kubro-jalan-enggram-depok-bakal-dibuka-besok",
-      "source": "Detik",
-      "published": "2026-12-13T03:46:23+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2024/09/28/potret-macet-horor-di-sawangan-depok-6_169.jpeg?w=360&q=90"
     },
     {
       "title": "Wapres Amran ke Papua atas perintah Prabowo",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "‘Finally, a real parmi’: 12-year adventure that took Australian around the world without flying",
+      "summary": "Tyral Dalitz, 39, left Australia in 2014 by sail boat and has become the first person to circumnavigate the globe without flying An Australian man will become the first to circumnavigate the globe without flying as he returns home after 12 years. Tyral Dalitz, 39, grew up in rural New South Wales and first left Australia in 2014 by sailboat from Darwin, winding his way through Southeast Asia. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/13/finally-a-real-parmi-12-year-adventure-that-took-australian-around-the-world-without-flying",
+      "source": "The Guardian",
+      "published": "2026-12-13T04:11:27+00:00",
+      "image": "https://i.guim.co.uk/img/media/8163c7adf96e8ba77869d03e97ebdeef36cf2904/131_0_3873_3100/master/3873.jpg?width=140&quality=85&auto=format&fit=max&s=b07930c97c22facd40bda2777cd887cf"
+    },
+    {
       "title": "Trump says Milwaukee mosque shooting ‘terrible thing’",
       "summary": "Clash occurs outside Islamic Dawah Center when far-right influencer drives past protesters who denounce fatal attack.",
       "url": "https://www.aljazeera.com/news/2026/12/13/trump-says-milwaukee-mosque-shooting-terrible-thing?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-13T03:25:20+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1d98159f5f-1797101589.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Two dead and three critical after Sydney dance music festival Epik where pill-testing was available",
-      "summary": "Harm minimisation advocates call for year-round pill-testing in NSW amid warnings of stifling heat and dangerous new drugs Get our breaking news email , free app or daily news podcast Two men have died and three other young people are in a critical condition after a music festival in Sydney , police say. About 1am on Sunday, officers were called to Westmead hospital after a 22-year-old man was taken there from the Epik dance music festival. He later died, police said. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney",
-      "source": "The Guardian",
-      "published": "2026-12-13T02:51:10+00:00",
-      "image": "https://i.guim.co.uk/img/media/32539736fda29da6cb90e1948c7eb0f2399b7a42/394_0_1917_1533/master/1917.jpg?width=140&quality=85&auto=format&fit=max&s=be4bb0d9bbb90620ff04a31dc5177235"
     },
     {
       "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3991/live/2af04c00-f64a-11f1-a177-cdd300155b36.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
