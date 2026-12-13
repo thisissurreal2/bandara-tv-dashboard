@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T16:30:40.498455+00:00",
+  "updated_at": "2026-12-13T16:45:27.963403+00:00",
   "national": [
     {
       "title": "Atletico ditahan imbang Valencia 2-2, terpaut 13 poin dari Barcelona",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
-      "title": "Arsenal end winless run to take charge at the top of Premier League",
-      "summary": "Premier League champions end six-match winless streak in all competitions with 4-1 home football win over Bournemouth.",
-      "url": "https://www.aljazeera.com/sports/2026/12/13/arsenal-end-winless-run-to-take-charge-at-the-top-of-premier-league?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-13T16:17:44+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-13T141227Z_970157742_UP1EMCD13GQBV_RTRMADP_3_SOCCER-ENGLAND-ARS-BOU-1797171355.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosives factory – as it happened",
-      "summary": "Three days of mourning declared after fatal blast at explosives factory near Belgrade injured more than 1,700 Some 240 people remain hospitalised, said Zlatibor Lončar, Serbia’s outgoing health minister. Amid streets and yards filled with debris, buildings and homes stand with windows blown out and roof tiles torn off, resembling an area hit by an earthquake or conflict. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
-      "source": "The Guardian",
-      "published": "2026-12-13T15:59:39+00:00",
-      "image": "https://i.guim.co.uk/img/media/c9846e2d49630040d09a0210d26fc3c43727ba0c/232_0_3703_2962/master/3703.jpg?width=140&quality=85&auto=format&fit=max&s=ef428fc0911ae1efbc3e063504e06a82"
-    },
-    {
-      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
-      "summary": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
-      "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+      "title": "TV actor Lee Majors dies aged 87",
+      "summary": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-13T11:33:40+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d823/live/78e79aa0-f6d4-11f1-8195-9b194497d3ab.png"
+      "published": "2026-12-13T16:43:12+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/268c/live/aec4b030-f70c-11f1-a901-6b7ba727c513.jpg"
+    },
+    {
+      "title": "Jerusalem Daily: Israelis protest new government",
+      "summary": "Ousted politician Itamar Ben-Gvir was among Israelis protesting Eisenkot’s new government.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/jerusalem-daily-israelis-protest-new-government?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-13T16:32:36+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797179497.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
+      "title": "Mamdani calls out ‘normalization of bigotry’ in wake of Milwaukee mosque shooting",
+      "summary": "New York City mayor says prominent Republican figures have created a ‘permission structure’ for violence towards Muslims Zohran Mamdani has accused Republican leaders of fomenting the “normalization of bigotry” towards Muslims in America that has in turn created a “permission structure” for violence. The Democratic mayor of New York City made the claim that Republicans were stoking violence with their public remarks two days after a 19-year-old armed with multiple weapons bearing a swastika entered a Milwaukee mosque at Friday prayers and opened fire . Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/13/mamdani-milwaukee-mosque-shooting",
+      "source": "The Guardian",
+      "published": "2026-12-13T16:32:15+00:00",
+      "image": "https://i.guim.co.uk/img/media/52b16cdf716b842f3767906e72c3d714a705786a/655_0_6553_5242/master/6553.jpg?width=140&quality=85&auto=format&fit=max&s=3157f5020dfcc6ef50eec3466c4fbeac"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
