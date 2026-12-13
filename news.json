@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-13T17:15:27.209732+00:00",
+  "updated_at": "2026-12-13T17:30:36.119709+00:00",
   "national": [
+    {
+      "title": "Pelaku Balap Liar di Bogor Kocar-kacir Tinggalkan Motor saat Dibubarkan Polisi",
+      "summary": "Polisi membubarkan aksi balap liar di Jalan Raya Bogor, menyita enam sepeda motor yang ditinggalkan pemiliknya.",
+      "url": "https://news.detik.com/berita/d-8796757/pelaku-balap-liar-di-bogor-kocar-kacir-tinggalkan-motor-saat-dibubarkan-polisi",
+      "source": "Detik",
+      "published": "2026-12-13T17:04:54+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/13/polisi-menyita-6-motor-saat-membubarkan-aksi-balap-liar-di-jalan-raya-bogor-dokistimewa-1797180296373_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Tim Indonesia bawa pulang lima medali di Tanjong Malim YDP Cup 2026",
       "summary": "Tim Indonesia sukses mencatatkan prestasi membanggakan dalam ajang Tanjong Malim YDP Cup – Mountain Bike ...",
@@ -8,14 +16,6 @@
       "source": "ANTARA",
       "published": "2026-12-13T16:41:46+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/01/28/WhatsApp-Image-2026-01-28-at-14.12.30.jpeg"
-    },
-    {
-      "title": "40 WNI Terdampak Ledakan Dahsyat Pabrik di Serbia, Kemlu Imbau Tetap Waspada",
-      "summary": "Kementerian Luar Negeri RI melaporkan 40 WNI terdampak ledakan pabrik di Beograd. WNI diimbau waspada dan mengikuti instruksi evakuasi setempat.",
-      "url": "https://news.detik.com/berita/d-8796746/40-wni-terdampak-ledakan-dahsyat-pabrik-di-serbia-kemlu-imbau-tetap-waspada",
-      "source": "Detik",
-      "published": "2026-12-13T16:31:50+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/13/potret-dampak-ledakan-di-fasilitas-industri-pertahanan-serbia-1797141950834_169.jpeg?w=360&q=90"
     },
     {
       "title": "Panglima TNI Pantau Proses Identifikasi Korban Helikopter di Cimahi",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Serbia begins three days of mourning after deadly blast at explosives factory",
+      "summary": "Rescue operation continues as death toll rises to 13 and public is urged not to speculate about causes of explosion Death toll from factory blast rises to 13 – latest updates Serbia has begun three days of national mourning after a blast at an explosives factory near Belgrade killed 13 people and injured almost 1,800 others. The ruins of the Prva Iskra defence industry plant were still smouldering on Sunday, after a powerful explosion levelled the factory and the centre of the small town of Barič , with the blast registering as a 2.8-magnitude earthquake. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory",
+      "source": "The Guardian",
+      "published": "2026-12-13T17:15:15+00:00",
+      "image": "https://i.guim.co.uk/img/media/124c8a0a50a35a4b28cf7f5bc0d8ceb31e980824/333_0_3327_2662/master/3327.jpg?width=140&quality=85&auto=format&fit=max&s=2f23706e7bf1d91646cd9f3f695a3d7f"
+    },
+    {
       "title": "Somalia relaunches national airline after 35-year absence from the skies",
       "summary": "Somalia seeks to boost its economy and strengthen ties with its diaspora as its airline enters a competitive market.",
       "url": "https://www.aljazeera.com/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-13T16:58:28+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-13T144411Z_233078624_RC227PAXLQEV_RTRMADP_3_SOMALI-AIRLINES-1797175175.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Buckingham Palace issued warning after Andrew’s ‘money man’ visited North Korea",
-      "summary": "Revelation about dealings between David Rowland and Kim Jong-un in 2011 comes as former prince also faces scrutiny over links to Colonel Gaddafi Buckingham Palace passed on a warning to Luxembourg’s prime minister after it emerged that a banker described by Andrew Mountbatten-Windsor as his “trusted money man” allegedly went to North Korea to discuss a financial deal. David Rowland, a one-time Conservative party donor, travelled to the secretive communist state in 2011 with his son, Jonathan, in an effort to handle the finances of the dictator Kim Jong-un’s family, documents have previously suggested. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/13/buckingham-palace-issued-warning-former-prince-andrew-money-man-north-korea",
-      "source": "The Guardian",
-      "published": "2026-12-13T16:45:03+00:00",
-      "image": "https://i.guim.co.uk/img/media/66ce6c4f9114c24674c9f2327890615960b0c2c6/0_705_4000_3199/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=6240fdda3f29dc91d0d2398959ef4dc5"
     },
     {
       "title": "TV actor Lee Majors dies aged 87",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/268c/live/aec4b030-f70c-11f1-a901-6b7ba727c513.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
