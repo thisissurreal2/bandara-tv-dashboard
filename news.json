@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-13T17:00:41.954477+00:00",
+  "updated_at": "2026-12-13T17:15:27.209732+00:00",
   "national": [
+    {
+      "title": "Tim Indonesia bawa pulang lima medali di Tanjong Malim YDP Cup 2026",
+      "summary": "Tim Indonesia sukses mencatatkan prestasi membanggakan dalam ajang Tanjong Malim YDP Cup – Mountain Bike ...",
+      "url": "https://www.antaranews.com/berita/5918835/tim-indonesia-bawa-pulang-lima-medali-di-tanjong-malim-ydp-cup-2026",
+      "source": "ANTARA",
+      "published": "2026-12-13T16:41:46+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/01/28/WhatsApp-Image-2026-01-28-at-14.12.30.jpeg"
+    },
     {
       "title": "40 WNI Terdampak Ledakan Dahsyat Pabrik di Serbia, Kemlu Imbau Tetap Waspada",
       "summary": "Kementerian Luar Negeri RI melaporkan 40 WNI terdampak ledakan pabrik di Beograd. WNI diimbau waspada dan mengikuti instruksi evakuasi setempat.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-13T16:31:50+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/13/potret-dampak-ledakan-di-fasilitas-industri-pertahanan-serbia-1797141950834_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Atletico ditahan imbang Valencia 2-2, terpaut 13 poin dari Barcelona",
-      "summary": "Atletico Madrid gagal meraih poin penuh setelah ditahan imbang Valencia 2-2 dalam lanjutan jornada ke-17 Liga Spanyol ...",
-      "url": "https://www.antaranews.com/berita/5918811/atletico-ditahan-imbang-valencia-2-2-terpaut-13-poin-dari-barcelona",
-      "source": "ANTARA",
-      "published": "2026-12-13T16:19:14+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/13/1000098958.jpg"
     },
     {
       "title": "Panglima TNI Pantau Proses Identifikasi Korban Helikopter di Cimahi",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "France’s Greens vote to back Melenchon for president",
-      "summary": "Green leader Marine Tondelier withdraws from presidential race, throws support behind Melenchon to defeat far right.",
-      "url": "https://www.aljazeera.com/news/2026/12/13/frances-greens-vote-to-back-melenchon-for-president?traffic_source=rss",
+      "title": "Somalia relaunches national airline after 35-year absence from the skies",
+      "summary": "Somalia seeks to boost its economy and strengthen ties with its diaspora as its airline enters a competitive market.",
+      "url": "https://www.aljazeera.com/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-13T16:47:06+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1eb0505f-1797173328.jpg?resize=1920%2C1440"
+      "published": "2026-12-13T16:58:28+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-13T144411Z_233078624_RC227PAXLQEV_RTRMADP_3_SOMALI-AIRLINES-1797175175.jpg?resize=1920%2C1440"
     },
     {
       "title": "Buckingham Palace issued warning after Andrew’s ‘money man’ visited North Korea",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/268c/live/aec4b030-f70c-11f1-a901-6b7ba727c513.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
