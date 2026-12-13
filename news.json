@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T03:00:48.651175+00:00",
+  "updated_at": "2026-12-13T03:15:26.310802+00:00",
   "national": [
     {
       "title": "4 Bulan Disandera KKB di Mimika, Novita Berhasil Kabur",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Thousands rally across US in honor of slain Chinese immigrant Jacky Liang",
-      "summary": "Attendees demand accountability for Jacky Liang Jiecai's attackers and reforms to better protect immigrant families.",
-      "url": "https://www.aljazeera.com/news/2026/12/13/thousands-rally-across-us-in-honor-of-slain-chinese-immigrant-jacky-liang?traffic_source=rss",
+      "title": "Protests in Israel as Netanyahu rallies supporters against Eisenkot",
+      "summary": "Thousands of Israelis took to the streets of Tel Aviv to protest Gadi Eisenkot’s government.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-israel-as-netanyahu-rallies-supporters-against-eisenkot?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-13T02:15:58+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26346716042270-1797121181.jpg?resize=1920%2C1440"
+      "published": "2026-12-13T02:51:10+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-1212-israel-protests-1797130218.png?resize=1920%2C1080&quality=80"
+    },
+    {
+      "title": "Two dead and three critical after Sydney dance music festival Epik where pill-testing was available",
+      "summary": "Harm minimisation advocates call for year-round pill-testing in NSW amid warnings of stifling heat and dangerous new drugs Get our breaking news email , free app or daily news podcast Two men have died and three other young people are in a critical condition after a music festival in Sydney , police say. About 1am on Sunday, officers were called to Westmead hospital after a 22-year-old man was taken there from the Epik dance music festival. He later died, police said. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney",
+      "source": "The Guardian",
+      "published": "2026-12-13T02:51:10+00:00",
+      "image": "https://i.guim.co.uk/img/media/32539736fda29da6cb90e1948c7eb0f2399b7a42/394_0_1917_1533/master/1917.jpg?width=140&quality=85&auto=format&fit=max&s=be4bb0d9bbb90620ff04a31dc5177235"
     },
     {
       "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
@@ -42,14 +50,6 @@
       "source": "BBC",
       "published": "2026-12-13T02:09:38+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3991/live/2af04c00-f64a-11f1-a177-cdd300155b36.jpg"
-    },
-    {
-      "title": "Two dead and three critical after Sydney dance music festival Epik where pill-testing was available",
-      "summary": "Harm minimisation advocates call for year-round pill-testing in NSW amid warnings of stifling heat and dangerous new drugs Get our breaking news email , free app or daily news podcast Two men have died and three other young people are in a critical condition after a music festival in Sydney , police say. About 1am on Sunday, officers were called to Westmead hospital after a 22-year-old man was taken there from the Epik dance music festival. He later died, police said. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney",
-      "source": "The Guardian",
-      "published": "2026-12-13T01:22:51+00:00",
-      "image": "https://i.guim.co.uk/img/media/32539736fda29da6cb90e1948c7eb0f2399b7a42/394_0_1917_1533/master/1917.jpg?width=140&quality=85&auto=format&fit=max&s=be4bb0d9bbb90620ff04a31dc5177235"
     }
   ],
   "feed_warnings": []
