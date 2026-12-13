@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T00:15:34.061047+00:00",
+  "updated_at": "2026-12-13T00:30:35.040610+00:00",
   "national": [
     {
       "title": "Mereka Dukung Pesan Kapolri Jaga Jempol: dari Senayan hingga Pemuka Agama",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Brother of security guard killed at Milwaukee mosque: ‘That was my baby’",
+      "summary": "Ismael, whose last name was not given, says volunteer David Alston ‘was the best version of me’ On Friday morning, hours before a 19-year-old garbed in Nazi regalia sprayed gunfire outside a Milwaukee mosque, the volunteer security guard who was fatally shot had been with his older brother. David Alston – who was also referred to as Dawud, the Arabic version of his name – was a loving person, according to his brother, Ismael. Milwaukee police have praised him for thwarting the shooter from breaching the mosque. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/12/milwaukee-mosque-security-guard-killed",
+      "source": "The Guardian",
+      "published": "2026-12-13T00:16:43+00:00",
+      "image": "https://i.guim.co.uk/img/media/cc942940064bc514fa494969cd9926cc28d7069d/380_0_4327_3462/master/4327.jpg?width=140&quality=85&auto=format&fit=max&s=b6f3b77c5fb9508532e43cf98d18a6dc"
+    },
+    {
       "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
       "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
       "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-13T00:13:23+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/548b/live/3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg"
-    },
-    {
-      "title": "Two dead and three others critical after Epik dance music festival in Sydney",
-      "summary": "NSW police say all five, ranging in age from 18 to 27, attended the same festival at Sydney Olympic Park Get our breaking news email , free app or daily news podcast Two men have died and three other young people are in a critical condition after a music festival in Sydney , police say. About 1am on Sunday, officers were called to Westmead hospital after a 22-year-old man was taken there from the Epik dance music festival. He later died, police said. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney",
-      "source": "The Guardian",
-      "published": "2026-12-13T00:04:40+00:00",
-      "image": "https://i.guim.co.uk/img/media/32539736fda29da6cb90e1948c7eb0f2399b7a42/394_0_1917_1533/master/1917.jpg?width=140&quality=85&auto=format&fit=max&s=be4bb0d9bbb90620ff04a31dc5177235"
     },
     {
       "title": "Trump condemns Milwaukee mosque shooting",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797118528.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
