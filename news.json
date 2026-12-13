@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-13T01:45:26.521623+00:00",
+  "updated_at": "2026-12-13T02:00:38.987387+00:00",
   "national": [
+    {
+      "title": "Polisi Tangkap Pria Ngamuk Pakai Sajam-Rusak Mobil di Jaktim",
+      "summary": "Polisi menangkap pria bernama \"Bang Jago\" yang mengamuk dan merusak mobil warga dengan senjata tajam di Cililitan, Jakarta Timur. Penyidikan masih berlangsung.",
+      "url": "https://www.cnnindonesia.com/nasional/20261213081323-12-1438196/polisi-tangkap-pria-ngamuk-pakai-sajam-rusak-mobil-di-jaktim",
+      "source": "CNN Indonesia",
+      "published": "2026-12-13T01:50:24+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2023/05/30/ilustrasi-penangkapan-3_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Update Korban Ledakan Dahsyat Pabrik Serbia: 11 Orang Tewas, 1.700 Luka",
       "summary": "Ledakan pabrik bahan peledak di Beograd, Serbia, menewaskan 11 orang dan melukai lebih dari 1.700. Pemerintah menyelidiki penyebabnya.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-13T01:29:12+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/12/serbia-blast-1797080747518_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Deret Kegiatan Amran Usai Resmi Jadi Wapres Pendamping Prabowo",
-      "summary": "Wakil Presiden Amran Sulaiman memulai tugasnya dengan kunjungan ke Kementan, ziarah ke makam orang tua, dan rencana ke Papua untuk meninjau kondisi masyarakat.",
-      "url": "https://www.cnnindonesia.com/nasional/20261213073622-32-1438194/deret-kegiatan-amran-usai-resmi-jadi-wapres-pendamping-prabowo",
-      "source": "CNN Indonesia",
-      "published": "2026-12-13T00:50:04+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/12/keterangan-pers-wakil-presiden-andi-amran-sulaiman-1797051489840_169.jpeg?w=360&q=90"
     },
     {
       "title": "Drama enam gol warnai laga Manchester City vs Chelsea",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Nearly 1,000 Santas take over London streets for charity ride",
+      "summary": "Nearly 1,000 people dressed as Santa Claus took to the streets of central London for a festive charity ride.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_nearly-1000-santas-take-over-london-121226?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-13T01:44:50+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797126283.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
       "title": "Two dead and three others critical after Sydney dance music festival, Epik, where pill-testing program was available",
       "summary": "NSW police say all five, ranging in age from 18 to 27, attended the event at Sydney Olympic Park Get our breaking news email , free app or daily news podcast Two men have died and three other young people are in a critical condition after a music festival in Sydney , police say. About 1am on Sunday, officers were called to Westmead hospital after a 22-year-old man was taken there from the Epik dance music festival. He later died, police said. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney",
       "source": "The Guardian",
       "published": "2026-12-13T01:22:51+00:00",
       "image": "https://i.guim.co.uk/img/media/32539736fda29da6cb90e1948c7eb0f2399b7a42/394_0_1917_1533/master/1917.jpg?width=140&quality=85&auto=format&fit=max&s=be4bb0d9bbb90620ff04a31dc5177235"
-    },
-    {
-      "title": "Kick bans violent extremism, so how was a mosque attack livestreamed?",
-      "summary": "A gunman livestreamed a deadly attack on a Milwaukee mosque despite Kick’s ban on violent extremism.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/kick-bans-violent-extremism-so-how-was-a-mosque-attack-livestreamed?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-13T01:18:16+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/01_Live_v01_Website-1797124663.png?resize=1920%2C1080&quality=80"
     },
     {
       "title": "It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fad/live/7bfe9ab0-f63c-11f1-bbc1-63997c6f5d9c.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
