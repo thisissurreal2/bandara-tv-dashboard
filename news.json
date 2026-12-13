@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T04:30:32.282953+00:00",
+  "updated_at": "2026-12-13T04:45:26.631066+00:00",
   "national": [
     {
       "title": "Trump soal Penembakan di Masjid Milwaukee AS: Mengerikan!",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "‘Finally, a real parmi’: 12-year adventure that took Australian around the world without flying",
-      "summary": "Tyral Dalitz, 39, left Australia in 2014 by sail boat and has become the first person to circumnavigate the globe without flying An Australian man will become the first to circumnavigate the globe without flying as he returns home after 12 years. Tyral Dalitz, 39, grew up in rural New South Wales and first left Australia in 2014 by sailboat from Darwin, winding his way through Southeast Asia. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/13/finally-a-real-parmi-12-year-adventure-that-took-australian-around-the-world-without-flying",
-      "source": "The Guardian",
-      "published": "2026-12-13T04:11:27+00:00",
-      "image": "https://i.guim.co.uk/img/media/8163c7adf96e8ba77869d03e97ebdeef36cf2904/131_0_3873_3100/master/3873.jpg?width=140&quality=85&auto=format&fit=max&s=b07930c97c22facd40bda2777cd887cf"
+      "title": "South Africa probing teen’s flight to Hong Kong without documents check",
+      "summary": "Authorities say the 16-year-old skipped the check-in and boarding processes for the flight from Johannesburg.",
+      "url": "https://www.aljazeera.com/news/2026/12/13/south-africa-probing-teens-flight-to-hong-kong-without-documents-check?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-13T04:37:08+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20210923__9ND468__v1__HighRes__SafricaTransportAviationEconomy-1797132483.jpg?resize=1920%2C1440"
     },
     {
-      "title": "Trump says Milwaukee mosque shooting ‘terrible thing’",
-      "summary": "Clash occurs outside Islamic Dawah Center when far-right influencer drives past protesters who denounce fatal attack.",
-      "url": "https://www.aljazeera.com/news/2026/12/13/trump-says-milwaukee-mosque-shooting-terrible-thing?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-13T03:25:20+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1d98159f5f-1797101589.jpg?resize=1920%2C1440"
+      "title": "Republicans stave off Democratic challenges in two Louisiana congressional runoffs",
+      "summary": "Two midterm races had remained undecided after no candidate won more than 50% of the vote in November Republican candidates have triumphed in two congressional runoff elections in Louisiana , staving off embarrassment in the deep red state and stopping the Democrats from adding to the blue wave they achieved in last month’s midterms. Gabe Firment and Blake Miguez won the Louisiana’s fifth and sixth congressional districts, respectively, defeating Democrats Patricia Moore and Chauna Banks in elections held because no candidate won an outright majority in the original poll on 3 November. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/13/louisiana-house-midterm-runoff-elections",
+      "source": "The Guardian",
+      "published": "2026-12-13T04:22:09+00:00",
+      "image": "https://i.guim.co.uk/img/media/cb5bf15ecaa1ba698ae9c59d4082b4f7e5af9e53/0_0_4606_3685/master/4606.jpg?width=140&quality=85&auto=format&fit=max&s=73d71730f08af28dcb4c6c455c05484d"
     },
     {
       "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3991/live/2af04c00-f64a-11f1-a177-cdd300155b36.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
