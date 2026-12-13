@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T15:45:26.357841+00:00",
+  "updated_at": "2026-12-13T16:00:43.386878+00:00",
   "national": [
     {
       "title": "Atap Kafe di Pancoran Jaksel Ambruk Akibat Hujan Deras",
@@ -10,30 +10,30 @@
       "image": "https://akcdn.detik.net.id/visual/2024/12/02/peringatan-dini-potensi-cuaca-ekstrem-9_169.jpeg?w=360&q=90"
     },
     {
+      "title": "Sungai Cipayaeun Meluap Bikin Rumah Warga Kebanjiran gegara Tanggul Jebol",
+      "summary": "Banjir yang melanda perumahan di Tangerang, akibat tanggul Sungai Cipayaeun jebol. BPBD memastikan air surut dan tidak ada korban.",
+      "url": "https://news.detik.com/berita/d-8796706/sungai-cipayaeun-meluap-bikin-rumah-warga-kebanjiran-gegara-tanggul-jebol",
+      "source": "Detik",
+      "published": "2026-12-13T15:31:32+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/13/banjir-yang-melanda-perumahan-di-tangerang-akibat-tanggul-jebol-dokbpbd-provinsi-banten-1797175729615_169.jpeg?w=360&q=90"
+    },
+    {
       "title": "Panglima TNI tinjau jenazah korban kecelakaan helikopter di Cimahi",
       "summary": "Panglima TNI Jenderal TNI Agus Subiyanto meninjau Rumah Sakit (RS) Dustira, Kota Cimahi, Jawa Barat, pada Minggu malam, ...",
       "url": "https://www.antaranews.com/berita/5918711/panglima-tni-tinjau-jenazah-korban-kecelakaan-helikopter-di-cimahi",
       "source": "ANTARA",
       "published": "2026-12-13T15:26:07+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/13/IMG_5592.jpeg"
-    },
-    {
-      "title": "Hujan Reda, 28 RT di Jaksel Masih Terendam Banjir Malam Ini",
-      "summary": "Banjir melanda Jakarta setelah hujan deras, dengan 28 RT dan 2 ruas jalan terendam. BPBD DKI Jakarta siaga untuk penanganan genangan dan kebutuhan penyintas.",
-      "url": "https://news.detik.com/berita/d-8796635/hujan-reda-28-rt-di-jaksel-masih-terendam-banjir-malam-ini",
-      "source": "Detik",
-      "published": "2026-12-13T14:20:55+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2018/11/30/66e4dd89-c4f6-4a91-9f82-f5065a953e29_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
     {
-      "title": "Eisenkot takes over as autopilot strikes hit Gaza’s shrinking ‘kill zone’",
-      "summary": "Israel’s new PM puts Gaza strikes on military autopilot as creeping berms lock 65 percent of Gaza Strip off limits.",
-      "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
+      "title": "Iran’s authorities defiant as US eyes squeezed Chinese oil exports",
+      "summary": "China has reduced consumption and bought from other suppliers, but is expected to resume Iranian imports.",
+      "url": "https://www.aljazeera.com/economy/2026/12/13/irans-authorities-defiant-as-us-eyes-squeezed-chinese-oil-exports?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-13T15:35:31+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-12T122212Z_1993212038_RC286PADNPUZ_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-1797111397.jpg?resize=1920%2C1440"
+      "published": "2026-12-13T15:41:55+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/09/AA-20260909-42422213-42422194-IRANS_OIL_TANKERS_OFF_BANDAR_ABBAS_IN_STRAIT_OF_HORMUZ-1788948409.jpg?resize=1920%2C1440"
     },
     {
       "title": "Stop UK democracy becoming ‘arms race between billionaires’, NGOs tell Burnham",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d823/live/78e79aa0-f6d4-11f1-8195-9b194497d3ab.png"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
