@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-13T18:45:27.379389+00:00",
+  "updated_at": "2026-12-13T19:00:40.008104+00:00",
   "national": [
     {
-      "title": "Bocah 12 Tahun di Bogor Tewas Terseret Arus Saluran Irigasi Saat Mandi Hujan",
-      "summary": "Seorang anak 12 tahun di Bogor meninggal setelah terseret arus saluran irigasi saat mandi hujan. Korban ditemukan di gorong-gorong jembatan.",
-      "url": "https://news.detik.com/berita/d-8796761/bocah-12-tahun-di-bogor-tewas-terseret-arus-saluran-irigasi-saat-mandi-hujan",
+      "title": "4 Pendaki Tersambar Petir di Puncak Bukit Cendono Mojokerto, 1 Orang Tewas",
+      "summary": "Empat pendaki tersambar petir di Bukit Cendono, Mojokerto. Satu tewas, tiga lainnya terluka.",
+      "url": "https://news.detik.com/berita/d-8796770/4-pendaki-tersambar-petir-di-puncak-bukit-cendono-mojokerto-1-orang-tewas",
       "source": "Detik",
-      "published": "2026-12-13T17:33:29+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/14/proses-evakuasi-bocah-di-bogor-setelah-terseret-arus-saluran-irigasi-saat-mandi-hujan-dokistimewa-1797181372619_169.jpeg?w=360&q=90"
+      "published": "2026-12-13T18:47:51+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/13/alfin-pendaki-tewas-tersambar-petir-dievakuasi-dari-bukit-cendono-mojokerto-1797171152129_169.jpeg?w=360&q=90"
     },
     {
       "title": "Tim Indonesia bawa pulang lima medali di Tanjong Malim YDP Cup 2026",
@@ -29,19 +29,19 @@
   "international": [
     {
       "title": "Bondi anniversary latest updates: surf lifesavers gather on beach as Australia marks one year since attack",
-      "summary": "Events will be held in Sydney to commemorate the people who were killed in last year’s massacre. Follow updates Lifesavers are beginning to gather in their uniforms outside the Bondi Surf Bathers Life Saving club, ahead of its flag being lowered to half mast and volunteers to stand at the sand and face the water, as they did last year. In front of them, Bondi Beach is, in some ways, business as usual. Early risers jog and walk their dogs as the sun begins to come up in the sky. Continue reading...",
+      "summary": "Events will be held in Sydney to commemorate the people who were killed in last year’s massacre. Follow updates ‘No one died alone that night’ Liz Webb , the president of Bondi Surf Bathers Life Saving Club, is speaking outside the club this morning. She said a year ago today, “an act of violence and hatred by two gunmen brutalised our community to its very core”. Our community was ambushed from the sandunes behind our club. It felt relentless for those who were there Within first minute of gunshot commencing lifesavers made a split second decision to help children in that playground get into the safety of this club … they left safety, they chose danger to help people Continue reading...",
       "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
       "source": "The Guardian",
-      "published": "2026-12-13T18:32:12+00:00",
+      "published": "2026-12-13T18:49:36+00:00",
       "image": "https://i.guim.co.uk/img/media/6c7079b863a40378f369e87a68946c422beeb029/72_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=2a2b8997b53dde655f6555708f9c12fd"
     },
     {
-      "title": "Republicans win final two seats in US Congress",
-      "summary": "Republicans have secured the final congressional runoffs.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/republicans-win-final-two-seats-in-us-congress?traffic_source=rss",
+      "title": "Aid pours in for survivors of Serbia’s deadly factory blasts",
+      "summary": "A sports hall has become the centre of a huge community relief effort after deadly factory blasts near Belgrade.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aid-pours-in-for-survivors-of-serbias-deadly-factory-blasts?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-13T17:29:40+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-clean-1797185020.jpg?resize=1920%2C1080&quality=80"
+      "published": "2026-12-13T18:21:32+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797186016.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "TV actor Lee Majors dies aged 87",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba5e/live/33929c60-f71b-11f1-8809-836296c609cb.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
