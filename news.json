@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-13T10:00:36.804967+00:00",
+  "updated_at": "2026-12-13T10:15:27.595657+00:00",
   "national": [
+    {
+      "title": "Viral Ditegur Sales di Toilet Mal, Petugas Kebersihan Raih Penghargaan",
+      "summary": "Jalankan SOP dengan santun saat menegur sales di toilet pengunjung, petugas kebersihan Pakuwon Mall Surabaya dapat penghargaan. Perekam video pun meminta maaf.",
+      "url": "https://www.cnnindonesia.com/nasional/20261213153333-20-1438319/viral-ditegur-sales-di-toilet-mal-petugas-kebersihan-raih-penghargaan",
+      "source": "CNN Indonesia",
+      "published": "2026-12-13T10:15:00+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/13/duduk-perkara-petugas-kebersihan-pakuwon-mall-surabaya-viral-tegur-sales-mobil-di-toilet-pengunjung-1797150593898_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Mayat Tertutup Daun Pisang Ditemukan di Perkebunan Pandeglang, Polisi Selidiki",
       "summary": "Mayat ditemukan di perkebunan Kampung Cilancar Satu, Pandeglang. Polisi menyelidiki luka-luka pada jenazah dan meminta masyarakat tidak berspekulasi.",
@@ -10,30 +18,22 @@
       "image": "https://akcdn.detik.net.id/community/media/visual/2022/08/23/penemuan-mayat-perempuan-duduk-di-melaya_169.jpeg?w=360&q=90"
     },
     {
-      "title": "2 Korban Luka Berat Kerusuhan Wamena Dipulangkan ke Sumut",
-      "summary": "Proses pemulangan warga Sumut masih akan berlanjut dalam beberapa hari ke depan hingga seluruh warga dapat kembali ke kampung halaman.",
-      "url": "https://www.cnnindonesia.com/nasional/20261213153031-20-1438316/2-korban-luka-berat-kerusuhan-wamena-dipulangkan-ke-sumut",
-      "source": "CNN Indonesia",
-      "published": "2026-12-13T09:55:17+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/13/2-korban-luka-berat-kerusuhan-wamena-dipulangkan-ke-sumut-1797153556646_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Polresta Bandung konfirmasi helikopter jatuh di kawasan Rancabali",
-      "summary": "Polresta Bandung, Jawa Barat, mengonfirmasi insiden jatuhnya helikopter di kawasan Rancabali, tepatnya di sekitar Situ ...",
-      "url": "https://www.antaranews.com/berita/5918327/polresta-bandung-konfirmasi-helikopter-jatuh-di-kawasan-rancabali",
+      "title": "Helikopter TNI AD jatuh di Ciwidey, dua personel gugur",
+      "summary": "ANTARA - Helikopter Bell-412EP milik Penerbangan Angkatan Darat mengalami kecelakaan di Desa Patenggang, Kecamatan ...",
+      "url": "https://www.antaranews.com/video/5918339/helikopter-tni-ad-jatuh-di-ciwidey-dua-personel-gugur",
       "source": "ANTARA",
-      "published": "2026-12-13T09:33:50+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/13/665984.jpg"
+      "published": "2026-12-13T09:50:21+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/test.04_48_07_23.Still427.jpg"
     }
   ],
   "international": [
     {
-      "title": "Residents sift through rubble as Serbia seeks causes of deadly blast – latest updates",
-      "summary": "Blast at explosives factory near Belgrade killed at least 11 people and injured more than 1,700 The halls of Belgrade’s fairgrounds were being prepared for evacuees, according to the city’s secretary for defence, Darko Glavas. More than 300 were staying at elementary schools in the nearby town of Obrenovac, Red Cross representative Sanja Drezgic Ostojic said. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
+      "title": "Weight-loss drug patients seek treatment for ‘Ozempic breast’",
+      "summary": "Exclusive: Survey shows three in four cosmetic surgeons have treated women with breast changes after taking GLP-1 medication When Jessie began using Mounjaro to lose weight the impact was dramatic: within a year she had shed 10 stone (63.5kg). But the 37-year-old also experienced an unexpected change – her breasts were transformed. “In clothes I looked great but underneath the clothes it was a completely different story,” she said, adding that she had just come out of a relationship and was too scared to date. Continue reading...",
+      "url": "https://www.theguardian.com/science/2026/dec/13/weight-loss-drug-patients-mounjaro-surgery-ozempic-breast",
       "source": "The Guardian",
-      "published": "2026-12-13T09:54:22+00:00",
-      "image": "https://i.guim.co.uk/img/media/c9846e2d49630040d09a0210d26fc3c43727ba0c/232_0_3703_2962/master/3703.jpg?width=140&quality=85&auto=format&fit=max&s=ef428fc0911ae1efbc3e063504e06a82"
+      "published": "2026-12-13T10:00:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/4b4328c2852804b98f2bad3987ddc4a4f38a717e/0_391_739_591/master/739.jpg?width=140&quality=85&auto=format&fit=max&s=0845a52d7130669231ae9c2aadee13ab"
     },
     {
       "title": "Australia’s Carey and Cummins dig in to draw ‘tough’ first New Zealand Test",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a655/live/968e8880-f6ab-11f1-825e-613b42714aa6.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
