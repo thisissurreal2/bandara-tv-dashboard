@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-13T10:15:27.595657+00:00",
+  "updated_at": "2026-12-13T10:30:33.311443+00:00",
   "national": [
     {
-      "title": "Viral Ditegur Sales di Toilet Mal, Petugas Kebersihan Raih Penghargaan",
-      "summary": "Jalankan SOP dengan santun saat menegur sales di toilet pengunjung, petugas kebersihan Pakuwon Mall Surabaya dapat penghargaan. Perekam video pun meminta maaf.",
-      "url": "https://www.cnnindonesia.com/nasional/20261213153333-20-1438319/viral-ditegur-sales-di-toilet-mal-petugas-kebersihan-raih-penghargaan",
+      "title": "TNI AD Umumkan 2 Prajurit Meninggal Kecelakaan Helikopter di Ciwidey",
+      "summary": "Dua prajurit TNI AD meninggal dalam kecelakaan helikopter Bell-412EP di Ciwidey. Satu korban masih dievakuasi. Investigasi penyebab kecelakaan sedang dilakukan.",
+      "url": "https://www.cnnindonesia.com/nasional/20261213171612-20-1438341/tni-ad-umumkan-2-prajurit-meninggal-kecelakaan-helikopter-di-ciwidey",
       "source": "CNN Indonesia",
-      "published": "2026-12-13T10:15:00+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/13/duduk-perkara-petugas-kebersihan-pakuwon-mall-surabaya-viral-tegur-sales-mobil-di-toilet-pengunjung-1797150593898_169.jpeg?w=360&q=90"
+      "published": "2026-12-13T10:20:37+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/13/helikopter-bawa-tujuh-penumpang-jatuh-di-ciwidey-dua-tewas-1797155458860_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Mayat Tertutup Daun Pisang Ditemukan di Perkebunan Pandeglang, Polisi Selidiki",
-      "summary": "Mayat ditemukan di perkebunan Kampung Cilancar Satu, Pandeglang. Polisi menyelidiki luka-luka pada jenazah dan meminta masyarakat tidak berspekulasi.",
-      "url": "https://news.detik.com/berita/d-8796345/mayat-tertutup-daun-pisang-ditemukan-di-perkebunan-pandeglang-polisi-selidiki",
+      "title": "Wapres Amran Ziarah Makam Ortu di Bone, lalu Terbang ke Papua",
+      "summary": "Wapres Andi Amran Sulaiman ziarah ke makam orang tuanya di Bone, Sulsel. Setelah itu, dia terbang ke Wamena, Papua.",
+      "url": "https://news.detik.com/berita/d-8796367/wapres-amran-ziarah-makam-ortu-di-bone-lalu-terbang-ke-papua",
       "source": "Detik",
-      "published": "2026-12-13T09:55:56+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2022/08/23/penemuan-mayat-perempuan-duduk-di-melaya_169.jpeg?w=360&q=90"
+      "published": "2026-12-13T10:17:37+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/13/wapres-ri-andi-amran-sulaiman-mengunjungi-kampung-halamannya-di-kabupaten-bone-1797144882300_169.jpeg?w=360&q=90"
     },
     {
       "title": "Helikopter TNI AD jatuh di Ciwidey, dua personel gugur",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Weight-loss drug patients seek treatment for ‘Ozempic breast’",
-      "summary": "Exclusive: Survey shows three in four cosmetic surgeons have treated women with breast changes after taking GLP-1 medication When Jessie began using Mounjaro to lose weight the impact was dramatic: within a year she had shed 10 stone (63.5kg). But the 37-year-old also experienced an unexpected change – her breasts were transformed. “In clothes I looked great but underneath the clothes it was a completely different story,” she said, adding that she had just come out of a relationship and was too scared to date. Continue reading...",
-      "url": "https://www.theguardian.com/science/2026/dec/13/weight-loss-drug-patients-mounjaro-surgery-ozempic-breast",
+      "title": "Residents sift through rubble as Serbia seeks causes of deadly blast – latest updates",
+      "summary": "Three days of mourning declared after blast at explosives factory near Belgrade kill at least 11 people and injured more than 1,700 Three days of mourning were declared in Serbia from Sunday after the devastating explosion. “A difficult and sad day is behind us,” acting President Aleksandar Cupic said in a statement. “Our citizens deserve the truth and timely information about the response of the state authorities.” Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
       "source": "The Guardian",
-      "published": "2026-12-13T10:00:00+00:00",
-      "image": "https://i.guim.co.uk/img/media/4b4328c2852804b98f2bad3987ddc4a4f38a717e/0_391_739_591/master/739.jpg?width=140&quality=85&auto=format&fit=max&s=0845a52d7130669231ae9c2aadee13ab"
+      "published": "2026-12-13T10:12:32+00:00",
+      "image": "https://i.guim.co.uk/img/media/c9846e2d49630040d09a0210d26fc3c43727ba0c/232_0_3703_2962/master/3703.jpg?width=140&quality=85&auto=format&fit=max&s=ef428fc0911ae1efbc3e063504e06a82"
     },
     {
       "title": "Australia’s Carey and Cummins dig in to draw ‘tough’ first New Zealand Test",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a655/live/968e8880-f6ab-11f1-825e-613b42714aa6.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
