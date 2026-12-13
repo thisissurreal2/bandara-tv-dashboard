@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-13T06:00:51.656927+00:00",
+  "updated_at": "2026-12-13T06:15:35.640630+00:00",
   "national": [
+    {
+      "title": "Ini Jeratan Pasal untuk 'Bang Jago' yang Ngamuk Rusak Mobil di Jaktim",
+      "summary": "Pria berinisial HT ditetapkan tersangka setelah mengamuk dan merusak mobil di Cililitan. Ia dijerat pasal kepemilikan senjata tajam dan perusakan.",
+      "url": "https://news.detik.com/berita/d-8796032/ini-jeratan-pasal-untuk-bang-jago-yang-ngamuk-rusak-mobil-di-jaktim",
+      "source": "Detik",
+      "published": "2026-12-13T06:07:16+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/13/bang-jago-yang-ngamuk-rusak-mobil-di-jaktim-dok-istimewa-1797135888155_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Revitalisasi Sekolah, Komitmen Pendidikan dan Investasi Terbesar",
       "summary": "Pemerintah di bawah Prabowo Subianto fokus pada revitalisasi infrastruktur pendidikan untuk menciptakan lingkungan belajar yang aman dan modern.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-13T06:00:39+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/07/27/pemerintah-revitalisasi-sdn-tanggirejo-grobogan-1785155614336_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Tragedi Pesawat Kargo Menabrak Apartemen gegara Retakan",
-      "summary": "Tragedi pesawat kargo menabrak apartemen di Amsterdam, Belanda pada 1992 sungguh memilukan.",
-      "url": "https://news.detik.com/berita/d-8795842/tragedi-pesawat-kargo-menabrak-apartemen-gegara-retakan",
-      "source": "Detik",
-      "published": "2026-12-13T05:56:34+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/13/tragedi-pesawat-kargo-menabrak-apartemen-di-amsterdam-belanda-pada-1992-1797127815342_169.jpeg?w=360&q=90"
     },
     {
       "title": "Bangkit di babak kedua, Warriors tumbangkan Cavaliers 116-106",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Protests in Italy call for Meloni’s resignation over high cost of living",
-      "summary": "Protesters in Italy are demanding PM Giorgia Meloni’s government resign over high cost of living and stagnant wages.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-italy-call-for-melonis-resignation-over-high-cost-of-living?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-13T05:32:43+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-thumb-italy-protests-1212-1797139915.png?resize=1920%2C1080&quality=80"
+      "title": "Can Europe create a rival to Elon Musk’s Starlink?",
+      "summary": "Brussels faces numerous obstacles to its plan for a ‘sovereign’ rival to deliver mobile services and military communications Last year, a Vodafone engineer camped out overnight on a snowy mountain in Wales and made the first ever video call via satellite using a standard smartphone. It was the first small step in Europe’s growing efforts to challenge the dominance of Elon Musk’s Starlink in the communications space race. In May, the European Commission took up the baton with a proposal to ringfence for European players part of the spectrum band that allows mobile phones to connect directly to satellites. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/13/can-europe-create-satellite-rival-to-elon-musk-starlink",
+      "source": "The Guardian",
+      "published": "2026-12-13T06:00:05+00:00",
+      "image": "https://i.guim.co.uk/img/media/1491298b2d2c7d614f49b175b911e3f2debb131b/24_0_975_780/master/975.jpg?width=140&quality=85&auto=format&fit=max&s=0b3e6222b9a5f1b8cb2f787e48d4153e"
     },
     {
-      "title": "Why did the emu dad and dozens of chicks cross the road in this remote Australian town?",
-      "summary": "Denham residents in Western Australia are used to seeing the birds but this father’s parental responsibilities go above and beyond As Brittany McIntosh was reversing out of her driveway, she could see 10 little emu heads emerging out of the bushland. “Then there’s another 10 – all of them just walking out,” she said. “I counted maybe 37 of them in the end. It was unreal.” Continue reading...",
-      "url": "https://www.theguardian.com/environment/2026/dec/13/emu-dad-and-dozens-of-chicks-cross-the-road-remote-western-australia-town",
-      "source": "The Guardian",
-      "published": "2026-12-13T05:28:50+00:00",
-      "image": "https://i.guim.co.uk/img/media/ef22a088e9a8a8362e19aceefcdb649bd9ff7adf/3_0_2259_1808/master/2259.jpg?width=140&quality=85&auto=format&fit=max&s=d9dfd57543d4578bd71fe733979f6c99"
+      "title": "South Africa’s poorest pupils still learning under asbestos roofs",
+      "summary": "A decade after a deadline to replace unsafe schools, children in poor communities remain at risk.",
+      "url": "https://www.aljazeera.com/news/2026/12/13/south-africas-poorest-pupils-still-learning-under-asbestos-roofs?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-13T05:51:02+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/A-classroom-at-Kliptown-School-in-Soweto-that-still-has-asbestos-credit-Marvin-Adams-Groundup-1797140883.jpg?resize=1200%2C675"
     },
     {
       "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
