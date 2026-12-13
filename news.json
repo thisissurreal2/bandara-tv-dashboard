@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T23:00:39.504151+00:00",
+  "updated_at": "2026-12-13T23:15:25.977019+00:00",
   "national": [
     {
       "title": "Waka DPRD Minta Pemprov DKI Perkuat Deteksi Cegah Anak Terpapar Ekstremisme",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a046/live/463ab3f0-f72c-11f1-9e95-1bf3157f852a.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
