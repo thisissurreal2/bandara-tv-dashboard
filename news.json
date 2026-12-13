@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-12-13T11:30:33.897562+00:00",
+  "updated_at": "2026-12-13T11:45:28.982609+00:00",
   "national": [
     {
-      "title": "Update Kecelakaan Helikopter di Ciwidey: 6 Prajurit TNI Meninggal",
-      "summary": "Sebanyak enam personel TNI AD gugur dan satu lainnya luka-luka dalam kecelakaan helikopter Bell-412EP milik Puspenerbad di Ciwidey, Bandung, Minggu (13/12).",
-      "url": "https://www.cnnindonesia.com/nasional/20261213181322-20-1438351/update-kecelakaan-helikopter-di-ciwidey-6-prajurit-tni-meninggal",
+      "title": "Sejumlah Wilayah Jaksel Banjir, Ketinggian Air di Mampang Capai 90 Cm",
+      "summary": "Banjir melanda Jakarta Selatan setelah hujan deras, dengan ketinggian air mencapai 90 cm. 114 KK terdampak, namun tidak ada pengungsi atau korban jiwa.",
+      "url": "https://www.cnnindonesia.com/nasional/20261213183151-20-1438352/sejumlah-wilayah-jaksel-banjir-ketinggian-air-di-mampang-capai-90-cm",
       "source": "CNN Indonesia",
-      "published": "2026-12-13T11:19:39+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/13/helikopter-bawa-tujuh-penumpang-jatuh-di-ciwidey-dua-tewas-1797155458860_169.jpeg?w=360&q=90"
+      "published": "2026-12-13T11:40:19+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2025/10/31/hujan-deras-kawasan-kemang-jaksel-banjir-1761876797931_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Polisi di Palembang Ditembak OTK saat Bonceng Istri dan Anak, Pelaku Diburu",
+      "summary": "Seorang polisi di Palembang ditembak setelah cekcok dengan dua pria. Pelaku diketahui dan penyelidikan sedang berlangsung. Keluarga korban masih trauma.",
+      "url": "https://news.detik.com/berita/d-8796469/polisi-di-palembang-ditembak-otk-saat-bonceng-istri-dan-anak-pelaku-diburu",
+      "source": "Detik",
+      "published": "2026-12-13T11:29:52+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/12/petugas-melakukan-olah-tkp-polisi-ditembak-empat-kali-oleh-otk-saat-bonceng-anak-dan-istri-1797057159489_169.jpeg?w=360&q=90"
     },
     {
       "title": "Polres Bogor tiadakan Car Free Night di Puncak saat Tahun Baru",
@@ -15,15 +23,7 @@
       "url": "https://www.antaranews.com/berita/5918419/polres-bogor-tiadakan-car-free-night-di-puncak-saat-tahun-baru",
       "source": "ANTARA",
       "published": "2026-12-13T11:11:20+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/13/1003605283.jpg"
-    },
-    {
-      "title": "China Siapkan Aturan Cegah Manusia Jatuh Cinta dengan Robot",
-      "summary": "China siapkan aturan baru untuk mencegah manusia jatuh cinta kepada robot. MIIT ingin batasi pendampingan emosional berlebihan dan atur interaksi robot.",
-      "url": "https://news.detik.com/internasional/d-8796379/china-siapkan-aturan-cegah-manusia-jatuh-cinta-dengan-robot",
-      "source": "Detik",
-      "published": "2026-12-13T10:34:28+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/18/kemeriahan-karnaval-robot-jelang-pembukaan-apec-2026-1794979037378_169.jpeg?w=360&q=90"
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/13/1003605283_2.jpg"
     }
   ],
   "international": [
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b22c/live/d0377320-f6e3-11f1-a177-cdd300155b36.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
