@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-13T08:00:37.375089+00:00",
+  "updated_at": "2026-12-13T08:15:26.851327+00:00",
   "national": [
+    {
+      "title": "AS pilih tekanan ekonomi ketimbang operasi militer terhadap Iran",
+      "summary": "Pemerintah Amerika Serikat (AS) lebih mengutamakan blokade ekonomi terhadap Iran ketimbang melanjutkan kampanye ...",
+      "url": "https://www.antaranews.com/berita/5918179/as-pilih-tekanan-ekonomi-ketimbang-operasi-militer-terhadap-iran",
+      "source": "ANTARA",
+      "published": "2026-12-13T08:01:19+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/11/07/Patung-Liberty-AS.jpg"
+    },
+    {
+      "title": "Poliran Polda Sultra, Polisi Bantu Tingkatkan Kompetensi Kerja Masyarakat",
+      "summary": "Kapolda Sultra Irjen Langgeng Purnomo sosialisasikan Poliran dan Program Pelatihan Berbasis Kompetensi untuk tingkatkan tenaga kerja.",
+      "url": "https://news.detik.com/berita/d-8796190/poliran-polda-sultra-polisi-bantu-tingkatkan-kompetensi-kerja-masyarakat",
+      "source": "Detik",
+      "published": "2026-12-13T08:00:20+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/13/kapolda-sulawesi-tenggara-sultra-irjen-langgeng-purnomo-melakukan-penyaluran-tenaga-kerja-melalui-polisi-peduli-pengangguran-p-1797148793887_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Gubernur Kalteng Dorong Persatuan dan Toleransi di Parade Natal 2026",
       "summary": "Parade Natal Kota Palangka Raya 2026 menjadi momentum menyebarkan pesan kasih, kedamaian, solidaritas, dan pengharapan di tengah kehidupan bermasyarakat.",
@@ -8,22 +24,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-13T07:50:52+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/13/pemprov-kalteng-1797146552841_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "10 tempat wisata ramah anak di Indonesia untuk liburan akhir tahun",
-      "summary": "Liburan akhir tahun menjadi salah satu momen yang dinantikan keluarga untuk menghabiskan waktu bersama. Setelah ...",
-      "url": "https://www.antaranews.com/berita/5918143/10-tempat-wisata-ramah-anak-di-indonesia-untuk-liburan-akhir-tahun",
-      "source": "ANTARA",
-      "published": "2026-12-13T07:30:01+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/10/16/kirab-pusaka-dan-ruwatan-bumi-di-tmii-2886349.jpeg"
-    },
-    {
-      "title": "Car Free Night Tak Diberlakukan di Puncak Bogor Saat Malam Tahun Baru",
-      "summary": "Polres Bogor tidak akan menerapkan car free night saat malam tahun baru di Puncak. Rekayasa lalu lintas akan dilakukan situasional untuk menghindari kemacetan.",
-      "url": "https://news.detik.com/berita/d-8796118/car-free-night-tak-diberlakukan-di-puncak-bogor-saat-malam-tahun-baru",
-      "source": "Detik",
-      "published": "2026-12-13T07:09:18+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/13/kasat-lantas-polres-bogor-akp-afif-widhi-ananto-1797145497942_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a655/live/968e8880-f6ab-11f1-825e-613b42714aa6.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
