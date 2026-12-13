@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-13T00:45:26.055968+00:00",
+  "updated_at": "2026-12-13T01:00:42.611989+00:00",
   "national": [
+    {
+      "title": "Deret Kegiatan Amran Usai Resmi Jadi Wapres Pendamping Prabowo",
+      "summary": "Wakil Presiden Amran Sulaiman memulai tugasnya dengan kunjungan ke Kementan, ziarah ke makam orang tua, dan rencana ke Papua untuk meninjau kondisi masyarakat.",
+      "url": "https://www.cnnindonesia.com/nasional/20261213073622-32-1438194/deret-kegiatan-amran-usai-resmi-jadi-wapres-pendamping-prabowo",
+      "source": "CNN Indonesia",
+      "published": "2026-12-13T00:50:04+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/12/keterangan-pers-wakil-presiden-andi-amran-sulaiman-1797051489840_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Mereka Dukung Pesan Kapolri Jaga Jempol: dari Senayan hingga Pemuka Agama",
       "summary": "Kapolri mengajak masyarakat bijak bermedia sosial dengan menjaga jempol untuk mencegah perpecahan. Dukungan datang dari legislator hingga pemuka agama.",
@@ -16,24 +24,16 @@
       "source": "ANTARA",
       "published": "2026-12-12T20:48:53+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/13/image-2026-12-13T033815.010.jpg"
-    },
-    {
-      "title": "50 Anak Terindikasi Terpapar Ekstremisme, Densus 88 Gandeng Pemda DKI",
-      "summary": "Densus 88 Antiteror Polri mengungkap 50 anak di Jakarta terindikasi terpapar paham ekstremisme kekerasan berbasis campuran (COVE).",
-      "url": "https://www.cnnindonesia.com/nasional/20261212191351-12-1438143/50-anak-terindikasi-terpapar-ekstremisme-densus-88-gandeng-pemda-dki",
-      "source": "CNN Indonesia",
-      "published": "2026-12-12T16:50:29+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2024/08/01/densus-88-antiteror-mabes-polri-menangkap-tiga-orang-terduga-teroris-di-kota-batu-4_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
     {
-      "title": "Israelis hold rival rallies for and against Eisenkot’s new government",
-      "summary": "Thousands-strong demonstrations take place at the end of Gadi Eisenkot's second full day as Israel's new prime minister.",
-      "url": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-13T00:28:53+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1dd6bf-1797117631.jpg?resize=1920%2C1440"
+      "title": "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
+      "summary": "The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary.",
+      "url": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-13T00:33:20+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fad/live/7bfe9ab0-f63c-11f1-bbc1-63997c6f5d9c.jpg"
     },
     {
       "title": "Brother of security guard killed at Milwaukee mosque: ‘That was my baby’",
@@ -44,12 +44,12 @@
       "image": "https://i.guim.co.uk/img/media/cc942940064bc514fa494969cd9926cc28d7069d/380_0_4327_3462/master/4327.jpg?width=140&quality=85&auto=format&fit=max&s=b6f3b77c5fb9508532e43cf98d18a6dc"
     },
     {
-      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-      "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
-      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-13T00:13:23+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/548b/live/3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg"
+      "title": "Iran war live: Tehran says air defences rebuilt; Israel kills 9 in Gaza",
+      "summary": "Iranian commander says Iran has rebuilt its air defences as US says its blockade has cut off oil exports to China.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-13T00:00:00+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-12T164728Z_294923593_RC2ORNAJ8CJC_RTRMADP_3_IRAN-CRISIS-KHAMENEI-1797119561.jpg?resize=1920%2C1440"
     }
   ],
   "feed_warnings": [
