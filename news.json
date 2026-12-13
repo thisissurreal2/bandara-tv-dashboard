@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T03:30:38.870001+00:00",
+  "updated_at": "2026-12-13T03:45:27.184458+00:00",
   "national": [
     {
       "title": "Lempar Bom Molotov ke Tenda Pengantin, Pria di Sulsel Dikeroyok",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3991/live/2af04c00-f64a-11f1-a177-cdd300155b36.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
