@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T18:00:41.122394+00:00",
+  "updated_at": "2026-12-13T18:15:31.883063+00:00",
   "national": [
     {
       "title": "Bocah 12 Tahun di Bogor Tewas Terseret Arus Saluran Irigasi Saat Mandi Hujan",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Richer areas to take in more asylum seekers under Burnham plan to tackle ‘HMO Britain’",
-      "summary": "Labour to announce new formulas for housing vulnerable groups, with wealthier areas to accept higher proportion Wealthier areas will house a larger share of asylum seekers, homeless families and children in care under plans to tackle what Andy Burnham has called “HMO Britain”. At present, a disproportionate share of these groups are housed to some of the poorest parts of the country, largely in the north of England and the Midlands. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/13/richer-areas-asylum-seekers-andy-burnham-plan-hmo-britain",
+      "title": "Healey indicates UK may seek to redefine defence spending to meet Nato target",
+      "summary": "Chancellor says Britain in discussions with alliance as he prepares pathway to 3.5% of GDP on defence by 2035 John Healey has indicated that the UK could seek to redefine spending on defence as it prepares to set a pathway to meeting the Nato target of 3.5% of gross domestic product by 2035. The chancellor said Britain was having discussions with the western defence alliance about the level, nature and definition of spending. Continue reading...",
+      "url": "https://www.theguardian.com/politics/2026/dec/13/healey-indicates-uk-may-seek-to-redefine-defence-spending-to-meet-nato-target",
       "source": "The Guardian",
-      "published": "2026-12-13T17:42:11+00:00",
-      "image": "https://i.guim.co.uk/img/media/695a6431fe2e7b78ffe681e171e15126f6ac3fee/274_0_4120_3296/master/4120.jpg?width=140&quality=85&auto=format&fit=max&s=8e308bfdced733577165d932537caad6"
+      "published": "2026-12-13T18:00:10+00:00",
+      "image": "https://i.guim.co.uk/img/media/0c73d65e2b5467e66b931883c93349636cbabba5/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=d688033ae97c052e22ea035796892f1e"
     },
     {
       "title": "Republicans win final two seats in US Congress",
@@ -41,7 +41,7 @@
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/republicans-win-final-two-seats-in-us-congress?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-13T17:29:40+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-clean-1797182875.jpg?resize=1920%2C1080&quality=80"
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-clean-1797185020.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "TV actor Lee Majors dies aged 87",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba5e/live/33929c60-f71b-11f1-8809-836296c609cb.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
