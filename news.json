@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-13T02:00:38.987387+00:00",
+  "updated_at": "2026-12-13T02:15:31.265703+00:00",
   "national": [
+    {
+      "title": "Barang-barang Ini Ditemukan di Dekat Temuan Kerangka Manusia di Semarang",
+      "summary": "Polisi menemukan tengkorak dan kerangka manusia di Dusun Losari, Semarang, bersama barang-barang milik korban. Identitas korban masih dalam penyelidikan.",
+      "url": "https://news.detik.com/berita/d-8795776/barang-barang-ini-ditemukan-di-dekat-temuan-kerangka-manusia-di-semarang",
+      "source": "Detik",
+      "published": "2026-12-13T02:04:55+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/12/tkp-penemuan-kerangka-manusia-oleh-anjing-pemburu-di-losari-patemon-tengaran-kabupaten-semarang-jumat-11122026-1797062687475_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Polisi Tangkap Pria Ngamuk Pakai Sajam-Rusak Mobil di Jaktim",
       "summary": "Polisi menangkap pria bernama \"Bang Jago\" yang mengamuk dan merusak mobil warga dengan senjata tajam di Cililitan, Jakarta Timur. Penyidikan masih berlangsung.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-13T01:50:24+00:00",
       "image": "https://akcdn.detik.net.id/visual/2023/05/30/ilustrasi-penangkapan-3_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Update Korban Ledakan Dahsyat Pabrik Serbia: 11 Orang Tewas, 1.700 Luka",
-      "summary": "Ledakan pabrik bahan peledak di Beograd, Serbia, menewaskan 11 orang dan melukai lebih dari 1.700. Pemerintah menyelidiki penyebabnya.",
-      "url": "https://news.detik.com/internasional/d-8795740/update-korban-ledakan-dahsyat-pabrik-serbia-11-orang-tewas-1-700-luka",
-      "source": "Detik",
-      "published": "2026-12-13T01:29:12+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/12/serbia-blast-1797080747518_169.jpeg?w=360&q=90"
     },
     {
       "title": "Drama enam gol warnai laga Manchester City vs Chelsea",
@@ -27,6 +27,14 @@
     }
   ],
   "international": [
+    {
+      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+      "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-13T02:09:38+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3991/live/2af04c00-f64a-11f1-a177-cdd300155b36.jpg"
+    },
     {
       "title": "Nearly 1,000 Santas take over London streets for charity ride",
       "summary": "Nearly 1,000 people dressed as Santa Claus took to the streets of central London for a festive charity ride.",
@@ -42,19 +50,7 @@
       "source": "The Guardian",
       "published": "2026-12-13T01:22:51+00:00",
       "image": "https://i.guim.co.uk/img/media/32539736fda29da6cb90e1948c7eb0f2399b7a42/394_0_1917_1533/master/1917.jpg?width=140&quality=85&auto=format&fit=max&s=be4bb0d9bbb90620ff04a31dc5177235"
-    },
-    {
-      "title": "It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
-      "summary": "The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary.",
-      "url": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-13T00:33:20+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fad/live/7bfe9ab0-f63c-11f1-bbc1-63997c6f5d9c.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
