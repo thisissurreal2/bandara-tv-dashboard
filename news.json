@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T09:00:40.507637+00:00",
+  "updated_at": "2026-12-13T09:15:27.256221+00:00",
   "national": [
     {
       "title": "Geger Mayat Wanita Ditemukan dalam Kabin Truk Kontainer di Cilincing Jakut",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a655/live/968e8880-f6ab-11f1-825e-613b42714aa6.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
