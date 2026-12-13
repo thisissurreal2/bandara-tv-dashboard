@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-13T12:15:27.039866+00:00",
+  "updated_at": "2026-12-13T12:30:43.176667+00:00",
   "national": [
+    {
+      "title": "Buluk Pelatih Futsal di Jakpus Diciduk Polisi Usai Jual Sabu Modus Tempel",
+      "summary": "Polisi menangkap AD, pelatih futsal, karena menjual sabu. Pelaku menggunakan modus tempel dan kini diburu pihak kepolisian.",
+      "url": "https://news.detik.com/berita/d-8796509/buluk-pelatih-futsal-di-jakpus-diciduk-polisi-usai-jual-sabu-modus-tempel",
+      "source": "Detik",
+      "published": "2026-12-13T12:28:32+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/13/polisi-menangkap-ad-pelatih-futsal-karena-menjual-sabu-dokistimewa-1797164837446_34.jpeg?w=360&q=90"
+    },
     {
       "title": "Momen Penyelamatan Orangutan yang Tersesat di Area Perkebunan",
       "summary": "Seekor induk orangutan bersama anaknya yang tersesat di sebuah perkebunan warga di Sampit, Kalimantan Tengah, berhasil diselamatkan pada Jumat (11/12).",
@@ -16,24 +24,16 @@
       "source": "ANTARA",
       "published": "2026-12-13T11:41:26+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/05/29/1001425327.jpg"
-    },
-    {
-      "title": "Polisi di Palembang Ditembak OTK saat Bonceng Istri dan Anak, Pelaku Diburu",
-      "summary": "Seorang polisi di Palembang ditembak setelah cekcok dengan dua pria. Pelaku diketahui dan penyelidikan sedang berlangsung. Keluarga korban masih trauma.",
-      "url": "https://news.detik.com/berita/d-8796469/polisi-di-palembang-ditembak-otk-saat-bonceng-istri-dan-anak-pelaku-diburu",
-      "source": "Detik",
-      "published": "2026-12-13T11:29:52+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/12/petugas-melakukan-olah-tkp-polisi-ditembak-empat-kali-oleh-otk-saat-bonceng-anak-dan-istri-1797057159489_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
     {
-      "title": "Reform apologises for attack on Tory MP who missed EU vote to attend mother’s funeral",
-      "summary": "Party’s social media attack ad targeted Richard Holden for not voting against ‘Brexit betrayal bill’ Reform UK has apologised for criticising a Conservative MP for not voting on the day of his mother’s funeral. MPs had been asked to vote on draft legislation related to Andy Burnham’s new deal with the European Union last Monday evening but Richard Holden was unable to attend due to his bereavement. Continue reading...",
-      "url": "https://www.theguardian.com/politics/2026/dec/13/reform-apologises-attack-tory-mp-richard-holden-missed-eu-vote",
+      "title": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosive factory – latest updates",
+      "summary": "Three days of mourning declared after fatal blast at explosives factory near Belgrade injured more than 1,700 Some 240 people remain hospitalised, said Zlatibor Loncar, Serbia’s outgoing health minister. Amid streets and yards filled with debris, buildings and homes stand with windows blown out and roof tiles torn off, resembling an area hit by an earthquake or conflict. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
       "source": "The Guardian",
-      "published": "2026-12-13T12:04:31+00:00",
-      "image": "https://i.guim.co.uk/img/media/0beaa3f4d3de55d036299bfef64d82e1dbdbcb11/3464_1022_4720_3778/master/4720.jpg?width=140&quality=85&auto=format&fit=max&s=5c3072b5a7eff3f20cfc64b144d408d6"
+      "published": "2026-12-13T12:18:17+00:00",
+      "image": "https://i.guim.co.uk/img/media/c9846e2d49630040d09a0210d26fc3c43727ba0c/232_0_3703_2962/master/3703.jpg?width=140&quality=85&auto=format&fit=max&s=ef428fc0911ae1efbc3e063504e06a82"
     },
     {
       "title": "How AI deepfakes are being used against Arab women",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d823/live/78e79aa0-f6d4-11f1-8195-9b194497d3ab.png"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
