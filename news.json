@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-13T00:00:42.331575+00:00",
+  "updated_at": "2026-12-13T00:15:34.061047+00:00",
   "national": [
     {
-      "title": "NasDem Harap Wapres Amran Ringankan Kerja Prabowo, Titip Berantas Hoaks",
-      "summary": "Bendahara Umum Partai NasDem, Ahmad Sahroni, berharap hadirnya Amran mampu meringankan tugas Presiden Prabowo Subianto.",
-      "url": "https://news.detik.com/berita/d-8795679/nasdem-harap-wapres-amran-ringankan-kerja-prabowo-titip-berantas-hoaks",
+      "title": "Mereka Dukung Pesan Kapolri Jaga Jempol: dari Senayan hingga Pemuka Agama",
+      "summary": "Kapolri mengajak masyarakat bijak bermedia sosial dengan menjaga jempol untuk mencegah perpecahan. Dukungan datang dari legislator hingga pemuka agama.",
+      "url": "https://news.detik.com/berita/d-8795681/mereka-dukung-pesan-kapolri-jaga-jempol-dari-senayan-hingga-pemuka-agama",
       "source": "Detik",
-      "published": "2026-12-12T23:48:31+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/02/20/wakil-ketua-komisi-iii-dpr-ri-ahmad-sahroni-1771531633340_43.jpeg?w=360&q=90"
+      "published": "2026-12-13T00:00:12+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/26/kapolri-jenderal-suyudi-ario-seto-youtube-polri-1795676256479_169.jpeg?w=360&q=90"
     },
     {
       "title": "Drama enam gol warnai laga Manchester City vs Chelsea",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Woolworths warns of pre-Christmas produce ‘gaps’ as fallout from cyber-attacks continues",
-      "summary": "Queensland supermarkets worst hit, with red meat supplies to NSW, Victoria and SA improving Get our breaking news email , free app or daily news podcast Shelves were empty at some Woolworths supermarkets across Australia this weekend in the wake of cyber-attacks that caused widespread disruption to supplies. The chain’s stores in Queensland are the worst hit by gaps in key grocery and food items but Victoria, South Australia and the Northern Territory have also been affected, Woolworths said. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues",
+      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+      "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
+      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-13T00:13:23+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/548b/live/3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg"
+    },
+    {
+      "title": "Two dead and three others critical after Epik dance music festival in Sydney",
+      "summary": "NSW police say all five, ranging in age from 18 to 27, attended the same festival at Sydney Olympic Park Get our breaking news email , free app or daily news podcast Two men have died and three other young people are in a critical condition after a music festival in Sydney , police say. About 1am on Sunday, officers were called to Westmead hospital after a 22-year-old man was taken there from the Epik dance music festival. He later died, police said. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney",
       "source": "The Guardian",
-      "published": "2026-12-12T23:41:31+00:00",
-      "image": "https://i.guim.co.uk/img/media/a2db44d63852b1611d43b522cd5fb9b4cee7618e/196_0_3779_3024/master/3779.jpg?width=140&quality=85&auto=format&fit=max&s=f961b80e3228a5ed75bcc14ecfb7adf4"
+      "published": "2026-12-13T00:04:40+00:00",
+      "image": "https://i.guim.co.uk/img/media/32539736fda29da6cb90e1948c7eb0f2399b7a42/394_0_1917_1533/master/1917.jpg?width=140&quality=85&auto=format&fit=max&s=be4bb0d9bbb90620ff04a31dc5177235"
     },
     {
       "title": "Trump condemns Milwaukee mosque shooting",
@@ -42,14 +50,6 @@
       "source": "Al Jazeera",
       "published": "2026-12-12T23:35:36+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797118528.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-      "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
-      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-12T23:17:00+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/548b/live/3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg"
     }
   ],
   "feed_warnings": []
