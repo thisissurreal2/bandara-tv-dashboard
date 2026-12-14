@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-14T15:00:46.107927+00:00",
+  "updated_at": "2026-12-14T15:15:33.348104+00:00",
   "national": [
+    {
+      "title": "3 Cara Pemkot Depok Urai Macet 'Sawangan Kubro'",
+      "summary": "Pemerintah Kota (Pemkot) Depok melakukan berbagai cara sebagai upaya mengatasi kemacetan yang kerap terjadi di Jalan Raya Sawangan.",
+      "url": "https://news.detik.com/berita/d-8798289/3-cara-pemkot-depok-urai-macet-sawangan-kubro",
+      "source": "Detik",
+      "published": "2026-12-14T15:04:53+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/14/bus-trans-depok-koridor-2-mulai-beroperasi-layani-rute-depok-bojongsari-1797240099531_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Sidang Eks Jampidsus Febrie, Ada Transaksi Rp40 M untuk Beli Saham",
       "summary": "Jaksa ungkap transaksi Rp40 miliar ke PT PPM dalam sidang kasus pemerasan dan pencucian uang Febrie Adriansyah. Sebanyak Rp28 miliar digunakan untuk beli saham.",
@@ -16,32 +24,24 @@
       "source": "ANTARA",
       "published": "2026-12-14T14:23:34+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/14/raker-pengambilan-keputusan-ruu-tentang-pemerintahan-aceh-2930371.jpg"
-    },
-    {
-      "title": "Dasco Sebut Akan Ada Badan Khusus Kelola Dana Otsus Aceh di Bawah Gubernur",
-      "summary": "Dasco mengatakan akan ada badan khusus yang mendistribusikan dana Otsus Aceh. Dasco mengatakan badan itu akan bertanggung jawab di bawah gubernur.",
-      "url": "https://news.detik.com/berita/d-8798250/dasco-sebut-akan-ada-badan-khusus-kelola-dana-otsus-aceh-di-bawah-gubernur",
-      "source": "Detik",
-      "published": "2026-12-14T14:20:42+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2025/09/09/pimpinan-dpr-audiensi-dengan-serikat-pekerja-angkutan-indonesia-1757412880814_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
     {
-      "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
-      "summary": "Organisers attempted to break the record for the largest gathering of pets in Africa.",
-      "url": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
+      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+      "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+      "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-14T14:56:59+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6507/live/dfa52650-f79b-11f1-b408-ad166cb0a6eb.jpg"
+      "published": "2026-12-14T15:03:43+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c69/live/792a4350-f760-11f1-8606-dbcf1cda6cae.jpg"
     },
     {
-      "title": "EU split over Russian tourism ban – Europe live",
-      "summary": "Italian foreign minister Antonio Tajani says he opposes a total ban despite pressure for move from Denmark and Finland Our special live blog covering the G20 summit in Miami is now live, so you can follow for the latest updates here: I am now catching up with doorstep comments from some other ministers. “ It’s great that it’s now going through because obviously we can’t have Russia participate in hockey or other tournaments just like that , because their own behaviour is far away from the spirit of sports, which is peace and … the friendly settlement of disputes, which clearly is, far away from what the Russia is showing in Ukraine.” Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates",
+      "title": "Putin to address G20 by video link but will not speak about Ukraine – latest updates",
+      "summary": "Kremlin confirms appearance of Russian president but says speech will focus on the economy Burnham hopes to confront Putin over Ukraine at G20 summit The G20 summit is being hosted at the Trump National Doral resort, one of the president’s golf courses, in Florida. Perhaps one of the more striking aspects of the choice of location is the fact that it is home to a garish 22-foot gold statue of Trump. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-14T14:49:22+00:00",
-      "image": "https://i.guim.co.uk/img/media/a4fbe99b352a6e317391806d27561a8644b44247/273_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=12c6aab96f3d34594b68238d489cffab"
+      "published": "2026-12-14T15:03:08+00:00",
+      "image": "https://i.guim.co.uk/img/media/08c4fb1cfa210c5bbfc75d1ab1f7467f26a455e4/492_0_5961_4769/master/5961.jpg?width=140&quality=85&auto=format&fit=max&s=a412d24eb505ac632a076e753630b72e"
     },
     {
       "title": "After Milwaukee: Why censoring violent manifestos can stop copycat attacks",
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1fe60dc702-1797252621.jpg?resize=1200%2C675"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
