@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-14T09:00:42.073270+00:00",
+  "updated_at": "2026-12-14T09:15:37.874355+00:00",
   "national": [
+    {
+      "title": "Pemotor Ngebut Tewaskan 2 Mahasiswi IPB Ditemukan saat Sedang Berobat",
+      "summary": "Dua mahasiswi IPB University tewas tertabrak pemotor yang kebut-kebutan. Polisi sudah menemukan pelaku yang sedang menjalani pengobatan.",
+      "url": "https://www.cnnindonesia.com/nasional/20261214143657-20-1438647/pemotor-ngebut-tewaskan-2-mahasiswi-ipb-ditemukan-saat-sedang-berobat",
+      "source": "CNN Indonesia",
+      "published": "2026-12-14T09:07:10+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2025/01/12/ilustrasi-kecelakaan-lalu-lintas_169.png?w=360&q=90"
+    },
     {
       "title": "6 Prajurit TNI yang Gugur di Ciwidey Dapat Kenaikan Pangkat Luar Biasa",
       "summary": "Mayor Cpn Anumerta Andri Hendriyana, pilot helikopter yang jatuh di Ciwidey, dimakamkan di TMP Kusumah Bangsa, Kota Tasikmalaya, Jawa Barat.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-14T08:59:40+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/14/suasana-prosesi-pemakaman-mayor-cpn-anumerta-andri-hendriyana-di-taman-makam-pahlawan-tmp-kusumah-bangsa-kota-tasikmalaya-1797237030335_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Satu Tersangka Kasus Kematian Silva Ajukan Praperadilan",
-      "summary": "Tersangka kasus kematian Silva Nur Intania Putri, berinisial B, ajukan praperadilan untuk menggugat status tersangka. Tim hukum soroti kekurangan bukti.",
-      "url": "https://www.cnnindonesia.com/nasional/20261214144414-12-1438654/satu-tersangka-kasus-kematian-silva-ajukan-praperadilan",
-      "source": "CNN Indonesia",
-      "published": "2026-12-14T08:56:52+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/02/peringatan-tujuh-hari-meninggalnya-silva-nur-intania-putri-korban-perundungan-di-malang-1796170187711_169.jpeg?w=360&q=90"
     },
     {
       "title": "RI-Korsel kembangkan anjungan migas tidak terpakai jadi habitat ikan",
@@ -29,19 +29,19 @@
   "international": [
     {
       "title": "EU meets to discuss Russian sanctions as Kallas says Zelenskyy should be at G20 – Europe live",
-      "summary": "Ukrainian president has not been invited to summit in Miami despite presence of delegation from Russia EU foreign policy chief Kaja Kallas has insisted Ukraine’s Volodymyr Zelenskyy “should be there” at the G20 summit in Miami starting later today, as the war in Ukraine continues to affect not just Europe, but also other continents and continues to be an urgent global issue. The EU will be represented by some of its member states, including France’s Emmanuel Macron , Germany’s Friedrich Merz and Italy’s Giorgia Meloni , as well as the Commission’s president Ursula von der Leyen and the Council’s president António Costa. Poland is also attending, although not as a full member. Continue reading...",
+      "summary": "Ukrainian president has not been invited to summit in Miami despite presence of delegation from Russia Germany’s foreign minister Johann Wadephul has warned that the EU needs to demonstrate its “full, complete and unreserved” support for Ukraine ahead of what he expected to be “a harsh winter.” But he also said it would be likely difficult for the Russian army, with “heavy losses” as it “continues to launch assaults … yet without any real success.” Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-14T08:49:20+00:00",
+      "published": "2026-12-14T08:59:08+00:00",
       "image": "https://i.guim.co.uk/img/media/f45777c64bcba4be991175dc4a95ff93075c98cf/620_0_4588_3669/master/4588.jpg?width=140&quality=85&auto=format&fit=max&s=134348fe08c4dade26ba1719e3a7aeb8"
     },
     {
-      "title": "Can you guess how oil, gold and the dollar moved in 2026?",
-      "summary": "Economists predicted cheap oil, cooling inflation and rate cuts, but the US-Israel war on Iran delivered the opposite.",
-      "url": "https://www.aljazeera.com/news/2026/12/14/can-you-guess-how-oil-gold-and-the-dollar-moved-in-2026?traffic_source=rss",
+      "title": "US Measles outbreak hits Amish community",
+      "summary": "US Measles outbreak hits Amish community",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/us-measles-outbreak-hits-amish-community?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-14T08:44:45+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Guess-the-Data-cover-ticker-770x513-1797126386.gif?resize=1200%2C675"
+      "published": "2026-12-14T08:48:35+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Amish-horizontal-thumb-1797238073.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Burnham will call out Putin if he joins G20 via video",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44e5/live/e4bd47c0-f76a-11f1-a177-cdd300155b36.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
