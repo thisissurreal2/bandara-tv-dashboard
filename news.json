@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-14T19:45:30.927788+00:00",
+  "updated_at": "2026-12-14T20:00:42.130278+00:00",
   "national": [
+    {
+      "title": "Pramono Akan Bangun Halte-JPO di Kota Bambu Jakbar, Hubungkan 3 RS",
+      "summary": "Gubernur DKI Jakarta Pramono Anung umumkan pembangunan halte inklusif di Kota Bambu, menghubungkan tiga rumah sakit. Proyek dimulai Maret 2027.",
+      "url": "https://www.cnnindonesia.com/nasional/20261214222457-20-1438847/pramono-akan-bangun-halte-jpo-di-kota-bambu-jakbar-hubungkan-3-rs",
+      "source": "CNN Indonesia",
+      "published": "2026-12-14T20:00:32+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/01/pramono-tetapkan-tarif-rp1-perpanjang-operasional-transum-serta-gratiskan-destinasi-untuk-natal-dan-tahun-baru-1796120481414_169.png?w=360&q=90"
+    },
     {
       "title": "2 Lapak Kusen Bekas dan Mobil di Bogor Terbakar, Kerugian Capai Rp 100 Juta",
       "summary": "Kebakaran melanda dua bangunan lapak penjual kusen bekas dan satu unit mobil di Tanah Sareal, Kota Bogor. Akibat kejadian itu, kerugian mencapai Rp 100 juta.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-14T19:01:07+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/15/kebakaran-dua-lapak-kusen-bekas-dan-mobil-di-bogor-1797274021470_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Pemprov Jatim Siapkan Penutupan Sumur Bor Semburkan Api di Bangkalan",
-      "summary": "Pemerintah Jatim siapkan penutupan semburan api sumur bor di Bangkalan. Wakil Gubernur Emil Dardak tinjau lokasi dan koordinasi penanganan.",
-      "url": "https://www.cnnindonesia.com/nasional/20261214211204-20-1438835/pemprov-jatim-siapkan-penutupan-sumur-bor-semburkan-api-di-bangkalan",
-      "source": "CNN Indonesia",
-      "published": "2026-12-14T18:00:05+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/09/semburan-api-dari-sumur-bor-di-bangkalan-1796809647696_169.jpeg?w=360&q=90"
     },
     {
       "title": "Kejuaraan dunia esports dibuka, Indonesia bidik kembali juara umum",
@@ -29,10 +29,10 @@
   "international": [
     {
       "title": "G20 live updates: Putin denies Ukraine invasion in remote remarks as Trump hosts world leaders in Florida",
-      "summary": "Putin says no peace deal can be achieved without a Ukrainian election during his remote speech; Trump says he hopes discussions will be ‘mostly peace’ UK prime minister Andy Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’ The G20 summit is being hosted at the Trump National Doral resort, one of the president’s golf courses, in Florida. Perhaps one of the more striking aspects of the choice of location is the fact that it is home to a garish 22-foot gold statue of Trump. Continue reading...",
+      "summary": "Putin says no peace deal can be achieved without a Ukrainian election during his remote speech; Trump says he hopes discussions will be ‘mostly peace’ European leaders at G20 summit confront Vladimir Putin over Ukraine The G20 summit is being hosted at the Trump National Doral resort, one of the president’s golf courses, in Florida. Perhaps one of the more striking aspects of the choice of location is the fact that it is home to a garish 22-foot gold statue of Trump. Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-14T19:40:06+00:00",
+      "published": "2026-12-14T19:54:08+00:00",
       "image": "https://i.guim.co.uk/img/media/0dd8aaf0955419a5304f7cc4aa7bcdf9d56a8d20/345_0_3320_2656/master/3320.jpg?width=140&quality=85&auto=format&fit=max&s=c88c4d27c4ae8c19edd8a6c52067e7d2"
     },
     {
@@ -53,7 +53,7 @@
     }
   ],
   "feed_warnings": [
-    "Detik: TimeoutError",
+    "Detik: URLError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
