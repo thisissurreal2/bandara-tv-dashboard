@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-12-14T12:30:39.627268+00:00",
+  "updated_at": "2026-12-14T12:45:26.871664+00:00",
   "national": [
     {
-      "title": "Keracunan MBG Disebut Berkurang Usai Listyo Ditangkap, Polisi Selidiki",
-      "summary": "Mabes Polri selidiki dugaan keterkaitan penurunan kasus keracunan MBG dengan penangkapan mantan Kapolri Listyo Sigit Prabowo.",
-      "url": "https://www.cnnindonesia.com/nasional/20261214182334-12-1438776/keracunan-mbg-disebut-berkurang-usai-listyo-ditangkap-polisi-selidiki",
+      "title": "Pemkab Aceh Tengah Siapkan Pemulihan Jembatan yang Putus Akibat Banjir",
+      "summary": "Pemerintah Aceh Tengah berupaya memulihkan akses ke Kampung Bergang, Karang Ampar dan Pantan Reduk pasca banjir. Bantuan pangan juga disalurkan untuk masyarakat",
+      "url": "https://news.detik.com/berita/d-8798114/pemkab-aceh-tengah-siapkan-pemulihan-jembatan-yang-putus-akibat-banjir",
+      "source": "Detik",
+      "published": "2026-12-14T12:44:12+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/14/satgas-prr-1797251985686_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Lalu Lintas di Jalan Thamrin Macet Total Imbas Demo di Kantor PBB",
+      "summary": "Arus lalu lintas di Jalan Thamrin Jakarta macet akibat unjuk rasa mahasiswa Papua di depan Kantor PBB.",
+      "url": "https://www.cnnindonesia.com/nasional/20261214193126-20-1438806/lalu-lintas-di-jalan-thamrin-macet-total-imbas-demo-di-kantor-pbb",
       "source": "CNN Indonesia",
-      "published": "2026-12-14T12:20:43+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/14/kapolri-suyudi-ario-seto-menghadiri-konferensi-pers-pengungkapan-jaringan-narkoba-kartel-sinaloa-di-lapangan-bhayangkara-kebay-1797238572471_169.jpeg?w=360&q=90"
+      "published": "2026-12-14T12:41:51+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/14/lalu-lintas-jalan-thamrin-arah-monas-ditutup-polisi-masih-negosiasi-massa-aksi-papua-1797251684468_169.jpeg?w=360&q=90"
     },
     {
       "title": "BNPB: Aceh, Riau, Jabar, Jatim berstatus siaga bencana jelang Nataru",
@@ -16,14 +24,6 @@
       "source": "ANTARA",
       "published": "2026-12-14T12:17:57+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/14/IMG-20261214-WA0045.jpg"
-    },
-    {
-      "title": "Transjakarta Kerja Sama dengan ParagonCorp soal Naming Right Halte Kota Bambu",
-      "summary": "PT Transportasi Jakarta dan ParagonCorp berkolaborasi untuk mengembangkan Halte Kota Bambu yang inklusif dan ramah disabilitas.",
-      "url": "https://news.detik.com/berita/d-8798051/transjakarta-kerja-sama-dengan-paragoncorp-soal-naming-right-halte-kota-bambu",
-      "source": "Detik",
-      "published": "2026-12-14T11:58:50+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/14/transjakarta-1797249343379_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
@@ -32,7 +32,7 @@
       "summary": "EU foreign ministers meet in Brussels to finalise 22nd sanctions package as G20 summit begins in US without Ukraine Our special live blog covering the G20 summit in Miami is now live, so you can follow for the latest updates here: I am now catching up with doorstep comments from some other ministers. “ It’s great that it’s now going through because obviously we can’t have Russia participate in hockey or other tournaments just like that , because their own behaviour is far away from the spirit of sports, which is peace and … the friendly settlement of disputes, which clearly is, far away from what the Russia is showing in Ukraine.” Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-14T12:16:05+00:00",
+      "published": "2026-12-14T12:33:38+00:00",
       "image": "https://i.guim.co.uk/img/media/69094086da22daf8a7a5a85d719965fe199896b6/227_0_6176_4941/master/6176.jpg?width=140&quality=85&auto=format&fit=max&s=9a829551a7089c6e81d911efb4092115"
     },
     {
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6507/live/dfa52650-f79b-11f1-b408-ad166cb0a6eb.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
