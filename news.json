@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T16:15:32.481411+00:00",
+  "updated_at": "2026-12-14T16:30:36.244824+00:00",
   "national": [
     {
       "title": "Pramono Tegur Wali Kota Jakpus Usai Jalanan Ditutup untuk Acara Ormas",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
-      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-      "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
-      "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+      "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+      "summary": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.",
+      "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-14T16:03:02+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9f7/live/de9fe650-f7d2-11f1-8195-9b194497d3ab.jpg"
+      "published": "2026-12-14T16:23:19+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e158/live/820f6680-f7d8-11f1-b390-bfacab8ed0b3.jpg"
     },
     {
       "title": "Putin to address G20 by video link but will not speak about Ukraine – latest updates",
       "summary": "Kremlin confirms appearance of Russian president but says speech will focus on the economy Burnham hopes to confront Putin over Ukraine at G20 summit The G20 summit is being hosted at the Trump National Doral resort, one of the president’s golf courses, in Florida. Perhaps one of the more striking aspects of the choice of location is the fact that it is home to a garish 22-foot gold statue of Trump. Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-14T16:01:11+00:00",
-      "image": "https://i.guim.co.uk/img/media/08c4fb1cfa210c5bbfc75d1ab1f7467f26a455e4/492_0_5961_4769/master/5961.jpg?width=140&quality=85&auto=format&fit=max&s=a412d24eb505ac632a076e753630b72e"
+      "published": "2026-12-14T16:19:18+00:00",
+      "image": "https://i.guim.co.uk/img/media/0dd8aaf0955419a5304f7cc4aa7bcdf9d56a8d20/345_0_3320_2656/master/3320.jpg?width=140&quality=85&auto=format&fit=max&s=c88c4d27c4ae8c19edd8a6c52067e7d2"
     },
     {
-      "title": "Several killed as five-storey building collapses in DR Congo",
-      "summary": "Over a dozen people have reportedly been killed after a five-storey building collapsed in Bukavu, eastern DR Congo.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/several-killed-as-five-storey-building-collapses-in-dr-congo?traffic_source=rss",
+      "title": "Israel’s new prime minister announces October 7 investigation",
+      "summary": "Israeli PM Gadi Eisenkot has announced the formation of an official commission of inquiry into the October 7 attack.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israels-new-prime-minister-announces-october-7-investigation?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-14T15:42:48+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797262920.jpg?resize=1440%2C1080&quality=80"
+      "published": "2026-12-14T16:02:31+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797264116.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
