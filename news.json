@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-14T06:30:44.748362+00:00",
+  "updated_at": "2026-12-14T06:45:28.186985+00:00",
   "national": [
     {
-      "title": "Pemuda Jember Hilang Usai Tertabrak KA Logawa",
-      "summary": "Seorang pemuda di Jember hilang setelah tertabrak kereta dan terjatuh ke sungai. Tim SAR masih melakukan pencarian intensif.",
-      "url": "https://www.cnnindonesia.com/nasional/20261214125840-20-1438578/pemuda-jember-hilang-usai-tertabrak-ka-logawa",
+      "title": "Sidang Perdana Kasus Pengadaan Motor di BGN Digelar 16 Desember",
+      "summary": "Lima orang Terdakwa kasus dugaan korupsi pengadaan motor listrik dalam tata kelola program MBG di BGN akan diadili pada Rabu (16/12) lusa.",
+      "url": "https://www.cnnindonesia.com/nasional/20261214130645-12-1438580/sidang-perdana-kasus-pengadaan-motor-di-bgn-digelar-16-desember",
       "source": "CNN Indonesia",
-      "published": "2026-12-14T06:14:23+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/05/ilustrasi-rel-kereta-1796445593001_169.jpeg?w=360&q=90"
+      "published": "2026-12-14T06:42:34+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/06/12/kejagung-tahan-komisaris-vendor-motor-listrik-mbg-1781269951259_169.jpeg?w=360&q=90"
     },
     {
       "title": "Korban Tewas Gempa China Jadi 61 Orang, Xi Perintahkan Penyelamatan Maksimal",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Is Meta down? Instagram, Facebook, WhatsApp outage reported by users in US and Australia",
-      "summary": "Thousands report issues accessing Meta social media platforms, according to outage tracker site Down Detector Thousands of users in the US and Australia have reported issues accessing Facebook, Instagram and WhatsApp, according to outage tracker site Down Detector. Australian users across social media giant Meta’s suite of services began reporting problems soon before 3pm AEST, as the country grapples with a recent wave of cyber-attacks. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
+      "title": "Bondi anniversary latest updates: Minns tells service antisemitism ‘can never be tolerated’; NSW governor presents Great Synagogue with book of condolences",
+      "summary": "Events are being held in Sydney to commemorate the people who were killed in last year’s massacre. Follow updates Governor general says surf lifesavers showed ‘what courage looks like’ The governor general, Sam Mostyn , spoke to reporters earlier outside Bondi pavilion, while dressed in surf lifesaving gear. They showed what courage looks like and what compassion looks like, not just as surf lifesavers but as Australians. They care so deeply about this community and everyone in it. It doesn’t matter who they’re saving, they’re all Australians and they believe in community. And that community is healing and rebuilding here, and they feel it viscerally on this anniversary. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
       "source": "The Guardian",
-      "published": "2026-12-14T06:19:29+00:00",
-      "image": "https://i.guim.co.uk/img/media/f463058e6fd08ecf6986dcc75c6472a801d1ef60/402_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=55bea5eda800d792f0c2e7f816d97d32"
+      "published": "2026-12-14T06:34:26+00:00",
+      "image": "https://i.guim.co.uk/img/media/770baebc954283921d2e2b71740fa8a15ef55ad4/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=f4ad5af0327f3c4d8e68a256491672c2"
     },
     {
       "title": "Tributes at Sydney’s Bondi Beach on anniversary of Hanukkah massacre",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f93/live/0ff27de0-f75f-11f1-8195-9b194497d3ab.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
