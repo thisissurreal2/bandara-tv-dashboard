@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-14T04:30:39.307456+00:00",
+  "updated_at": "2026-12-14T04:45:30.303324+00:00",
   "national": [
+    {
+      "title": "Masuk Bakom RI, Delpedro Marhaen Ditugaskan Serap Suara Generasi Muda",
+      "summary": "Delpedro Marhaen diangkat sebagai Tenaga Ahli Bakom RI. Delpedro ditugaskan untuk mendengar suara generasi muda, termasuk isu demokrasi dan HAM.",
+      "url": "https://news.detik.com/berita/d-8797142/masuk-bakom-ri-delpedro-marhaen-ditugaskan-serap-suara-generasi-muda",
+      "source": "Detik",
+      "published": "2026-12-14T04:44:44+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2025/12/23/potret-sidang-eksepsi-delpedro-marhaen-dkk-1766485260734_169.jpeg?w=360&q=90"
+    },
     {
       "title": "FOTO: Korban Tewas Heli Jatuh di Ciwidey Dibawa ke RS Dustira Cimahi",
       "summary": "Enam jenazah prajurit TNI AD korban kecelakaan helikopter di Ciwidey, Kabupaten Bandung, tiba di RS Dustira, Kota Cimahi, Jawa Barat.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-14T04:23:22+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/14/korban-kecelakaan-helikopter-tni-ad-di-rs-dustira-1797218780030_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Legislator Golkar Harap Wapres Amran Bikin Pembangunan Papua Lebih Terarah",
-      "summary": "Anggota Komisi I DPR RI Fraksi Partai Golkar (FPG), Nurul Arifin, berharap Wakil Presiden Andi Amran Sulaiman mampu mempercepat pembangunan di Papua.",
-      "url": "https://news.detik.com/berita/d-8797086/legislator-golkar-harap-wapres-amran-bikin-pembangunan-papua-lebih-terarah",
-      "source": "Detik",
-      "published": "2026-12-14T04:13:18+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2022/10/04/nurul-arifin_169.jpeg?w=360&q=90"
     },
     {
       "title": "RI-AS sepakati tujuh kerja sama strategis senilai Rp62 triliun",
@@ -32,7 +32,7 @@
       "summary": "Events are being held in Sydney to commemorate the people who were killed in last year’s massacre. Follow updates Governor general says surf lifesavers showed ‘what courage looks like’ The governor general, Sam Mostyn , spoke to reporters earlier outside Bondi pavilion, while dressed in surf lifesaving gear. They showed what courage looks like and what compassion looks like, not just as surf lifesavers but as Australians. They care so deeply about this community and everyone in it. It doesn’t matter who they’re saving, they’re all Australians and they believe in community. And that community is healing and rebuilding here, and they feel it viscerally on this anniversary. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
       "source": "The Guardian",
-      "published": "2026-12-14T04:19:49+00:00",
+      "published": "2026-12-14T04:33:16+00:00",
       "image": "https://i.guim.co.uk/img/media/d71e670fa5271bfa256015ea51de3553bf0a9d3c/595_5_1902_1523/master/1902.jpg?width=140&quality=85&auto=format&fit=max&s=6091ec097a1a6d816a94fae588d40614"
     },
     {
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f93/live/0ff27de0-f75f-11f1-8195-9b194497d3ab.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
