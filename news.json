@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-14T22:45:25.052613+00:00",
+  "updated_at": "2026-12-14T23:00:47.997402+00:00",
   "national": [
+    {
+      "title": "BNPB: Empat Provinsi Berstatus Siaga Bencana Jelang Natal-Tahun Baru",
+      "summary": "BNPB menetapkan status siaga bencana di Aceh, Riau, Jawa Barat, dan Jawa Timur menjelang libur Natal 2026 dan Tahun Baru 2027.",
+      "url": "https://www.cnnindonesia.com/nasional/20261214201614-20-1438823/bnpb-empat-provinsi-berstatus-siaga-bencana-jelang-natal-tahun-baru",
+      "source": "CNN Indonesia",
+      "published": "2026-12-14T22:45:38+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/02/dampak-banjir-lahar-hujan-gunung-semeru-1793620112478_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Tega! Pria di Sigi Sulteng Bakar Rumah Ibu gegara Tak Dipinjami Motor",
       "summary": "Pria berinisial RH di Sigi, Sulteng, ditangkap setelah diduga membakar rumah ibunya. Aksi itu diduga dipicu rasa kesal karena tak diizinkan meminjam motor.",
@@ -10,30 +18,22 @@
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/14/pria-berinisial-rh-ditangkap-setelah-diduga-membakar-rumah-ibunya-di-sigi-1797228106944_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Pramono Akan Bangun Halte-JPO di Kota Bambu Jakbar, Hubungkan 3 RS",
-      "summary": "Gubernur DKI Jakarta Pramono Anung umumkan pembangunan halte inklusif di Kota Bambu, menghubungkan tiga rumah sakit. Proyek dimulai Maret 2027.",
-      "url": "https://www.cnnindonesia.com/nasional/20261214222457-20-1438847/pramono-akan-bangun-halte-jpo-di-kota-bambu-jakbar-hubungkan-3-rs",
-      "source": "CNN Indonesia",
-      "published": "2026-12-14T20:00:32+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/01/pramono-tetapkan-tarif-rp1-perpanjang-operasional-transum-serta-gratiskan-destinasi-untuk-natal-dan-tahun-baru-1796120481414_169.png?w=360&q=90"
-    },
-    {
-      "title": "Kejuaraan dunia esports dibuka, Indonesia bidik kembali juara umum",
-      "summary": "Kejuaraan Dunia Esports (World Esports Championship/WEC) 2026 yang digelar Federasi Esports Internasional ...",
-      "url": "https://www.antaranews.com/berita/5920831/kejuaraan-dunia-esports-dibuka-indonesia-bidik-kembali-juara-umum",
+      "title": "PSV klaim Kevin De Bruyne akan gabung bulan depan",
+      "summary": "Pelatih PSV Eindhoven, Peter Bosz mengklaim Kevin De Bruyne akan bergabung dengan klubnya pada bursa transfer Januari ...",
+      "url": "https://www.antaranews.com/berita/5921099/psv-klaim-kevin-de-bruyne-akan-gabung-bulan-depan",
       "source": "ANTARA",
-      "published": "2026-12-14T15:24:11+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/14/pembukaan-kejuaraan-esports-dunia-14122026-bal-10.jpg"
+      "published": "2026-12-14T20:58:23+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/10/03/fbl-nations-league-bel-tur.jpg"
     }
   ],
   "international": [
     {
-      "title": "G20 live updates: Trump says ‘it takes two to tango’ on ending Russia-Ukraine war as Zelenskyy thanks Kyiv’s allies",
-      "summary": "Asked about Andy Burnham’s earlier comments that only Vladimir Putin could end the war, Trump broke with the US’s allies, stating: ‘It takes two to tango’ European leaders at G20 summit confront Vladimir Putin over Ukraine The G20 summit is being hosted at the Trump National Doral resort, one of the president’s golf courses, in Florida. Perhaps one of the more striking aspects of the choice of location is the fact that it is home to a garish 22-foot gold statue of Trump. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+      "title": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",
+      "summary": "PM hopes to finalise deal on set of international safeguards when UK hosts G20 meeting next year G20 summit – live updates Andy Burnham has begun a charm offensive at the G20 to try to convince world leaders to sign up to global AI safety standards, admitting it will be a “challenge” to get the US and China to reach agreement. He will meet the Chinese president, Xi Jinping, for talks later on Monday, having earlier said it was “crucial” that Beijing was onboard with any international accord. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
       "source": "The Guardian",
-      "published": "2026-12-14T22:34:11+00:00",
-      "image": "https://i.guim.co.uk/img/media/d7192286ba976ec90c7a70c8a1fea03fb415eb61/463_0_4188_3350/master/4188.jpg?width=140&quality=85&auto=format&fit=max&s=00dafbc73cf7fd9326f0dcf704891a84"
+      "published": "2026-12-14T22:54:36+00:00",
+      "image": "https://i.guim.co.uk/img/media/ac80e77fe692b36fdb8713cf588d6bad60547c8b/368_0_4040_3233/master/4040.jpg?width=140&quality=85&auto=format&fit=max&s=4ff75a729d8fc3bae91461c22a85c714"
     },
     {
       "title": "Qatar’s PM says country is committed to being an investor and mediator",
@@ -53,11 +53,8 @@
     }
   ],
   "feed_warnings": [
-    "ANTARA: URLError",
-    "ANTARA: no fresh stories",
-    "Detik: TimeoutError",
+    "Detik: URLError",
     "Detik: no fresh stories",
-    "ANTARA: keeping previous story",
     "Detik: keeping previous story"
   ]
 }
