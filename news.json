@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T22:15:38.225197+00:00",
+  "updated_at": "2026-12-14T22:30:36.301152+00:00",
   "national": [
     {
       "title": "Tega! Pria di Sigi Sulteng Bakar Rumah Ibu gegara Tak Dipinjami Motor",
@@ -32,16 +32,16 @@
       "summary": "Naizaya Gaddist will be tried as an adult in a criminal court, while the other two suspects, aged 13 and 15, will face the charges in a family court for the fatal attack.",
       "url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-14T22:03:12+00:00",
+      "published": "2026-12-14T22:25:15+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg"
     },
     {
-      "title": "Eight states sue Trump administration over $1.1bn deal to cancel offshore wind lease",
-      "summary": "Democratic-led states argue the agreement to pay German energy company RWE to abandon a project off New York’s coast violates federal law A coalition of eight Democratic-led states sued the Trump administration on Monday over a $1.1bn deal with an offshore wind developer to abandon a project in a coastal area between Long Island and the New ⁠Jersey coast. The lawsuit, ⁠filed by ​states including New York and New Jersey, asked a judge to strike down an August 2026 agreement in which the federal ⁠government agreed to pay $1.1bn to a subsidiary of German energy company RWE to relinquish an offshore windfarm lease. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/14/states-trump-administration-offshore-wind-lease-lawsuit",
+      "title": "Hacking of Woolworths and other businesses in Australia – your cyber-attack questions answered",
+      "summary": "As one of Australia’s two biggest supermarkets remains offline following a cyber-attack that has so far cost it $180m, and reports of breaches continue to roll in from other affected businesses, Guardian technology reporter Josh Taylor and political correspondent Josh Butler answer your questions today at 12pm It’s been a week since the devastating 8 December cyber-attack, which forced Woolworths, one of Australia’s two biggest supermarket chains, to halt online orders. It quickly became apparent that this was more than a data breach (although it was that too) as the company was forced to shut down many of the other services that ensure food gets from farmers and manufacturers to stores. Supply chains have been severely disrupted and last night Woolworths said it still could not give a timeline for the full restoration of services, and warning that some parts of Australia were facing shortages. At least 20 other Australian companies and two government departments to have fallen victim to a cyber-attack in the past fortnight, including Australia Post, the hardware chain Bunnings, Monash IVF, hotels, health companies and a number of other businesses. Continue reading...",
+      "url": "https://www.theguardian.com/community/live/2026/dec/15/cyber-attack-australia-woolworths-hack-aus-post-bank-data-breach-ai-your-questions-answered",
       "source": "The Guardian",
-      "published": "2026-12-14T21:58:24+00:00",
-      "image": "https://i.guim.co.uk/img/media/198326b50b6fb3bfd88857e6650be6458ab9d057/343_0_3417_2735/master/3417.jpg?width=140&quality=85&auto=format&fit=max&s=6265a084aafc6ddf9c146c75f27975d7"
+      "published": "2026-12-14T22:20:13+00:00",
+      "image": "https://i.guim.co.uk/img/media/5c5e3f40a9237863f873724d062230c647ab393a/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=1eb28dc9c1421e0a4cd8b0d2bb7c8f80"
     },
     {
       "title": "David Alston’s sister remembers him as a hero after deadly mosque shooting",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797285476.jpg?resize=1200%2C675"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
