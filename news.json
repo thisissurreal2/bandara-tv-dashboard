@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T22:30:36.301152+00:00",
+  "updated_at": "2026-12-14T22:45:25.052613+00:00",
   "national": [
     {
       "title": "Tega! Pria di Sigi Sulteng Bakar Rumah Ibu gegara Tak Dipinjami Motor",
@@ -28,33 +28,36 @@
   ],
   "international": [
     {
+      "title": "G20 live updates: Trump says ‘it takes two to tango’ on ending Russia-Ukraine war as Zelenskyy thanks Kyiv’s allies",
+      "summary": "Asked about Andy Burnham’s earlier comments that only Vladimir Putin could end the war, Trump broke with the US’s allies, stating: ‘It takes two to tango’ European leaders at G20 summit confront Vladimir Putin over Ukraine The G20 summit is being hosted at the Trump National Doral resort, one of the president’s golf courses, in Florida. Perhaps one of the more striking aspects of the choice of location is the fact that it is home to a garish 22-foot gold statue of Trump. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+      "source": "The Guardian",
+      "published": "2026-12-14T22:34:11+00:00",
+      "image": "https://i.guim.co.uk/img/media/d7192286ba976ec90c7a70c8a1fea03fb415eb61/463_0_4188_3350/master/4188.jpg?width=140&quality=85&auto=format&fit=max&s=00dafbc73cf7fd9326f0dcf704891a84"
+    },
+    {
+      "title": "Qatar’s PM says country is committed to being an investor and mediator",
+      "summary": "At the G20 summit, Qatar's PM affirmed Qatar’s commitment to its role as an international investor and mediator.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/qatars-pm-says-country-is-committed-to-being-an-investor-and-mediator?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-14T22:30:37+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797287404.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
       "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
       "summary": "Naizaya Gaddist will be tried as an adult in a criminal court, while the other two suspects, aged 13 and 15, will face the charges in a family court for the fatal attack.",
       "url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-14T22:25:15+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg"
-    },
-    {
-      "title": "Hacking of Woolworths and other businesses in Australia – your cyber-attack questions answered",
-      "summary": "As one of Australia’s two biggest supermarkets remains offline following a cyber-attack that has so far cost it $180m, and reports of breaches continue to roll in from other affected businesses, Guardian technology reporter Josh Taylor and political correspondent Josh Butler answer your questions today at 12pm It’s been a week since the devastating 8 December cyber-attack, which forced Woolworths, one of Australia’s two biggest supermarket chains, to halt online orders. It quickly became apparent that this was more than a data breach (although it was that too) as the company was forced to shut down many of the other services that ensure food gets from farmers and manufacturers to stores. Supply chains have been severely disrupted and last night Woolworths said it still could not give a timeline for the full restoration of services, and warning that some parts of Australia were facing shortages. At least 20 other Australian companies and two government departments to have fallen victim to a cyber-attack in the past fortnight, including Australia Post, the hardware chain Bunnings, Monash IVF, hotels, health companies and a number of other businesses. Continue reading...",
-      "url": "https://www.theguardian.com/community/live/2026/dec/15/cyber-attack-australia-woolworths-hack-aus-post-bank-data-breach-ai-your-questions-answered",
-      "source": "The Guardian",
-      "published": "2026-12-14T22:20:13+00:00",
-      "image": "https://i.guim.co.uk/img/media/5c5e3f40a9237863f873724d062230c647ab393a/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=1eb28dc9c1421e0a4cd8b0d2bb7c8f80"
-    },
-    {
-      "title": "David Alston’s sister remembers him as a hero after deadly mosque shooting",
-      "summary": "‘He is my hero. That’s my baby brother.’ David Alston’s sister remembers the 21-year-old Milwaukee mosque victim.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/david-alstons-sister-remembers-him-as-a-hero-after-deadly-mosque-shooting?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-14T21:58:15+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797285476.jpg?resize=1200%2C675"
     }
   ],
   "feed_warnings": [
-    "Detik: URLError",
+    "ANTARA: URLError",
+    "ANTARA: no fresh stories",
+    "Detik: TimeoutError",
     "Detik: no fresh stories",
+    "ANTARA: keeping previous story",
     "Detik: keeping previous story"
   ]
 }
