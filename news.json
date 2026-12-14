@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-14T13:15:27.446049+00:00",
+  "updated_at": "2026-12-14T13:30:37.459067+00:00",
   "national": [
+    {
+      "title": "Puncak Bogor Hujan Deras, Bendung Katulampa Siaga 3",
+      "summary": "Debit Sungai Ciliwung meningkat akibat hujan deras di Puncak, Bogor. TMA di Bendung Katulampa berstatus Siaga 3.",
+      "url": "https://www.cnnindonesia.com/nasional/20261214200817-20-1438819/puncak-bogor-hujan-deras-bendung-katulampa-siaga-3",
+      "source": "CNN Indonesia",
+      "published": "2026-12-14T13:16:35+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/01/23/tinggi-muka-air-sungai-ciliwung-di-bendung-katulampa-naik-1769170603397_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Puan Berduka 6 Prajurit Gugur Usai Heli Jatuh di Ciwidey, Dorong Evaluasi",
       "summary": "Ketua DPR Puan Maharani berduka atas jatuhnya helikopter TNI di Ciwidey. Ia menghormati prajurit yang gugur dan meminta perhatian untuk keluarga korban.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-14T13:05:36+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/19/undang-undang-perampasan-aset-terkait-tindak-pidana-korupsi-dan-tindak-pidana-lainnya-telah-resmi-disahkan-dpr-ri-hari-ini-leb-1795070271545_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "RUU Pemerintahan Aceh Disahkan 17 Desember, Dana Otsus Naik 2,25%",
-      "summary": "DPR dan pemerintah akan membawa RUU Pemerintahan Aceh ke Rapat Paripurna untuk disahkan menjadi Undang-undang pada 17 Desember 2026. Dana otsus naik 2,25 persen",
-      "url": "https://www.cnnindonesia.com/nasional/20261214193110-32-1438804/ruu-pemerintahan-aceh-disahkan-17-desember-dana-otsus-naik-225",
-      "source": "CNN Indonesia",
-      "published": "2026-12-14T12:54:36+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/14/raker-pengambilan-keputusan-ruu-tentang-pemerintahan-aceh-1797252318410_169.jpeg?w=360&q=90"
     },
     {
       "title": "BNPB: Aceh, Riau, Jabar, Jatim berstatus siaga bencana jelang Nataru",
@@ -32,7 +32,7 @@
       "summary": "EU foreign ministers meet in Brussels to finalise 22nd sanctions package as G20 summit begins in US without Ukraine Our special live blog covering the G20 summit in Miami is now live, so you can follow for the latest updates here: I am now catching up with doorstep comments from some other ministers. “ It’s great that it’s now going through because obviously we can’t have Russia participate in hockey or other tournaments just like that , because their own behaviour is far away from the spirit of sports, which is peace and … the friendly settlement of disputes, which clearly is, far away from what the Russia is showing in Ukraine.” Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-14T13:02:07+00:00",
+      "published": "2026-12-14T13:18:12+00:00",
       "image": "https://i.guim.co.uk/img/media/69094086da22daf8a7a5a85d719965fe199896b6/227_0_6176_4941/master/6176.jpg?width=140&quality=85&auto=format&fit=max&s=9a829551a7089c6e81d911efb4092115"
     },
     {
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797250980.jpg?resize=1917%2C1080&quality=80"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: TimeoutError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
