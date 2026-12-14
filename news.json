@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T15:30:37.502159+00:00",
+  "updated_at": "2026-12-14T15:45:29.457823+00:00",
   "national": [
     {
       "title": "Kejuaraan dunia esports dibuka, Indonesia bidik kembali juara umum",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Entire Oklahoma police force resigns after outrage over 70-year-old woman’s arrest",
-      "summary": "Community outraged after video shows police officer tasing and pepper-spraying a woman during traffic stop in Howe The entire police force of a small Oklahoma town has resigned after public outrage over a video showing one of its officers shocking a 70-year-old woman with a stun gun and spraying her with chemical irritant during a traffic stop. Officials in Howe, Oklahoma, a town of fewer than 1,000 residents in Le Flore county, announced the resignations during a meeting on Friday. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/14/oklahoma-police-force-resigns-howe",
+      "title": "EU split over Russian tourism ban – Europe live",
+      "summary": "Italian foreign minister Antonio Tajani says he opposes a total ban despite pressure for move from Denmark and Finland Our special live blog covering the G20 summit in Miami is now live, so you can follow for the latest updates here: I am now catching up with doorstep comments from some other ministers. “ It’s great that it’s now going through because obviously we can’t have Russia participate in hockey or other tournaments just like that , because their own behaviour is far away from the spirit of sports, which is peace and … the friendly settlement of disputes, which clearly is, far away from what the Russia is showing in Ukraine.” Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-14T15:18:11+00:00",
-      "image": "https://i.guim.co.uk/img/media/1d74b36bf87ce40b4b4dbcebdd1d86e412dd5a63/398_426_1473_1179/master/1473.jpg?width=140&quality=85&auto=format&fit=max&s=45e48123372b6e43b9fde5396bb5782d"
+      "published": "2026-12-14T15:33:29+00:00",
+      "image": "https://i.guim.co.uk/img/media/a4fbe99b352a6e317391806d27561a8644b44247/273_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=12c6aab96f3d34594b68238d489cffab"
+    },
+    {
+      "title": "Russia agrees additional holiday pause in hostilities against Ukraine",
+      "summary": "Moscow adds third holiday 'ceasefire' as US-backed pauses continue, but peace efforts remain stalled.",
+      "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-14T15:31:27+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1ff76c88-1797257068.jpg?resize=1920%2C1440"
     },
     {
       "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
@@ -42,15 +50,11 @@
       "source": "BBC",
       "published": "2026-12-14T15:03:43+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c69/live/792a4350-f760-11f1-8606-dbcf1cda6cae.jpg"
-    },
-    {
-      "title": "France’s Greens back Mélenchon: Can they reshape the 2027 presidential race?",
-      "summary": "The Greens' decision to back Mélenchon is not going to be a game-changer, analysts say.",
-      "url": "https://www.aljazeera.com/news/2026/12/14/frances-greens-back-melenchon-can-they-reshape-the-2027-presidential-race?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-14T14:50:52+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1fe7848e-1797252996.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
