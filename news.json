@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-14T07:30:33.671606+00:00",
+  "updated_at": "2026-12-14T07:45:30.477334+00:00",
   "national": [
+    {
+      "title": "Dinas Pendidikan Jabar Sebut Lahan SMA 13 Bandung Milik Negara",
+      "summary": "Dinas Pendidikan Jawa Barat menegaskan lahan SMAN 13 Bandung milik negara, setelah gerbang sekolah digembok oleh pihak yang mengklaim sebagai ahli waris.",
+      "url": "https://www.cnnindonesia.com/nasional/20261214141132-20-1438635/dinas-pendidikan-jabar-sebut-lahan-sma-13-bandung-milik-negara",
+      "source": "CNN Indonesia",
+      "published": "2026-12-14T07:33:19+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2023/05/25/layanan-ppdb-hingga-cukur-gratis-bagi-siswa-7_169.jpeg?w=360&q=90"
+    },
     {
       "title": "JEKATE Running 2026 Padukan Olahraga, Budaya, dan Inovasi Air",
       "summary": "JEKATE Running 2026 di Jakarta Selatan sukses digelar dengan 5.000 pelari. Acara ini menggabungkan olahraga, budaya, dan inovasi air bersih dari PAM JAYA.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-14T07:28:39+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/14/jekate-running-2026-padukan-olahraga-budaya-dan-inovasi-air-1797233282848.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Sempat Pingsan Saat di Garis Finish, Peserta Lari di Bali Meninggal",
-      "summary": "Seorang peserta lari Bali Coast Trail 2026 meninggal setelah pingsan saat perlombaan di Kabupaten Karangasem, Bali.",
-      "url": "https://www.cnnindonesia.com/nasional/20261214130351-20-1438579/sempat-pingsan-saat-di-garis-finish-peserta-lari-di-bali-meninggal",
-      "source": "CNN Indonesia",
-      "published": "2026-12-14T07:24:19+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/14/sempat-pingsan-saat-garis-finish-peserta-lari-di-karangasem-meninggal-dunia-1797228710837_169.jpeg?w=360&q=90"
     },
     {
       "title": "Ancaman bom di RSUD Tarakan, polisi pastikan tak temukan benda mencurigakan",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Gina Rinehart pledges to triple donations to Advance ahead of January cap on political gifts",
-      "summary": "Australia’s richest woman aims to unseat Anthony Albanese in part through donations drive before electoral law changes Get our daily political email , free app or daily news podcast Australia’s richest woman, Gina Rinehart, is pledging millions to conservative campaign group Advance, in a campaign explicitly promoted to remove Anthony Albanese from office through a donation drive timed before new political fundraising laws take effect in January. Rinehart, who has also donated a $1.5 million plane and other assistance to One Nation this year, criticised what she called the “government’s socialist policies” when approached for comment. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/14/gina-rinehart-pledges-to-triple-donations-to-advance-before-political-gifts-cap-ntwnfb",
+      "title": "Bondi anniversary latest updates: hundreds gather at Bondi beach ahead of statewide minute’s silence to mark one year since terror attack",
+      "summary": "Events are being held in Sydney to commemorate the people who were killed in last year’s massacre. Follow updates Governor general says surf lifesavers showed ‘what courage looks like’ The governor general, Sam Mostyn , spoke to reporters earlier outside Bondi pavilion, while dressed in surf lifesaving gear. They showed what courage looks like and what compassion looks like, not just as surf lifesavers but as Australians. They care so deeply about this community and everyone in it. It doesn’t matter who they’re saving, they’re all Australians and they believe in community. And that community is healing and rebuilding here, and they feel it viscerally on this anniversary. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
       "source": "The Guardian",
-      "published": "2026-12-14T07:07:25+00:00",
-      "image": "https://i.guim.co.uk/img/media/2defec7181411c7636ea3126decde596f4f3e803/523_0_5194_4157/master/5194.jpg?width=140&quality=85&auto=format&fit=max&s=ae1aed0375f29608d198d78377cb90a2"
+      "published": "2026-12-14T07:33:41+00:00",
+      "image": "https://i.guim.co.uk/img/media/f66c3570d63d3bf22a753febe20984c9ae8a9180/412_0_4099_3280/master/4099.jpg?width=140&quality=85&auto=format&fit=max&s=25580e102c52b6b8eaea04f0661b2d11"
     },
     {
       "title": "‘No personal remarks’: India’s cricket board warns after Gambhir outburst",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c69/live/792a4350-f760-11f1-8606-dbcf1cda6cae.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
