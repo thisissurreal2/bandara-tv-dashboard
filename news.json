@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-14T05:00:40.941979+00:00",
+  "updated_at": "2026-12-14T05:15:27.364663+00:00",
   "national": [
     {
-      "title": "Masuk Bakom RI, Delpedro Marhaen Ditugaskan Serap Suara Generasi Muda",
-      "summary": "Delpedro Marhaen diangkat sebagai Tenaga Ahli Bakom RI. Delpedro ditugaskan untuk mendengar suara generasi muda, termasuk isu demokrasi dan HAM.",
-      "url": "https://news.detik.com/berita/d-8797142/masuk-bakom-ri-delpedro-marhaen-ditugaskan-serap-suara-generasi-muda",
+      "title": "DPRD DKI Puji Kinerja Pramono: Hasil Kerjanya Kelihatan, Warga Merasakan",
+      "summary": "Wakil Ketua DPRD DKI Jakarta, Ima Mahdiah, mengapresiasi kinerja Gubernur Pramono Anung dan Rano Karno. Dia mengatakan semua warga merasakan.",
+      "url": "https://news.detik.com/berita/d-8797181/dprd-dki-puji-kinerja-pramono-hasil-kerjanya-kelihatan-warga-merasakan",
       "source": "Detik",
-      "published": "2026-12-14T04:44:44+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2025/12/23/potret-sidang-eksepsi-delpedro-marhaen-dkk-1766485260734_169.jpeg?w=360&q=90"
+      "published": "2026-12-14T05:07:23+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2025/01/24/ima-mahdiah-politikus-pdip-jakarta-brigitta-belia-permata-saridetikcom_169.jpeg?w=360&q=90"
     },
     {
-      "title": "FOTO: Korban Tewas Heli Jatuh di Ciwidey Dibawa ke RS Dustira Cimahi",
-      "summary": "Enam jenazah prajurit TNI AD korban kecelakaan helikopter di Ciwidey, Kabupaten Bandung, tiba di RS Dustira, Kota Cimahi, Jawa Barat.",
-      "url": "https://www.cnnindonesia.com/nasional/20261214103402-22-1438490/foto-korban-tewas-heli-jatuh-di-ciwidey-dibawa-ke-rs-dustira-cimahi",
+      "title": "KPU: Persiapan Pemilu 2029 Perlu Waktu 22 Bulan",
+      "summary": "Anggota KPU August Mellaz menyatakan persiapan Pemilu 2029 butuh 20-22 bulan. Kecukupan waktu dan regulasi penting untuk kelancaran tahapan pemilu.",
+      "url": "https://www.cnnindonesia.com/nasional/20261214115126-32-1438539/kpu-persiapan-pemilu-2029-perlu-waktu-22-bulan",
       "source": "CNN Indonesia",
-      "published": "2026-12-14T04:23:22+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/14/korban-kecelakaan-helikopter-tni-ad-di-rs-dustira-1797218780030_169.jpeg?w=360&q=90"
+      "published": "2026-12-14T05:00:34+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2024/02/13/distribusi-logistik-pemilu-9_169.jpeg?w=360&q=90"
     },
     {
       "title": "RI-AS sepakati tujuh kerja sama strategis senilai Rp62 triliun",
@@ -32,7 +32,7 @@
       "summary": "Events are being held in Sydney to commemorate the people who were killed in last year’s massacre. Follow updates Governor general says surf lifesavers showed ‘what courage looks like’ The governor general, Sam Mostyn , spoke to reporters earlier outside Bondi pavilion, while dressed in surf lifesaving gear. They showed what courage looks like and what compassion looks like, not just as surf lifesavers but as Australians. They care so deeply about this community and everyone in it. It doesn’t matter who they’re saving, they’re all Australians and they believe in community. And that community is healing and rebuilding here, and they feel it viscerally on this anniversary. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
       "source": "The Guardian",
-      "published": "2026-12-14T04:48:50+00:00",
+      "published": "2026-12-14T05:02:06+00:00",
       "image": "https://i.guim.co.uk/img/media/d71e670fa5271bfa256015ea51de3553bf0a9d3c/595_5_1902_1523/master/1902.jpg?width=140&quality=85&auto=format&fit=max&s=6091ec097a1a6d816a94fae588d40614"
     },
     {
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f93/live/0ff27de0-f75f-11f1-8195-9b194497d3ab.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
