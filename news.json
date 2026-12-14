@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-14T14:30:41.359550+00:00",
+  "updated_at": "2026-12-14T14:45:29.414111+00:00",
   "national": [
+    {
+      "title": "RUU Pemerintahan Aceh atur dana otsus naik jadi 2,25 persen mulai 2028",
+      "summary": "Rancangan Undang-Undang (RUU) tentang Pemerintahan Aceh mengatur kenaikan alokasi dana otonomi khusus (otsus) Aceh ...",
+      "url": "https://www.antaranews.com/berita/5920659/ruu-pemerintahan-aceh-atur-dana-otsus-naik-jadi-225-persen-mulai-2028",
+      "source": "ANTARA",
+      "published": "2026-12-14T14:23:34+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/14/raker-pengambilan-keputusan-ruu-tentang-pemerintahan-aceh-2930371.jpg"
+    },
     {
       "title": "Dasco Sebut Akan Ada Badan Khusus Kelola Dana Otsus Aceh di Bawah Gubernur",
       "summary": "Dasco mengatakan akan ada badan khusus yang mendistribusikan dana Otsus Aceh. Dasco mengatakan badan itu akan bertanggung jawab di bawah gubernur.",
@@ -16,24 +24,16 @@
       "source": "CNN Indonesia",
       "published": "2026-12-14T14:16:40+00:00",
       "image": "https://akcdn.detik.net.id/visual/2019/08/02/d7ee3e92-de88-4483-908c-c8b3f755a3cb_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Menko PMK harap Natal jadi momentum pemulihan dan perdamaian Papua",
-      "summary": "Menko PMK Sugiono mendorong perayaan Natal 2026 di Tanah Papua menjadi momentum untuk memperkuat perdamaian, ...",
-      "url": "https://www.antaranews.com/berita/5920595/menko-pmk-harap-natal-jadi-momentum-pemulihan-dan-perdamaian-papua",
-      "source": "ANTARA",
-      "published": "2026-12-14T13:56:01+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/14/WhatsApp-Image-2026-12-14-at-17.56.37.jpeg"
     }
   ],
   "international": [
     {
-      "title": "Putin to address G20 by video link but will not speak about Ukraine – latest updates",
-      "summary": "Kremlin confirms appearance of Russian president but says speech will focus on the economy Burnham hopes to confront Putin over Ukraine at G20 summit The G20 summit is being hosted at the Trump National Doral resort, one of the president’s golf courses, in Florida. Perhaps one of the more striking aspects of the choice of location is the fact that it is home to a garish 22-foot gold statue of Trump. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+      "title": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
+      "summary": "Attack took place in Padilla amid wave of violence challenging Colombian president’s rightwing government Gunmen killed at least 13 people in a guerrilla-controlled region of south-west Colombia, Abelardo de la Espriella, Colombia’s president, said Monday, amid a wave of violence challenging his rightwing government. The president, in power since August, is facing retaliation for his hardline stance against armed groups, which are primarily involved in drug trafficking and illegal mining. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
       "source": "The Guardian",
-      "published": "2026-12-14T14:18:53+00:00",
-      "image": "https://i.guim.co.uk/img/media/08c4fb1cfa210c5bbfc75d1ab1f7467f26a455e4/492_0_5961_4769/master/5961.jpg?width=140&quality=85&auto=format&fit=max&s=a412d24eb505ac632a076e753630b72e"
+      "published": "2026-12-14T14:34:54+00:00",
+      "image": "https://i.guim.co.uk/img/media/786cd3bc93ff012d2ac62a3a7e6a392470800c45/409_388_3255_2605/master/3255.jpg?width=140&quality=85&auto=format&fit=max&s=a06c5c44096e676e9194a62d909425d8"
     },
     {
       "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797257423.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
