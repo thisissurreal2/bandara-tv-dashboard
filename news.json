@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-14T04:15:37.510323+00:00",
+  "updated_at": "2026-12-14T04:30:39.307456+00:00",
   "national": [
+    {
+      "title": "FOTO: Korban Tewas Heli Jatuh di Ciwidey Dibawa ke RS Dustira Cimahi",
+      "summary": "Enam jenazah prajurit TNI AD korban kecelakaan helikopter di Ciwidey, Kabupaten Bandung, tiba di RS Dustira, Kota Cimahi, Jawa Barat.",
+      "url": "https://www.cnnindonesia.com/nasional/20261214103402-22-1438490/foto-korban-tewas-heli-jatuh-di-ciwidey-dibawa-ke-rs-dustira-cimahi",
+      "source": "CNN Indonesia",
+      "published": "2026-12-14T04:23:22+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/14/korban-kecelakaan-helikopter-tni-ad-di-rs-dustira-1797218780030_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Legislator Golkar Harap Wapres Amran Bikin Pembangunan Papua Lebih Terarah",
       "summary": "Anggota Komisi I DPR RI Fraksi Partai Golkar (FPG), Nurul Arifin, berharap Wakil Presiden Andi Amran Sulaiman mampu mempercepat pembangunan di Papua.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-14T04:13:18+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2022/10/04/nurul-arifin_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Prabowo Sebut Lembaga Baru Khusus Pengadaan Akan Berbasis AI",
-      "summary": "Presiden Prabowo Subianto umumkan pembentukan lembaga pengadaan berbasis digital dan AI, berpotensi hemat anggaran hingga US$28 miliar pada 2027.",
-      "url": "https://www.cnnindonesia.com/nasional/20261214104816-32-1438506/prabowo-sebut-lembaga-baru-khusus-pengadaan-akan-berbasis-ai",
-      "source": "CNN Indonesia",
-      "published": "2026-12-14T04:07:16+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/12/sidang-kabinet-paripurna-di-istana-negara-1797051490302_169.jpeg?w=360&q=90"
     },
     {
       "title": "RI-AS sepakati tujuh kerja sama strategis senilai Rp62 triliun",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Bondi anniversary latest updates: Albanese defends G20 trip during Bondi anniversary; five NSW police officers receive awards for ‘exceptional bravery’",
-      "summary": "Events will be held in Sydney to commemorate the people who were killed in last year’s massacre. Follow updates Governor general says surf lifesavers showed ‘what courage looks like’ The governor general, Sam Mostyn , spoke to reporters earlier outside Bondi pavilion, while dressed in surf lifesaving gear. They showed what courage looks like and what compassion looks like, not just as surf lifesavers but as Australians. They care so deeply about this community and everyone in it. It doesn’t matter who they’re saving, they’re all Australians and they believe in community. And that community is healing and rebuilding here, and they feel it viscerally on this anniversary. Continue reading...",
+      "title": "Bondi anniversary latest updates: Minns says ‘we can’t go back to normal’; Marles vows to ‘rapidly’ deliver outcomes of antisemitism royal commission",
+      "summary": "Events are being held in Sydney to commemorate the people who were killed in last year’s massacre. Follow updates Governor general says surf lifesavers showed ‘what courage looks like’ The governor general, Sam Mostyn , spoke to reporters earlier outside Bondi pavilion, while dressed in surf lifesaving gear. They showed what courage looks like and what compassion looks like, not just as surf lifesavers but as Australians. They care so deeply about this community and everyone in it. It doesn’t matter who they’re saving, they’re all Australians and they believe in community. And that community is healing and rebuilding here, and they feel it viscerally on this anniversary. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
       "source": "The Guardian",
-      "published": "2026-12-14T04:00:56+00:00",
-      "image": "https://i.guim.co.uk/img/media/b03f9750515e402a55ad320d2410d4c979db92cf/613_0_6110_4891/master/6110.jpg?width=140&quality=85&auto=format&fit=max&s=d6ae2943da5bc07e57a77320549b509e"
+      "published": "2026-12-14T04:19:49+00:00",
+      "image": "https://i.guim.co.uk/img/media/d71e670fa5271bfa256015ea51de3553bf0a9d3c/595_5_1902_1523/master/1902.jpg?width=140&quality=85&auto=format&fit=max&s=6091ec097a1a6d816a94fae588d40614"
     },
     {
       "title": "Trump ‘not happy’ with Houthi targeting of Saudi Arabia",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f93/live/0ff27de0-f75f-11f1-8195-9b194497d3ab.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
