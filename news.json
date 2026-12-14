@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-14T11:30:38.446544+00:00",
+  "updated_at": "2026-12-14T11:45:35.859365+00:00",
   "national": [
+    {
+      "title": "CKG hingga RS Naik Kelas Jadi Upaya Prabowo Hadirkan Layanan Kesehatan Setara",
+      "summary": "Kemenkes menjelaskan sejumlah upaya yang telah dilakukan pemerintahan Presiden Prabowo Subianto untuk menghadirkan layanan kesehatan setara di berbagai daerah.",
+      "url": "https://news.detik.com/berita/d-8798036/ckg-hingga-rs-naik-kelas-jadi-upaya-prabowo-hadirkan-layanan-kesehatan-setara",
+      "source": "Detik",
+      "published": "2026-12-14T11:43:23+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/14/demi-indonesia-shonyadetikcom-1797248591866_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Lalu Lintas Jalan Thamrin Ditutup Imbas Demo di Kantor PBB",
       "summary": "Lalu lintas dari Jalan Thamrin dari Sarinah ke arah Monas ditutup sementara akibat ada demonstrasi warga Papua di depan kantor perwakilan PBB.",
@@ -16,23 +24,15 @@
       "source": "ANTARA",
       "published": "2026-12-14T11:16:59+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/06/13/1781276976-48789879.jpg"
-    },
-    {
-      "title": "Pramono Siapkan Rusunawa Gratis 6 Bulan untuk Warga Kampung Bahari",
-      "summary": "Gubernur DKI Jakarta Pramono Anung siapkan rusunawa gratis 6 bulan untuk warga Kampung Bahari terdampak penertiban. Penataan kawasan jadi Ruang Terbuka Hijau.",
-      "url": "https://news.detik.com/berita/d-8798003/pramono-siapkan-rusunawa-gratis-6-bulan-untuk-warga-kampung-bahari",
-      "source": "Detik",
-      "published": "2026-12-14T11:10:56+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/17/gubernur-dki-jakarta-pramono-anung-1794903943180_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
     {
       "title": "Britain won’t be ready for war by 2030, parliamentarians warn – UK politics live",
-      "summary": "Report outlines UK’s lack of preparedness as government accuses Russia of cyber-attack on energy sector in June The inquiry into grooming gangs formally starts work this morning. In her opening statement, Anne Longfield , the chair, said that, under its terms of reference , the inquiry will examine “the factors that allowed or caused exploitation and abuse to happen and go unaddressed at a local and national level – including the role of ethnicity, religion and culture of perpetrators and victims”. As the Telegraph reports , Longfield said some institutions were still reluctant to address this. She said: We have been alarmed at how many would prefer not to talk about this – or even recognise the term ‘grooming gangs’. But there will be no squeamishness and no denial in this inquiry. These heinous crimes happened and confronting them is why we are here … We also need to confront what we do not know. In June this year, FSB Centre 16 – part of Russia’s domestic intelligence service – almost certainly carried out an offensive cyber-attack against a target in Britain’s energy sector. The impact was limited, and at no point threatened Britain’s energy supply, but the hostile intent was clear. It fits a wider pattern of Russian hostile activity against the UK, Poland and our allies. The same FSB unit was behind an offensive cyber operation against Poland’s energy grid in December 2025, formally attributed by the UK and EU in July 2026. Had that attack been successful, it could have left 500,000 Poles without electricity in the middle of winter. Continue reading...",
+      "summary": "Report outlines UK’s lack of preparedness as government accuses Russia of cyber-attack on energy sector in June Kemi Badenoch is speaking at her press conference now. She starts by thanking everyone for waiting. She was meant to start at 11am. She goes on to say, although the government says it is publishing a 10-year plan on Thursday, it won’t be that – because the government won’t be in power for 10 years. What it actually will be is an expensive and time-consuming socialist wishlist, a wishlist drawn up by a man who forced himself into the job of prime minister before he was ready and six months later [he] has no serious ideas on what to do with the job. The last day of the parliamentary term is known in Westminster as take out the trash day , and the fact that Andy Burnham is publishing this document on the last day of term tells you what they really think about it. We have been alarmed at how many would prefer not to talk about this – or even recognise the term ‘grooming gangs’. But there will be no squeamishness and no denial in this inquiry. These heinous crimes happened and confronting them is why we are here … We also need to confront what we do not know. Continue reading...",
       "url": "https://www.theguardian.com/politics/live/2026/dec/14/defense-report-nato-russia-cyber-attack-g20-burnham-labour-conservatives-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-14T11:18:18+00:00",
+      "published": "2026-12-14T11:34:09+00:00",
       "image": "https://i.guim.co.uk/img/media/3493b504b8cf24b66539ea501d91d0b12bc4da4f/520_178_2778_2223/master/2778.jpg?width=140&quality=85&auto=format&fit=max&s=317ff741de8ae7af4e05b2ab918453dd"
     },
     {
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1fc394-1797243796.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
