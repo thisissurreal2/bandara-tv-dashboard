@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-14T17:00:54.728128+00:00",
+  "updated_at": "2026-12-14T17:15:29.648269+00:00",
   "national": [
+    {
+      "title": "FOTO: Laut Jadi Jalan Paket MBG Menuju Pulau Terluar Halmahera Selatan",
+      "summary": "Paket Makan Bergizi Gratis untuk Desa Toin dan Desa Bajo, Halmahera Selatan, Maluku Utara, diantar menggunakan perahu.",
+      "url": "https://www.cnnindonesia.com/nasional/20261214180154-22-1438766/foto-laut-jadi-jalan-paket-mbg-menuju-pulau-terluar-halmahera-selatan",
+      "source": "CNN Indonesia",
+      "published": "2026-12-14T17:01:04+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/14/laut-jadi-jalan-paket-mbg-menuju-pulau-terluar-halmahera-selatan-1797245705406_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Jelang Tengah Malam, Massa Demo Papua Masih Bertahan di Depan Kantor PBB",
       "summary": "Mahasiswa asal Papua yang menggelar demonstrasi di depan Kantor Perwakilan Perserikatan Bangsa-Bangsa (PBB), Jakarta, masin bertahan. Massa tidur di jalanan.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-14T16:51:42+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/14/massa-demo-papua-masih-bertahan-di-depan-kantor-pbb-rizkydetikcom-1797267024981_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Pramono Tegur Wali Kota Jakpus Usai Jalanan Ditutup untuk Acara Ormas",
-      "summary": "Gubernur DKI Jakarta Pramono Anung menegur Wali Kota Jakarta Pusat setelah penutupan jalan di Tanah Abang mengganggu transportasi publik.",
-      "url": "https://www.cnnindonesia.com/nasional/20261214210450-20-1438833/pramono-tegur-wali-kota-jakpus-usai-jalanan-ditutup-untuk-acara-ormas",
-      "source": "CNN Indonesia",
-      "published": "2026-12-14T16:15:48+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/09/pramono-lantik-3-pejabat-pimpinan-tinggi-pratama-dki-1796810225599_169.jpeg?w=360&q=90"
     },
     {
       "title": "Kejuaraan dunia esports dibuka, Indonesia bidik kembali juara umum",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Trump delivers opening G20 remarks as Putin to address world leaders via video link – latest updates",
-      "summary": "US president says he hopes discussions will be ‘mostly peace’; Kremlin confirms appearance of Russian president but says he will not speak on Ukraine Burnham hopes to confront Putin over Ukraine at G20 summit The G20 summit is being hosted at the Trump National Doral resort, one of the president’s golf courses, in Florida. Perhaps one of the more striking aspects of the choice of location is the fact that it is home to a garish 22-foot gold statue of Trump. Continue reading...",
+      "title": "Donald Trump delivers G20 opening remarks as Putin addresses world leaders – latest updates",
+      "summary": "US president says he hopes discussions will be ‘mostly peace’; Vladimir Putin speaks via videolink Burnham hopes to confront Putin over Ukraine at G20 summit The G20 summit is being hosted at the Trump National Doral resort, one of the president’s golf courses, in Florida. Perhaps one of the more striking aspects of the choice of location is the fact that it is home to a garish 22-foot gold statue of Trump. Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-14T16:47:47+00:00",
+      "published": "2026-12-14T17:03:33+00:00",
       "image": "https://i.guim.co.uk/img/media/0dd8aaf0955419a5304f7cc4aa7bcdf9d56a8d20/345_0_3320_2656/master/3320.jpg?width=140&quality=85&auto=format&fit=max&s=c88c4d27c4ae8c19edd8a6c52067e7d2"
+    },
+    {
+      "title": "India says sailors missing after attack on UAE boat near Oman",
+      "summary": "India’s foreign ministry says it believes a UAE-flagged vessel came under attack off Oman's coast.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/india-says-sailors-missing-after-attack-on-uae-boat-near-oman?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-14T16:42:25+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797266527.jpg?resize=1200%2C675"
     },
     {
       "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
@@ -42,15 +50,11 @@
       "source": "BBC",
       "published": "2026-12-14T16:23:19+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e158/live/820f6680-f7d8-11f1-b390-bfacab8ed0b3.jpg"
-    },
-    {
-      "title": "Israel’s new prime minister announces October 7 investigation",
-      "summary": "Israeli PM Gadi Eisenkot has announced the formation of an official commission of inquiry into the October 7 attack.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israels-new-prime-minister-announces-october-7-investigation?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-14T16:02:31+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797264116.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
