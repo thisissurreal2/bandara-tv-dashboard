@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T17:15:29.648269+00:00",
+  "updated_at": "2026-12-14T17:30:36.974220+00:00",
   "national": [
     {
       "title": "FOTO: Laut Jadi Jalan Paket MBG Menuju Pulau Terluar Halmahera Selatan",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Donald Trump delivers G20 opening remarks as Putin addresses world leaders – latest updates",
-      "summary": "US president says he hopes discussions will be ‘mostly peace’; Vladimir Putin speaks via videolink Burnham hopes to confront Putin over Ukraine at G20 summit The G20 summit is being hosted at the Trump National Doral resort, one of the president’s golf courses, in Florida. Perhaps one of the more striking aspects of the choice of location is the fact that it is home to a garish 22-foot gold statue of Trump. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+      "title": "Japanese choose 'storm' as nation's word of the year",
+      "summary": "\"Arashi\" was chosen because it best reflected the mood of the country, after a year of tumult and severe weather.",
+      "url": "https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-14T17:17:00+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/25dc/live/dcdbf260-f7d6-11f1-81eb-0b0948ae7bf8.jpg"
+    },
+    {
+      "title": "Burnham begins push at G20 summit in Miami for global agreement on AI safety",
+      "summary": "PM says he hopes to finalise deal when UK hosts meeting next year but it will be ‘challenge’ to win over US and China G20 summit – live updates Andy Burnham has begun a charm offensive at the G20 to convince world leaders to sign up to global AI safety standards, admitting it will be a “challenge” to get the US and China to reach agreement. He met the Chinese president, Xi Jinping, on Monday, earlier saying it was “crucial” that Beijing was onboard with any international accord. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
       "source": "The Guardian",
-      "published": "2026-12-14T17:03:33+00:00",
-      "image": "https://i.guim.co.uk/img/media/0dd8aaf0955419a5304f7cc4aa7bcdf9d56a8d20/345_0_3320_2656/master/3320.jpg?width=140&quality=85&auto=format&fit=max&s=c88c4d27c4ae8c19edd8a6c52067e7d2"
+      "published": "2026-12-14T17:14:51+00:00",
+      "image": "https://i.guim.co.uk/img/media/ac80e77fe692b36fdb8713cf588d6bad60547c8b/368_0_4040_3233/master/4040.jpg?width=140&quality=85&auto=format&fit=max&s=4ff75a729d8fc3bae91461c22a85c714"
     },
     {
       "title": "India says sailors missing after attack on UAE boat near Oman",
@@ -42,14 +50,6 @@
       "source": "Al Jazeera",
       "published": "2026-12-14T16:42:25+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797266527.jpg?resize=1200%2C675"
-    },
-    {
-      "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
-      "summary": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.",
-      "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-14T16:23:19+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e158/live/820f6680-f7d8-11f1-b390-bfacab8ed0b3.jpg"
     }
   ],
   "feed_warnings": [
