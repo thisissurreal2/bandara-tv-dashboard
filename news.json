@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-15T18:30:34.458344+00:00",
+  "updated_at": "2026-12-15T18:45:27.282539+00:00",
   "national": [
+    {
+      "title": "Kali Pasanggrahan Meluap, 35 Rumah di Cilebut Bogor Terendam Banjir",
+      "summary": "Hujan deras di Cilebut Barat, Bogor, menyebabkan Kali Pasanggrahan meluap dan banjir merendam 35 rumah. Tidak ada korban jiwa, banjir mulai surut.",
+      "url": "https://news.detik.com/berita/d-8799952/kali-pasanggrahan-meluap-35-rumah-di-cilebut-bogor-terendam-banjir",
+      "source": "Detik",
+      "published": "2026-12-15T18:36:56+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2018/11/30/66e4dd89-c4f6-4a91-9f82-f5065a953e29_169.jpeg?w=360&q=90"
+    },
     {
       "title": "5 Terdakwa Korupsi Bibit Nanas di Sulsel Divonis 2 hingga 8 Tahun Bui",
       "summary": "Hakim menjatuhkan vonis 2 hingga 8 tahun penjara kepada lima terdakwa korupsi pengadaan bibit nanas.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-15T18:30:06+00:00",
       "image": "https://akcdn.detik.net.id/visual/2020/10/13/ilustrasi-nanas-pink_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Gunung Karangetang Sulut Erupsi",
-      "summary": "Gunung Karangetang di Sulawesi Utara erupsi pada 15 Desember 2026, melontarkan lava pijar setinggi 500-700 meter. Kolom abu teramati mencapai 1.000 meter.",
-      "url": "https://news.detik.com/berita/d-8799947/gunung-karangetang-sulut-erupsi",
-      "source": "Detik",
-      "published": "2026-12-15T17:46:35+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/10/30/gunung-karangetang-di-sitaro-mengalami-erupsi-1793337232671_169.jpeg?w=360&q=90"
     },
     {
       "title": "Bareskrim limpahkan 279 WNA tersangka judol ke Kejari Jakbar",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Europe takes €260m step towards becoming independent space power",
-      "summary": "Head of European Space Agency hails ministers’ ‘historic’ decision to kick off decade-long project that will cost €10bn European nations have agreed to start developing their first human space flight programme, a decision hailed as “historic” as the continent urgently seeks to become an independent space power amid geopolitical and security tensions. They gave the green light to a €260m fund during a summit of ministers from member states of the European Space Agency (Esa), including the UK, in Rome on Tuesday. Continue reading...",
-      "url": "https://www.theguardian.com/science/2026/dec/15/europe-space-flight-independent-power-esa",
+      "title": "Trump tells world leaders US rejects AI ‘over-regulation’ as second day of G20 focuses on energy and AI – live",
+      "summary": "US president and world leaders meet in Florida after tense first day saw European leaders rebuke Vladimir Putin over Ukraine war Sign up to the Breaking News US email At the G20 last night, Donald Trump made it clear that he believes Ukraine is in part to blame for the continuation of its war with Russia . Asked to respond to what British prime minister Andy Burnham said at the summit about how only Vladimir Putin could end the war , Trump replied: It takes two to tango. You know, you have to get President Zelenskyy also. It takes two people to end that war, not one. There are two sides to every war. But I would point out that there is only one aggressor in this situation … It is very clear that there’s only one aggressor and we call on Russia to withdraw its forces. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-15T18:24:28+00:00",
-      "image": "https://i.guim.co.uk/img/media/4d50cdba45d5ca41483609e0996d995bdda7eb5a/333_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=0388ef8121037092861cefcc875bf35e"
+      "published": "2026-12-15T18:35:21+00:00",
+      "image": "https://i.guim.co.uk/img/media/cb55937d868bee643213509b6850d982087bca4b/377_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=bbdb43ddb806cfbf836986058247d762"
     },
     {
       "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-08-30T155916Z_1706966368_UP1EM8U18ERII_RTRMADP_3_SOCCER-ENGLAND-MUN-IPS-1797354307.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
