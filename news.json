@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-15T02:15:36.804705+00:00",
+  "updated_at": "2026-12-15T02:30:37.735688+00:00",
   "national": [
+    {
+      "title": "Habiburokhman Dukung Penuh Kapolri Bongkar Kartel Narkoba Samarinda 'Maboy'",
+      "summary": "Ketua Komisi III DPR RI, Habiburokhman, mendukung Kapolri dalam membongkar jaringan narkoba Maboy di Samarinda. Ia mendesak Polri mengusut tuntas hingga akarnya",
+      "url": "https://news.detik.com/berita/d-8798557/habiburokhman-dukung-penuh-kapolri-bongkar-kartel-narkoba-samarinda-maboy",
+      "source": "Detik",
+      "published": "2026-12-15T02:26:26+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/26/ketua-tim-verifikasi-mpr-habiburokhman-1795657663221_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Usai Bersetubuh, Pedagang Pecel Lele Bunuh Perempuan 20 Tahun",
       "summary": "Polisi menangkap Usman Efendi (27) terkait pembunuhan Sri Rahayu (20) di Cengkareng. Tersangka mengaku melakukan kejahatan seorang diri dan kini ditahan.",
@@ -16,24 +24,16 @@
       "source": "ANTARA",
       "published": "2026-12-15T01:53:07+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/15/presidenri.go.id-15122026074122-6b208cb2db0932.71604837.jpg"
-    },
-    {
-      "title": "Waka Komisi IV DPR soal Sosok Mentan Baru: Kinerjanya Harus Setara Pak Amran",
-      "summary": "Waka Komisi IV DPR Alex Indra Lukman menanggapi guyonan Prabowo tentang pengganti Amran sebagai Mentan, menekankan pentingnya kinerja dan koordinasi.",
-      "url": "https://news.detik.com/berita/d-8798513/waka-komisi-iv-dpr-soal-sosok-mentan-baru-kinerjanya-harus-setara-pak-amran",
-      "source": "Detik",
-      "published": "2026-12-15T01:52:31+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2018/06/07/0240cb2b-f1f6-45a0-ba4c-7fbf9f79dec5_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
     {
-      "title": "Hacking of Woolworths and other businesses in Australia – your cyber-attack questions answered live",
-      "summary": "As one of Australia’s two biggest supermarkets remains offline following a cyber-attack that has so far cost it $180m, and reports of breaches continue to roll in from other affected businesses, Guardian technology reporter Josh Taylor and political correspondent Josh Butler answer your questions now Australian reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Vole_Canoe asks: What are the barriers to rolling out a nation wide implementation of something like Solid (from Internet creator, Tim Berners-Lee)? https://solidproject.org/ Josh Taylor: It’s a good idea, though the main barriers would be buy-in from the political level to community level. In theory, people do want to have more control over their personal information, but actually making that happen is another thing. Well-informed and privacy conscious people will likely be looking at something like this, but I just don’t think they’ll get the scale of mass uptake to make it something that will likely be adopted nationally. Continue reading...",
-      "url": "https://www.theguardian.com/community/live/2026/dec/15/cyber-attack-australia-woolworths-hack-aus-post-bank-data-breach-ai-your-questions-answered",
+      "title": "Experts say sniffer dogs encourage harmful drug taking at festivals. NSW police is keeping them anyway",
+      "summary": "After two young men died at Sydney’s Epik festival, there’s renewed pressure on the state government to change police tactics Get our breaking news email , free app or daily news podcast By the time Alex Ross-King and her friends reached the gates of a Sydney festival seven years ago, they were dripping in sweat. The temperature peaked at 33C by 3pm. The 19-year-old, a coronial inquest heard in 2019, had taken almost three caps of MDMA. The inquest found there was “clear evidence” she did this to avoid police discovering the drugs, with sniffer dogs deployed at the festival. Ross-King died of MDMA toxicity. Her death formed part of a joint inquest that also examined five other young people who died at music festivals between 2017 and 2019. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/15/sydney-epik-festival-deaths-nsw-police-drug-sniffer-dogs-pill-testing-ntwnfb",
       "source": "The Guardian",
-      "published": "2026-12-15T02:05:26+00:00",
-      "image": "https://i.guim.co.uk/img/media/5c5e3f40a9237863f873724d062230c647ab393a/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=1eb28dc9c1421e0a4cd8b0d2bb7c8f80"
+      "published": "2026-12-15T02:23:52+00:00",
+      "image": "https://i.guim.co.uk/img/media/99575e8f5495e93861f93bd81bfe92946026d650/630_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=1b6693f4efb5a6ff920f1cdd169cb575"
     },
     {
       "title": "Senegal’s Faye bypasses parliament to enact 2027 budget for IMF bailout",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3eef/live/6436ffd0-f7ea-11f1-8195-9b194497d3ab.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
