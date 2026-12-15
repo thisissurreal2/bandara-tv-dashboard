@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T22:45:34.830969+00:00",
+  "updated_at": "2026-12-15T23:00:45.816180+00:00",
   "national": [
     {
       "title": "Prabowo Hadiri Sesi Kedua KTT G20, Bahas Ketahanan Energi Global",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Trump says he will discuss possible AI guardrails with Xi and touts ‘respected’ US in closing G20 remarks – live",
+      "summary": "US president says AI talks with Chinese president will include ‘whether or not we want to do mutual guardrails, whether we want to do no guardrails’ Sign up to the Breaking News US email At the G20 last night, Donald Trump made it clear that he believes Ukraine is in part to blame for the continuation of its war with Russia . Asked to respond to what British prime minister Andy Burnham said at the summit about how only Vladimir Putin could end the war , Trump replied: It takes two to tango. You know, you have to get President Zelenskyy also. It takes two people to end that war, not one. There are two sides to every war. But I would point out that there is only one aggressor in this situation … It is very clear that there’s only one aggressor and we call on Russia to withdraw its forces. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+      "source": "The Guardian",
+      "published": "2026-12-15T22:45:21+00:00",
+      "image": "https://i.guim.co.uk/img/media/3217127cd19f567d030cc7aae1630f9505d6ee30/337_0_3352_2683/master/3352.jpg?width=140&quality=85&auto=format&fit=max&s=0c5595a89d5ceec054024629ee47a38e"
+    },
+    {
       "title": "What is TRIPP, the Asia-Europe trade corridor Trump expanded at the G20?",
       "summary": "Kazakhstan, Uzbekistan and Turkiye have joined a US-backed corridor that bypasses Russia and Iran.",
       "url": "https://www.aljazeera.com/news/2026/12/15/what-is-tripp-the-asia-europe-trade-corridor-trump-expanded-at-the-g20?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-15T22:40:47+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b21bad9-1797372633.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Trump says he will discuss possible AI guardrails with Xi and touts ‘respected’ US in closing G20 remarks – live",
-      "summary": "US president says AI talks with Chinese president will include ‘whether or not we want to do mutual guardrails, whether we want to do no guardrails’ Sign up to the Breaking News US email At the G20 last night, Donald Trump made it clear that he believes Ukraine is in part to blame for the continuation of its war with Russia . Asked to respond to what British prime minister Andy Burnham said at the summit about how only Vladimir Putin could end the war , Trump replied: It takes two to tango. You know, you have to get President Zelenskyy also. It takes two people to end that war, not one. There are two sides to every war. But I would point out that there is only one aggressor in this situation … It is very clear that there’s only one aggressor and we call on Russia to withdraw its forces. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-      "source": "The Guardian",
-      "published": "2026-12-15T22:38:16+00:00",
-      "image": "https://i.guim.co.uk/img/media/3217127cd19f567d030cc7aae1630f9505d6ee30/337_0_3352_2683/master/3352.jpg?width=140&quality=85&auto=format&fit=max&s=0c5595a89d5ceec054024629ee47a38e"
     },
     {
       "title": "Russia and Ukraine begin largest prisoner exchange of the war",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6882/live/9fe87420-f8b0-11f1-a177-cdd300155b36.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
