@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-15T18:15:29.538332+00:00",
+  "updated_at": "2026-12-15T18:30:34.458344+00:00",
   "national": [
     {
-      "title": "Proyek Flyover Latumenten Dikebut, Target Beroperasi Awal 2027",
-      "summary": "Pemprov DKI Jakarta targetkan Flyover Latumenten beroperasi penuh awal 2027. Proyek ini diharapkan mengurai kemacetan.",
-      "url": "https://www.cnnindonesia.com/nasional/20261215224955-20-1439316/proyek-flyover-latumenten-dikebut-target-beroperasi-awal-2027",
+      "title": "5 Terdakwa Korupsi Bibit Nanas di Sulsel Divonis 2 hingga 8 Tahun Bui",
+      "summary": "Hakim menjatuhkan vonis 2 hingga 8 tahun penjara kepada lima terdakwa korupsi pengadaan bibit nanas.",
+      "url": "https://www.cnnindonesia.com/nasional/20261215225506-12-1439317/5-terdakwa-korupsi-bibit-nanas-di-sulsel-divonis-2-hingga-8-tahun-bui",
       "source": "CNN Indonesia",
-      "published": "2026-12-15T18:00:55+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2020/07/03/kemacetan-akibat-penutupan-underpass-senen-2_169.jpeg?w=360&q=90"
+      "published": "2026-12-15T18:30:06+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2020/10/13/ilustrasi-nanas-pink_169.jpeg?w=360&q=90"
     },
     {
       "title": "Gunung Karangetang Sulut Erupsi",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Europe takes €260m step towards becoming independent space power",
+      "summary": "Head of European Space Agency hails ministers’ ‘historic’ decision to kick off decade-long project that will cost €10bn European nations have agreed to start developing their first human space flight programme, a decision hailed as “historic” as the continent urgently seeks to become an independent space power amid geopolitical and security tensions. They gave the green light to a €260m fund during a summit of ministers from member states of the European Space Agency (Esa), including the UK, in Rome on Tuesday. Continue reading...",
+      "url": "https://www.theguardian.com/science/2026/dec/15/europe-space-flight-independent-power-esa",
+      "source": "The Guardian",
+      "published": "2026-12-15T18:24:28+00:00",
+      "image": "https://i.guim.co.uk/img/media/4d50cdba45d5ca41483609e0996d995bdda7eb5a/333_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=0388ef8121037092861cefcc875bf35e"
+    },
+    {
       "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
       "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
       "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-15T18:12:59+00:00",
+      "published": "2026-12-15T18:22:58+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/211b/live/d8a80ed0-f8a9-11f1-94a5-a7bbb50a8a75.jpg"
-    },
-    {
-      "title": "No 10 rejects Trump’s ‘two to tango’ comments on Ukraine as UK’s military chief says Russia policy is unchanged – politics live",
-      "summary": "No 10 says ‘only one aggressor in this situation’ as head of the armed forces says ‘we are seeking the defeat of Russia in Ukraine’ Andy Burnham met Xi Jinping , the Chinese president, at the G20 summit last night. Here is the readout from Mao Ning , spokesperson for the Chinese foreign ministry. President Xi noted that historical experience shows that to advance mutually beneficial cooperation on the basis of mutual respect best serves the common interests of both China and the U.K. Next year marks the 55th anniversary of the establishment of China-U.K. ambassadorial-level diplomatic relations. The two sides should take it as an opportunity to build on the momentum, strengthen strategic mutual trust, deepen mutually beneficial cooperation, and enhance people-to-people exchanges, so as to keep taking the long-term and consistent comprehensive strategic partnership between China and the U.K. to a higher level. The leaders noted next year marked 55 years of ambassadorial relations between China and the UK and agreed a consistent approach benefited both countries, with Premier Li due to visit the UK in January. There were common areas where the countries could work with mutual trust and respect, whilst maintaining open dialogue on areas of disagreement, the leaders agreed. The prime minister raised areas of concern to the UK. Continue reading...",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
-      "source": "The Guardian",
-      "published": "2026-12-15T18:03:22+00:00",
-      "image": "https://i.guim.co.uk/img/media/25703d535f0e897959d374adb7b82cf0bbe377a8/2312_1614_3061_2449/master/3061.jpg?width=140&quality=85&auto=format&fit=max&s=85925aba94a953b944e79450ba82b12a"
     },
     {
       "title": "Fernandes, Rashford ‘not good enough’ to be at Man United, says Rooney",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-08-30T155916Z_1706966368_UP1EM8U18ERII_RTRMADP_3_SOCCER-ENGLAND-MUN-IPS-1797354307.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
