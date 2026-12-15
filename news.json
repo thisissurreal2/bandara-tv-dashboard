@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-15T23:30:35.145035+00:00",
+  "updated_at": "2026-12-15T23:45:39.219196+00:00",
   "national": [
+    {
+      "title": "Sidang Pembunuhan Silva Akan Digelar Tertutup, MA Jelaskan Dasar Hukumnya",
+      "summary": "Mahkamah Agung menegaskan persidangan kasus pembunuhan Silva tertutup untuk umum sesuai UU Sistem Peradilan Pidana Anak, meski ada perhatian dari masyarakat.",
+      "url": "https://news.detik.com/berita/d-8799991/sidang-pembunuhan-silva-akan-digelar-tertutup-ma-jelaskan-dasar-hukumnya",
+      "source": "Detik",
+      "published": "2026-12-15T23:35:36+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2024/10/24/gedung-mahkamah-agung_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Polri Periksa 5 Orang Lingkar Istana di Kasus Makar Terhadap Prabowo",
       "summary": "Bareskrim Polri memeriksa lima orang di lingkar Istana terkait dugaan makar. Tiga tersangka baru ditetapkan, total sembilan tersangka.",
@@ -16,32 +24,24 @@
       "source": "ANTARA",
       "published": "2026-12-15T22:57:13+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/16/HZnLrRtXQAEqet9.jpg"
-    },
-    {
-      "title": "Prabowo Hadiri Sesi Kedua KTT G20, Bahas Ketahanan Energi Global",
-      "summary": "Presiden Prabowo hadir di KTT G20 Miami, membahas isu energi dan inovasi. Diskusi fokus pada ketersediaan dan ketahanan energi global.",
-      "url": "https://news.detik.com/berita/d-8799975/prabowo-hadiri-sesi-kedua-ktt-g20-bahas-ketahanan-energi-global",
-      "source": "Detik",
-      "published": "2026-12-15T22:38:39+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/presiden-prabowo-subianto-di-ktt-g20-foto-laily-rachev-biro-pers-sekretariat-presiden-1797374278722_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
     {
-      "title": "$1.14tn defense bill fails to pass House after group of Republicans refuses to sign on",
-      "summary": "Failure could mean that must-pass defense bill legislation might not be approved for first time in 65 years Republican infighting has thrown passage of a colossal $1.14tn defense bill into jeopardy, after a failed vote on Tuesday raised the possibility that Congress might not approve the must-pass legislation for the first time in 65 years. A band of conservatives revolted, joining Democrats in opposing a procedural rule that would have allowed for debate and a final vote on the National Defense Authorization Act (NDAA), a blueprint for how the US military conducts business. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/15/house-defense-bill-iran",
+      "title": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – live",
+      "summary": "US president says AI talks with Chinese president will include ‘whether or not we want to do mutual guardrails, whether we want to do no guardrails’ Sign up to the Breaking News US email At the G20 last night, Donald Trump made it clear that he believes Ukraine is in part to blame for the continuation of its war with Russia . Asked to respond to what British prime minister Andy Burnham said at the summit about how only Vladimir Putin could end the war , Trump replied: It takes two to tango. You know, you have to get President Zelenskyy also. It takes two people to end that war, not one. There are two sides to every war. But I would point out that there is only one aggressor in this situation … It is very clear that there’s only one aggressor and we call on Russia to withdraw its forces. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-15T23:23:42+00:00",
-      "image": "https://i.guim.co.uk/img/media/cb734471b645c5d05190a2303ef21ee16c3c53d4/106_0_3621_2897/master/3621.jpg?width=140&quality=85&auto=format&fit=max&s=eb6993e4ab3cb9e9ea81a86844d79f5a"
+      "published": "2026-12-15T23:38:32+00:00",
+      "image": "https://i.guim.co.uk/img/media/08dbcbf5f531554f78293d1eb1cb6610804eeb96/855_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=b71ca3af6a701be1ac0421a9e8f9e1ea"
     },
     {
-      "title": "What is TRIPP, the Asia-Europe trade corridor Trump expanded at the G20?",
-      "summary": "Kazakhstan, Uzbekistan and Turkiye have joined a US-backed corridor that bypasses Russia and Iran.",
-      "url": "https://www.aljazeera.com/news/2026/12/15/what-is-tripp-the-asia-europe-trade-corridor-trump-expanded-at-the-g20?traffic_source=rss",
+      "title": "EU seeks ban on AI use to discipline, fire employees",
+      "summary": "Bloc is also proposing workers' right to 'disconnect' from jobs across the EU.",
+      "url": "https://www.aljazeera.com/news/2026/12/15/eu-seeks-ban-on-ai-use-to-discipline-fire-employees?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-15T22:40:47+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b21bad9-1797372633.jpg?resize=1920%2C1440"
+      "published": "2026-12-15T23:29:56+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP25308635071849-1797372267.jpg?resize=1920%2C1440"
     },
     {
       "title": "Russia and Ukraine begin largest prisoner exchange of the war",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6882/live/9fe87420-f8b0-11f1-a177-cdd300155b36.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
