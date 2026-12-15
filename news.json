@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-15T08:45:28.441308+00:00",
+  "updated_at": "2026-12-15T09:00:43.476538+00:00",
   "national": [
+    {
+      "title": "Kebakaran Pabrik PVC di Cikupa Tangerang, Karyawan Panik Berhamburan",
+      "summary": "Kebakaran melanda pabrik PVC milik PT Kang Bang Material Bangunan di Kawasan Industri Tristate, Kecamatan Cikupa, Kabupaten Tangerang, Banten.",
+      "url": "https://www.cnnindonesia.com/nasional/20261215153704-20-1439141/kebakaran-pabrik-pvc-di-cikupa-tangerang-karyawan-panik-berhamburan",
+      "source": "CNN Indonesia",
+      "published": "2026-12-15T08:45:50+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/30/pabrik-gorden-di-cileungsi-terbakar-1796027226714_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Selepas COP31, Siapa yang Bisa Meninggalkan Energi Fosil?",
       "summary": "Selepas Antalya, Indonesia tetap harus mengambil keputusan mengenai energi dan anggarannya.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-15T08:39:55+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/07/29/ilustrasi-mobil-isi-bensin-1785329593816_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Warga Bogor: TKP Mahasiswi IPB Ditabrak Kerap Jadi Arena Balap Liar",
-      "summary": "Dua mahasiswi IPB tewas ditabrak motor ugal-ugalan di Jalan Pajajaran, Bogor. Warga minta pemerintah tingkatkan patroli mencegah balap liar.",
-      "url": "https://www.cnnindonesia.com/nasional/20261215145520-12-1439110/warga-bogor-tkp-mahasiswi-ipb-ditabrak-kerap-jadi-arena-balap-liar",
-      "source": "CNN Indonesia",
-      "published": "2026-12-15T08:33:23+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2019/09/14/5cf965a3-c769-46ef-a4b8-ca0c095cfd58_169.jpeg?w=360&q=90"
     },
     {
       "title": "BKPM: Kinerja investasi 2026 terjaga di tengah tantangan global",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "AstraZeneca to buy US obesity drugmaker Rhythm in $11.2bn deal",
-      "summary": "UK’s biggest pharmaceutical company extends its portfolio of rare disease medicines Business live – latest updates AstraZeneca has struck a $11.2bn (£8.7bn) deal to buy the US biotech company Rhythm Pharmaceuticals, which has developed a drug for patients with rare conditions causing “insatiable hunger and severe obesity”. It is the biggest deal struck by chief executive Pascal Soriot in his 14 years at the helm aside from the $39bn acquisition of the US rare diseases specialist Alexion in 2020. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/15/astrazeneca-buy-us-obesity-drugmaker-rhythm-pharmaceuticals",
+      "title": "It’s tweakmas: wealthy shoppers head for Botox in Harrods while Christmas shopping",
+      "summary": "Affluent shoppers splashing out up to £12,000 on treatments at department stores during festive spending sprees Wealthy shoppers are increasingly getting a Botox fix alongside their Christmas shopping, with aesthetic clinics inside luxury department stores such as Harrods and Liberty reporting a surge in nonsurgical treatments that can run to thousands of pounds a visit. Aesthetic doctors and practitioners say affluent consumers are using in-store clinics for “tweakments” such as Botox, filler and laser treatments to ready their faces for party season without going under the knife. Continue reading...",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/15/aesthetic-clinics-luxury-retailers-department-stores-surge-pre-festive-treatments",
       "source": "The Guardian",
-      "published": "2026-12-15T08:24:43+00:00",
-      "image": "https://i.guim.co.uk/img/media/5b2f561ba459e1e3995a8c38032d285fb6960866/0_0_4024_3220/master/4024.jpg?width=140&quality=85&auto=format&fit=max&s=21a52f15b3720e8fe0a17cb52f2c7105"
+      "published": "2026-12-15T08:53:15+00:00",
+      "image": "https://i.guim.co.uk/img/media/1df9977ea0f134814a93d744005e8c77979a4661/250_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=dca43257011ccbe46a6de87d055fa762"
+    },
+    {
+      "title": "Qatar LNG gas carrier hit by ‘unidentified object’ in Strait of Hormuz",
+      "summary": "The Qatar Gas Transport Company (Nakilat) said none of the vessel's crew members was injured in Monday's attack.",
+      "url": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-15T08:34:38+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2025/10/000_33L72ZJ-1760804658.jpg?resize=1200%2C675"
     },
     {
       "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
@@ -42,15 +50,11 @@
       "source": "BBC",
       "published": "2026-12-15T08:08:27+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg"
-    },
-    {
-      "title": "How is embattled Hezbollah’s regional role evolving as protests hit Beirut?",
-      "summary": "Analysts say Hezbollah is still active in Yemen and Syria, though its regional relations have evolved with developments.",
-      "url": "https://www.aljazeera.com/features/2026/12/15/how-is-embattled-hezbollahs-regional-role-evolving-as-protests-hit-beirut?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-15T08:00:12+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/14506874-1796798605.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: TimeoutError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
