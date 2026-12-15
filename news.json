@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-15T14:30:39.770920+00:00",
+  "updated_at": "2026-12-15T14:45:27.606917+00:00",
   "national": [
+    {
+      "title": "Grup WA 'Garda Melati' Ahrie Sonta: Lapor Kondisi Emosional Presiden",
+      "summary": "Polri ungkap grup WhatsApp 'Garda Melati' terkait dugaan makar terhadap Presiden Prabowo Subianto. Sembilan anggota polisi jadi tersangka.",
+      "url": "https://www.cnnindonesia.com/nasional/20261215213804-12-1439309/grup-wa-garda-melati-ahrie-sonta-lapor-kondisi-emosional-presiden",
+      "source": "CNN Indonesia",
+      "published": "2026-12-15T14:43:24+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/03/ahrie-sonta-1793700508343_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Legislator NasDem Bicara 3 Tokoh Ini Patut Dipertimbangkan Jadi Mentan",
       "summary": "Anggota DPR Rajiv dari Fraksi NasDem menilai tiga sosok ini patut dipertimbangkan untuk posisi Menteri Pertanian pengganti Amran Sulaiman.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-15T14:23:30+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/10/23/rajiv-apresiasi-langkah-kapolri-selidiki-korporasi-diduga-picu-karhutla-1792740631788_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Cegah Macet Ketapang Saat Nataru, Jatim Buka Rute Alternatif ke Bali",
-      "summary": "Jatim buka rute alternatif penyeberangan Jawa-Bali di Pelabuhan Jangkar mulai 18 Desember untuk mengurangi kepadatan di Pelabuhan Ketapang.",
-      "url": "https://www.cnnindonesia.com/nasional/20261215204455-20-1439295/cegah-macet-ketapang-saat-nataru-jatim-buka-rute-alternatif-ke-bali",
-      "source": "CNN Indonesia",
-      "published": "2026-12-15T13:55:10+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/05/22/antrean-kendaraan-angkutan-barang-di-pelabuhan-ketapang-1779433647772_169.jpeg?w=360&q=90"
     },
     {
       "title": "Bareskrim limpahkan 279 WNA tersangka judol ke Kejari Jakbar",
@@ -32,16 +32,16 @@
       "summary": "Ulrich Siegmund also says he plans to introduce a ‘mandatory work requirement’ for asylum seekers in German state Saxony-Anhalt’s far-right government moves to exit public broadcaster Rise of the far right in Germany – Kate Connolly and Philip Oltermann answer your questions Let’s bring you a bit more on the AfD’s controversial media plans, which will be discussed tomorrow… As they continue their Q&A, I will keep an eye on their exchanges, but also look for other topics to bring you from across Europe. Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-15T14:24:59+00:00",
+      "published": "2026-12-15T14:34:39+00:00",
       "image": "https://i.guim.co.uk/img/media/372dc4ff5d287254b62de54a0be1ec719f2f9a3a/862_0_4790_3832/master/4790.jpg?width=140&quality=85&auto=format&fit=max&s=80e27d4f906c6dfa7679562cf193df87"
     },
     {
-      "title": "From Cold War to Star Wars: Is space the next battlefield?",
-      "summary": "Al Jazeera’s Ahmed Ghoneim explores the space race and if outer space will be the new battlefield.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/from-cold-war-to-star-wars-is-space-the-next-battlefield?traffic_source=rss",
+      "title": "UN report warns of AI safety risk to children’s safety",
+      "summary": "A new UN report identifies 10 areas in which artificial intelligence could harm children.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/un-report-warns-of-ai-safety-risk-to-childrens-safety?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-15T14:13:30+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797343875.jpg?resize=1920%2C1080&quality=80"
+      "published": "2026-12-15T14:21:34+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797344406.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Tesla's self-driving system approved for whole of EU",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/252a/live/9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
