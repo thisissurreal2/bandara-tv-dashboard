@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-15T00:00:53.336435+00:00",
+  "updated_at": "2026-12-15T00:15:38.361575+00:00",
   "national": [
     {
-      "title": "Komisi III DPR Puji Kapolri Tak Pandang Bulu Tindak Anggota Terlibat Narkoba",
-      "summary": "Wakil Ketua Komisi III DPR Rano Alfath apresiasi Kapolri Suyudi membongkar jaringan narkoba. Ia dukung penindakan tegas terhadap anggota terlibat narkoba.",
-      "url": "https://news.detik.com/berita/d-8798421/komisi-iii-dpr-puji-kapolri-tak-pandang-bulu-tindak-anggota-terlibat-narkoba",
+      "title": "Cerita tentang Utusan Listyo Sigit Temui Elite PDIP",
+      "summary": "Sejumlah elit PDIP mengaku didatangi utusan Listyo Sigit saat yang bersangkutan masih menjabat kapolri. Utusan itu meminta agar Jokowi dan Gibran tidak dipecat.",
+      "url": "https://news.detik.com/berita/d-8798426/cerita-tentang-utusan-listyo-sigit-temui-elite-pdip",
       "source": "Detik",
-      "published": "2026-12-14T23:51:05+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/10/09/rano-alfath-1791536590524_169.jpeg?w=360&q=90"
+      "published": "2026-12-15T00:11:50+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/27/sekjen-pdip-hasto-beliadetikcom-1795773881803_169.jpeg?w=360&q=90"
     },
     {
-      "title": "19 Polisi Luka-luka saat Amankan Demo di Kantor Perwakilan PBB",
-      "summary": "Sebanyak 19 personel polisi terluka saat mengamankan demonstrasi mahasiswa Papua di sekitar kantor perwakilan PBB di Jakarta.",
-      "url": "https://www.cnnindonesia.com/nasional/20261215063326-12-1438864/19-polisi-luka-luka-saat-amankan-demo-di-kantor-perwakilan-pbb",
+      "title": "Mahasiswa Minta Demiliterisasi dalam Penyelesaian Konflik di Papua",
+      "summary": "Massa mahasiswa Papua unjuk rasa di depan Kantor PBB, Jakarta, menuntut penghentian pendekatan militeristik dan demiliterisasi di Papua.",
+      "url": "https://www.cnnindonesia.com/nasional/20261215064802-32-1438868/mahasiswa-minta-demiliterisasi-dalam-penyelesaian-konflik-di-papua",
       "source": "CNN Indonesia",
-      "published": "2026-12-14T23:51:04+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/14/demonstrasi-di-depan-kantor-perwakilan-pbb-jakarta-1797246469092_169.jpeg?w=360&q=90"
+      "published": "2026-12-15T00:06:20+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2025/06/03/demo-geruduk-kantor-menteri-ham-natalius-pigai-di-jakarta-1748931286232_169.jpeg?w=360&q=90"
     },
     {
       "title": "PSV klaim Kevin De Bruyne akan gabung bulan depan",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Iran war live: Rezaei threatens to hit ‘any location’ used for US attacks",
+      "summary": "Warning comes as Iran's armed forces claim eight tankers have hit naval mines in the Strait of Hormuz over the past day.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-15T00:00:00+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T043526Z_994295803_RC2HZOA0THEN_RTRMADP_3_OIL-RESEARCH-GOLDMAN-SACHS-1797292146.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "G20 live updates: Trump says ‘it takes two to tango’ on ending Russia-Ukraine war as Zelenskyy thanks Kyiv’s allies",
       "summary": "Asked about Andy Burnham’s earlier comments that only Vladimir Putin could end the war, Trump broke with the US’s allies, stating: ‘It takes two to tango’ European leaders at G20 summit confront Vladimir Putin over Ukraine The G20 summit is being hosted at the Trump National Doral resort, one of the president’s golf courses, in Florida. Perhaps one of the more striking aspects of the choice of location is the fact that it is home to a garish 22-foot gold statue of Trump. Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-14T23:40:25+00:00",
+      "published": "2026-12-14T23:56:48+00:00",
       "image": "https://i.guim.co.uk/img/media/d7192286ba976ec90c7a70c8a1fea03fb415eb61/463_0_4188_3350/master/4188.jpg?width=140&quality=85&auto=format&fit=max&s=00dafbc73cf7fd9326f0dcf704891a84"
-    },
-    {
-      "title": "Judge tosses Trump’s classified leak case against ex-FBI head James Comey",
-      "summary": "Comey has denounced the case as an abuse of power, while Trump has pledged to refile the charges.",
-      "url": "https://www.aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-14T23:33:57+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b2078eb51-1797290219.jpg?resize=1920%2C1440"
     },
     {
       "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
