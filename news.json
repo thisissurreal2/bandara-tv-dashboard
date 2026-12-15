@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-15T01:30:36.319116+00:00",
+  "updated_at": "2026-12-15T01:45:32.178143+00:00",
   "national": [
+    {
+      "title": "Longsoran Tebing di Bengkulu Singkap Bangunan Diduga Kerajaan Kuno",
+      "summary": "Bangunan diduga peninggalan kerajaan kuno muncul setelah longsor meruntuhkan tebing sungai di Bengkulu. Bangunan itu sekilas mirip Tembok Petra Yordania.",
+      "url": "https://www.cnnindonesia.com/nasional/20261215081024-20-1438912/diduga-bangunan-kuno-bak-petra-muncul-dari-runtuhan-tebing-di-bengkulu",
+      "source": "CNN Indonesia",
+      "published": "2026-12-15T01:41:25+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/15/viral-bangunan-kuno-muncul-di-tebing-bengkulu-usai-longsor-1797298301101_169.jpeg?w=360&q=90"
+    },
     {
       "title": "BGN Siapkan SK Banper 2027, Mitra-Yayasan Wajib Daftar Ulang Lewat SiMitra",
       "summary": "Badan Gizi Nasional mempersiapkan Program Makan Bergizi Gratis 2027 dengan penerbitan SK Banper baru. Mitra diminta mendaftar ulang antara 15-18 Desember 2026.",
@@ -10,20 +18,12 @@
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/10/16/juru-bicara-jubir-bgn-tysa-novenny-dok-bgn-1792122539651.png?w=360&q=90"
     },
     {
-      "title": "Bandar Bad Boy Punya 6 Loket Sabu di Samarinda",
-      "summary": "Kapolri Suyudi ungkap bandar Bad Boy punya enam loket narkoba di Kalimantan Timur, menjual 2 kg sabu/hari.",
-      "url": "https://www.cnnindonesia.com/nasional/20261215071623-12-1438887/bandar-bad-boy-punya-6-loket-sabu-di-samarinda",
-      "source": "CNN Indonesia",
-      "published": "2026-12-15T01:06:09+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/14/polisi-ungkap-sindikat-narkoba-kartel-sinaloa-1797240111607_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "PSV klaim Kevin De Bruyne akan gabung bulan depan",
-      "summary": "Pelatih PSV Eindhoven, Peter Bosz mengklaim Kevin De Bruyne akan bergabung dengan klubnya pada bursa transfer Januari ...",
-      "url": "https://www.antaranews.com/berita/5921099/psv-klaim-kevin-de-bruyne-akan-gabung-bulan-depan",
+      "title": "Juventus gagal tembus enam besar setelah dikalahkan Monza 1-2",
+      "summary": "Juventus gagal memanfaatkan kesempatan menembus enam besar klasemen Liga Italia setelah menelan kekalahan ...",
+      "url": "https://www.antaranews.com/berita/5921131/juventus-gagal-tembus-enam-besar-setelah-dikalahkan-monza-1-2",
       "source": "ANTARA",
-      "published": "2026-12-14T20:58:23+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/10/03/fbl-nations-league-bel-tur.jpg"
+      "published": "2026-12-14T22:58:02+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/15/1000099368.jpg"
     }
   ],
   "international": [
@@ -32,7 +32,7 @@
       "summary": "Asked about Andy Burnham’s earlier comments that only Vladimir Putin could end the war, Trump broke with the US’s allies, stating: ‘It takes two to tango’ European leaders at G20 summit confront Vladimir Putin over Ukraine The G20 summit is being hosted at the Trump National Doral resort, one of the president’s golf courses, in Florida. Perhaps one of the more striking aspects of the choice of location is the fact that it is home to a garish 22-foot gold statue of Trump. Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-15T01:21:17+00:00",
+      "published": "2026-12-15T01:37:32+00:00",
       "image": "https://i.guim.co.uk/img/media/d7192286ba976ec90c7a70c8a1fea03fb415eb61/463_0_4188_3350/master/4188.jpg?width=140&quality=85&auto=format&fit=max&s=00dafbc73cf7fd9326f0dcf704891a84"
     },
     {
@@ -53,8 +53,8 @@
     }
   ],
   "feed_warnings": [
-    "ANTARA: URLError",
-    "ANTARA: no fresh stories",
-    "ANTARA: keeping previous story"
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
   ]
 }
