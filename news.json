@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T15:30:46.227992+00:00",
+  "updated_at": "2026-12-15T15:45:28.961382+00:00",
   "national": [
     {
       "title": "Pelindo Siapkan Pelabuhan Alternatif untuk Urai Kepadatan Nataru",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "BBC faces further cuts under Andy Burnham’s funding plans, chair warns",
+      "summary": "Samir Shah signals more services could close as ministers prepare to announce plans for future of licence fee The BBC will have to make even more cuts as part of Andy Burnham’s “cost of living” funding plan for the corporation, the broadcaster’s chair has signalled. After weeks of wrangling and speculation over the government’s plan for the BBC, ministers are preparing to announce their preferred model designed to preserve the broadcaster’s future amid a rapid decline in its income . Continue reading...",
+      "url": "https://www.theguardian.com/media/2026/dec/15/bbc-further-cuts-under-andy-burnham-funding-plans-chair-warns",
+      "source": "The Guardian",
+      "published": "2026-12-15T15:39:49+00:00",
+      "image": "https://i.guim.co.uk/img/media/4282e575b452cbcaa37240a5902e8ee29ed44dfd/386_0_4806_3847/master/4806.jpg?width=140&quality=85&auto=format&fit=max&s=e42187fcdfddefdef68e3264a1d71012"
+    },
+    {
       "title": "Russia and Ukraine begin largest prisoner exchange of the war",
       "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
       "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-15T15:28:02+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/58d3/live/d626e000-f89a-11f1-bf9a-b5a2f62eb40e.jpg"
-    },
-    {
-      "title": "The rise of the far right in Germany – Kate Connolly and Philip Oltermann are answering your questions",
-      "summary": "Can the AfD’s victory in Saxony-Anhalt be contained? Put your questions to our Berlin correspondent and European culture editor. Ask a question: log in or sign up here Mikeyboy asks : There seems to be split happening between the East and West of Germany now with the East having sympathy for autocratic Russian like leadership, why is this and could it lead to the old pre wall divisions. meaningfulvote adds: Is this still a legacy of re-unification in 1989? Hi Mikeyboy and meaningfulvote , I thought I’d try to answer your questions together as they’ve landed in the same area. While it’s undeniably the case that the AfD has experienced its electoral breakthrough in the eastern states, I think we’ve got to a place now where we can no longer say: this is just a GDR hangover. The AfD was founded in western Germany by western Germans, and it’s currently polling in second place across the west: in Lower Saxony, North-Rhine Westphalia, Rhineland Palatinate, Baden-Württemberg, Hesse, the Saarland and Bavaria. You can’t explain that away with the mistakes of re-unification. That said, I think it’s also right to say the authority of the big established parties of the political centre, the Volksparteien , has crumbled quicker in the east than in the west. This is in part because these had shorter roots in these parts of the country or less credibility – the Social Democrats were banned in the GDR, after all. And my impression is that to many eastern Germans political authority looks different to how it looks to many voters in the west: engaging yourself politically doesn’t mean joining a party, a union or a Verein , but going to a rally or a march (the AfD still has the lowest membership numbers of all the parties in the Bundestag). And it means that the AfD’s anarchic, disorganised appearance is perceived as a plus. As to the question of whether there was enough integration after the wall came down, to meet the aspirations of those in east: let’s remember that just before the AfD entered the Bundestag for the first time, the German chancellor, the German president, and the leader of the opposition in parliament were all politicians who had grown up in the east. I think the problem with the “they will eat themselves from within” view is that that is exactly what we have seen happening to the AfD for the last thirteen years. But in practice that seems to mean the more moderate figures in the AfD get eaten by the hardliners, and the nativists become ever stronger. Continue reading...",
-      "url": "https://www.theguardian.com/community/live/2026/dec/14/the-rise-of-the-far-right-in-germany-kate-connolly-and-philip-oltermann-answer-your-questions",
-      "source": "The Guardian",
-      "published": "2026-12-15T15:23:24+00:00",
-      "image": "https://i.guim.co.uk/img/media/8b6c3daf16f4212c7c35a14bf5d0c4317c3bd010/0_0_2000_1600/master/2000.jpg?width=140&quality=85&auto=format&fit=max&s=6f7768172408bab1567dc49ee9e5d755"
     },
     {
       "title": "Israeli FM tells EU settler violence should be stopped",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Israeli-FM-1797347119.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
