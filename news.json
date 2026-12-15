@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-15T20:15:37.773129+00:00",
+  "updated_at": "2026-12-15T20:30:41.972257+00:00",
   "national": [
+    {
+      "title": "Detik-detik Parkiran Wisma di Bogor Longsor Timbun 5 Motor",
+      "summary": "Area parkir Wisma Bahagia di Bogor longsor saat hujan deras, menimbun lima motor dan membuat mobil nyangkut. Tim evakuasi sedang bekerja di lokasi.",
+      "url": "https://news.detik.com/berita/d-8799956/detik-detik-parkiran-wisma-di-bogor-longsor-timbun-5-motor",
+      "source": "Detik",
+      "published": "2026-12-15T20:16:42+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/parkiran-wisma-di-jalan-re-martadinata-bogor-tengah-kota-bogor-longsor-hingga-menimbun-lima-motor-m-sholihindetikcom-1797356017184_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Dasco Usul RUU Ombudsman Masuk ke Prolegnas Prioritas 2027",
       "summary": "Wakil Ketua DPR Sufmi Dasco usulkan amandemen UU Ombudsman masuk Prolegnas 2027. Hal itu disampaikannya saat bicara di hadapan ketua dan anggota Ombudsman RI.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-15T19:30:58+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/10/07/rapat-penetapan-bpih-2027-1791374386465_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Muzani Temui Ketua Senat Mesir, Bahas Bantuan untuk Palestina",
-      "summary": "Ketua MPR RI Ahmad Muzani bertemu Ketua Senat Mesir untuk membahas Palestina dan memperkuat kerja sama bilateral. Kunjungan ini mendukung kemerdekaan Palestina.",
-      "url": "https://news.detik.com/berita/d-8799953/muzani-temui-ketua-senat-mesir-bahas-bantuan-untuk-palestina",
-      "source": "Detik",
-      "published": "2026-12-15T19:20:49+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/ketua-majelis-permusyawaratan-rakyat-mpr-ri-ahmad-muzani-bertemu-ketua-senat-mesir-essam-el-din-farid-gibran-maulana-ibrahimde-1797358242287_169.jpeg?w=360&q=90"
     },
     {
       "title": "Bareskrim limpahkan 279 WNA tersangka judol ke Kejari Jakbar",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Trump tells world leaders US rejects AI ‘over-regulation’ as second day of G20 focuses on energy and AI – live",
+      "summary": "US president and world leaders meet in Florida after tense first day saw European leaders rebuke Vladimir Putin over Ukraine war Sign up to the Breaking News US email At the G20 last night, Donald Trump made it clear that he believes Ukraine is in part to blame for the continuation of its war with Russia . Asked to respond to what British prime minister Andy Burnham said at the summit about how only Vladimir Putin could end the war , Trump replied: It takes two to tango. You know, you have to get President Zelenskyy also. It takes two people to end that war, not one. There are two sides to every war. But I would point out that there is only one aggressor in this situation … It is very clear that there’s only one aggressor and we call on Russia to withdraw its forces. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+      "source": "The Guardian",
+      "published": "2026-12-15T20:23:54+00:00",
+      "image": "https://i.guim.co.uk/img/media/cb55937d868bee643213509b6850d982087bca4b/377_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=bbdb43ddb806cfbf836986058247d762"
+    },
+    {
       "title": "Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20?",
       "summary": "Putin’s G20 address highlights Washington’s renewed engagement with Moscow, despite continued European opposition.",
       "url": "https://www.aljazeera.com/news/2026/12/15/putin-in-zelenskyy-out-is-russias-isolation-ending-at-the-g20?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-15T20:04:26+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b2051fa215d-1797280250.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Andy Burnham prepares to cut licence fee cost under proposals to secure BBC’s future",
-      "summary": "PM expected to back reducing £180-a-year fee after weeks of speculation over broadcaster’s funding Andy Burnham is expected to cut the cost of the licence fee for millions of households, as part of a BBC funding settlement set to require further cuts at the broadcaster. The prime minister has said he wants to use proposals to secure the BBC’s long-term funding to show he is running a “cost of living” government. Continue reading...",
-      "url": "https://www.theguardian.com/media/2026/dec/15/bbc-further-cuts-under-andy-burnham-funding-plans-chair-warns",
-      "source": "The Guardian",
-      "published": "2026-12-15T20:00:11+00:00",
-      "image": "https://i.guim.co.uk/img/media/4282e575b452cbcaa37240a5902e8ee29ed44dfd/386_0_4806_3847/master/4806.jpg?width=140&quality=85&auto=format&fit=max&s=e42187fcdfddefdef68e3264a1d71012"
     },
     {
       "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
