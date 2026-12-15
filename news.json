@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T19:15:40.512543+00:00",
+  "updated_at": "2026-12-15T19:30:35.272337+00:00",
   "national": [
     {
       "title": "Kali Pasanggrahan Meluap, 35 Rumah di Cilebut Bogor Terendam Banjir",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Trump tells world leaders US rejects AI ‘over-regulation’ as second day of G20 focuses on energy and AI – live",
-      "summary": "US president and world leaders meet in Florida after tense first day saw European leaders rebuke Vladimir Putin over Ukraine war Sign up to the Breaking News US email At the G20 last night, Donald Trump made it clear that he believes Ukraine is in part to blame for the continuation of its war with Russia . Asked to respond to what British prime minister Andy Burnham said at the summit about how only Vladimir Putin could end the war , Trump replied: It takes two to tango. You know, you have to get President Zelenskyy also. It takes two people to end that war, not one. There are two sides to every war. But I would point out that there is only one aggressor in this situation … It is very clear that there’s only one aggressor and we call on Russia to withdraw its forces. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+      "title": "Privately prescribed cannabis may be riskier than illicit drug, UK advisers warn",
+      "summary": "Government review raises concerns over strength of products, prescribing practices and lack of evidence of effectiveness Millions of cannabis products being used by patients via private prescription in the UK may carry even greater risks than taking the drug illegally, the government’s drug advisers have warned. Dozens of private clinics are offering powerful cannabis products to people with conditions ranging from anxiety and chronic pain to post-traumatic stress disorder, despite little or no evidence they are effective or safe, according to a review by the Advisory Council on the Misuse of Drugs. Continue reading...",
+      "url": "https://www.theguardian.com/society/2026/dec/15/privately-prescribed-cannabis-risk-illicit-drug-advisers-warn",
       "source": "The Guardian",
-      "published": "2026-12-15T19:02:01+00:00",
-      "image": "https://i.guim.co.uk/img/media/cb55937d868bee643213509b6850d982087bca4b/377_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=bbdb43ddb806cfbf836986058247d762"
+      "published": "2026-12-15T19:24:45+00:00",
+      "image": "https://i.guim.co.uk/img/media/ff9c177a1006be0273471641eb678d15e285d0c0/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=c7c56e0e482c00bbabb52aa1e9346ceb"
     },
     {
       "title": "African champs Mamelodi Sundowns eye Intercontinental Cup shock over PSG",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/211b/live/d8a80ed0-f8a9-11f1-94a5-a7bbb50a8a75.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
