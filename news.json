@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T17:15:32.838187+00:00",
+  "updated_at": "2026-12-15T17:30:34.498287+00:00",
   "national": [
     {
       "title": "Permohonan Tutup Situs Diduga Langgar Kekayaan Intelektual Kini Gratis",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
+      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+      "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
+      "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-15T17:30:13+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/211b/live/d8a80ed0-f8a9-11f1-94a5-a7bbb50a8a75.jpg"
+    },
+    {
       "title": "No 10 rejects Trump’s ‘two to tango’ comments on Ukraine as UK’s military chief says Russia policy is unchanged – politics live",
       "summary": "No 10 says ‘only one aggressor in this situation’ as head of the armed forces says ‘we are seeking the defeat of Russia in Ukraine’ Andy Burnham met Xi Jinping , the Chinese president, at the G20 summit last night. Here is the readout from Mao Ning , spokesperson for the Chinese foreign ministry. President Xi noted that historical experience shows that to advance mutually beneficial cooperation on the basis of mutual respect best serves the common interests of both China and the U.K. Next year marks the 55th anniversary of the establishment of China-U.K. ambassadorial-level diplomatic relations. The two sides should take it as an opportunity to build on the momentum, strengthen strategic mutual trust, deepen mutually beneficial cooperation, and enhance people-to-people exchanges, so as to keep taking the long-term and consistent comprehensive strategic partnership between China and the U.K. to a higher level. The leaders noted next year marked 55 years of ambassadorial relations between China and the UK and agreed a consistent approach benefited both countries, with Premier Li due to visit the UK in January. There were common areas where the countries could work with mutual trust and respect, whilst maintaining open dialogue on areas of disagreement, the leaders agreed. The prime minister raised areas of concern to the UK. Continue reading...",
       "url": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-15T17:09:19+00:00",
+      "published": "2026-12-15T17:22:10+00:00",
       "image": "https://i.guim.co.uk/img/media/25703d535f0e897959d374adb7b82cf0bbe377a8/2312_1614_3061_2449/master/3061.jpg?width=140&quality=85&auto=format&fit=max&s=85925aba94a953b944e79450ba82b12a"
     },
     {
-      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
-      "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-15T17:02:38+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/71bf/live/c873c620-f887-11f1-9640-53a78e398cb4.jpg"
-    },
-    {
-      "title": "UN rights chief decries death toll of nearly 300 in Haiti anti-gang drive",
-      "summary": "Anti-gang forces, including Salvadoran troops, may be failing to respect international human rights law: UN official.",
-      "url": "https://www.aljazeera.com/news/2026/12/15/un-rights-chief-decries-death-toll-of-nearly-300-in-haiti-anti-gang-drive?traffic_source=rss",
+      "title": "French MP decries inaction over babies dying from cold in Gaza",
+      "summary": "French MP Marianne Maximi has demanded the immediate entry of aid into Gaza, as two infants die from hypothermia.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/french-mp-decries-inaction-over-babies-dying-from-cold-in-gaza?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-15T16:54:51+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2157e9-1797347305.jpg?resize=1920%2C1440"
+      "published": "2026-12-15T17:17:38+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797355013.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
