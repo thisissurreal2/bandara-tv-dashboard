@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-15T01:15:29.313321+00:00",
+  "updated_at": "2026-12-15T01:30:36.319116+00:00",
   "national": [
+    {
+      "title": "BGN Siapkan SK Banper 2027, Mitra-Yayasan Wajib Daftar Ulang Lewat SiMitra",
+      "summary": "Badan Gizi Nasional mempersiapkan Program Makan Bergizi Gratis 2027 dengan penerbitan SK Banper baru. Mitra diminta mendaftar ulang antara 15-18 Desember 2026.",
+      "url": "https://news.detik.com/berita/d-8798486/bgn-siapkan-sk-banper-2027-mitra-yayasan-wajib-daftar-ulang-lewat-simitra",
+      "source": "Detik",
+      "published": "2026-12-15T01:21:30+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/10/16/juru-bicara-jubir-bgn-tysa-novenny-dok-bgn-1792122539651.png?w=360&q=90"
+    },
     {
       "title": "Bandar Bad Boy Punya 6 Loket Sabu di Samarinda",
       "summary": "Kapolri Suyudi ungkap bandar Bad Boy punya enam loket narkoba di Kalimantan Timur, menjual 2 kg sabu/hari.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-15T01:06:09+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/14/polisi-ungkap-sindikat-narkoba-kartel-sinaloa-1797240111607_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Pasutri di Serang Jadi Calo Karyawan Pabrik, Cari Korban via Live TikTok",
-      "summary": "Pasangan suami istri di Serang jadi calo rekrutmen tenaga kerja lewat TikTok, menipu korban hingga Rp 8 juta. Polisi ingatkan waspada terhadap penipuan.",
-      "url": "https://news.detik.com/berita/d-8798465/pasutri-di-serang-jadi-calo-karyawan-pabrik-cari-korban-via-live-tiktok",
-      "source": "Detik",
-      "published": "2026-12-15T01:00:51+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2024/08/12/ilustrasi-tiktok_169.jpeg?w=360&q=90"
     },
     {
       "title": "PSV klaim Kevin De Bruyne akan gabung bulan depan",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Hacking of Woolworths and other businesses in Australia – your cyber-attack questions answered live",
-      "summary": "As one of Australia’s two biggest supermarkets remains offline following a cyber-attack that has so far cost it $180m, and reports of breaches continue to roll in from other affected businesses, Guardian technology reporter Josh Taylor and political correspondent Josh Butler answer your questions now Australian reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks PersonN0nGrata asks: Don’t these constant hacks and the theft of data from poorly secured corporate systems highlight that we need to have far stricter controls on personal information held by corporations and this should be backed by legislation with proper penalties when they don’t abide by this? Australia has a raft of privacy legislation but there are so many carve outs for interests close to the political parties to make it worthless and increasingly it’s more used by corporations to hide their own actions rather than to protect their customers. And don’t get me started on the real estate companies and related companies who collect obscene amounts of personal data completely unrelated to their needs and are known for shoddy security procedures due to lack of expertise, cost cutting and general incompetence. There’s simply no evidence that we should trust corporations with our data, why are they being treated as the victims here? Josh Taylor: It is already built into the privacy legislation that big businesses shouldn’t keep what they don’t need, but unfortunately we have seen that when these hacks happen, they’re keeping so much information on people – often far longer than they need. Continue reading...",
-      "url": "https://www.theguardian.com/community/live/2026/dec/15/cyber-attack-australia-woolworths-hack-aus-post-bank-data-breach-ai-your-questions-answered",
+      "title": "G20 live updates: Trump says ‘it takes two to tango’ on ending Russia-Ukraine war as Zelenskyy thanks Kyiv’s allies",
+      "summary": "Asked about Andy Burnham’s earlier comments that only Vladimir Putin could end the war, Trump broke with the US’s allies, stating: ‘It takes two to tango’ European leaders at G20 summit confront Vladimir Putin over Ukraine The G20 summit is being hosted at the Trump National Doral resort, one of the president’s golf courses, in Florida. Perhaps one of the more striking aspects of the choice of location is the fact that it is home to a garish 22-foot gold statue of Trump. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-15T01:05:35+00:00",
-      "image": "https://i.guim.co.uk/img/media/5c5e3f40a9237863f873724d062230c647ab393a/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=1eb28dc9c1421e0a4cd8b0d2bb7c8f80"
+      "published": "2026-12-15T01:21:17+00:00",
+      "image": "https://i.guim.co.uk/img/media/d7192286ba976ec90c7a70c8a1fea03fb415eb61/463_0_4188_3350/master/4188.jpg?width=140&quality=85&auto=format&fit=max&s=00dafbc73cf7fd9326f0dcf704891a84"
+    },
+    {
+      "title": "North Korea sets nuclear programme goals, defying calls to denuclearise",
+      "summary": "State media says Pyongyang plans nuclear build-up revisions after Kim's base visit amid US-South Korea talks.",
+      "url": "https://www.aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-15T01:00:39+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-14T221617Z_718244699_RC2BVOA41BZ4_RTRMADP_3_NORTHKOREA-NUCLEAR-1797288397.jpg?resize=1920%2C1440"
     },
     {
       "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
@@ -42,22 +50,11 @@
       "source": "BBC",
       "published": "2026-12-15T00:57:29+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3eef/live/6436ffd0-f7ea-11f1-8195-9b194497d3ab.jpg"
-    },
-    {
-      "title": "Delcy Rodriguez announces Venezuela’s ‘largest’ presidential pardon",
-      "summary": "Rodriguez's interim government has come under pressure from the US and opposition groups to release political prisoners.",
-      "url": "https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-15T00:41:35+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b208328-1797292840.jpg?resize=1920%2C1440"
     }
   ],
   "feed_warnings": [
     "ANTARA: URLError",
     "ANTARA: no fresh stories",
-    "Detik: TimeoutError",
-    "Detik: no fresh stories",
-    "ANTARA: keeping previous story",
-    "Detik: keeping previous story"
+    "ANTARA: keeping previous story"
   ]
 }
