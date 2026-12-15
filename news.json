@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T04:00:41.584459+00:00",
+  "updated_at": "2026-12-15T04:15:29.308240+00:00",
   "national": [
     {
       "title": "Kemenag Siapkan 6.291 Posko Masjid Ramah Pemudik Selama Nataru",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "G20 live updates: world leaders gather at Trump’s Mar-a-lago resort after Ukraine war tensions dominate summit’s opening",
-      "summary": "Asked about Andy Burnham’s earlier comments that only Vladimir Putin could end the war, Trump broke with the US’s allies, stating: ‘It takes two to tango’ European leaders at G20 summit confront Vladimir Putin over Ukraine The G20 summit is being hosted at the Trump National Doral resort, one of the president’s golf courses, in Florida. Perhaps one of the more striking aspects of the choice of location is the fact that it is home to a garish 22-foot gold statue of Trump. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+      "title": "Should Australia follow the UK’s lead and crack down on ‘headphone dodgers’ on public transport?",
+      "summary": "Andy Burnham is taking action and Australian public transport authorities are getting more complaints, but vanishingly few fines are issued Reader callout: tell us your experiences of ‘headphone dodgers’ on Australian public transport Commute in an Australian city by bus, train, ferry, tram or light rail and you’ve surely encountered the not-so-mythical but oh-so-annoying fellow passenger: the “headphone dodger”. The British prime minister, Andy Burnham, recently announced a crackdown on the so-called nuisances, allowing local transport authorities to levy fines of up to £100 ($198) on bus and train passengers disrupting the comfort of others. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/15/australia-uk-headphone-dodgers-public-transport",
       "source": "The Guardian",
-      "published": "2026-12-15T03:54:51+00:00",
-      "image": "https://i.guim.co.uk/img/media/49ed7d3950c8faacca552b63f44071a70077aa78/178_0_4164_3333/master/4164.jpg?width=140&quality=85&auto=format&fit=max&s=49282d791a3089ad307c29281aab0d38"
+      "published": "2026-12-15T04:00:10+00:00",
+      "image": "https://i.guim.co.uk/img/media/dd6c0d064b00eaa46989de0ef131695cfb4cad4b/609_0_6142_4912/master/6142.jpg?width=140&quality=85&auto=format&fit=max&s=b3c42c2018e34455b2f595c2b1984ef5"
     },
     {
       "title": "IPL vs PSL: Last-minute player withdrawals, late signings, schedules, draft",
@@ -44,7 +44,7 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2306266856-1797275548.jpg?resize=1920%2C1440"
     },
     {
-      "title": "First major redesign of Euro banknotes revealed",
+      "title": "First major redesign of euro banknotes revealed",
       "summary": "Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.",
       "url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f52/live/5c6293a0-f812-11f1-8073-15395a926516.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
