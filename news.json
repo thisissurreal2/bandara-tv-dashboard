@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-16T04:45:29.309627+00:00",
+  "updated_at": "2026-12-16T05:00:42.911405+00:00",
   "national": [
     {
-      "title": "Kantor KOWANIDijaga Polisi Pasca Penyekapan Yenny Wahid",
-      "summary": "Kantor KOWANI dijaga ketat pasca dugaan penyekapan Ketua Umum Yenny Wahid. Polisi siaga dan spanduk resmi kepengurusan dipasang di lokasi.",
-      "url": "https://www.cnnindonesia.com/nasional/20261216111321-12-1439459/kantor-kowanidijaga-polisi-pasca-penyekapan-yenny-wahid",
+      "title": "Keracunan MBG Masuk Bahan Penyidikan Kasus Makar ke Prabowo",
+      "summary": "Bareskrim Polri mendalami kasus makar terhadap Presiden Prabowo Subianto, menetapkan sembilan tersangka, termasuk eks pejabat tinggi Polri.",
+      "url": "https://www.cnnindonesia.com/nasional/20261216113103-12-1439466/keracunan-mbg-masuk-bahan-penyidikan-kasus-makar-ke-prabowo",
       "source": "CNN Indonesia",
-      "published": "2026-12-16T04:39:45+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/16/yenny-wahid-digembok-di-dalam-kantor-kowani-1797388948848_169.jpeg?w=360&q=90"
+      "published": "2026-12-16T04:51:11+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/15/direktur-tindak-pidana-umum-bareskrim-polri-brigjen-susatyo-purnomo-condro-1797320405974_169.jpeg?w=360&q=90"
     },
     {
       "title": "Viral Bayi Diduga Diberi Obat Tidur untuk Ngemis di Jakbar, Pramono: Tertibkan",
@@ -18,15 +18,23 @@
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/gubernur-dki-jakarta-pramono-anung-1797395631812_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Dewan Keamanan Iran: Militer terima perintah terobos blokade AS",
-      "summary": "Angkatan bersenjata Iran menerima perintah yang diperlukan untuk mematahkan blokade Amerika Serikat (AS), kata ...",
-      "url": "https://www.antaranews.com/berita/5923307/dewan-keamanan-iran-militer-terima-perintah-terobos-blokade-as",
+      "title": "Pemerintah siapkan Rp790 miliar untuk perbaikan infrastruktur Wamena",
+      "summary": "Wakil Presiden (Wapres) Andi Amran Sulaiman menyampaikan pemerintah menyiapkan anggaran sebesar Rp790 miliar untuk ...",
+      "url": "https://www.antaranews.com/berita/5923364/pemerintah-siapkan-rp790-miliar-untuk-perbaikan-infrastruktur-wamena",
       "source": "ANTARA",
-      "published": "2026-12-16T03:39:11+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/08/28/Benderai.jpg"
+      "published": "2026-12-16T04:14:28+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/16/IMG_5691.jpg"
     }
   ],
   "international": [
+    {
+      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-16T04:49:00+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg"
+    },
     {
       "title": "Tech firms say they busted recruitment campaign for Russia’s war in Ukraine",
       "summary": "Anthropic, OpenAI and Meta say the network used their services to recruit foreign nationals for Russia's army.",
@@ -42,15 +50,11 @@
       "source": "The Guardian",
       "published": "2026-12-16T04:16:25+00:00",
       "image": "https://i.guim.co.uk/img/media/ba089087ccb7686b635b095b074eca21960f96dd/0_0_1929_1544/master/1929.jpg?width=140&quality=85&auto=format&fit=max&s=d85ea295c77d3fa7f2dd06de92d50826"
-    },
-    {
-      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-16T02:34:59+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
