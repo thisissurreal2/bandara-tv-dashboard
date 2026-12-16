@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T20:15:39.126783+00:00",
+  "updated_at": "2026-12-16T20:30:35.552963+00:00",
   "national": [
     {
       "title": "Raja Juli Pastikan Seleksi CPNS Kemenhut Bebas Orang Titipan",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live",
-      "summary": "US prosecutor Jeanine Pirro claims Trump and his related businesses were denied banking due to ‘lawful beliefs, lawful speech,’ and ‘lawful associations’ Sign up for the Breaking News US email Also from the US supreme court today, justices have agreed to hear a bid by Donald Trump ’s administration to throw out an $83.3m jury verdict ⁠against him for defaming New York-based writer E Jean Carroll in 2019 when he denied her rape allegation and said she made up the claim to boost sales of her book. The ⁠high court took up the ⁠justice department’s appeal of ​a lower court’s decision rejecting its attempt to substitute the US government in place of Trump as the defendant in the case. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
+      "title": "Sebastian Stan to star in Volodymyr Zelenskyy biopic",
+      "summary": "The actor will reunite with I, Tonya director Craig Gillespie for the fourth time to portray the Ukrainian president Volodymyr Zelenskyy is getting the Hollywood biopic treatment, with Sebastian Stan will star in an upcoming film on the Ukrainian president. The project, first revealed by the Hollywood Reporter , reunites Supergirl director Craig Gillespie with Stan, who just two years ago played Zelenskyy’s rival Donald Trump in the 2024 drama The Apprentice. Gillespie and Stan previously worked together on the 2017 Tonya Harding biopic I, Tonya , the 2022 limited series Pam & Tommy , in which Stan played rocker Tommy Lee, and the 2023 GameStop feature Dumb Money. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/16/sebastian-stan-volodymyr-zelenskyy-biopic",
       "source": "The Guardian",
-      "published": "2026-12-16T20:14:20+00:00",
-      "image": "https://i.guim.co.uk/img/media/6ee289839dfd3bda7df1b0b79caf47cee9fdf00a/711_0_5419_4334/master/5419.jpg?width=140&quality=85&auto=format&fit=max&s=7dca20b90666623014f52b101aa73ebb"
+      "published": "2026-12-16T20:21:28+00:00",
+      "image": "https://i.guim.co.uk/img/media/e86add1a22f807700a59f3f2d15beea5bdf12eb0/0_0_1500_1200/master/1500.jpg?width=140&quality=85&auto=format&fit=max&s=e73315c46c6d84623ecc04aab6fa4795"
     },
     {
-      "title": "Israeli strike kills four UN peacekeepers in Syria: What we know",
-      "summary": "The deadly strike comes ahead of a UN Security Council vote on UNDOF’s mandate and poses a test for Israel’s government.",
-      "url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
+      "title": "Film on Hind Rajab’s killing in Gaza makes Oscars shortlist",
+      "summary": "Close Your Eyes Hind, co-produced by Al Jazeera, is one of 15 films in contention for best live action short.",
+      "url": "https://www.aljazeera.com/news/2026/12/16/film-on-hind-rajabs-killing-in-gaza-makes-oscars-shortlist?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-16T20:08:52+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-16T173708Z_1154510504_RC249PA63NDW_RTRMADP_3_SYRIA-SECURITY-ISRAEL-UN-1797442876.jpg?resize=1920%2C1440"
+      "published": "2026-12-16T19:53:55+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b22a4cf359c-1797432527.jpg?resize=1920%2C1440"
     },
     {
       "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
@@ -53,7 +53,7 @@
     }
   ],
   "feed_warnings": [
-    "Detik: TimeoutError",
+    "Detik: URLError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
