@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-16T09:15:28.836290+00:00",
+  "updated_at": "2026-12-16T09:30:38.271553+00:00",
   "national": [
     {
-      "title": "Daftar 9 Tersangka dan Perannya di Kasus Makar: Jenderal hingga Kombes",
-      "summary": "Bareskrim Polri menetapkan tiga tersangka baru dalam kasus makar terhadap Presiden Prabowo, total sembilan tersangka terlibat.",
-      "url": "https://www.cnnindonesia.com/nasional/20261216153034-12-1439600/daftar-9-tersangka-dan-perannya-di-kasus-makar-jenderal-hingga-kombes",
+      "title": "Yenny Wahid Telepon Dasco Minta Dibebaskan dari Penyekapan di Kowani",
+      "summary": "Ketua Umum Kongres Wanita Indonesia (KOWANI) Yenny Wahid mengaku dirinya mendapat bantuan dari sejumlah pejabat negara untuk bebas dari penyekapan.",
+      "url": "https://www.cnnindonesia.com/nasional/20261216161508-32-1439611/dasco-ikut-andil-bebaskan-yenny-wahid-dari-penyekapan-di-kantor-kowani",
       "source": "CNN Indonesia",
-      "published": "2026-12-16T09:12:52+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/08/perkembangan-penanganan-perkara-dugaan-tindak-pidana-makar-1796705193204_169.jpeg?w=360&q=90"
+      "published": "2026-12-16T09:23:28+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/16/yenny-wahid-digembok-di-dalam-kantor-kowani-1797388881914_169.jpeg?w=360&q=90"
     },
     {
       "title": "MK Tidak Terima Gugatan yang Persoalkan Hak Pensiun Gibran",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Badenoch calls Burnham’s £150 BBC fee a ‘poll tax on every family’ and accuses Labour of breaking manifesto promise – UK politics live",
-      "summary": "The PM said there would be some help for vulnerable people who might not be able to afford the payment Louise Haigh , the first secretary of state, said in an interview on the Today programme this morning that there would be some concessions in the new BBC licence fee system. Pointing out that under the current system there are already discounts for people with visual impairments, and exemptions for people who are 75 or older and who are on pension credit, she said the government would be looking “further” at people needing help. But she said the details would be announced later by Lisa Nandy, the culture secretary. At the moment, more than one in five privately rented homes fail to meet the Decent Homes Standard. The prime minister is clear that is unacceptable, and poor quality private rental accommodation will no longer drag down families, streets and whole communities under his premiership. Where privately rented homes continue to fail to meet decent or safe standards, councils will now find it easier to take them into public ownership and transform them into the homes people need. Every street in this country should be somewhere people can be proud to call home. As part of my 10-year plan, poor quality housing will no longer drag down communities or be unfit for families. Continue reading...",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/16/kemi-badenoch-conservatives-andy-burnham-bbc-licence-fee-uk-labour-pmqs-politics-latest-news",
+      "title": "Macron welcomes Zelenskyy in Paris for talks on Ukraine and G20 debrief – Europe live",
+      "summary": "The meeting between Macron and Zelenskyy comes after Trump made a series of critical comments about Ukraine’s leadership at G20 summit US envoy Jared Kushner hailed a major Ukraine-Russia prisoner of war swap as a “great breakthrough” as he and Steve Witkoff arrived in Belarus on Wednesday to oversee the exchange. “Diplomacy is hard. Obviously, this war has gone on for a long time, but today’s a great, a great breakthrough in having 3,404 prisoners of war return to their families before the holidays is something that we can all celebrate,” Kushner told reporters. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
       "source": "The Guardian",
-      "published": "2026-12-16T09:12:33+00:00",
-      "image": "https://i.guim.co.uk/img/media/0e6d9d082cdb04cc566ff5479bf961451704d0c7/680_0_5950_4759/master/5950.jpg?width=140&quality=85&auto=format&fit=max&s=a8a44f58efacfc98f1c4bcc3f44eedd1"
+      "published": "2026-12-16T09:21:51+00:00",
+      "image": "https://i.guim.co.uk/img/media/3ca6dc7b4272ca132103022fdb7b25acc09e3581/0_0_4526_3623/master/4526.jpg?width=140&quality=85&auto=format&fit=max&s=0eb0058fffff66d550efdff850c20b6e"
     },
     {
       "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
