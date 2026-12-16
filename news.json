@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T21:45:29.753088+00:00",
+  "updated_at": "2026-12-16T22:00:46.075784+00:00",
   "national": [
     {
       "title": "Puan Buka Suara soal 5 Orang Lingkaran Istana Diperiksa soal Makar",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
-      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-16T21:25:11+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg"
-    },
-    {
-      "title": "Pentagon approves first conscientious objector discharge of the Iran war",
-      "summary": "The Center on Conscience and War says it has advised more than 200 service members since Iran war began.",
-      "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-16T21:04:10+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image2-1-1-1797450490.jpg?resize=1200%2C630"
-    },
-    {
       "title": "US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live",
       "summary": "US prosecutor Jeanine Pirro claims Trump and his related businesses were denied banking due to ‘lawful beliefs, lawful speech,’ and ‘lawful associations’ Sign up for the Breaking News US email Also from the US supreme court today, justices have agreed to hear a bid by Donald Trump ’s administration to throw out an $83.3m jury verdict ⁠against him for defaming New York-based writer E Jean Carroll in 2019 when he denied her rape allegation and said she made up the claim to boost sales of her book. The ⁠high court took up the ⁠justice department’s appeal of ​a lower court’s decision rejecting its attempt to substitute the US government in place of Trump as the defendant in the case. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-16T20:57:44+00:00",
+      "published": "2026-12-16T21:51:57+00:00",
       "image": "https://i.guim.co.uk/img/media/6ee289839dfd3bda7df1b0b79caf47cee9fdf00a/711_0_5419_4334/master/5419.jpg?width=140&quality=85&auto=format&fit=max&s=7dca20b90666623014f52b101aa73ebb"
+    },
+    {
+      "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-16T21:50:42+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg"
+    },
+    {
+      "title": "Google agrees to $1bn settlement over AI use in schools",
+      "summary": "US regulator hails deal as a victory for parental control over how children interact with new technologies.",
+      "url": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-16T21:48:39+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b22fafe-1797454590.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
