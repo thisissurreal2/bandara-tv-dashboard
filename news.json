@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T23:45:39.219196+00:00",
+  "updated_at": "2026-12-16T00:00:43.828947+00:00",
   "national": [
     {
       "title": "Sidang Pembunuhan Silva Akan Digelar Tertutup, MA Jelaskan Dasar Hukumnya",
@@ -36,12 +36,12 @@
       "image": "https://i.guim.co.uk/img/media/08dbcbf5f531554f78293d1eb1cb6610804eeb96/855_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=b71ca3af6a701be1ac0421a9e8f9e1ea"
     },
     {
-      "title": "EU seeks ban on AI use to discipline, fire employees",
-      "summary": "Bloc is also proposing workers' right to 'disconnect' from jobs across the EU.",
-      "url": "https://www.aljazeera.com/news/2026/12/15/eu-seeks-ban-on-ai-use-to-discipline-fire-employees?traffic_source=rss",
+      "title": "Protesters target British company with links to Israeli arms firm",
+      "summary": "Activists smashed windows and sprayed paint on TT Electronics’ office protesting the company’s links with Elbit Systems.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/protesters-target-british-company-with-links-to-israeli-arms-firm?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-15T23:29:56+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP25308635071849-1797372267.jpg?resize=1920%2C1440"
+      "published": "2026-12-15T23:38:09+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797377825.jpg?resize=1918%2C1080&quality=80"
     },
     {
       "title": "Russia and Ukraine begin largest prisoner exchange of the war",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6882/live/9fe87420-f8b0-11f1-a177-cdd300155b36.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
