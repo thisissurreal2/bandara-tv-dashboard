@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T19:30:35.903943+00:00",
+  "updated_at": "2026-12-16T19:45:29.343850+00:00",
   "national": [
     {
       "title": "Pramono Jamin Warga Pulau Seribu Dapat Akses Khusus LPDP Jakarta",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Burnham to bring in laws to increase lobbying transparency after Mandelson scandal",
+      "summary": "Exclusive: Government promises overhaul of system that currently requires only limited disclosure of activity Andy Burnham’s government is to bring in laws to shine more light on lobbying after the Peter Mandelson scandal. The government promised on Wednesday to increase transparency, with a complete overhaul of the current system which requires only limited disclosure of lobbying activity. Continue reading...",
+      "url": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-to-bring-in-laws-to-shine-light-on-lobbying-after-mandelson-scandal",
+      "source": "The Guardian",
+      "published": "2026-12-16T19:43:18+00:00",
+      "image": "https://i.guim.co.uk/img/media/682d5bca18ad7a7cca23db3cc0f513c8587e1701/0_93_1305_1043/master/1305.jpg?width=140&quality=85&auto=format&fit=max&s=f0bc8836810629e1d218fb30beca1f4c"
+    },
+    {
       "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
       "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
       "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
@@ -36,20 +44,12 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c2b8/live/3ce58280-f975-11f1-be5f-ddde268a644a.jpg"
     },
     {
-      "title": "The Range, Homebase and Wilko hit by cybersecurity incident",
-      "summary": "Shoppers at The Range advised to change their passwords after payment card details accessed, while homewares retailer Lakeland reports separate hack Explainer: what to do if you’re caught in a data hack The owner of Homebase, Wilko and The Range has said customers’ names, email addresses and phone numbers have been accessed by hackers in a cybersecurity incident. CDS Superstores told its customers that an unauthorised third party had accessed its systems and had accessed contact information for shoppers at all three of its main brands. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/16/the-range-homebase-and-wilko-hit-by-cybersecurity-incident",
-      "source": "The Guardian",
-      "published": "2026-12-16T19:24:46+00:00",
-      "image": "https://i.guim.co.uk/img/media/a5e86bec0e9c2aca6ae8f25aad838ecba9ae619c/281_0_4219_3375/master/4219.jpg?width=140&quality=85&auto=format&fit=max&s=06380d0913fce2cd8ee2671178ebd4f4"
-    },
-    {
-      "title": "Conjoined babies die as Israeli restrictions delay Gaza evacuation",
-      "summary": "Palestinian conjoined twins died in Gaza after Israeli restrictions delayed their transfer abroad for separation surgery",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss",
+      "title": "New York AG probes Nvidia board on CEO’s affair",
+      "summary": "AG Letitia James is investigating what Nvidia's board and leaders knew about Jensen Huang's extramarital affairs.",
+      "url": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-16T18:53:17+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797447189.jpg?resize=1920%2C1080&quality=80"
+      "published": "2026-12-16T19:24:52+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1a537f-1796887423.jpg?resize=1920%2C1440"
     }
   ],
   "feed_warnings": [
