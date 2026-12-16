@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-16T22:15:30.360060+00:00",
+  "updated_at": "2026-12-16T22:30:40.207109+00:00",
   "national": [
+    {
+      "title": "Sejumlah Kawasan di Bekasi Banjir Imbas Hujan, Warga Dievakuasi",
+      "summary": "Banjir melanda sejumlah kawasan Bekasi akibat hujan deras dan luapan air. Warga dievakuasi oleh petugas gabungan untuk memastikan keselamatan mereka.",
+      "url": "https://news.detik.com/berita/d-8801585/sejumlah-kawasan-di-bekasi-banjir-imbas-hujan-warga-dievakuasi",
+      "source": "Detik",
+      "published": "2026-12-16T22:19:34+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2025/08/13/ilustrasi-banjir-1755065386416_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Puan Buka Suara soal 5 Orang Lingkaran Istana Diperiksa soal Makar",
       "summary": "Puan Maharani ingatkan semua pihak untuk tidak merasa paling tahu soal kasus dugaan makar yang melibatkan eks Kapolri Listyo Sigit.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-16T21:15:23+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/07/01/defile-pada-upacara-hut-ke-80-bhayangkara-1782879876321_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Bos Intelijen Kanada Sebut Penembakan di Konsulat AS Punya Ciri Operasi Iran",
-      "summary": "Badan intelijen Kanada menyelidiki serangkaian penembakan yang menyasar sinagoge dan Konsulat AS di Toronto, dengan metode operasi mirip Iran.",
-      "url": "https://news.detik.com/internasional/d-8801576/bos-intelijen-kanada-sebut-penembakan-di-konsulat-as-punya-ciri-operasi-iran",
-      "source": "Detik",
-      "published": "2026-12-16T20:48:09+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/10/19/bendera-kanada-dikibarkan-setengah-tiang-usai-kebakaran-maut-menewaskan-empat-tentara-di-pangkalan-militer-wainwright-1792400187448_169.jpeg?w=360&q=90"
     },
     {
       "title": "BNPB bangun 346 huntap mandiri di Agam",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Latvian security guard jailed for spying for Russia",
+      "summary": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences.",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-16T22:15:30+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5278/live/b9e8a270-f98a-11f1-b462-6bbda1ac84cb.png"
+    },
+    {
       "title": "Australian cyber-attacks: Labor tells Australians to ‘shop normally’ and says it is not urging UK-style stockpile of food and esssentials",
       "summary": "A wave of cyber-attacks has targeted more than 30 Australian organisations, government departments and agencies in recent weeks Parliamentary inquiry weighing up Australia’s preparedness in face of crises Liberal senator Dave Sharma , who is the deputy chair of a parliamentary inquiry into the nation’s civil preparedness and resilience, said diversity of supply was important. In Australia, we do have a relatively concentrated market structure, particularly in areas like supermarkets, telecommunications and banking, for instance. But those are some of the issues we will be looking at. How do you improve whole of nation preparedness and resilience for something that’s either conflict driven or it’s crisis driven, like what we’re seeing with cyber-attacks. The advice is actually what I call ‘enduring advice’ because New Zealand is quite different from Australia in terms of the hazards we have, which is earthquakes, volcano, tsunamis and so on. And we have always had this enduring advice to have at least three days of supplies, a plan in terms of where you are going to meet people, and writing down things like phone numbers and so on, so that a cascading effects that happen from any of these events and cyber is just a new sort of more prevalent and public threat right now, but the cascading effects of those can take out a sector or a system and all of the critical infrastructure that we take for granted everyday. Continue reading...",
       "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
       "source": "The Guardian",
-      "published": "2026-12-16T21:59:34+00:00",
+      "published": "2026-12-16T22:04:16+00:00",
       "image": "https://i.guim.co.uk/img/media/0660632697ba201a27cafc7d122c67d016cce957/538_0_6073_4861/master/6073.jpg?width=140&quality=85&auto=format&fit=max&s=dbfe2cd899d17879c01654a2c057ad09"
-    },
-    {
-      "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
-      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-16T21:50:42+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg"
     },
     {
       "title": "Google agrees to $1bn settlement over AI use in schools",
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b22fafe-1797454590.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
