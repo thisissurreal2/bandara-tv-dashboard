@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-16T01:15:25.560430+00:00",
+  "updated_at": "2026-12-16T01:30:33.514478+00:00",
   "national": [
     {
-      "title": "Anak yang Tak Lagi Dipandang sebagai Anak",
-      "summary": "Eksploitasi seksual anak kerap lewat ajakan teman dan kenalan. Teori routine activity dan victim-offender overlap membantu membaca pola rekrutmennya.",
-      "url": "https://news.detik.com/kolom/d-8800066/anak-yang-tak-lagi-dipandang-sebagai-anak",
-      "source": "Detik",
-      "published": "2026-12-16T01:06:38+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2025/04/30/ilustrasi-kekerasan-seksual-terhadap-anak-denny-putratim-infografis-1745983926105_169.jpeg?w=360&q=90"
+      "title": "Pria Tewas Tertabrak Kereta di Stasiun Sawah Besar, Diduga Bunuh Diri",
+      "summary": "Seorang pria 32 tahun diduga bunuh diri dengan melompat ke rel kereta di Stasiun Sawah Besar, Jakarta. Kejadian mengganggu perjalanan kereta.",
+      "url": "https://www.cnnindonesia.com/nasional/20261216080953-20-1439391/pria-tewas-tertabrak-kereta-di-stasiun-sawah-besar-diduga-bunuh-diri",
+      "source": "CNN Indonesia",
+      "published": "2026-12-16T01:26:43+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2024/05/18/ilustrasi-pembunuhan-wanita_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Polemik Sidang Perundungan Maut di Malang: Hotman-Habib Ngotot Terbuka",
-      "summary": "Kasus perundungan maut di Malang, melibatkan empat tersangka anak, akan disidangkan tertutup. Kuasa hukum korban dan DPR menuntut sidang terbuka.",
-      "url": "https://www.cnnindonesia.com/nasional/20261216072601-12-1439362/polemik-sidang-perundungan-maut-di-malang-hotman-habib-ngotot-terbuka",
-      "source": "CNN Indonesia",
-      "published": "2026-12-16T01:01:06+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/12/polisi-limpahkan-4-tersangka-kasus-silva-ke-jaksa-1797042895813_169.jpeg?w=360&q=90"
+      "title": "Trump Sambut Xi Jinping untuk Makan Malam: My Friend, How Are You?",
+      "summary": "Presiden AS Donald Trump menjamu Presiden China Xi Jinping dalam makan malam di Miami, bertepatan dengan KTT G20.",
+      "url": "https://news.detik.com/internasional/d-8800074/trump-sambut-xi-jinping-untuk-makan-malam-my-friend-how-are-you",
+      "source": "Detik",
+      "published": "2026-12-16T01:20:46+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/g20-summit-1797384003734_169.jpeg?w=360&q=90"
     },
     {
       "title": "ASDP perkuat kesiapan angkutan Nataru di 18 lintasan pantauan nasional",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – live",
+      "summary": "US president says AI talks with Chinese president will include ‘whether or not we want to do mutual guardrails, whether we want to do no guardrails’ Sign up to the Breaking News US email At the G20 last night, Donald Trump made it clear that he believes Ukraine is in part to blame for the continuation of its war with Russia . Asked to respond to what British prime minister Andy Burnham said at the summit about how only Vladimir Putin could end the war , Trump replied: It takes two to tango. You know, you have to get President Zelenskyy also. It takes two people to end that war, not one. There are two sides to every war. But I would point out that there is only one aggressor in this situation … It is very clear that there’s only one aggressor and we call on Russia to withdraw its forces. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+      "source": "The Guardian",
+      "published": "2026-12-16T01:12:37+00:00",
+      "image": "https://i.guim.co.uk/img/media/08dbcbf5f531554f78293d1eb1cb6610804eeb96/855_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=b71ca3af6a701be1ac0421a9e8f9e1ea"
+    },
+    {
       "title": "Fighting for home: Palestinian activist Mohsen Mahdawi returns to US court",
       "summary": "Mahdawi, a Columbia University student, faces the 2nd US Circuit Court of Appeals as he fights deportation under Trump.",
       "url": "https://www.aljazeera.com/news/2026/12/16/fighting-for-home-palestinian-activist-mohsen-mahdawi-returns-to-us-court?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-16T00:55:37+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-22.47.32-1797353228.jpeg?resize=1200%2C675"
-    },
-    {
-      "title": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – live",
-      "summary": "US president says AI talks with Chinese president will include ‘whether or not we want to do mutual guardrails, whether we want to do no guardrails’ Sign up to the Breaking News US email At the G20 last night, Donald Trump made it clear that he believes Ukraine is in part to blame for the continuation of its war with Russia . Asked to respond to what British prime minister Andy Burnham said at the summit about how only Vladimir Putin could end the war , Trump replied: It takes two to tango. You know, you have to get President Zelenskyy also. It takes two people to end that war, not one. There are two sides to every war. But I would point out that there is only one aggressor in this situation … It is very clear that there’s only one aggressor and we call on Russia to withdraw its forces. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-      "source": "The Guardian",
-      "published": "2026-12-16T00:46:47+00:00",
-      "image": "https://i.guim.co.uk/img/media/08dbcbf5f531554f78293d1eb1cb6610804eeb96/855_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=b71ca3af6a701be1ac0421a9e8f9e1ea"
     },
     {
       "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
