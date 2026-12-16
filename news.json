@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-16T16:45:38.950318+00:00",
+  "updated_at": "2026-12-16T17:00:53.687145+00:00",
   "national": [
+    {
+      "title": "Kapolri Terima PERADI Profesional, Bahas Perlindungan Advokat",
+      "summary": "Kapolri Jenderal Suyudi Ario Seto terima kunjungan DPN PERADI Profesional. Mereka bahas perlindungan hukum bagi advokat dan penegakan keadilan.",
+      "url": "https://www.cnnindonesia.com/nasional/20261216221239-12-1439786/kapolri-terima-peradi-profesional-bahas-perlindungan-advokat",
+      "source": "CNN Indonesia",
+      "published": "2026-12-16T16:45:55+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/12/raker-kapolri-dan-komisi-3-dpr-1794450472115_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Polda Riau Kerahkan 3 Ribu Personel Amankan Natal dan Tahun Baru",
       "summary": "Polda Riau menggelar rapat koordinasi untuk 'Operasi Lilin Lancang Kuning 2026' demi keamanan Natal dan Tahun Baru. 3.230 personel dikerahkan untuk pengamanan.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-16T16:39:01+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/polda-riau-mengerahkan-3-ribu-personel-untuk-mengamankan-natal-dan-tahun-baru-2027-1797439117994_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Tolak Anggota DPR Bisa Jabat Rektor, Kampus Bukan Panggung Politik",
-      "summary": "Pakar menolak rencana revisi UU MD3 yang memungkinkan anggota DPR rangkap jabatan sebagai rektor. Mereka khawatir akan konflik kepentingan dan dampak politik.",
-      "url": "https://www.cnnindonesia.com/nasional/20261216100621-32-1439429/tolak-anggota-dpr-bisa-jabat-rektor-kampus-bukan-panggung-politik",
-      "source": "CNN Indonesia",
-      "published": "2026-12-16T16:20:32+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/11/10/rapat-paripurna-pembukaan-masa-sidang-1794294205007_169.jpeg?w=360&q=90"
     },
     {
       "title": "BNPB bangun 346 huntap mandiri di Agam",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-16T16:54:50+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg"
+    },
+    {
       "title": "The Range, Homebase and Wilko hit by ‘cybersecurity incident’",
       "summary": "Brands’ owner, CDS Superstores, advises shoppers at The Range to change their passwords after some payment card details accessed Explainer: what to do if you’re caught in a data hack The owner of Homebase, Wilko and The Range has said customers’ names, email addresses and phone numbers have been accessed by hackers after a “cybersecurity incident”. CDS Superstores told its customers that an unauthorised third party had accessed its systems, and had accessed contact information for shoppers at all three of its main brands. Continue reading...",
       "url": "https://www.theguardian.com/business/2026/dec/16/the-range-homebase-and-wilko-hit-by-cybersecurity-incident",
@@ -36,20 +44,12 @@
       "image": "https://i.guim.co.uk/img/media/a5e86bec0e9c2aca6ae8f25aad838ecba9ae619c/281_0_4219_3375/master/4219.jpg?width=140&quality=85&auto=format&fit=max&s=06380d0913fce2cd8ee2671178ebd4f4"
     },
     {
-      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-16T16:40:10+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg"
-    },
-    {
       "title": "Live: Israeli shelling of UN position in Syria kills, wounds peacekeepers",
       "summary": "Israeli army says fire on peacekeepers in Syria was \"inadvertent\", UN confirms deaths and injuries, says investigating.",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-16T16:20:50+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20250921__76AT2YW__v7__HighRes__SyriaIsraelConflictUnBorder-1797434321.jpg?resize=1920%2C1440"
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261216__E2PT37Q__v2__HighRes__IsraelSyriaConflictUnNepal-1797439286.jpg?resize=1920%2C1440"
     }
   ],
   "feed_warnings": []
