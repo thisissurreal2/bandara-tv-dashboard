@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-16T03:00:41.533361+00:00",
+  "updated_at": "2026-12-16T03:15:25.743733+00:00",
   "national": [
     {
-      "title": "PN Malang Ikuti Sikap MA soal Opsi Sidang Terbuka Kasus Kematian Silva",
-      "summary": "Pengadilan Negeri Malang menyatakan keputusan mengenai teknis pelaksanaan sidang perkara Silva sepenuhnya berada di tangan majelis hakim yang menangani.",
-      "url": "https://www.cnnindonesia.com/nasional/20261216093258-12-1439418/pn-malang-ikuti-sikap-ma-soal-opsi-sidang-terbuka-kasus-kematian-silva",
+      "title": "MK Putuskan Keabsahan Pencalonan Prabowo-Gibran Hari Ini",
+      "summary": "Mahkamah Konstitusi (MK) menggelar sidang putusan terkait hak pensiun Gibran serta keabsahan pencalonan Prabowo-Gibran hari ini.",
+      "url": "https://www.cnnindonesia.com/nasional/20261216095358-12-1439425/mk-gelar-sidang-putusan-hak-pensiun-gibran-hari-ini",
       "source": "CNN Indonesia",
-      "published": "2026-12-16T02:46:39+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2021/10/16/ilustrasi-hukum-1_169.jpeg?w=360&q=90"
+      "published": "2026-12-16T03:05:19+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/07/30/mk-putuskan-anggaran-mbg-dipisah-dari-anggaran-pendidikan-1785413109301_169.jpeg?w=360&q=90"
     },
     {
       "title": "Lionel Messi pemain terbaik MLS 2026",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
+      "title": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – as it happened",
+      "summary": "US president says AI talks with Chinese president will include ‘whether or not we want to do mutual guardrails, whether we want to do no guardrails’ Sign up to the Breaking News US email At the G20 last night, Donald Trump made it clear that he believes Ukraine is in part to blame for the continuation of its war with Russia . Asked to respond to what British prime minister Andy Burnham said at the summit about how only Vladimir Putin could end the war , Trump replied: It takes two to tango. You know, you have to get President Zelenskyy also. It takes two people to end that war, not one. There are two sides to every war. But I would point out that there is only one aggressor in this situation … It is very clear that there’s only one aggressor and we call on Russia to withdraw its forces. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+      "source": "The Guardian",
+      "published": "2026-12-16T02:59:30+00:00",
+      "image": "https://i.guim.co.uk/img/media/08dbcbf5f531554f78293d1eb1cb6610804eeb96/855_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=b71ca3af6a701be1ac0421a9e8f9e1ea"
+    },
+    {
+      "title": "Barcelona team bus attacked by Zaragoza fans",
+      "summary": "Real Zaragoza fans pelted FC Barcelona’s team bus with bottles and cans ahead of a Copa del Rey clash in Spain.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/barcelona-team-bus-attacked-by-zaragoza-fans?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-16T02:37:15+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797388578.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
       "title": "Trump closes G20 summit by defending relationship with Putin",
       "summary": "The two-day summit exposed differences between the US and its allies over a host of issues. The G20 will now head to the UK to host next year's gathering.",
       "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-16T02:34:59+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg"
-    },
-    {
-      "title": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – live",
-      "summary": "US president says AI talks with Chinese president will include ‘whether or not we want to do mutual guardrails, whether we want to do no guardrails’ Sign up to the Breaking News US email At the G20 last night, Donald Trump made it clear that he believes Ukraine is in part to blame for the continuation of its war with Russia . Asked to respond to what British prime minister Andy Burnham said at the summit about how only Vladimir Putin could end the war , Trump replied: It takes two to tango. You know, you have to get President Zelenskyy also. It takes two people to end that war, not one. There are two sides to every war. But I would point out that there is only one aggressor in this situation … It is very clear that there’s only one aggressor and we call on Russia to withdraw its forces. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-      "source": "The Guardian",
-      "published": "2026-12-16T02:31:06+00:00",
-      "image": "https://i.guim.co.uk/img/media/08dbcbf5f531554f78293d1eb1cb6610804eeb96/855_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=b71ca3af6a701be1ac0421a9e8f9e1ea"
-    },
-    {
-      "title": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
-      "summary": "Russian strikes on Kyiv killed at least 12 people, with three children among the 9 people seriously injured.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-16T02:09:22+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797386933.jpg?resize=1918%2C1080&quality=80"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
