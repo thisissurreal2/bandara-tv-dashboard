@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-16T05:05:56.234106+00:00",
+  "updated_at": "2026-12-16T05:15:28.953365+00:00",
   "national": [
+    {
+      "title": "Wapres Amran: Masalah Papua Tak Cukup Keamanan, Butuh Kesejahteraan",
+      "summary": "Wapres Amran Sulaiman mendorong pengembangan komoditas unggulan masyarakat Papua, termasuk di antaranya kopi Wamena.",
+      "url": "https://www.cnnindonesia.com/nasional/20261216115006-20-1439484/wapres-amran-masalah-papua-tak-cukup-keamanan-butuh-kesejahteraan",
+      "source": "CNN Indonesia",
+      "published": "2026-12-16T05:11:27+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/12/keterangan-pers-wakil-presiden-andi-amran-sulaiman-1797051489978_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Pemprov DKI siapkan keamanan hingga layanan kesehatan saat tahun baru",
       "summary": "Pemerintah Provinsi (Pemprov) DKI Jakarta mempersiapkan keamanan hingga fasilitas kesehatan untuk menyambut perayaan ...",
@@ -8,14 +16,6 @@
       "source": "ANTARA",
       "published": "2026-12-16T04:54:36+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/16/IMG_4298.jpeg"
-    },
-    {
-      "title": "Keracunan MBG Masuk Bahan Penyidikan Kasus Makar ke Prabowo",
-      "summary": "Bareskrim Polri mendalami kasus makar terhadap Presiden Prabowo Subianto, menetapkan sembilan tersangka, termasuk eks pejabat tinggi Polri.",
-      "url": "https://www.cnnindonesia.com/nasional/20261216113103-12-1439466/keracunan-mbg-masuk-bahan-penyidikan-kasus-makar-ke-prabowo",
-      "source": "CNN Indonesia",
-      "published": "2026-12-16T04:51:11+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/15/direktur-tindak-pidana-umum-bareskrim-polri-brigjen-susatyo-purnomo-condro-1797320405974_169.jpeg?w=360&q=90"
     },
     {
       "title": "Viral Bayi Diduga Diberi Obat Tidur untuk Ngemis di Jakbar, Pramono: Tertibkan",
@@ -27,6 +27,14 @@
     }
   ],
   "international": [
+    {
+      "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
+      "summary": "The US president has chafed against global AI regulation but shown openness to a light-touch approach led by Washington and Beijing The future of AI safety will depend on Beijing’s actions, Donald Trump said, as he sat down to dinner with China’s leader Xi Jinping at the close of the G20 summit in Miami. “If they’re going to do guardrails, we’re going to do guardrails,” the US president told reporters at a press conference shortly before the dinner. “But if they’re not going to do guardrails, we can’t.” Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
+      "source": "The Guardian",
+      "published": "2026-12-16T05:06:20+00:00",
+      "image": "https://i.guim.co.uk/img/media/b66fe537ddf2dc842bded63d8b2bb4d56bd89c04/397_0_3729_2984/master/3729.jpg?width=140&quality=85&auto=format&fit=max&s=89fa4c2c7129a21adc72174e3ba0d670"
+    },
     {
       "title": "Colombian navy finds 3.4 tonnes of cocaine hidden in semi-submarine",
       "summary": "Colombia’s navy, backed by US forces, has seized 3.4 tonnes of cocaine hidden in a semi-submarine in the Pacific Ocean.",
@@ -42,14 +50,6 @@
       "source": "BBC",
       "published": "2026-12-16T04:49:00+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg"
-    },
-    {
-      "title": "Two LaGuardia airport controllers fired for leaving work early on night of deadly plane smash",
-      "summary": "Workers left an hour early on the night an Air Canada jet smashed into a fire truck on the runway, killing both pilots Two air traffic controllers have been fired for leaving the tower at New York’s LaGuardia airport an hour early on the night that an Air Canada jet smashed into a fire truck crossing the runway, killing both pilots . The firings were announced in a memo on Tuesday by the US transportation department’s inspector general’s office, which said the two controllers “departed the facility before the end of their assigned shifts and were not present during the accident” on 22 March. The controllers have not been identified. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/16/laguardia-airport-controllers-fired-leaving-work-early-deadly-air-canada-crash",
-      "source": "The Guardian",
-      "published": "2026-12-16T04:16:25+00:00",
-      "image": "https://i.guim.co.uk/img/media/ba089087ccb7686b635b095b074eca21960f96dd/0_0_1929_1544/master/1929.jpg?width=140&quality=85&auto=format&fit=max&s=d85ea295c77d3fa7f2dd06de92d50826"
     }
   ],
   "feed_warnings": [
