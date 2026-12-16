@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T05:15:28.953365+00:00",
+  "updated_at": "2026-12-16T05:30:39.638905+00:00",
   "national": [
     {
       "title": "Wapres Amran: Masalah Papua Tak Cukup Keamanan, Butuh Kesejahteraan",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?",
+      "summary": "Talks for the agreement started in 2007, but several disagreements led to their suspension and delay.",
+      "url": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-16T05:09:41+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1d15d32e84-1797068243.jpg?resize=1200%2C675"
+    },
+    {
       "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
       "summary": "The US president has chafed against global AI regulation but shown openness to a light-touch approach led by Washington and Beijing The future of AI safety will depend on Beijing’s actions, Donald Trump said, as he sat down to dinner with China’s leader Xi Jinping at the close of the G20 summit in Miami. “If they’re going to do guardrails, we’re going to do guardrails,” the US president told reporters at a press conference shortly before the dinner. “But if they’re not going to do guardrails, we can’t.” Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
@@ -36,20 +44,12 @@
       "image": "https://i.guim.co.uk/img/media/b66fe537ddf2dc842bded63d8b2bb4d56bd89c04/397_0_3729_2984/master/3729.jpg?width=140&quality=85&auto=format&fit=max&s=89fa4c2c7129a21adc72174e3ba0d670"
     },
     {
-      "title": "Colombian navy finds 3.4 tonnes of cocaine hidden in semi-submarine",
-      "summary": "Colombia’s navy, backed by US forces, has seized 3.4 tonnes of cocaine hidden in a semi-submarine in the Pacific Ocean.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/colombian-navy-finds-3-4-tonnes-of-cocaine-hidden-in-semi-submarine?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-16T04:54:05+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797396838.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "title": "Doomsday for Doomsday: Critics pan Marvel's Avengers reunion",
+      "summary": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
+      "url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-16T04:49:00+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg"
+      "published": "2026-12-16T04:54:22+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9831/live/634ec630-f8fc-11f1-8195-9b194497d3ab.jpg"
     }
   ],
   "feed_warnings": [
