@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-16T04:00:53.279047+00:00",
+  "updated_at": "2026-12-16T04:15:30.747142+00:00",
   "national": [
+    {
+      "title": "Imigrasi Bandara Soetta Gagalkan 35 WNI Jadi Tentara Rusia",
+      "summary": "Kantor Imigrasi Soetta gagalkan keberangkatan 35 WNI yang ingin jadi tentara bayaran di Rusia. Mereka tergiur gaji tinggi hingga Rp50 juta.",
+      "url": "https://www.cnnindonesia.com/nasional/20261216075333-20-1439380/imigrasi-bandara-soetta-gagalkan-35-wni-jadi-tentara-rusia",
+      "source": "CNN Indonesia",
+      "published": "2026-12-16T04:12:55+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/15/imigrasi-bandara-soekarno-hatta-gagalkan-35-wni-jadi-tentara-bayaran-rusia-1797333703640_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Terungkap Peran Adly Fairuz Jadi Makelar Kasus Bos Kartel Maboy",
       "summary": "Badan Narkotika Nasional menetapkan Adly Fairuz sebagai tersangka dalam kasus narkoba. Ia diduga menjadi makelar dan terancam hukuman 7 tahun penjara.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-16T03:56:14+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/14/adly-fairuz-berbaju-tahanan-1797236609201_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Polri Beber Anggota 'Garda Melati' Spesialis Pantau Kondisi Prabowo",
-      "summary": "Bareskrim Polri mengungkap sejumlah nama terkait makar yang tergabung dalam grup WhatsApp 'Garda Melati'. Grup ini bertugas memantau kondisi Prabowo.",
-      "url": "https://www.cnnindonesia.com/nasional/20261216102327-12-1439442/polri-beber-anggota-garda-melati-spesialis-pantau-kondisi-prabowo",
-      "source": "CNN Indonesia",
-      "published": "2026-12-16T03:40:27+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/08/26/prabowo-kunjungi-posko-pengungsi-gempa-ntt-1787741786228_169.jpeg?w=360&q=90"
     },
     {
       "title": "Dewan Keamanan Iran: Militer terima perintah terobos blokade AS",
@@ -28,7 +28,7 @@
   ],
   "international": [
     {
-      "title": "‘Another tone-deaf decision’: Temper Trap criticises Albanese for using hit song to promote AI agenda",
+      "title": "‘Another tone-deaf decision’: Temper Trap says Albanese used hit song without permission to promote AI agenda",
       "summary": "In a video that has since been deleted, the Australian prime minister used a cover of Sweet Disposition, the original version of which is soundtracking the anti-AI campaign No AI’s to Take Get our weekend culture and lifestyle email Australian rock band the Temper Trap have criticised prime minister Anthony Albanese after a cover of their song ‘Sweet Disposition’ was used on footage of his meeting with OpenAI CEO Sam Altman, saying it was being used “to promote an AI agenda that potentially undermines the rights of the very people who create it.” In a statement shared on their Instagram on Wednesday, the band said they were “deeply disappointed and frustrated” that a cover of Sweet Disposition by US instrumental guitarist Feeling Blew, which was not credicted on Albanese’s social media post, had been used to soundtrack footage of his meeting with Altmanduring the G20 meeting in Miami earlier this week. Continue reading...",
       "url": "https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman",
       "source": "The Guardian",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
