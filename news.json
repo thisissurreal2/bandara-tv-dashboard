@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-16T00:15:30.701665+00:00",
+  "updated_at": "2026-12-16T00:30:35.243727+00:00",
   "national": [
     {
-      "title": "Fakta-fakta Kasus Narkoba Bad Boy dan Peran Aktor Adly Fairuz",
-      "summary": "Jaringan narkoba Bad Boy di Kaltim melibatkan aktor Adly Fairuz dan 12 anggota polisi. Fatur mengedarkan 1,68 ton sabu, perputaran mencapai Rp2,95 triliun.",
-      "url": "https://www.cnnindonesia.com/nasional/20261216062915-12-1439350/fakta-fakta-kasus-narkoba-bad-boy-dan-peran-aktor-adly-fairuz",
+      "title": "Yenny Wahid 'Disandera' di Kantor Kowani, Baru Bebas Tengah Malam",
+      "summary": "Yenny Wahid dan 30 pengurus Kowani 'disandera' di kantor. Polisi membuka gembok setelah berjam-jam berlalu pada tengah malam.",
+      "url": "https://www.cnnindonesia.com/nasional/20261216070554-20-1439355/yenny-wahid-disandera-di-kantor-kowani-baru-bebas-tengah-malam",
       "source": "CNN Indonesia",
-      "published": "2026-12-16T00:12:03+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/14/polisi-ungkap-sindikat-narkoba-kartel-sinaloa-1797238755919_169.jpeg?w=360&q=90"
+      "published": "2026-12-16T00:23:46+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2023/11/26/zannuba-ariffah-chafsoh-alias-yenny-wahid_169.jpeg?w=360&q=90"
     },
     {
       "title": "Atensi Khusus Jaksa Agung di Sidang Pembunuhan Silva",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – live",
-      "summary": "US president says AI talks with Chinese president will include ‘whether or not we want to do mutual guardrails, whether we want to do no guardrails’ Sign up to the Breaking News US email At the G20 last night, Donald Trump made it clear that he believes Ukraine is in part to blame for the continuation of its war with Russia . Asked to respond to what British prime minister Andy Burnham said at the summit about how only Vladimir Putin could end the war , Trump replied: It takes two to tango. You know, you have to get President Zelenskyy also. It takes two people to end that war, not one. There are two sides to every war. But I would point out that there is only one aggressor in this situation … It is very clear that there’s only one aggressor and we call on Russia to withdraw its forces. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+      "title": "‘Officer Grinch’: California drivers warned against decorating cars with Christmas lights",
+      "summary": "Highway patrol says festive displays can be mistaken for emergency vehicle lights, after a photo of a decorated van being pulled over sparked backlash online California drivers are getting pulled over for celebrating Christmas too hard this holiday season. The California Highway Patrol (CHP) issued a recent warning to motorists that they could get stopped by officers if they put festive lights on their vehicles, a winter tradition for some holiday-loving motorists in the region. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/15/california-drivers-christmas-lights-car-warning",
       "source": "The Guardian",
-      "published": "2026-12-16T00:01:41+00:00",
-      "image": "https://i.guim.co.uk/img/media/08dbcbf5f531554f78293d1eb1cb6610804eeb96/855_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=b71ca3af6a701be1ac0421a9e8f9e1ea"
+      "published": "2026-12-16T00:15:35+00:00",
+      "image": "https://i.guim.co.uk/img/media/3ef81ea408107d0bf6d6e44bee8d59c78ca9238f/383_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=0553b02bbf422d5f66ad49f2644edbaa"
     },
     {
-      "title": "Protesters target British company with links to Israeli arms firm",
-      "summary": "Activists smashed windows and sprayed paint on TT Electronics’ office protesting the company’s links with Elbit Systems.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/protesters-target-british-company-with-links-to-israeli-arms-firm?traffic_source=rss",
+      "title": "Could regional rivalries widen Sudan’s war?",
+      "summary": "Military tensions along Sudan’s border with Ethiopia are testing Cairo’s red line.",
+      "url": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-15T23:38:09+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797377825.jpg?resize=1918%2C1080&quality=80"
+      "published": "2026-12-16T00:11:02+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/1000289121-1794657366.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Russia and Ukraine begin largest prisoner exchange of the war",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6882/live/9fe87420-f8b0-11f1-a177-cdd300155b36.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
