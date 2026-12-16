@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-16T19:45:29.343850+00:00",
+  "updated_at": "2026-12-16T20:00:49.512361+00:00",
   "national": [
     {
-      "title": "Pramono Jamin Warga Pulau Seribu Dapat Akses Khusus LPDP Jakarta",
-      "summary": "Gubernur DKI Pramono Anung umumkan program beasiswa S2 dan S3 untuk masyarakat, terutama warga Kepulauan Seribu.",
-      "url": "https://www.cnnindonesia.com/nasional/20261216200126-20-1439732/pramono-jamin-warga-pulau-seribu-dapat-akses-khusus-lpdp-jakarta",
+      "title": "Kubu Hotman Protes Sidang Kasus Silva Digelar di Surabaya: Janggal",
+      "summary": "Tim kuasa hukum keluarga Silva Nur Intania Putri protes pemindahan sidang ke Surabaya. Mereka anggap keputusan MA janggal dan melanggar hukum acara pidana.",
+      "url": "https://www.cnnindonesia.com/nasional/20261216220215-12-1439784/kubu-hotman-protes-sidang-kasus-silva-digelar-di-surabaya-janggal",
       "source": "CNN Indonesia",
-      "published": "2026-12-16T19:15:33+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2021/05/23/hari-keanekaragaman-hayati-di-pulau-harapan-7_169.jpeg?w=360&q=90"
+      "published": "2026-12-16T20:00:44+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/07/hotman-paris-dampingi-mistiani-di-polda-jawa-timur-1796636496656_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Ditjenpas Dukung Sarasehan Purnabakti, Perkuat Pemasyarakatan yang Adil",
-      "summary": "Ditjenpas dukung Sarasehan Purnabakti Pemasyarakatan 2026. Rekomendasi untuk kesejahteraan petugas dan hak warga binaan.",
-      "url": "https://news.detik.com/berita/d-8801572/ditjenpas-dukung-sarasehan-purnabakti-perkuat-pemasyarakatan-yang-adil",
+      "title": "Kebakaran Rumah di Cengkareng Jakbar, 7 Unit Damkar Dikerahkan",
+      "summary": "Kebakaran rumah terjadi di Cengkareng, Jakarta Barat. Tujuh unit pemadam dikerahkan, dan pemadaman selesai dalam satu jam. Penyebab masih diselidiki.",
+      "url": "https://news.detik.com/berita/d-8801574/kebakaran-rumah-di-cengkareng-jakbar-7-unit-damkar-dikerahkan",
       "source": "Detik",
-      "published": "2026-12-16T18:55:38+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/17/sarasehan-purnabakti-pemasyarakatan-tahun-2026-1797447309715_169.jpeg?w=360&q=90"
+      "published": "2026-12-16T19:47:53+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/10/09/ilustrasi-kebakaran-1791531320527_169.jpeg?w=360&q=90"
     },
     {
       "title": "BNPB bangun 346 huntap mandiri di Agam",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Burnham to bring in laws to increase lobbying transparency after Mandelson scandal",
-      "summary": "Exclusive: Government promises overhaul of system that currently requires only limited disclosure of activity Andy Burnham’s government is to bring in laws to shine more light on lobbying after the Peter Mandelson scandal. The government promised on Wednesday to increase transparency, with a complete overhaul of the current system which requires only limited disclosure of lobbying activity. Continue reading...",
-      "url": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-to-bring-in-laws-to-shine-light-on-lobbying-after-mandelson-scandal",
+      "title": "US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live",
+      "summary": "US prosecutor Jeanine Pirro claims Trump and his related businesses were denied banking due to ‘lawful beliefs, lawful speech,’ and ‘lawful associations’ Sign up for the Breaking News US email Also from the US supreme court today, justices have agreed to hear a bid by Donald Trump ’s administration to throw out an $83.3m jury verdict ⁠against him for defaming New York-based writer E Jean Carroll in 2019 when he denied her rape allegation and said she made up the claim to boost sales of her book. The ⁠high court took up the ⁠justice department’s appeal of ​a lower court’s decision rejecting its attempt to substitute the US government in place of Trump as the defendant in the case. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-16T19:43:18+00:00",
-      "image": "https://i.guim.co.uk/img/media/682d5bca18ad7a7cca23db3cc0f513c8587e1701/0_93_1305_1043/master/1305.jpg?width=140&quality=85&auto=format&fit=max&s=f0bc8836810629e1d218fb30beca1f4c"
+      "published": "2026-12-16T19:59:17+00:00",
+      "image": "https://i.guim.co.uk/img/media/6ee289839dfd3bda7df1b0b79caf47cee9fdf00a/711_0_5419_4334/master/5419.jpg?width=140&quality=85&auto=format&fit=max&s=7dca20b90666623014f52b101aa73ebb"
     },
     {
       "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1a537f-1796887423.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
