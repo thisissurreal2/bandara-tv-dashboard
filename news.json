@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-16T19:15:28.402941+00:00",
+  "updated_at": "2026-12-16T19:30:35.903943+00:00",
   "national": [
+    {
+      "title": "Pramono Jamin Warga Pulau Seribu Dapat Akses Khusus LPDP Jakarta",
+      "summary": "Gubernur DKI Pramono Anung umumkan program beasiswa S2 dan S3 untuk masyarakat, terutama warga Kepulauan Seribu.",
+      "url": "https://www.cnnindonesia.com/nasional/20261216200126-20-1439732/pramono-jamin-warga-pulau-seribu-dapat-akses-khusus-lpdp-jakarta",
+      "source": "CNN Indonesia",
+      "published": "2026-12-16T19:15:33+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2021/05/23/hari-keanekaragaman-hayati-di-pulau-harapan-7_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Ditjenpas Dukung Sarasehan Purnabakti, Perkuat Pemasyarakatan yang Adil",
       "summary": "Ditjenpas dukung Sarasehan Purnabakti Pemasyarakatan 2026. Rekomendasi untuk kesejahteraan petugas dan hak warga binaan.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-16T18:55:38+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/17/sarasehan-purnabakti-pemasyarakatan-tahun-2026-1797447309715_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Kepingan Emas Rp6 M Gagal Diselundupkan Pakai Piringan Hitam di Soetta",
-      "summary": "Bea Cukai Bandara Soetta menggagalkan penyelundupan 14 keping emas senilai Rp6,14 miliar yang disembunyikan dalam music frame piringan hitam.",
-      "url": "https://www.cnnindonesia.com/nasional/20261216203109-12-1439745/kepingan-emas-rp6-m-gagal-diselundupkan-pakai-piringan-hitam-di-soetta",
-      "source": "CNN Indonesia",
-      "published": "2026-12-16T18:30:12+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/16/diselundupkan-di-piringan-hitam-14-keping-emas-senilai-rp6-m-diamankan-bea-cukai-bandara-soetta-1797424849306_169.jpeg?w=360&q=90"
     },
     {
       "title": "BNPB bangun 346 huntap mandiri di Agam",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "What the 500m-year-old ‘penis worm’ reveals about the tree of life",
-      "summary": "Research brings fresh insights into Priapulus caudatus, which have kept their ancestral blueprint since the Cambrian explosion Lurking in the mud at the bottom of the sea, a handful of species of marine worm were named “penis worms” by early taxonomists because of their unmistakable appearance. Now the aesthetically challenged worms are helping to redraw the tree of life, revealing new secrets within 500m years of evolution. The first complete chromosome-level sequencing of genomes of two priapulid species – originally named by the Swedish biologist Carl Linnaeus after the Greek god of fertility – has revealed remarkable continuity in the worms’ evolution. Continue reading...",
-      "url": "https://www.theguardian.com/science/2026/dec/16/what-the-500m-year-old-penis-worm-reveals-about-tree-of-life-research",
-      "source": "The Guardian",
-      "published": "2026-12-16T19:11:48+00:00",
-      "image": "https://i.guim.co.uk/img/media/cb94d8ccfa69b9aef6573f2e8da0888a243f3669/70_0_1396_1117/master/1396.jpg?width=140&quality=85&auto=format&fit=max&s=503247bb0900968d669bc963df510e46"
-    },
-    {
-      "title": "US immigration agent charged over death of Alex Pretti still being sought",
+      "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
       "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
       "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-16T18:53:22+00:00",
+      "published": "2026-12-16T19:26:16+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c2b8/live/3ce58280-f975-11f1-be5f-ddde268a644a.jpg"
+    },
+    {
+      "title": "The Range, Homebase and Wilko hit by cybersecurity incident",
+      "summary": "Shoppers at The Range advised to change their passwords after payment card details accessed, while homewares retailer Lakeland reports separate hack Explainer: what to do if you’re caught in a data hack The owner of Homebase, Wilko and The Range has said customers’ names, email addresses and phone numbers have been accessed by hackers in a cybersecurity incident. CDS Superstores told its customers that an unauthorised third party had accessed its systems and had accessed contact information for shoppers at all three of its main brands. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/16/the-range-homebase-and-wilko-hit-by-cybersecurity-incident",
+      "source": "The Guardian",
+      "published": "2026-12-16T19:24:46+00:00",
+      "image": "https://i.guim.co.uk/img/media/a5e86bec0e9c2aca6ae8f25aad838ecba9ae619c/281_0_4219_3375/master/4219.jpg?width=140&quality=85&auto=format&fit=max&s=06380d0913fce2cd8ee2671178ebd4f4"
     },
     {
       "title": "Conjoined babies die as Israeli restrictions delay Gaza evacuation",
