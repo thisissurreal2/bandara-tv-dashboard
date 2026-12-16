@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-16T23:00:53.012874+00:00",
+  "updated_at": "2026-12-16T23:15:31.666873+00:00",
   "national": [
     {
-      "title": "Ketua KY Dukung Sidang Pembunuhan Silva Malang Digelar Terbuka",
-      "summary": "Ketua KY mendukung sidang terbuka untuk kasus pembunuhan siswi Silva di Malang. Dia menekankan kepentingan umum dalam penegakan keadilan.",
-      "url": "https://www.cnnindonesia.com/nasional/20261216205223-12-1439755/ketua-ky-dukung-sidang-pembunuhan-silva-malang-digelar-terbuka",
+      "title": "Babak Baru Kasus Makar: Ada 3 Tersangka Baru hingga Grup Garda Melati",
+      "summary": "Bareskrim Polri menetapkan tiga tersangka baru dalam kasus dugaan makar. Terungkap ada grup wa para tersangka untuk mengupulkan informasi soal Prabowo.",
+      "url": "https://www.cnnindonesia.com/nasional/20261216231527-12-1439792/babak-baru-kasus-makar-ada-3-tersangka-baru-hingga-grup-garda-melati",
       "source": "CNN Indonesia",
-      "published": "2026-12-16T22:45:09+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2021/10/16/ilustrasi-hukum_169.jpeg?w=360&q=90"
+      "published": "2026-12-16T23:00:27+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/23/polri-update-kasus-penyadapan-presiden-prabowo-1795439190214_169.jpeg?w=360&q=90"
     },
     {
       "title": "Bertambah, 4 Pasukan Perdamaian PBB di Suriah Tewas Akibat Artileri Israel",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Australia cyber-attack live updates: Labor tells Australians to ‘shop normally’ and says it is not urging UK-style stockpile of food and esssentials",
+      "summary": "A wave of cyber-attacks has targeted more than 30 Australian organisations, government departments and agencies in recent weeks Parliamentary inquiry weighing up Australia’s preparedness in face of crises Liberal senator Dave Sharma , who is the deputy chair of a parliamentary inquiry into the nation’s civil preparedness and resilience, said diversity of supply was important. In Australia, we do have a relatively concentrated market structure, particularly in areas like supermarkets, telecommunications and banking, for instance. But those are some of the issues we will be looking at. How do you improve whole of nation preparedness and resilience for something that’s either conflict driven or it’s crisis driven, like what we’re seeing with cyber-attacks. The advice is actually what I call ‘enduring advice’ because New Zealand is quite different from Australia in terms of the hazards we have, which is earthquakes, volcano, tsunamis and so on. And we have always had this enduring advice to have at least three days of supplies, a plan in terms of where you are going to meet people, and writing down things like phone numbers and so on, so that a cascading effects that happen from any of these events and cyber is just a new sort of more prevalent and public threat right now, but the cascading effects of those can take out a sector or a system and all of the critical infrastructure that we take for granted everyday. Continue reading...",
+      "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
+      "source": "The Guardian",
+      "published": "2026-12-16T22:58:59+00:00",
+      "image": "https://i.guim.co.uk/img/media/0660632697ba201a27cafc7d122c67d016cce957/538_0_6073_4861/master/6073.jpg?width=140&quality=85&auto=format&fit=max&s=dbfe2cd899d17879c01654a2c057ad09"
+    },
+    {
       "title": "US to end temporary legal status for Sudan despite humanitarian disaster",
       "summary": "Homeland Security Secretary Markwayne Mullin defends ending TPS for Sudan, citing the programme's original intent.",
       "url": "https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-16T22:38:57+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b22f25244561-1797452370.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Burnham admits he will cut public spending to fund 10-year plan",
-      "summary": "PM says Plan for Britain will involve ‘reprioritisation’, with measures expected to include social care and AI reform Andy Burnham has admitted he will cut public spending to fund his 10-year plan, but described the policy blueprint that will define his premiership as “a chance to restore people’s belief that tomorrow can be better”. On the eve of the publication of what will be officially called the Plan for Britain, the prime minister said he hoped he would remain in office for a decade to see his vision come to fruition – “if people will have me that long”. Continue reading...",
-      "url": "https://www.theguardian.com/politics/2026/dec/16/burnham-admits-he-will-cut-public-spending-to-fund-10-year-plan",
-      "source": "The Guardian",
-      "published": "2026-12-16T22:30:56+00:00",
-      "image": "https://i.guim.co.uk/img/media/6d8ab8bf1b5b5510dee702656ea48789b30ad824/0_0_4753_3802/master/4753.jpg?width=140&quality=85&auto=format&fit=max&s=4eec9adb1b5e2ca4d66cf3b97578474d"
     },
     {
       "title": "Latvian security guard jailed for spying for Russia",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5278/live/b9e8a270-f98a-11f1-b462-6bbda1ac84cb.png"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
