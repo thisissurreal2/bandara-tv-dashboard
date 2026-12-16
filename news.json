@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T22:59:47.505667+00:00",
+  "updated_at": "2026-12-16T23:00:53.012874+00:00",
   "national": [
     {
       "title": "Ketua KY Dukung Sidang Pembunuhan Silva Malang Digelar Terbuka",
@@ -10,9 +10,9 @@
       "image": "https://akcdn.detik.net.id/visual/2021/10/16/ilustrasi-hukum_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Bertambah, 4 Pasukan Perdamaian PBB Tewas Akibat Artileri Israel",
+      "title": "Bertambah, 4 Pasukan Perdamaian PBB di Suriah Tewas Akibat Artileri Israel",
       "summary": "Empat pasukan penjaga perdamaian Nepal tewas akibat tembakan militer Israel di Suriah. PBB mengutuk serangan ini sebagai pelanggaran hukum internasional.",
-      "url": "https://news.detik.com/internasional/d-8801598/bertambah-4-pasukan-perdamaian-pbb-tewas-akibat-artileri-israel",
+      "url": "https://news.detik.com/internasional/d-8801598/bertambah-4-pasukan-perdamaian-pbb-di-suriah-tewas-akibat-artileri-israel",
       "source": "Detik",
       "published": "2026-12-16T22:40:36+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/08/21/tank-israel-melintas-di-sepanjang-garis-gencatan-senjata-1787285682739_169.jpeg?w=360&q=90"
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
-      "summary": "Waste collection services were disrupted in the Lebanese capital after Hezbollah supporters blocked access to a landfill",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
+      "title": "US to end temporary legal status for Sudan despite humanitarian disaster",
+      "summary": "Homeland Security Secretary Markwayne Mullin defends ending TPS for Sudan, citing the programme's original intent.",
+      "url": "https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-16T22:32:00+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797460271.jpg?resize=1920%2C1080&quality=80"
+      "published": "2026-12-16T22:38:57+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b22f25244561-1797452370.jpg?resize=1920%2C1440"
     },
     {
       "title": "Burnham admits he will cut public spending to fund 10-year plan",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5278/live/b9e8a270-f98a-11f1-b462-6bbda1ac84cb.png"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
