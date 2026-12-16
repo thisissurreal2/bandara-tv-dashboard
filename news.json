@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-16T10:00:47.692160+00:00",
+  "updated_at": "2026-12-16T10:15:29.119104+00:00",
   "national": [
     {
-      "title": "Profil Nannie Hadi Tjahjanto yang Rebutan Kowani dengan Yenny Wahid",
-      "summary": "Nannie yang sedang terilbat konflik kepengurusan Kowani dengan Yenny Wahid adalah istri eks Panglima TNi Hadi Tjahjanto.",
-      "url": "https://www.cnnindonesia.com/nasional/20261216154320-20-1439597/profil-nannie-hadi-tjahjanto-yang-rebutan-kowani-dengan-yenny-wahid",
+      "title": "MK Sebut Hak Pensiun Gibran Bisa Diuji Lewat Pengujian UU, Bukan PHPU",
+      "summary": "Mahkamah Konstitusi menegaskan hak pensiun Gibran Rakabuming Raka tidak dapat diuji melalui PHPU, melainkan melalui pengujian Undang-Undang.",
+      "url": "https://www.cnnindonesia.com/nasional/20261216162502-12-1439615/mk-sebut-hak-pensiun-gibran-bisa-diuji-lewat-pengujian-uu-bukan-phpu",
       "source": "CNN Indonesia",
-      "published": "2026-12-16T09:55:42+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/16/nannie-hadi-tjahjanto-1797404970130_169.png?w=360&q=90"
+      "published": "2026-12-16T10:11:43+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2017/01/26/9c41fe0e-5b50-4218-a608-88ebaf629ffd_169.jpeg?w=360&q=90"
     },
     {
       "title": "Warga Bangkok Menyemut di Seremoni Kremasi Ibu Suri Sirikit",
@@ -29,28 +29,32 @@
   "international": [
     {
       "title": "Tommy Robinson due to be sentenced for harassing journalists – live updates",
-      "summary": "Far-right activist, whose real name is Stephen Yaxley-Lennon, to be sentenced over his response to MailOnline report that caused his victims to flee their homes Tommy Robinson had posted a video in which he told Daily Mail journalists he would find them after they wrote about his alleged role influencing England’s 2024 riots. He told them he had obtained details of where they and their families lived and warned them to abide by “men’s rules”. Continue reading...",
+      "summary": "Far-right activist, whose real name is Stephen Yaxley-Lennon, to be sentenced over his response to MailOnline report that caused his victims to flee their homes Opening proceedings, prosecutor Ben Holt begins by summarising the case, telling the court that Stephen Yaxley-Lennon was found guilty on 28 October on two counts of harassment causing fear of violence. The sentencing hearing will begin shortly. Yaxley-Lennon has entered the dock, wearing a pinstripe suit with a small poppy on his tie. Continue reading...",
       "url": "https://www.theguardian.com/uk-news/live/2026/dec/16/tommy-robinson-sentenced-court-harassing-journalists-mailonline-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-16T09:50:49+00:00",
+      "published": "2026-12-16T10:08:01+00:00",
       "image": "https://i.guim.co.uk/img/media/5e4def0a79945926da337834ef282375ed4de6c1/980_865_2847_2278/master/2847.jpg?width=140&quality=85&auto=format&fit=max&s=a5a4c88eb2c6a97148931c396142637c"
+    },
+    {
+      "title": "Tribal protesters demanding land and jobs storm India state parliament",
+      "summary": "Two-hour siege sees violence break out between protesters and police, prompting rebuke from opposition groups.",
+      "url": "https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-16T10:02:47+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Chhattisgarh-Assembly-1797413023.jpg?resize=1920%2C1440"
     },
     {
       "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
       "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
       "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-16T09:49:23+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c6c/live/f1524de0-f932-11f1-a177-cdd300155b36.jpg"
-    },
-    {
-      "title": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
-      "summary": "Prime Minister Andy Burnham has promised a 'robust' response to the cyberattack, allegedly carried out by Russia.",
-      "url": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-16T09:48:44+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b223f8128780-1797406593_210dca-1797411585.jpg?resize=1200%2C630&quality=80"
+      "published": "2026-12-16T10:02:36+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a2b/live/785240d0-f937-11f1-8195-9b194497d3ab.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
