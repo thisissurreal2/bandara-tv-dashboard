@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-16T20:00:49.512361+00:00",
+  "updated_at": "2026-12-16T20:15:39.126783+00:00",
   "national": [
     {
-      "title": "Kubu Hotman Protes Sidang Kasus Silva Digelar di Surabaya: Janggal",
-      "summary": "Tim kuasa hukum keluarga Silva Nur Intania Putri protes pemindahan sidang ke Surabaya. Mereka anggap keputusan MA janggal dan melanggar hukum acara pidana.",
-      "url": "https://www.cnnindonesia.com/nasional/20261216220215-12-1439784/kubu-hotman-protes-sidang-kasus-silva-digelar-di-surabaya-janggal",
+      "title": "Raja Juli Pastikan Seleksi CPNS Kemenhut Bebas Orang Titipan",
+      "summary": "Menteri Kehutanan Raja Juli Antoni memastikan seleksi 70 ribu CPNS Kemenhut transparan dan bebas titip-menitip. Proses rekrutmen berbasis elektronik.",
+      "url": "https://www.cnnindonesia.com/nasional/20261216215153-20-1439781/raja-juli-pastikan-seleksi-cpns-kemenhut-bebas-orang-titipan",
       "source": "CNN Indonesia",
-      "published": "2026-12-16T20:00:44+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/07/hotman-paris-dampingi-mistiani-di-polda-jawa-timur-1796636496656_169.jpeg?w=360&q=90"
+      "published": "2026-12-16T20:15:07+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/09/menteri-kehutanan-menhut-raja-juli-antoni-1794232367416_169.png?w=360&q=90"
     },
     {
       "title": "Kebakaran Rumah di Cengkareng Jakbar, 7 Unit Damkar Dikerahkan",
@@ -32,8 +32,16 @@
       "summary": "US prosecutor Jeanine Pirro claims Trump and his related businesses were denied banking due to ‘lawful beliefs, lawful speech,’ and ‘lawful associations’ Sign up for the Breaking News US email Also from the US supreme court today, justices have agreed to hear a bid by Donald Trump ’s administration to throw out an $83.3m jury verdict ⁠against him for defaming New York-based writer E Jean Carroll in 2019 when he denied her rape allegation and said she made up the claim to boost sales of her book. The ⁠high court took up the ⁠justice department’s appeal of ​a lower court’s decision rejecting its attempt to substitute the US government in place of Trump as the defendant in the case. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-16T19:59:17+00:00",
+      "published": "2026-12-16T20:14:20+00:00",
       "image": "https://i.guim.co.uk/img/media/6ee289839dfd3bda7df1b0b79caf47cee9fdf00a/711_0_5419_4334/master/5419.jpg?width=140&quality=85&auto=format&fit=max&s=7dca20b90666623014f52b101aa73ebb"
+    },
+    {
+      "title": "Israeli strike kills four UN peacekeepers in Syria: What we know",
+      "summary": "The deadly strike comes ahead of a UN Security Council vote on UNDOF’s mandate and poses a test for Israel’s government.",
+      "url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-16T20:08:52+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-16T173708Z_1154510504_RC249PA63NDW_RTRMADP_3_SYRIA-SECURITY-ISRAEL-UN-1797442876.jpg?resize=1920%2C1440"
     },
     {
       "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
@@ -42,15 +50,11 @@
       "source": "BBC",
       "published": "2026-12-16T19:26:16+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c2b8/live/3ce58280-f975-11f1-be5f-ddde268a644a.jpg"
-    },
-    {
-      "title": "New York AG probes Nvidia board on CEO’s affair",
-      "summary": "AG Letitia James is investigating what Nvidia's board and leaders knew about Jensen Huang's extramarital affairs.",
-      "url": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-16T19:24:52+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1a537f-1796887423.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: TimeoutError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
