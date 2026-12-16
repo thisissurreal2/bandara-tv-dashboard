@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-16T08:30:41.333112+00:00",
+  "updated_at": "2026-12-16T08:45:27.921149+00:00",
   "national": [
+    {
+      "title": "Kasus Motor Listrik BGN, 5 Terdakwa Didakwa Rugikan Negara Rp863,8 M",
+      "summary": "Sebanyak lima terdakwa dalam kasus dugaan korupsi pengadaan motor listrik untuk operasional BGN didakwa merugikan keuangan negara Rp863,8 miliar.",
+      "url": "https://www.cnnindonesia.com/nasional/20261216152942-12-1439592/kasus-motor-listrik-bgn-5-terdakwa-didakwa-rugikan-negara-rp8638-m",
+      "source": "CNN Indonesia",
+      "published": "2026-12-16T08:40:37+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2022/06/21/ilustrasi-hukum_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Legislator Gerindra Edukasi dan Ajak Warga Perkuat Pencegahan DBD",
       "summary": "Anggota DPR Sri Meliyana mengajak masyarakat waspada terhadap DBD. Ia menekankan pentingnya kebersihan lingkungan dan gerakan 3M untuk pencegahan.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-16T08:27:26+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/anggota-komisi-ix-dpr-ri-fraksi-partai-gerindra-sri-meliyana-1797409619162_169.png?w=360&q=90"
-    },
-    {
-      "title": "Irjen Dedy Murti, Tersangka Baru Kasus Makar Eks Staf Pribadi Listyo",
-      "summary": "Bareskrim Polri menetapkan Irjen Dedy Murti sebagai tersangka dalam kasus dugaan makar terhadap Presiden Prabowo. Dedy terlibat dalam rapat pemufakatan.",
-      "url": "https://www.cnnindonesia.com/nasional/20261216134911-12-1439548/irjen-dedy-murti-tersangka-baru-kasus-makar-eks-staf-pribadi-listyo",
-      "source": "CNN Indonesia",
-      "published": "2026-12-16T08:18:38+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/16/irjen-pol-dedy-murti-haryadi-1797407477393_169.png?w=360&q=90"
     },
     {
       "title": "BI naikkan suku bunga acuan antisipasi pengetatan The Fed pada 2027",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "UK inflation holds at 3.6% despite pressure from fuel and energy prices",
-      "summary": "Latest CPI figure comes before Bank of England officials meet to decide whether to raise interest rates Business live – latest updates Inflation remained steady at 3.6% in November despite pressure from rising fuel and energy prices over the last year. The annual rate of prices growth as measured by the consumer prices index (CPI) was in line with 3.6% in October , and was below the expectations of City economists who had forecast a rise to 3.7%. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates",
+      "title": "Badenoch calls Burnham’s £150 BBC fee a ‘poll tax on every family’ and accuses Labour of breaking manifesto promise – UK politics live",
+      "summary": "The PM said there would be some help for vulnerable people who might not be able to afford the payment Andy Burnham has admitted for the first time that he is unsure if the UK should rejoin the EU, saying he was concerned about an unpredictable and changing Europe, including elections in France, Jessica Elgot reports. Good morning. Andy Burnham is on his way home from the G20 summit in Miami. He did not hold a press conference, but before he left he recorded a series of broadcast interviews and most of them “dropped” at 6am this morning. There is news galore, but the top story was confirmation of the government’s plans to overhaul the BBC licence fee. Continue reading...",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/16/kemi-badenoch-conservatives-andy-burnham-bbc-licence-fee-uk-labour-pmqs-politics-latest-news",
       "source": "The Guardian",
-      "published": "2026-12-16T08:27:48+00:00",
-      "image": "https://i.guim.co.uk/img/media/da366c02da586dee6a45e3ac9d136a334f55b37c/539_0_3284_2629/master/3284.jpg?width=140&quality=85&auto=format&fit=max&s=a36df0d0eea919c474b6d0a50a2997d7"
+      "published": "2026-12-16T08:38:26+00:00",
+      "image": "https://i.guim.co.uk/img/media/0e6d9d082cdb04cc566ff5479bf961451704d0c7/680_0_5950_4759/master/5950.jpg?width=140&quality=85&auto=format&fit=max&s=a8a44f58efacfc98f1c4bcc3f44eedd1"
     },
     {
       "title": "Argentina’s Milei rejects AI regulation at G20, backs Trump’s stance",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
