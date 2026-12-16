@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-16T16:00:44.109271+00:00",
+  "updated_at": "2026-12-16T16:15:31.353118+00:00",
   "national": [
     {
-      "title": "Momen Trump Berbincang dengan Prabowo di Sela KTT G20: We Love You",
-      "summary": "Momen hangat antara Presiden Prabowo Subianto dan Donald Trump terjadi di KTT G20 2026. Keduanya berbincang akrab.",
-      "url": "https://news.detik.com/berita/d-8801503/momen-trump-berbincang-dengan-prabowo-di-sela-ktt-g20-we-love-you",
+      "title": "Underpass Stasiun Depok Sempat Tergenang Usai Hujan Deras, KCI Minta Maaf",
+      "summary": "KAI Commuter minta maaf atas genangan di underpass Stasiun Depok setelah hujan deras. Akses pengguna terhambat, alternatif disediakan untuk keselamatan.",
+      "url": "https://news.detik.com/berita/d-8801529/underpass-stasiun-depok-sempat-tergenang-usai-hujan-deras-kci-minta-maaf",
       "source": "Detik",
-      "published": "2026-12-16T15:31:19+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/prabowo-dan-trump-1797435039608_169.jpeg?w=360&q=90"
+      "published": "2026-12-16T16:07:56+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/02/20/penumpang-krl-di-stasiun-depok-1771557623298_169.jpeg?w=360&q=90"
     },
     {
       "title": "Sidang Motor BGN: Andri Mulyono Masuk Proyek Lewat Kolonel Budi Utomo",
@@ -28,33 +28,29 @@
   ],
   "international": [
     {
+      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-16T16:13:29+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg"
+    },
+    {
+      "title": "US states seek moratorium on AI development without safeguards",
+      "summary": "In lawsuit naming top AI companies, four states ask judge to halt AI development until regulations are put in place.",
+      "url": "https://www.aljazeera.com/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-16T15:55:41+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b22a852-1797433426.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "US supreme court will hear Trump’s bid to toss $83m judgment won by writer E Jean Carroll in defamation case – live",
       "summary": "Justices agree to hear US president’s appeal to throw out an $83.3m verdict against him that writer E Jean Carroll won in a defamation lawsuit Sign up for the Breaking News US email Also from the US supreme court today, justices have agreed to hear a bid by Donald Trump ’s administration to throw out an $83.3m jury verdict ⁠against him for defaming New York-based writer E Jean Carroll in 2019 when he denied her rape allegation and said she made up the claim to boost sales of her book. The ⁠high court took up the ⁠justice department’s appeal of ​a lower court’s decision rejecting its attempt to substitute the US government in place of Trump as the defendant in the case. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
       "source": "The Guardian",
       "published": "2026-12-16T15:43:48+00:00",
       "image": "https://i.guim.co.uk/img/media/532a0c3dc148fb27435ecea760ab3f8f9a8457db/437_0_3948_3160/master/3948.jpg?width=140&quality=85&auto=format&fit=max&s=bc7beabda6d0c4b3a6059ebec21240dd"
-    },
-    {
-      "title": "Israeli military ‘inadvertently’ fires on UN facility in southern Syria",
-      "summary": "The ⁠Israeli ⁠military says its forces fired an artillery ⁠shell that “inadvertently” struck a UN facility in Syria.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria-2?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-16T15:42:52+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797435726.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-      "summary": "The US president was ordered in 2024 to pay $83.3m (£65.6m) to writer E Jean Carroll for defaming her.",
-      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-16T15:24:44+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
