@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-12-16T03:15:25.743733+00:00",
+  "updated_at": "2026-12-16T03:30:34.918455+00:00",
   "national": [
     {
-      "title": "MK Putuskan Keabsahan Pencalonan Prabowo-Gibran Hari Ini",
-      "summary": "Mahkamah Konstitusi (MK) menggelar sidang putusan terkait hak pensiun Gibran serta keabsahan pencalonan Prabowo-Gibran hari ini.",
-      "url": "https://www.cnnindonesia.com/nasional/20261216095358-12-1439425/mk-gelar-sidang-putusan-hak-pensiun-gibran-hari-ini",
+      "title": "Perdana Berkantor di Istana Wapres, Amran Pimpin Rapat Penanganan Papua",
+      "summary": "Wapres Amran perdana berkantor di Istana Wapres hari ini. Amran akan menggelar sejumlah rapat termasuk penanganan Papua.",
+      "url": "https://news.detik.com/berita/d-8800204/perdana-berkantor-di-istana-wapres-amran-pimpin-rapat-penanganan-papua",
+      "source": "Detik",
+      "published": "2026-12-16T03:26:04+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/12/keterangan-pers-wakil-presiden-andi-amran-sulaiman-1797062407492_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Kisruh Kantor KOWANI Memanas, Kubu Nannie Hadi Tjahjanto Buka Suara",
+      "summary": "Kongres Wanita Indonesia (KOWANI) kubu Nannie Hadi Tjahjanto angkat bicara usai kisruh di kantor sekretariat KOWANI, Jl Imam Bonjol Nomor 58, Menteng, Jakarta.",
+      "url": "https://www.cnnindonesia.com/nasional/20261216100226-20-1439431/kisruh-kantor-kowani-memanas-kubu-nannie-hadi-tjahjanto-buka-suara",
       "source": "CNN Indonesia",
-      "published": "2026-12-16T03:05:19+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/07/30/mk-putuskan-anggaran-mbg-dipisah-dari-anggaran-pendidikan-1785413109301_169.jpeg?w=360&q=90"
+      "published": "2026-12-16T03:19:32+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/16/yenny-wahid-digembok-di-dalam-kantor-kowani-1797388948848_169.jpeg?w=360&q=90"
     },
     {
       "title": "Lionel Messi pemain terbaik MLS 2026",
@@ -16,17 +24,17 @@
       "source": "ANTARA",
       "published": "2026-12-16T02:35:19+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/03/24/Messi.jpg"
-    },
-    {
-      "title": "Dualisme Kowani, Yenny Wahid Digembok di Kantor Menteng hingga Tengah Malam",
-      "summary": "Muncul polemik dualisme kepengurusan di Kongres Wanita Indonesia (Kowani). Yenny Wahid disebut sempat digembok di dalam kantor Kowani tadi malam.",
-      "url": "https://news.detik.com/berita/d-8800140/dualisme-kowani-yenny-wahid-digembok-di-kantor-menteng-hingga-tengah-malam",
-      "source": "Detik",
-      "published": "2026-12-16T02:26:58+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/yenny-wahid-disebut-sempat-digembok-di-dalam-kantor-kowani-tadi-malam-1797387876306_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
+    {
+      "title": "Algeria’s Olympic champion Imane Khelif wins first professional boxing bout",
+      "summary": "Imane Khelif defeats Elsa Hemat by technical knockout in ⁠⁠the sixth and final two-minute round in Paris.",
+      "url": "https://www.aljazeera.com/sports/2026/12/16/algerias-olympic-champion-imane-khelif-wins-first-professional-boxing-bout?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-16T03:24:06+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261215__E2M86NQ__v1__HighRes__BoxWomenFraSuperWelterweightKhelifHemat-1797390641.jpg?resize=1920%2C1440"
+    },
     {
       "title": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – as it happened",
       "summary": "US president says AI talks with Chinese president will include ‘whether or not we want to do mutual guardrails, whether we want to do no guardrails’ Sign up to the Breaking News US email At the G20 last night, Donald Trump made it clear that he believes Ukraine is in part to blame for the continuation of its war with Russia . Asked to respond to what British prime minister Andy Burnham said at the summit about how only Vladimir Putin could end the war , Trump replied: It takes two to tango. You know, you have to get President Zelenskyy also. It takes two people to end that war, not one. There are two sides to every war. But I would point out that there is only one aggressor in this situation … It is very clear that there’s only one aggressor and we call on Russia to withdraw its forces. Continue reading...",
@@ -34,14 +42,6 @@
       "source": "The Guardian",
       "published": "2026-12-16T02:59:30+00:00",
       "image": "https://i.guim.co.uk/img/media/08dbcbf5f531554f78293d1eb1cb6610804eeb96/855_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=b71ca3af6a701be1ac0421a9e8f9e1ea"
-    },
-    {
-      "title": "Barcelona team bus attacked by Zaragoza fans",
-      "summary": "Real Zaragoza fans pelted FC Barcelona’s team bus with bottles and cans ahead of a Copa del Rey clash in Spain.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/barcelona-team-bus-attacked-by-zaragoza-fans?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-16T02:37:15+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797388578.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Trump closes G20 summit by defending relationship with Putin",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
