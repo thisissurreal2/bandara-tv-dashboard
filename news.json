@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-16T00:00:43.828947+00:00",
+  "updated_at": "2026-12-16T00:15:30.701665+00:00",
   "national": [
     {
-      "title": "Sidang Pembunuhan Silva Akan Digelar Tertutup, MA Jelaskan Dasar Hukumnya",
-      "summary": "Mahkamah Agung menegaskan persidangan kasus pembunuhan Silva tertutup untuk umum sesuai UU Sistem Peradilan Pidana Anak, meski ada perhatian dari masyarakat.",
-      "url": "https://news.detik.com/berita/d-8799991/sidang-pembunuhan-silva-akan-digelar-tertutup-ma-jelaskan-dasar-hukumnya",
-      "source": "Detik",
-      "published": "2026-12-15T23:35:36+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2024/10/24/gedung-mahkamah-agung_169.jpeg?w=360&q=90"
+      "title": "Fakta-fakta Kasus Narkoba Bad Boy dan Peran Aktor Adly Fairuz",
+      "summary": "Jaringan narkoba Bad Boy di Kaltim melibatkan aktor Adly Fairuz dan 12 anggota polisi. Fatur mengedarkan 1,68 ton sabu, perputaran mencapai Rp2,95 triliun.",
+      "url": "https://www.cnnindonesia.com/nasional/20261216062915-12-1439350/fakta-fakta-kasus-narkoba-bad-boy-dan-peran-aktor-adly-fairuz",
+      "source": "CNN Indonesia",
+      "published": "2026-12-16T00:12:03+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/14/polisi-ungkap-sindikat-narkoba-kartel-sinaloa-1797238755919_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Polri Periksa 5 Orang Lingkar Istana di Kasus Makar Terhadap Prabowo",
-      "summary": "Bareskrim Polri memeriksa lima orang di lingkar Istana terkait dugaan makar. Tiga tersangka baru ditetapkan, total sembilan tersangka.",
-      "url": "https://www.cnnindonesia.com/nasional/20261215223608-12-1439313/polri-periksa-5-orang-lingkar-istana-di-kasus-makar-terhadap-prabowo",
-      "source": "CNN Indonesia",
-      "published": "2026-12-15T23:12:00+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/12/sidang-kabinet-paripurna-di-istana-negara-1797051490302_169.jpeg?w=360&q=90"
+      "title": "Atensi Khusus Jaksa Agung di Sidang Pembunuhan Silva",
+      "summary": "Sidang kasus pembunuhan siswi Silva Nur Intania di Malang segera digelar. Kejagung berikan perhatian khusus, termasuk penunjukan jaksa wanita bersertifikasi.",
+      "url": "https://news.detik.com/berita/d-8800006/atensi-khusus-jaksa-agung-di-sidang-pembunuhan-silva",
+      "source": "Detik",
+      "published": "2026-12-16T00:08:28+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2025/08/13/ilustrasi-kejagung-1755064730615_169.jpeg?w=360&q=90"
     },
     {
       "title": "Manchester City melaju ke semifinal Piala Liga usai libas Bradford 5-0",
@@ -23,7 +23,7 @@
       "url": "https://www.antaranews.com/berita/5923022/manchester-city-melaju-ke-semifinal-piala-liga-usai-libas-bradford-5-0",
       "source": "ANTARA",
       "published": "2026-12-15T22:57:13+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/16/HZnLrRtXQAEqet9.jpg"
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/16/Manchester-City_1.jpg"
     }
   ],
   "international": [
@@ -32,7 +32,7 @@
       "summary": "US president says AI talks with Chinese president will include ‘whether or not we want to do mutual guardrails, whether we want to do no guardrails’ Sign up to the Breaking News US email At the G20 last night, Donald Trump made it clear that he believes Ukraine is in part to blame for the continuation of its war with Russia . Asked to respond to what British prime minister Andy Burnham said at the summit about how only Vladimir Putin could end the war , Trump replied: It takes two to tango. You know, you have to get President Zelenskyy also. It takes two people to end that war, not one. There are two sides to every war. But I would point out that there is only one aggressor in this situation … It is very clear that there’s only one aggressor and we call on Russia to withdraw its forces. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-15T23:38:32+00:00",
+      "published": "2026-12-16T00:01:41+00:00",
       "image": "https://i.guim.co.uk/img/media/08dbcbf5f531554f78293d1eb1cb6610804eeb96/855_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=b71ca3af6a701be1ac0421a9e8f9e1ea"
     },
     {
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6882/live/9fe87420-f8b0-11f1-a177-cdd300155b36.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
