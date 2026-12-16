@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-16T15:00:45.289227+00:00",
+  "updated_at": "2026-12-16T15:15:38.068350+00:00",
   "national": [
+    {
+      "title": "Periksa 4 Legislator Pekalongan, KPK Usut Aliran Uang ke Bupati Fadia Arafiq",
+      "summary": "KPK memeriksa empat anggota DPRD Pekalongan terkait aliran uang mencurigakan ke Bupati nonaktif Fadia Arafiq dalam kasus TPPU. Penyidikan terus berlanjut.",
+      "url": "https://news.detik.com/berita/d-8801488/periksa-4-legislator-pekalongan-kpk-usut-aliran-uang-ke-bupati-fadia-arafiq",
+      "source": "Detik",
+      "published": "2026-12-16T15:06:42+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2021/03/02/gedung-baru-kpk-3_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Bupati Ratu Beber Potensi Serang di Malam Gala Anyer-Panarukan",
       "summary": "Bupati Serang Ratu Rachmatuzakiyah memaparkan potensi ekonomi dan pariwisata di Gala Dinner Festival Anyer-Panarukan, menekankan pengembangan berkelanjutan.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-16T14:43:44+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/16/bupati-serang-ratu-rachmatuzakiyah-1797427687349_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Puan Serahkan ke Prabowo soal Sosok Mentan Baru: Kita Tunggu Saja",
-      "summary": "Ketua DPR Puan Maharani menyerahkan penentuan pengganti Menteri Pertanian kepada Presiden. Dia juga mendorong perhatian lebih untuk Papua dan persiapan Nataru.",
-      "url": "https://news.detik.com/berita/d-8801450/puan-serahkan-ke-prabowo-soal-sosok-mentan-baru-kita-tunggu-saja",
-      "source": "Detik",
-      "published": "2026-12-16T14:11:48+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/09/08/ketua-dpr-ri-puan-maharani-usai-rapat-paripurna-dpr-di-gedung-nusantara-ii-kompleks-parlemen-senayan-jakarta-selasa-892026-1788848680109_169.jpeg?w=360&q=90"
     },
     {
       "title": "BNPB bangun 346 huntap mandiri di Agam",
@@ -28,33 +28,29 @@
   ],
   "international": [
     {
-      "title": "US supreme Court will hear Trump’s bid to toss $83 million verdict won by writer E Jean Carroll – live",
-      "summary": "Justices agree to hear US president’s appeal to throw out an $83.3m verdict against him that writer E Jean Carroll won in a defamation lawsuit Sign up for the Breaking News US email Also from the US supreme court today, justices have agreed to hear a bid by Donald Trump ’s administration to throw out an $83.3m jury verdict ⁠against him for defaming New York-based writer E Jean Carroll in 2019 when he denied her rape allegation and said she made up the claim to boost sales of her book. The ⁠high court took up the ⁠justice department’s appeal of ​a lower court’s decision rejecting its attempt to substitute the US government in place of Trump as the defendant in the case. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
+      "title": "Welsh health board criticised over ‘serious failings’ that contributed to two deaths",
+      "summary": "Public services ombudsman report raises concerns over patient care at Betsi Cadwaladr University health board A Welsh health board, one of the most troubled in the UK, has been criticised for “serious failings” that contributed to two recent patient deaths. New public services ombudsman findings, published on Wednesday, identified “serious failings in patient care” at Betsi Cadwaladr University health board, which covers the whole of north Wales and serves about a quarter of the population. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/16/welsh-health-board-criticised-over-serious-failings-contributed-to-two-deaths",
       "source": "The Guardian",
-      "published": "2026-12-16T14:59:37+00:00",
-      "image": "https://i.guim.co.uk/img/media/532a0c3dc148fb27435ecea760ab3f8f9a8457db/437_0_3948_3160/master/3948.jpg?width=140&quality=85&auto=format&fit=max&s=bc7beabda6d0c4b3a6059ebec21240dd"
+      "published": "2026-12-16T15:10:02+00:00",
+      "image": "https://i.guim.co.uk/img/media/34d8d37fdb32e4283b85e9c4337c34706d35681a/13_0_1255_1004/master/1255.jpg?width=140&quality=85&auto=format&fit=max&s=28e1c8de17a3d4fe99f7c304910ffb8f"
     },
     {
-      "title": "Cuba announces pardons for 709 prisoners ahead of Christmas",
-      "summary": "Cuba announces pardons for 709 prisoners, citing health, behaviour and offence types ahead of Christmas celebrations.",
-      "url": "https://www.aljazeera.com/news/2026/12/16/cuba-announces-pardons-for-709-prisoners-ahead-of-christmas?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-16T14:50:41+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/06/getty_6a227e2740-1780645415.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-      "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
-      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+      "title": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "summary": "The US president was ordered in 2024 to pay $83.3m (£65.6m) to writer E Jean Carroll for defaming her.",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-16T14:22:58+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg"
+      "published": "2026-12-16T15:06:04+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a2d/live/537ff930-6139-11ee-b101-6f93d6dfbcc2.png"
+    },
+    {
+      "title": "UK far-right activist Tommy Robinson handed suspended 12-month prison term",
+      "summary": "A British court sentenced Robinson, whose real name is Stephen Yaxley-Lennon, for harassing two journalists.",
+      "url": "https://www.aljazeera.com/news/2026/12/16/uk-far-right-activist-tommy-robinson-handed-suspended-12-month-prison-term?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-16T14:58:11+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2296cfaf64-1797428943.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
