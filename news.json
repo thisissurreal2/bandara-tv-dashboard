@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-16T11:15:50.488316+00:00",
+  "updated_at": "2026-12-16T11:30:33.473928+00:00",
   "national": [
+    {
+      "title": "Pelaku Penyerang di SMPIT Lembang: Ketua OSIS dan di-DO dari Sekolah",
+      "summary": "Seorang siswa SMPIT di Lembang menyerang teman-temannya pakai petasan dan senjata tajam. Pelaku adalah ketua OSIS, dan sudah diputus dikeluarkan dari sekolah.",
+      "url": "https://www.cnnindonesia.com/nasional/20261216175443-12-1439659/pelaku-penyerang-di-smpit-lembang-ketua-osis-dan-di-do-dari-sekolah",
+      "source": "CNN Indonesia",
+      "published": "2026-12-16T11:27:17+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2019/10/10/9595d06d-857d-42c0-8cc3-b0b5a455f245_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Buffer Zone Disiapkan Cegah Antrean Merak-Bakauheni Saat Nataru, Ini Lokasinya",
       "summary": "Kementerian PU siapkan buffer zone di jalur Merak dan Bakauheni untuk antisipasi antrean kendaraan saat libur Natal 2026 dan tahun baru 2027.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-16T11:02:28+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/rapat-di-komisi-v-dpr-anggidetikcom-1797405340639_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Banjir 2 Hari Kepung Wilayah Tangerang, Warga Mulai Terserang Penyakit",
-      "summary": "Banjir di Desa Pasir Bolang, Tangerang, merendam rumah dan mengganggu kesehatan warga di pengungsian.",
-      "url": "https://www.cnnindonesia.com/nasional/20261216172219-20-1439641/banjir-2-hari-kepung-wilayah-tangerang-warga-mulai-terserang-penyakit",
-      "source": "CNN Indonesia",
-      "published": "2026-12-16T11:02:14+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/05/05/banjir-di-cipondoh-tangerang-1777946439814_169.jpeg?w=360&q=90"
     },
     {
       "title": "Polri ungkap sindikat DBU pakai pesawat militer selundupkan narkoba",
@@ -32,7 +32,7 @@
       "summary": "Far-right activist, whose real name is Stephen Yaxley-Lennon, to be sentenced over his response to MailOnline report that caused his victims to flee their homes Holt said Yaxley-Lennon used private investigators to locate the victims. The prosecutor said: “The conduct was intended to cause some fear and distress. By the jury’s verdict this is plainly made out.” Continue reading...",
       "url": "https://www.theguardian.com/uk-news/live/2026/dec/16/tommy-robinson-sentenced-court-harassing-journalists-mailonline-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-16T11:12:23+00:00",
+      "published": "2026-12-16T11:29:27+00:00",
       "image": "https://i.guim.co.uk/img/media/5e4def0a79945926da337834ef282375ed4de6c1/980_865_2847_2278/master/2847.jpg?width=140&quality=85&auto=format&fit=max&s=a5a4c88eb2c6a97148931c396142637c"
     },
     {
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a2b/live/785240d0-f937-11f1-8195-9b194497d3ab.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
