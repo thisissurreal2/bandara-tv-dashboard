@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-16T23:30:34.421196+00:00",
+  "updated_at": "2026-12-16T23:45:28.860578+00:00",
   "national": [
     {
-      "title": "Babak Baru Kasus Makar: Ada 3 Tersangka Baru hingga Grup Garda Melati",
-      "summary": "Bareskrim Polri menetapkan tiga tersangka baru dalam kasus dugaan makar. Terungkap ada grup wa para tersangka untuk mengupulkan informasi soal Prabowo.",
-      "url": "https://www.cnnindonesia.com/nasional/20261216231527-12-1439792/babak-baru-kasus-makar-ada-3-tersangka-baru-hingga-grup-garda-melati",
+      "title": "Ini Peran Grup Garda Melati dalam Kasus Makar Prabowo",
+      "summary": "Lima orang dari lingkar Istana diperiksa Bareskrim terkait makar terhadap Prabowo Subianto. Mereka diduga memberi informasi kepada Listyo Sigit.",
+      "url": "https://www.cnnindonesia.com/nasional/20261216223518-12-1439789/ini-peran-grup-garda-melati-dalam-kasus-makar-prabowo",
       "source": "CNN Indonesia",
-      "published": "2026-12-16T23:00:27+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/11/23/polri-update-kasus-penyadapan-presiden-prabowo-1795439190214_169.jpeg?w=360&q=90"
+      "published": "2026-12-16T23:42:07+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/08/perkembangan-penanganan-perkara-dugaan-tindak-pidana-makar-1796705193274_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Bertambah, 4 Pasukan Perdamaian PBB di Suriah Tewas Akibat Artileri Israel",
-      "summary": "Empat pasukan penjaga perdamaian Nepal tewas akibat tembakan militer Israel di Suriah. PBB mengutuk serangan ini sebagai pelanggaran hukum internasional.",
-      "url": "https://news.detik.com/internasional/d-8801598/bertambah-4-pasukan-perdamaian-pbb-di-suriah-tewas-akibat-artileri-israel",
+      "title": "Dualisme Kowani hingga Kabar Yenny Wahid Digembok di Kantor",
+      "summary": "Kowani mengalami polemik dualisme kepengurusan. Yenny Wahid dan pengurusnya digembok di kantor. Insiden ini melibatkan tuduhan penyekapan dan penganiayaan.",
+      "url": "https://news.detik.com/berita/d-8801611/dualisme-kowani-hingga-kabar-yenny-wahid-digembok-di-kantor",
       "source": "Detik",
-      "published": "2026-12-16T22:40:36+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/08/21/tank-israel-melintas-di-sepanjang-garis-gencatan-senjata-1787285682739_169.jpeg?w=360&q=90"
+      "published": "2026-12-16T23:32:01+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/polisi-berjaga-di-kantor-pusat-kowani-usai-konflik-kepengurusan-1797399509507_169.jpeg?w=360&q=90"
     },
     {
       "title": "Bungkam Sundowns 2-0, PSG pertahankan gelar Piala Interkontinental",
@@ -32,7 +32,7 @@
       "summary": "US prosecutor Jeanine Pirro claims Trump and his related businesses were denied banking due to ‘lawful beliefs, lawful speech,’ and ‘lawful associations’ Sign up for the Breaking News US email Also from the US supreme court today, justices have agreed to hear a bid by Donald Trump ’s administration to throw out an $83.3m jury verdict ⁠against him for defaming New York-based writer E Jean Carroll in 2019 when he denied her rape allegation and said she made up the claim to boost sales of her book. The ⁠high court took up the ⁠justice department’s appeal of ​a lower court’s decision rejecting its attempt to substitute the US government in place of Trump as the defendant in the case. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-16T23:10:50+00:00",
+      "published": "2026-12-16T23:29:28+00:00",
       "image": "https://i.guim.co.uk/img/media/6ee289839dfd3bda7df1b0b79caf47cee9fdf00a/711_0_5419_4334/master/5419.jpg?width=140&quality=85&auto=format&fit=max&s=7dca20b90666623014f52b101aa73ebb"
     },
     {
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5278/live/b9e8a270-f98a-11f1-b462-6bbda1ac84cb.png"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
