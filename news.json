@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-16T02:15:29.902540+00:00",
+  "updated_at": "2026-12-16T02:30:33.546762+00:00",
   "national": [
     {
-      "title": "Kronologi Penyekapan Yenny Wahid dan Pengurus Kowani",
-      "summary": "Yenny Wahid dan pengurus Kowani disekap di kantor Kowani oleh orang diduga dari kubu Nannie. Insiden ini juga diwarnai pemukulan.",
-      "url": "https://www.cnnindonesia.com/nasional/20261216083250-12-1439396/kronologi-penyekapan-yenny-wahid-dan-pengurus-kowani",
+      "title": "Korban Penyekapan di Kowani: Lansia 74 Tahun Didorong Jatuh ke Lantai",
+      "summary": "Insiden penyekapan Yenny Wahid dan pengurus Kowani berlangsung hampir 12 jam, menyebabkan lansia 74 tahun, Sylvie Mogot terluka.",
+      "url": "https://www.cnnindonesia.com/nasional/20261216083308-20-1439397/korban-penyekapan-di-kowani-lansia-74-tahun-didorong-jatuh-ke-lantai",
       "source": "CNN Indonesia",
-      "published": "2026-12-16T01:57:48+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/09/30/aditya-pecahkan-rekor-4-atlet-indonesia-lolos-final-speed-1790754515225_169.jpeg?w=360&q=90"
+      "published": "2026-12-16T02:26:01+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2024/07/10/rajiah-salsabilah-dan-yenny-wahid_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Antisipasi Macet, Polisi Buka Tutup Lalin Depan RS Dharmais Arah Slipi",
-      "summary": "Lalu lintas di sekitar RS Dharmais, Jakarta Barat, mengalami buka tutup pagi ini. Polisi lakukan rekayasa untuk antisipasi kemacetan. Situasi padat.",
-      "url": "https://news.detik.com/berita/d-8800094/antisipasi-macet-polisi-buka-tutup-lalin-depan-rs-dharmais-arah-slipi",
+      "title": "Polisi Razia Narkoba di Rusun Johar Baru Jakpus, 3 Orang Positif Sabu",
+      "summary": "Polisi razia narkoba di Rusun Baladewa, Jakarta Pusat. Tiga dari sembilan warga positif sabu.",
+      "url": "https://news.detik.com/berita/d-8800136/polisi-razia-narkoba-di-rusun-johar-baru-jakpus-3-orang-positif-sabu",
       "source": "Detik",
-      "published": "2026-12-16T01:51:38+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/antisipasi-macet-polisi-buka-tutup-lalin-depan-rs-dharmais-arah-slipi-1797385876920_169.jpeg?w=360&q=90"
+      "published": "2026-12-16T02:19:59+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/polisi-razia-apartemen-di-johar-baru-1797387492043_169.jpeg?w=360&q=90"
     },
     {
       "title": "Pemerintah gelontorkan stimulus akhir tahun untuk jaga daya beli",
@@ -27,6 +27,14 @@
     }
   ],
   "international": [
+    {
+      "title": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
+      "summary": "Russian strikes on Kyiv killed at least 12 people, with three children among the 9 people seriously injured.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-16T02:09:22+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797386933.jpg?resize=1918%2C1080&quality=80"
+    },
     {
       "title": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – live",
       "summary": "US president says AI talks with Chinese president will include ‘whether or not we want to do mutual guardrails, whether we want to do no guardrails’ Sign up to the Breaking News US email At the G20 last night, Donald Trump made it clear that he believes Ukraine is in part to blame for the continuation of its war with Russia . Asked to respond to what British prime minister Andy Burnham said at the summit about how only Vladimir Putin could end the war , Trump replied: It takes two to tango. You know, you have to get President Zelenskyy also. It takes two people to end that war, not one. There are two sides to every war. But I would point out that there is only one aggressor in this situation … It is very clear that there’s only one aggressor and we call on Russia to withdraw its forces. Continue reading...",
@@ -42,19 +50,7 @@
       "source": "BBC",
       "published": "2026-12-16T01:44:27+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1e9/live/8b4eb760-f8ef-11f1-a177-cdd300155b36.jpg"
-    },
-    {
-      "title": "Trump criticises Zelenskyy, talks China AI in final G20 address",
-      "summary": "US President Donald Trump has wrapped up the G20 Summit by accusing Ukraine of holding up peace efforts with Russia.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-16T01:35:40+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797384934.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
