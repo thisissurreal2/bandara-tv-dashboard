@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-16T10:15:29.119104+00:00",
+  "updated_at": "2026-12-16T10:30:42.892319+00:00",
   "national": [
     {
-      "title": "MK Sebut Hak Pensiun Gibran Bisa Diuji Lewat Pengujian UU, Bukan PHPU",
-      "summary": "Mahkamah Konstitusi menegaskan hak pensiun Gibran Rakabuming Raka tidak dapat diuji melalui PHPU, melainkan melalui pengujian Undang-Undang.",
-      "url": "https://www.cnnindonesia.com/nasional/20261216162502-12-1439615/mk-sebut-hak-pensiun-gibran-bisa-diuji-lewat-pengujian-uu-bukan-phpu",
+      "title": "3 Juta Kendaraan Diprediksi Tinggalkan Jakarta Saat Nataru 2027",
+      "summary": "Korlantas Polri memprediksi lebih dari 3 juta kendaraan akan meninggalkan Jakarta selama libur Natal dan Tahun Baru 2027, dengan puncak arus pada 23 Desember.",
+      "url": "https://www.cnnindonesia.com/nasional/20261216170133-12-1439633/3-juta-kendaraan-diprediksi-tinggalkan-jakarta-saat-nataru-2027",
       "source": "CNN Indonesia",
-      "published": "2026-12-16T10:11:43+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2017/01/26/9c41fe0e-5b50-4218-a608-88ebaf629ffd_169.jpeg?w=360&q=90"
+      "published": "2026-12-16T10:22:19+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/03/25/puncak-arus-balik-mudik-di-tol-cikampek-1774407524626_169.jpeg?w=360&q=90"
     },
     {
       "title": "Warga Bangkok Menyemut di Seremoni Kremasi Ibu Suri Sirikit",
@@ -29,10 +29,10 @@
   "international": [
     {
       "title": "Tommy Robinson due to be sentenced for harassing journalists – live updates",
-      "summary": "Far-right activist, whose real name is Stephen Yaxley-Lennon, to be sentenced over his response to MailOnline report that caused his victims to flee their homes Opening proceedings, prosecutor Ben Holt begins by summarising the case, telling the court that Stephen Yaxley-Lennon was found guilty on 28 October on two counts of harassment causing fear of violence. The sentencing hearing will begin shortly. Yaxley-Lennon has entered the dock, wearing a pinstripe suit with a small poppy on his tie. Continue reading...",
+      "summary": "Far-right activist, whose real name is Stephen Yaxley-Lennon, to be sentenced over his response to MailOnline report that caused his victims to flee their homes Holt said the victims, freelance reporter Andrew Young and Daily Mail editor Jacob Dirnhuber, have decided not to submit impact statements to the court. Holt told the court that since being found guilty, Yaxley-Lennon had continued to say he had done nothing wrong. While Holt said it was not unusual for defendants to protest their innocence, Yaxley-Lennon had “gone further”, saying he tweeted an article by the Daily Mail and wrote “fucking wankers”. Continue reading...",
       "url": "https://www.theguardian.com/uk-news/live/2026/dec/16/tommy-robinson-sentenced-court-harassing-journalists-mailonline-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-16T10:08:01+00:00",
+      "published": "2026-12-16T10:29:30+00:00",
       "image": "https://i.guim.co.uk/img/media/5e4def0a79945926da337834ef282375ed4de6c1/980_865_2847_2278/master/2847.jpg?width=140&quality=85&auto=format&fit=max&s=a5a4c88eb2c6a97148931c396142637c"
     },
     {
@@ -53,7 +53,7 @@
     }
   ],
   "feed_warnings": [
-    "Detik: URLError",
+    "Detik: TimeoutError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
