@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-16T17:15:38.777292+00:00",
+  "updated_at": "2026-12-16T17:30:42.246504+00:00",
   "national": [
     {
-      "title": "Menhan Sjafrie Ingatkan Prajurit TNI: Jangan Sakiti Hati Rakyat",
-      "summary": "Menteri Pertahanan mengingatkan prajurit TNI untuk tidak menyakiti rakyat dan menjaga kehormatan satuan.",
-      "url": "https://www.cnnindonesia.com/nasional/20261216173438-20-1439651/menhan-sjafrie-ingatkan-prajurit-tni-jangan-sakiti-hati-rakyat",
+      "title": "Bank Pangkas Kredit PT Tribakti Usai Don Ritto Terseret Kasus Febrie",
+      "summary": "Dalam persidangan kasus pemerasan, Andre Esfandiari ungkap pemotongan pagu kredit PT Tribakti akibat keterkaitan dengan Don Ritto.",
+      "url": "https://www.cnnindonesia.com/nasional/20261216201317-12-1439736/bank-pangkas-kredit-pt-tribakti-usai-don-ritto-terseret-kasus-febrie",
       "source": "CNN Indonesia",
-      "published": "2026-12-16T17:15:18+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/01/kunjungi-yonif-tp-sjafrie-ingatkan-prajurit-tni-tak-jadi-pengkhianat-1796099483452_169.jpeg?w=360&q=90"
+      "published": "2026-12-16T17:30:23+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/07/17/don-ritto-di-kejaksaan-1784284143106_169.jpeg?w=360&q=90"
     },
     {
       "title": "Panik Digerebek Ortu Pacar, Pria di Samarinda Bugil Ngumpet dalam Lemari",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "New BBC licence fee will be £100 for poorer households and HQ should move out of London, Nandy says – UK politics live",
-      "summary": "The culture secretary says, with the exception of the chair who is appointed by the government, the BBC will no longer have political appointees on its board Andy Burnham’s growth agenda risks being undermined if he delays welfare changes and fails to press ahead with a third runway at Heathrow, according to the City grandee who previously advised the government on the airport’s expansion. Richard Partington has the story. Andy Burnham has said that he would like to see salaries come down for some of the highest-paid people at the BBC. I think we do need to see action on inflated salaries. Now, I don’t want the BBC to shrink back and not put on the programmes that we all [watch], those moments where the country comes together, we all watch those great programmes, Traitors, Strictly, whatever it might be. Those things matter. We should be tough on salaries. There are inflated salaries I can’t justify. Continue reading...",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/16/kemi-badenoch-conservatives-andy-burnham-bbc-licence-fee-uk-labour-pmqs-politics-latest-news",
+      "title": "US supreme court will hear Trump’s bid to toss $83m judgment won by writer E Jean Carroll in defamation case – live",
+      "summary": "High court takes up DoJ’s appeal of a lower court’s decision rejecting its attempt to substitute the US government in place of Trump as the defendant in the case Sign up for the Breaking News US email Also from the US supreme court today, justices have agreed to hear a bid by Donald Trump ’s administration to throw out an $83.3m jury verdict ⁠against him for defaming New York-based writer E Jean Carroll in 2019 when he denied her rape allegation and said she made up the claim to boost sales of her book. The ⁠high court took up the ⁠justice department’s appeal of ​a lower court’s decision rejecting its attempt to substitute the US government in place of Trump as the defendant in the case. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-16T17:09:46+00:00",
-      "image": "https://i.guim.co.uk/img/media/a0fd76d99354071a2608c1b4eff13550d86946c6/817_635_3556_2844/master/3556.jpg?width=140&quality=85&auto=format&fit=max&s=a5eebfca24da0ff50b52a538c68df280"
+      "published": "2026-12-16T17:29:12+00:00",
+      "image": "https://i.guim.co.uk/img/media/532a0c3dc148fb27435ecea760ab3f8f9a8457db/437_0_3948_3160/master/3948.jpg?width=140&quality=85&auto=format&fit=max&s=bc7beabda6d0c4b3a6059ebec21240dd"
     },
     {
       "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
@@ -49,8 +49,12 @@
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-16T16:20:50+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261216__E2PT37Q__v2__HighRes__IsraelSyriaConflictUnNepal-1797439286.jpg?resize=1920%2C1440"
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261216__E2PT37M__v1__HighRes__IsraelSyriaConflictUnNepal-1797441524.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
