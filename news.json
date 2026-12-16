@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T07:45:34.215359+00:00",
+  "updated_at": "2026-12-16T08:00:42.596458+00:00",
   "national": [
     {
       "title": "Batal di Malang, MA Tunjuk PN Surabaya Gelar Sidang Pembunuhan Silva",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Woolworths says online shopping won’t return until 2027 after cyber-attacks",
+      "summary": "In a statement to the ASX, the supermarket giant says customers won’t be able to order online until next year and suggests DoorDash as alternative Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Woolworths says its online shopping services won’t return until 2027 after two cyber-attacks which exposed the data of millions of Australians. “We know many of you need to plan for the week ahead, so we want you to know that our online services will not be restored until the new year,” the supermarket giant’s CEO, Amanda Bardwell, said in a statement to the ASX on Wednesday evening. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
+      "source": "The Guardian",
+      "published": "2026-12-16T07:54:15+00:00",
+      "image": "https://i.guim.co.uk/img/media/256c4dfcbe775b3d33b97e2f0120ad6bd311b898/361_0_5993_4796/master/5993.jpg?width=140&quality=85&auto=format&fit=max&s=75bb73f363fd9cb78a3ba7267f4cf54d"
+    },
+    {
       "title": "AI is opening a new frontier of exploitation in the Global South",
       "summary": "Tech companies are extracting not just cheap labour but also skills and knowledge accumulated over generations.",
       "url": "https://www.aljazeera.com/opinions/2026/12/16/ai-is-opening-a-new-frontier-of-exploitation-in-the-global-south?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-16T07:32:30+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b223de955-1797406185.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Woolworths says online shopping won’t return until 2027 after cyber-attacks",
-      "summary": "In a statement to the ASX, the supermarket giant says customers won’t be able to order online until next year and suggests DoorDash as alternative Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Woolworths says its online shopping services won’t return until 2027 after two cyber-attacks which exposed the data of millions of Australians. “We know many of you need to plan for the week ahead, so we want you to know that our online services will not be restored until the new year,” the supermarket giant’s CEO, Amanda Bardwell, said in a statement to the ASX on Wednesday evening. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
-      "source": "The Guardian",
-      "published": "2026-12-16T07:24:19+00:00",
-      "image": "https://i.guim.co.uk/img/media/256c4dfcbe775b3d33b97e2f0120ad6bd311b898/361_0_5993_4796/master/5993.jpg?width=140&quality=85&auto=format&fit=max&s=75bb73f363fd9cb78a3ba7267f4cf54d"
     },
     {
       "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
