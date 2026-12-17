@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T21:45:27.919018+00:00",
+  "updated_at": "2026-12-17T22:00:45.986371+00:00",
   "national": [
     {
       "title": "Komisi II Terima Usulan Syarat Minimal Pendidikan Capres-Caleg Jadi S1",
@@ -32,8 +32,16 @@
       "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
       "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-17T21:29:58+00:00",
-      "image": "https://static.files.bbci.co.uk/core/website/assets/static/news/images/metadata/poster-1024x576.5f404a8b8b.png"
+      "published": "2026-12-17T21:51:52+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg"
+    },
+    {
+      "title": "Newsweek sues OpenAI, alleging copyright violations in training its models",
+      "summary": "OpenAI faces escalating legal challenges as Newsweek joins a wave of publishers filing copyright lawsuits.",
+      "url": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-17T21:46:18+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP10050512031-1797539732.jpg?resize=1920%2C1440"
     },
     {
       "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – live",
@@ -42,14 +50,6 @@
       "source": "The Guardian",
       "published": "2026-12-17T21:25:31+00:00",
       "image": "https://i.guim.co.uk/img/media/16ca5c72db4173fb7b83ae0931ed9ff8c3e9773c/830_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=32883fb1036903d22e80a238d98658c8"
-    },
-    {
-      "title": "US Census shows lowest migration rate in 72 years amid deportation blitz",
-      "summary": "Analysts warn of long-term risks to US labour force and diversity amid historic dips in migration and sluggish growth.",
-      "url": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-17T21:18:33+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26351655215579-1797540298.jpg?resize=1920%2C1440"
     }
   ],
   "feed_warnings": [
