@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-17T19:45:33.062632+00:00",
+  "updated_at": "2026-12-17T20:00:46.291969+00:00",
   "national": [
+    {
+      "title": "Kepala BRAN Bagikan Sertifikat Tanah ke Warga Pemalang: Wariskan ke Anak, Cucu",
+      "summary": "Kepala Badan Reforma Agraria Nasional (BRAN), Dedi Prasetyo bertandang ke rumah-rumah warga di Pemalang, Jawa Tengah (Jateng).",
+      "url": "https://news.detik.com/berita/d-8803101/kepala-bran-bagikan-sertifikat-tanah-ke-warga-pemalang-wariskan-ke-anak-cucu",
+      "source": "Detik",
+      "published": "2026-12-17T19:52:32+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/18/kepala-badan-reforma-agraria-nasional-bran-dedi-prasetyo-bertandang-ke-rumah-rumah-warga-di-pemalang-jawa-tengah-jateng-dokist-1797531712892_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Jelang Libur Nataru, Bea Cukai Siapkan Intelijen hingga Anjing Pelacak",
       "summary": "Menjelang libur Nataru, Bea Cukai Bandara Soetta tingkatkan pengamanan dengan penambahan personel dan K-9 untuk mencegah penyelundupan narkotika.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-17T19:30:59+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/16/diselundupkan-di-piringan-hitam-14-keping-emas-senilai-rp6-m-diamankan-bea-cukai-bandara-soetta-1797424849306_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Perdana, PM Israel Eisenkot Temui Trump di AS 22 Desember",
-      "summary": "Eisenkot akan menggelar pertemuan perdananya dengan Presiden AS Donald Trump pada 22 Desember mendatang.",
-      "url": "https://news.detik.com/internasional/d-8803100/perdana-pm-israel-eisenkot-temui-trump-di-as-22-desember",
-      "source": "Detik",
-      "published": "2026-12-17T19:27:34+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/11/gadi-eisenkot-resmi-jadi-perdana-menteri-israel-gantikan-netanyahu-1796985280934_169.jpeg?w=360&q=90"
     },
     {
       "title": "Dewa United kembali ke puncak klasemen seusai bekuk Isenmulang FC 2-1",
@@ -32,7 +32,7 @@
       "summary": "Epstein files bill automatically becomes law despite president’s veto after Senate and House pass measure by significantly higher margins than the two-thirds required Sign up for the Breaking News US email The House debate on overriding Donald Trump ’s 11th-hour veto of a bill that would have accelerated the release of additional files held by his administration related to Jeffrey Epstein will kick off at 9am ET . That will be followed by the vote which is scheduled for 10.15am . Under Article 1, Section 7 of the US constitution, Congress can override the president’s veto with a two-thirds vote in both chambers. For 4 years, the Biden Administration did NOTHING on Epstein, primarily because his friends were all Democrats. On the other hand, for the Last 2 years, the DOJ was consumed with Epstein, releasing millions of pages of documents, all on display, and easy to view. The DOJ will again be consumed if my rather courageous VETO of this completely Unconstitutional Bill is overturned - And I will VETO again and again if it is resubmitted. I wanted to hear the alleged victims testify, under oath, but sadly, they refused to do so. Everyone thought that was the end of this years long saga. But apparently, it wasn’t. Our Country has many other things to do, and many crimes to fight. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-17T19:34:09+00:00",
+      "published": "2026-12-17T19:42:06+00:00",
       "image": "https://i.guim.co.uk/img/media/16ca5c72db4173fb7b83ae0931ed9ff8c3e9773c/830_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=32883fb1036903d22e80a238d98658c8"
     },
     {
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b242969060d-1797532009.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
