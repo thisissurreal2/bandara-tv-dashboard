@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-17T07:45:34.175790+00:00",
+  "updated_at": "2026-12-17T08:00:48.789810+00:00",
   "national": [
+    {
+      "title": "Pefindo Beri Rating AA+ untuk Pemprov Jakarta, Keuangan Dinilai Sehat",
+      "summary": "Pemprov DKI Jakarta meraih peringkat kredit AA+ dari Pefindo, menunjukkan kesehatan keuangan yang kuat.",
+      "url": "https://news.detik.com/berita/d-8802286/pefindo-beri-rating-aa-untuk-pemprov-jakarta-keuangan-dinilai-sehat",
+      "source": "Detik",
+      "published": "2026-12-17T07:54:56+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/17/pefindo-beri-rating-aa-untuk-pemprov-dki-jakarta-brigitta-beliadetikcom-1797494081608_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Tol Musi Landas-Betung Sumsel Dibuka Fungsional Jelang Nataru",
       "summary": "Jalan Tol Musi Landas-Betung dibuka fungsional menjelang Natal 2026 dan Tahun Baru 2027. Hanya kendaraan pribadi yang diizinkan melintas.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-17T07:42:32+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/17/tol-musi-landas-betung-dibuka-fungsional-hanya-untuk-mobil-pribadi-dan-siang-hari-1797492353356_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Polda Jatim Ungkap 297 Ribu Pil Double L di Jombang, 3 Orang Jadi Tersangka",
-      "summary": "Ditresnarkoba Polda Jatim menangkap 3 orang tersangka terkait dugaan peredaran ilegal obat keras jenis Double L di Jombang. Sebanyak 297 ribu butir pil disita.",
-      "url": "https://news.detik.com/berita/d-8802259/polda-jatim-ungkap-297-ribu-pil-double-l-di-jombang-3-orang-jadi-tersangka",
-      "source": "Detik",
-      "published": "2026-12-17T07:39:08+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/17/3-orang-jadi-tersangka-peredaran-double-l-1797489912712_169.jpeg?w=360&q=90"
     },
     {
       "title": "Penerimaan pajak tembus 91 persen, DJP optimistis capai target",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Gaza live: Severe storms continue to batter Gaza amid Israeli blockade",
+      "summary": "Rough weather brings added misery to over 1.4 million Palestinians living in tents or makeshift shelters.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/gaza-live-severe-storms-continue-to-batter-gaza-amid-israeli-blockade?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-17T07:49:26+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26348477371507-1797493236.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "Trump vetoes Epstein files bill minutes before deadline",
-      "summary": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
+      "summary": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.",
       "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-17T07:32:21+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/056a/live/0519ce00-f9da-11f1-830b-53a5094f355f.jpg"
-    },
-    {
-      "title": "Death toll rises to 33 in India coal mine explosion",
-      "summary": "Families of trapped miners wait anxiously near the site as rescue efforts face significant challenges.",
-      "url": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-17T07:29:23+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26349361193087-1797489033.jpg?resize=1920%2C1440"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg"
     },
     {
       "title": "Russian attack on Ukrainian museum destroys three priceless 18th-century warships",
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/b2cf6174cb0c2f4ffd936f248661c3105c9d9ead/0_273_1200_960/master/1200.jpg?width=140&quality=85&auto=format&fit=max&s=964feb1ae5221e285ad9d2b992ed53db"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "ANTARA: URLError",
+    "ANTARA: no fresh stories",
+    "ANTARA: keeping previous story"
+  ]
 }
