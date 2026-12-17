@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-17T20:43:55.320361+00:00",
+  "updated_at": "2026-12-17T20:45:48.380988+00:00",
   "national": [
+    {
+      "title": "Empati Kondisi Papua, Warga Sulsel Dilarang Nyalakan Petasan Saat Nataru",
+      "summary": "Imbauan ini sebagai bentuk empati kepada warga Papua yang dilanda musibah kerusuhan berujung maut.",
+      "url": "https://news.detik.com/berita/d-8803102/empati-kondisi-papua-warga-sulsel-dilarang-nyalakan-petasan-saat-nataru",
+      "source": "Detik",
+      "published": "2026-12-17T20:32:14+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/17/gubernur-sulsel-andi-sudirman-sulaiman-dan-kapolda-sulsel-irjen-m-awal-chairuddin-1797506370769_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Keluarga BYP Tersangka Kasus Silva Dukung Sidang Terbuka",
       "summary": "Keluarga BYP mendukung sidang terbuka kasus perundungan maut Silva Nur Intania. Mereka ingin transparansi dalam proses hukum demi keadilan.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-17T20:00:03+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/16/bantah-pancing-silva-tersangka-byp-ngaku-dijebak-dan-dihajar-15-pria-1797418190304_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Kepala BRAN Bagikan Sertifikat Tanah ke Warga Pemalang: Wariskan ke Anak, Cucu",
-      "summary": "Kepala Badan Reforma Agraria Nasional (BRAN), Dedi Prasetyo bertandang ke rumah-rumah warga di Pemalang, Jawa Tengah (Jateng).",
-      "url": "https://news.detik.com/berita/d-8803101/kepala-bran-bagikan-sertifikat-tanah-ke-warga-pemalang-wariskan-ke-anak-cucu",
-      "source": "Detik",
-      "published": "2026-12-17T19:52:32+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/18/kepala-badan-reforma-agraria-nasional-bran-dedi-prasetyo-bertandang-ke-rumah-rumah-warga-di-pemalang-jawa-tengah-jateng-dokist-1797531712892_169.jpeg?w=360&q=90"
     },
     {
       "title": "Dewa United kembali ke puncak klasemen seusai bekuk Isenmulang FC 2-1",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+      "summary": "UN Security Council extends UNDOF mandate amid calls for Israeli troops to leave southern Syria.",
+      "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-17T20:39:15+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20250921__76AT2YW__v7__HighRes__SyriaIsraelConflictUnBorder-1797434321.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "US House and Senate override Trump’s veto of Epstein bill to make it law without his approval",
       "summary": "Trump had vowed to try to repeatedly block Epstein Files Transparency Act II, but there’s no mechanism by which he can do this US politics live – latest updates Donald Trump’s extraordinary last-ditch bid to veto a bill compelling the release of more files related to the late convicted sex offender Jeffrey Epstein has failed after the president was overruled by both chambers of Congress. In a vote on Thursday morning, lawmakers in the House of Representatives voted 415 to five to reverse the president’s veto, issued by Trump late on Wednesday night. The measure was then sent to the Senate, where it passed 98 to one. Alabama senator Tommy Tuberville was the lone “no” vote. Senator Chris Murphy, Democrat of Connecticut, did not vote, as he has been absent from the Senate as he recovers from a stroke. Continue reading...",
       "url": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills",
       "source": "The Guardian",
       "published": "2026-12-17T20:27:39+00:00",
       "image": "https://i.guim.co.uk/img/media/d34949610bc7f87adbc31beabebce97e29ff33fb/0_0_4165_3333/master/4165.jpg?width=140&quality=85&auto=format&fit=max&s=d172d2b6468f4c91249e201dfcff6c6d"
-    },
-    {
-      "title": "‘You’re hurting your country’: Lutnick grilled over Nvidia scandal",
-      "summary": "The hours-long hearing amounted to a contentious back-and-forth between lawmakers and the US Commerce secretary.",
-      "url": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-17T20:21:47+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2431855b880-1797534085.jpg?resize=1920%2C1440"
     },
     {
       "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
