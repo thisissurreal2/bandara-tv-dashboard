@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-17T23:30:34.470078+00:00",
+  "updated_at": "2026-12-17T23:45:33.318496+00:00",
   "national": [
     {
-      "title": "Penyeberangan Jawa-Bali via Pelabuhan Celukan Bawang Dibuka Hari Ini",
-      "summary": "Pelabuhan Celukan Bawang di Bali mulai buka layanan penyeberangan gratis untuk arus Natal dan Tahun Baru 2027, dengan rute Jangkar dan Tanjung Wangi.",
-      "url": "https://www.cnnindonesia.com/nasional/20261217213408-20-1440242/penyeberangan-jawa-bali-via-pelabuhan-celukan-bawang-dibuka-hari-ini",
+      "title": "Eks Kadiv Propam Abdul Karim Tak Terima Dipecat, Ajukan Banding",
+      "summary": "Mantan Kadiv Propam Polri Irjen Abdul Karim mengajukan banding atas sanksi PTDH dari KKEP. Dia terbukti melakukan penyalahgunaan wewenang dalam mutasi jabatan.",
+      "url": "https://www.cnnindonesia.com/nasional/20261217215221-12-1440246/eks-kadiv-propam-abdul-karim-tak-terima-dipecat-ajukan-banding",
       "source": "CNN Indonesia",
-      "published": "2026-12-17T23:21:17+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/11/asdp-siapkan-dermaga-alternatif-untuk-periode-nataru-1796950476743_169.jpeg?w=360&q=90"
+      "published": "2026-12-17T23:40:02+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2025/08/29/kadiv-propam-polri-irjen-pol-abdul-karim-menyebut-akan-menangani-kasus-penabrakan-driver-ojol-tersebut-secara-transparan-1756401246961_169.png?w=360&q=90"
     },
     {
-      "title": "Waka Komisi IX DPR Harap Sudaryono Tetap Kepala BGN di Tengah Isu Jadi Mentan",
-      "summary": "Wakil Ketua Komisi IX DPR, Yahya Zaini, berharap Sudaryono tetap sebagai Kepala BGN. Ia juga mempertimbangkan Trenggono jika Sudaryono jadi Mentan.",
-      "url": "https://news.detik.com/berita/d-8803125/waka-komisi-ix-dpr-harap-sudaryono-tetap-kepala-bgn-di-tengah-isu-jadi-mentan",
+      "title": "Trump Tiba-tiba Pecat Wakil Dubes AS untuk PBB, Kenapa?",
+      "summary": "Donald Trump memberhentikan wakil Duta Besar AS untuk PBB, Tammy Bruce. Bruce dipecat dua hari lalu dengan keputusan yang berlaku seketika.",
+      "url": "https://news.detik.com/internasional/d-8803127/trump-tiba-tiba-pecat-wakil-dubes-as-untuk-pbb-kenapa",
       "source": "Detik",
-      "published": "2026-12-17T23:15:25+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/07/27/tancap-gas-kepala-bgn-sudaryono-pecat-261-pegawai-bermasalah-1785138053334_169.jpeg?w=360&q=90"
+      "published": "2026-12-17T23:32:55+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/presiden-as-donald-trump-1797412338437_169.jpeg?w=360&q=90"
     },
     {
       "title": "Dewa United kembali ke puncak klasemen seusai bekuk Isenmulang FC 2-1",
@@ -27,6 +27,14 @@
     }
   ],
   "international": [
+    {
+      "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
+      "summary": "In an onstage interview, the Canadian leader warned it was possible to see 'urban centres and others being shut off'.",
+      "url": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-17T23:28:08+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2458fe-1797544190.jpg?resize=1920%2C1440"
+    },
     {
       "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
       "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
@@ -42,14 +50,6 @@
       "source": "The Guardian",
       "published": "2026-12-17T23:11:40+00:00",
       "image": "https://i.guim.co.uk/img/media/7ccdeb5d6fd969918abc1e3a5985a1164063f01b/138_0_3334_2667/master/3334.jpg?width=140&quality=85&auto=format&fit=max&s=f5e4a2e684dd042b5aed4f7be898d249"
-    },
-    {
-      "title": "Tunisians march against Saied on Arab Spring’s 16th anniversary",
-      "summary": "Protests erupted in central Tunis over worsening living conditions and curbed freedoms under President Kais Saied.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-17T22:40:03+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797547186.jpg?resize=1920%2C1080&quality=80"
     }
   ],
   "feed_warnings": []
