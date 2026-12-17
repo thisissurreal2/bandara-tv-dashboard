@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:28:28.670535+00:00",
+  "updated_at": "2026-12-17T16:30:40.866312+00:00",
   "national": [
     {
       "title": "Golkar Nilai Posisi Wapres Baru Tak Jadi Alasan Rombak Total Kabinet",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Bank of England leaves interest rates on hold at 4%",
+      "summary": "MPC vote wrongfoots City predictions of rise and underlines fears over strength of UK economy Business live – latest updates The Bank of England has kept interest rates on hold at 4%, underscoring concerns over the strength of the UK economy as households brace for higher winter energy bills fuelled by the conflict in the Middle East. In a decision wrongfooting City predictions for a rise, the Bank’s monetary policy committee (MPC) voted by a narrow majority of five to four to hold its critical base rate unchanged, with the governor, Andrew Bailey, casting the deciding vote. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
+      "source": "The Guardian",
+      "published": "2026-12-17T16:19:44+00:00",
+      "image": "https://i.guim.co.uk/img/media/aa200c01fe952f79c219cafd9b1c79cfde58ce2b/143_252_6183_4950/master/6183.jpg?width=140&quality=85&auto=format&fit=max&s=a29f635f35dac47f69959dce5da099c8"
+    },
+    {
       "title": "Former Kosovo prime minister slaps lawmaker in parliament",
       "summary": "Former Kosovo Prime Minister Ramush Haradinaj slapped a ruling party lawmaker during a session in parliament.",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/former-kosovo-prime-minister-slaps-lawmaker-in-parliament?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-17T16:16:57+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797524184.jpg?resize=1200%2C675"
-    },
-    {
-      "title": "Macron condemns antisemitism and lauds Holocaust survivor at tribute attended by National Rally",
-      "summary": "French president says Ginette Kolinka, who died last week aged 101, was a ‘voice against oblivion’ Emmanuel Macron has condemned as “murderers of memory” those who seek to minimise the role of Nazi gas chambers, during a state tribute to one of France’s last Holocaust survivors that was attended, against her family’s wishes, by two far-right lawmakers. Presiding over the ceremony in Paris on Thursday, the French president praised Ginette Kolinka, who died last week aged 101, as a “voice against oblivion” who “spoke out to ensure nothing would fade from our memories”. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/17/ginette-kolinka-holocaust-survivor-tribute-macron-national-rally",
-      "source": "The Guardian",
-      "published": "2026-12-17T16:09:50+00:00",
-      "image": "https://i.guim.co.uk/img/media/e1902564e026d63268efdfbca127b6394f00715d/491_0_4911_3929/master/4911.jpg?width=140&quality=85&auto=format&fit=max&s=1e0df2619af7dcd83886f71eedc65e1c"
     },
     {
       "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a5b/live/4d625130-fa2c-11f1-857b-116d6e26972c.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
