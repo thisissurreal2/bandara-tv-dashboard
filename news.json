@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-12-17T14:15:28.263764+00:00",
+  "updated_at": "2026-12-17T14:30:38.553754+00:00",
   "national": [
     {
-      "title": "KPK Tahan Tersangka Korupsi Jalur Kereta Jawa Timur",
-      "summary": "KPK menahan Harno Trihadi, mantan Kepala Biro Kementerian Perhubungan, terkait dugaan korupsi proyek kereta api. Total kerugian mencapai Rp12,8 miliar.",
-      "url": "https://www.cnnindonesia.com/nasional/20261217210352-12-1440237/kpk-tahan-tersangka-korupsi-jalur-kereta-jawa-timur",
+      "title": "DPR Minta Aparat Usut Beking Tambang Emas Ilegal di Nabire Papua",
+      "summary": "Anggota DPR RI mendesak penyelidikan tambang emas ilegal di Wapoga, Papua Barat Daya, dan bongkar aktor intelektual di baliknya.",
+      "url": "https://www.cnnindonesia.com/nasional/20261216203409-12-1439746/dpr-minta-aparat-usut-beking-tambang-emas-ilegal-di-nabire-papua",
       "source": "CNN Indonesia",
-      "published": "2026-12-17T14:10:39+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2020/02/17/be4b69e1-b754-48ab-a590-1a0a6d30d53a_169.jpeg?w=360&q=90"
+      "published": "2026-12-17T14:27:57+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2025/08/27/tambang-emas-ilegal-menggila-di-papua-1756276426106_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "PKP catat penyaluran KUR Perumahan nasional tembus Rp33,18 triliun",
+      "summary": "Kementerian Perumahan dan Kawasan Permukiman (PKP) mencatat penyaluran Kredit Program Perumahan (KPP) atau Kredit Usaha ...",
+      "url": "https://www.antaranews.com/berita/5926274/pkp-catat-penyaluran-kur-perumahan-nasional-tembus-rp3318-triliun",
+      "source": "ANTARA",
+      "published": "2026-12-17T13:47:37+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/17/1000647804.jpg"
     },
     {
       "title": "Dipecat Polri Buntut Intervensi Mutasi, Eks Kadiv Propam Abdul Karim Banding",
@@ -16,17 +24,25 @@
       "source": "Detik",
       "published": "2026-12-17T13:03:12+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/17/sidang-etik-irjen-abdul-karim-dok-polri-1797486352098_43.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Menkomdigi minta ortu jaga anak tak hadapi risiko digital sendirian",
-      "summary": "Menteri Komunikasi dan Digital (Menkomdigi) Meutya Hafid meminta orang tua di Indonesia untuk lebih aktif mendampingi ...",
-      "url": "https://www.antaranews.com/berita/5925791/menkomdigi-minta-ortu-jaga-anak-tak-hadapi-risiko-digital-sendirian",
-      "source": "ANTARA",
-      "published": "2026-12-17T09:52:12+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/17/IMG-20261217-WA0157_1.jpg"
     }
   ],
   "international": [
+    {
+      "title": "Trump doubles down on his last-minute veto of Epstein bill as House moves toward override vote – live",
+      "summary": "President calls his last-minute veto ‘courageous’; Republican House speaker to call vote to override it Sign up for the Breaking News US email The House debate on overriding Donald Trump ’s 11th-hour veto of a bill that would have accelerated the release of additional files held by his administration related to Jeffrey Epstein will kick off at 9am ET . That will be followed by the vote which is scheduled for 10.15am . Under Article 1, Section 7 of the US Constitution, Congress can override the president’s veto with a two-thirds vote in both chambers. For 4 years, the Biden Administration did NOTHING on Epstein, primarily because his friends were all Democrats. On the other hand, for the Last 2 years, the DOJ was consumed with Epstein, releasing millions of pages of documents, all on display, and easy to view. The DOJ will again be consumed if my rather courageous VETO of this completely Unconstitutional Bill is overturned - And I will VETO again and again if it is resubmitted. I wanted to hear the alleged victims testify, under oath, but sadly, they refused to do so. Everyone thought that was the end of this years long saga. But apparently, it wasn’t. Our Country has many other things to do, and many crimes to fight. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+      "source": "The Guardian",
+      "published": "2026-12-17T14:13:38+00:00",
+      "image": "https://i.guim.co.uk/img/media/cdf37d950016407d737ca39198bf61da1c38cdf9/986_0_6604_5282/master/6604.jpg?width=140&quality=85&auto=format&fit=max&s=0921f8f760f48f57dbdddae3535f61d4"
+    },
+    {
+      "title": "‘Different faces, same policies’: How Israel approved 3,000 West Bank units",
+      "summary": "New prime minister Eisenkot pledged to rein in settler violence, but his government is expanding illegal settlements.",
+      "url": "https://www.aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-17T14:13:23+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b23d6c31a8e4-1797510851.jpg?resize=1920%2C1440"
+    },
     {
       "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
       "summary": "The president blocked the bill at the last minute, but lawmakers look poised to defy him on Thursday.",
@@ -34,22 +50,6 @@
       "source": "BBC",
       "published": "2026-12-17T14:05:07+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "title": "Trump doubles down on his last-minute veto of Epstein bill as House moves toward override vote – live",
-      "summary": "President calls his last-minute veto ‘courageous’; Republican House speaker to call vote to override it Sign up for the Breaking News US email The House debate on overriding Donald Trump ’s 11th-hour veto of a bill that would have accelerated the release of additional files held by his administration related to Jeffrey Epstein will kick off at 9am ET . That will be followed by the vote which is scheduled for 10.15am . Under Article 1, Section 7 of the US Constitution, Congress can override the president’s veto with a two-thirds vote in both chambers. For 4 years, the Biden Administration did NOTHING on Epstein, primarily because his friends were all Democrats. On the other hand, for the Last 2 years, the DOJ was consumed with Epstein, releasing millions of pages of documents, all on display, and easy to view. The DOJ will again be consumed if my rather courageous VETO of this completely Unconstitutional Bill is overturned - And I will VETO again and again if it is resubmitted. I wanted to hear the alleged victims testify, under oath, but sadly, they refused to do so. Everyone thought that was the end of this years long saga. But apparently, it wasn’t. Our Country has many other things to do, and many crimes to fight. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-      "source": "The Guardian",
-      "published": "2026-12-17T13:58:33+00:00",
-      "image": "https://i.guim.co.uk/img/media/cdf37d950016407d737ca39198bf61da1c38cdf9/986_0_6604_5282/master/6604.jpg?width=140&quality=85&auto=format&fit=max&s=0921f8f760f48f57dbdddae3535f61d4"
-    },
-    {
-      "title": "EU announces record $2bn fine against TikTok for ‘addictive design’",
-      "summary": "European Union says the 'landmark decision' sends a 'very, very strong signal to all online platforms'.",
-      "url": "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-17T13:20:28+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b23d77ec7-1797511038.jpg?resize=1920%2C1440"
     }
   ],
   "feed_warnings": [
