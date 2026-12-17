@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-17T06:30:41.308048+00:00",
+  "updated_at": "2026-12-17T06:45:27.988737+00:00",
   "national": [
     {
-      "title": "Pemerintah Rilis Foto Resmi Wapres Amran, Bisa Unduh di Sini",
-      "summary": "Pemerintah merilis foto resmi Wakil Presiden Andi Amran Sulaiman untuk instansi dan pemangku kepentingan. Foto dapat diunduh melalui link yang disediakan.",
-      "url": "https://www.cnnindonesia.com/nasional/20261217131218-32-1439987/pemerintah-rilis-foto-resmi-wapres-amran-bisa-unduh-di-sini",
+      "title": "FOTO: Banjir Rendam Permukiman di Jati Padang Jaksel",
+      "summary": "Banjir menggenangi Jalan Jati Padang Baru, Pasar Minggu, Jakarta Selatan, sejak Rabu (16/12) sore hingga Kamis ini.",
+      "url": "https://www.cnnindonesia.com/nasional/20261217131453-22-1439988/foto-banjir-rendam-permukiman-di-jati-padang-jaksel",
       "source": "CNN Indonesia",
-      "published": "2026-12-17T06:23:34+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/17/pemerintah-rilis-foto-resmi-wapres-amran-1797483632028_169.jpeg?w=360&q=90"
+      "published": "2026-12-17T06:44:11+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/17/banjir-rendam-permukiman-di-jati-padang-jakarta-selatan-1797481287855_169.jpeg?w=360&q=90"
     },
     {
       "title": "Libur Natal & Tahun Baru di Puncak Hujan: Waspada Jalan, Peka Tanda Alam",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Tunisia is in revolt again, but this time it is different",
+      "summary": "Sixteen years after the revolution, Tunisians face the same injustices but no longer trust their political leaders.",
+      "url": "https://www.aljazeera.com/opinions/2026/12/17/tunisia-is-in-revolt-again-but-this-time-it-is-different?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-17T06:25:33+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b238037a9856-1797488695.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "Trump vetoes Epstein files bill minutes before deadline",
       "summary": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
       "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
@@ -42,15 +50,11 @@
       "source": "The Guardian",
       "published": "2026-12-17T06:01:05+00:00",
       "image": "https://i.guim.co.uk/img/media/0b546e519e921b2db999759b705efdde83fd049a/64_0_1964_1571/master/1964.jpg?width=140&quality=85&auto=format&fit=max&s=802f460bdf0f14a0308ac44dabc581ae"
-    },
-    {
-      "title": "Where does Maduro’s trial stand, and is he immune from US prosecution?",
-      "summary": "Thursday hearing will determine whether Venezuela's Maduro and his wife are immune from US prosecution.",
-      "url": "https://www.aljazeera.com/news/2026/12/17/where-does-maduros-trial-stand-and-is-he-immune-from-us-prosecution?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-17T05:59:54+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/09/reuters_6a98bff1-1788395505.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
