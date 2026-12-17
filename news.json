@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T18:15:28.039099+00:00",
+  "updated_at": "2026-12-17T18:30:34.956009+00:00",
   "national": [
     {
       "title": "KAI Buka Penyeberangan Lewat Rel Stasiun Duri Buntut Eskalator Perbaikan",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – UK politics live",
-      "summary": "Buckingham Palace spokesperson issues statement after PM announces plan to replace upper chamber with indirectly elected senate Burnham’s plan to replace Lords risks royal showdown Another care worker follows Sam. Gracie says she is from Angola and proud to be part of the “diverse social care workforce”. She has been a care worker for a decade, she says. For me, social care is so much more than a job. It’s about compassion, dignity, making sure everyone has a voice. I was particularly moved when the prime minister spoke about his late father experience with dementia because behind every person we care for is a lifetime of experience, relationships and achievements. The people we support have been doctors, nurses, teachers, parents and so much more. A diagnosis should never take away someone’s identity, dignity or value. For far too long, social care has been overlooked and we have been treated as a poor relation to the NHS. This is why we need change. And it’s not all about pay. It’s about terms and conditions, respect for our profession and being recognised across the whole of the social care workforce. Continue reading...",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
+      "title": "Suspected Chinese spy expected to be indicted over Nvidia scandal, Lutnick says",
+      "summary": "Commerce secretary adds Nvidia CEO should not face criminal charges during combative Senate banking hearing Lutnick testifies to Senate committee – follow live Howard Lutnick , the US commerce secretary and a key ally of Donald Trump, told senators on Thursday that he expected Alice Huang, the Chinese executive at the center of the Nvidia investigation, to be indicted soon. Lutnick said that chips are always being smuggled to China: “It is like saying drugs don’t come into America. Smuggling happens.” Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
       "source": "The Guardian",
-      "published": "2026-12-17T18:00:13+00:00",
-      "image": "https://i.guim.co.uk/img/media/ec19a0baf9d42ef73e023488dd877b680687b5cf/382_0_3154_2524/master/3154.jpg?width=140&quality=85&auto=format&fit=max&s=03d54b8d7b406704575110d08c8f2f7b"
+      "published": "2026-12-17T18:12:02+00:00",
+      "image": "https://i.guim.co.uk/img/media/1f52d4114eae1e2baaf762573c06598e5cdd2cb4/268_0_6035_4827/master/6035.jpg?width=140&quality=85&auto=format&fit=max&s=138be425c7ba5f67ba3556bdfbce3613"
+    },
+    {
+      "title": "Why did Donald Trump veto the Epstein files transparency bill?",
+      "summary": "Donald Trump has vetoed a bill that would have forced his administration to release more Jeffrey Epstein files.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_why-did-donald-trump-veto-the-epstein-files-bill-171226?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-17T18:09:44+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797530974.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Nigeria hit by nationwide blackouts after power grid collapse",
@@ -42,15 +50,11 @@
       "source": "BBC",
       "published": "2026-12-17T17:46:04+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9e0/live/511ada10-f9e4-11f1-a09e-9fd21af0fd87.jpg"
-    },
-    {
-      "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
-      "summary": "An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-17T17:37:09+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797528717.jpg?resize=1620%2C1080&quality=80"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
