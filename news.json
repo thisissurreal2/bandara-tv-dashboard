@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T12:15:31.487026+00:00",
+  "updated_at": "2026-12-17T12:30:39.436018+00:00",
   "national": [
     {
       "title": "Tito Jelaskan Dana Desa Rp 5 Miliar Seperti yang Disebut Prabowo",
@@ -28,19 +28,19 @@
   ],
   "international": [
     {
-      "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
-      "summary": "The president blocked the bill at the last minute, but lawmakers look poised to defy him on Thursday.",
-      "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+      "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-17T12:13:04+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg"
+      "published": "2026-12-17T12:29:05+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4397/live/27b8f070-fa08-11f1-9bd3-41cc38a77406.jpg"
     },
     {
       "title": "10-year plan will give ‘new hope for Britain’, Burnham tells MPs – UK politics live",
       "summary": "Prime minister addresses Commons after laying out policies including free bus travel for 16- and 17-year-olds, train fare caps and council housing investment Another care worker follows Sam. Gracie says she is from Angola and proud to be part of the “diverse social care workforce”. She has been a care worker for a decade, she says. For me, social care is so much more than a job. It’s about compassion, dignity, making sure everyone has a voice. I was particularly moved when the prime minister spoke about his late father experience with dementia because behind every person we care for is a lifetime of experience, relationships and achievements. The people we support have been doctors, nurses, teachers, parents and so much more. A diagnosis should never take away someone’s identity, dignity or value. For far too long, social care has been overlooked and we have been treated as a poor relation to the NHS. This is why we need change. And it’s not all about pay. It’s about terms and conditions, respect for our profession and being recognised across the whole of the social care workforce. Continue reading...",
       "url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-17T12:04:06+00:00",
+      "published": "2026-12-17T12:19:22+00:00",
       "image": "https://i.guim.co.uk/img/media/3cc10d36cb0f2de2caf517ce40d6bc6d4c89413e/491_0_3338_2671/master/3338.jpg?width=140&quality=85&auto=format&fit=max&s=a0ab270ba3d23ce812bd13e8539e126a"
     },
     {
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-16T160823Z_900044977_RC239PA8QQ4A_RTRMADP_3_EU-INDIA-TRADE-1797468776.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
