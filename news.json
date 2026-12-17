@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T11:15:27.718712+00:00",
+  "updated_at": "2026-12-17T11:30:37.274784+00:00",
   "national": [
     {
       "title": "Pengamat Apresiasi Gaya Komunikasi Publik Kepala Bakom",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
-      "title": "Zelenskyy says peace is his wish for 2027 as he meets EU leaders in Brussels – Europe live",
-      "summary": "Ukrainian president to sign memo on ‘strategic industrial partnership’ as he looks for support as relationship with US falters Ukraine’s Zelenskyy also just posted a short readout from his talks with EU leaders this morning. On his Telegram , he welcomed the “important” decision to open the remaining negotiation clusters. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
-      "source": "The Guardian",
-      "published": "2026-12-17T11:02:15+00:00",
-      "image": "https://i.guim.co.uk/img/media/812358bceb9c7d3da137ef9b770cdda82b48d45d/429_0_3601_2882/master/3601.jpg?width=140&quality=85&auto=format&fit=max&s=1e430c14e0b351a98d1fce7a3241fed6"
-    },
-    {
-      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-      "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+      "title": "Sara Duterte ousted as Philippines Vice-President and banned from politics",
+      "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
+      "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-17T10:58:14+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6a3/live/1353bc60-f9f3-11f1-857b-116d6e26972c.jpg"
+      "published": "2026-12-17T11:20:14+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/597d/live/1d2b82c0-fa04-11f1-8fa1-a54610e984de.jpg"
     },
     {
-      "title": "Anger in Kashmir as India appoints 5 unelected members to regional assembly",
-      "summary": "Critics condemn the move as New Delhi's attempt to blunt lawmaking powers of Muslim legislators in the disputed region.",
-      "url": "https://www.aljazeera.com/news/2026/12/17/anger-in-kashmir-as-india-appoints-5-unelected-members-to-regional-assembly?traffic_source=rss",
+      "title": "Burnham promises to ‘build a more hopeful Britain’ by investing in young people",
+      "summary": "Prime minister says his 10-year plan aims to ‘take back control’ of country after decades of privatisation left people to struggle • UK politics live – latest updates Andy Burnham has promised young people “we are backing you as a country” as he set out his stall for an overhaul of the state which he has billed as a turning point in British politics. In a speech in east London before the publication of his 10-year plan, Hope for Britain, Burnham said the plan would provide “a clear direction” to help turn Britain around after 40 years of being on the “wrong track”. Continue reading...",
+      "url": "https://www.theguardian.com/politics/2026/dec/17/burnham-promises-to-build-a-more-hopeful-britain-by-investing-in-young-people",
+      "source": "The Guardian",
+      "published": "2026-12-17T11:17:07+00:00",
+      "image": "https://i.guim.co.uk/img/media/e16bab092fd52e20a52d38c20c16d8aeaaa8665c/267_0_3344_2675/master/3344.jpg?width=140&quality=85&auto=format&fit=max&s=3d41f6ca372a67875b5854fe3f0c7032"
+    },
+    {
+      "title": "Police search Spain’s Vox party offices as part of EU probe into fraud",
+      "summary": "The far-right party is being investigated for alleged misappropriation of public funds and forgery.",
+      "url": "https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-17T10:41:29+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2297081237-1797503641.jpg?resize=1920%2C1440"
+      "published": "2026-12-17T10:58:02+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b23b8005d0e-1797502976.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
