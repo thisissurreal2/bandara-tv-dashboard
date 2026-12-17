@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-17T15:15:33.721483+00:00",
+  "updated_at": "2026-12-17T15:30:56.478296+00:00",
   "national": [
+    {
+      "title": "Polri Bantah Wajibkan Komika Setor Materi Stand Up untuk Dapat Izin Acara",
+      "summary": "Mabes Polri membantah adanya kewajiban bagi komika untuk menyetorkan materi pertunjukan kepada polisi untuk memperoleh izin acara.",
+      "url": "https://news.detik.com/berita/d-8803004/polri-bantah-wajibkan-komika-setor-materi-stand-up-untuk-dapat-izin-acara",
+      "source": "Detik",
+      "published": "2026-12-17T15:27:33+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/10/karo-penmas-divisi-humas-polri-brigjen-trunoyudo-wisnu-andiko-kanan-dok-polri-1796883292587_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Kapolri: Pecat 1.000 Polisi Lebih Baik daripada Pelihara yang Brengsek",
       "summary": "Kapolri Jenderal Suyudi Ario Seto menegaskan tidak akan toleransi terhadap anggota Polri melanggar aturan. Dia memilih memecat anggota tidak berintegritas.",
@@ -15,15 +23,7 @@
       "url": "https://www.antaranews.com/berita/5926274/pkp-catat-penyaluran-kur-perumahan-nasional-tembus-rp3318-triliun",
       "source": "ANTARA",
       "published": "2026-12-17T13:47:37+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/17/1000647804.jpg"
-    },
-    {
-      "title": "Dipecat Polri Buntut Intervensi Mutasi, Eks Kadiv Propam Abdul Karim Banding",
-      "summary": "Mantan Kadiv Propam Polri Irjen Abdul Karim dijatuhi sanksi pemecatan atas pelanggaran terkait intervensi mutasi anggota Polri. Abdul Karim menyatakan banding.",
-      "url": "https://news.detik.com/berita/d-8802861/dipecat-polri-buntut-intervensi-mutasi-eks-kadiv-propam-abdul-karim-banding",
-      "source": "Detik",
-      "published": "2026-12-17T13:03:12+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/17/sidang-etik-irjen-abdul-karim-dok-polri-1797486352098_43.jpeg?w=360&q=90"
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/17/Maruar.jpg"
     }
   ],
   "international": [
@@ -32,7 +32,7 @@
       "summary": "President calls his last-minute veto ‘courageous’; Republican House speaker to call vote to override it House to vote on overriding Trump veto of Epstein bill Sign up for the Breaking News US email The House debate on overriding Donald Trump ’s 11th-hour veto of a bill that would have accelerated the release of additional files held by his administration related to Jeffrey Epstein will kick off at 9am ET . That will be followed by the vote which is scheduled for 10.15am . Under Article 1, Section 7 of the US constitution, Congress can override the president’s veto with a two-thirds vote in both chambers. For 4 years, the Biden Administration did NOTHING on Epstein, primarily because his friends were all Democrats. On the other hand, for the Last 2 years, the DOJ was consumed with Epstein, releasing millions of pages of documents, all on display, and easy to view. The DOJ will again be consumed if my rather courageous VETO of this completely Unconstitutional Bill is overturned - And I will VETO again and again if it is resubmitted. I wanted to hear the alleged victims testify, under oath, but sadly, they refused to do so. Everyone thought that was the end of this years long saga. But apparently, it wasn’t. Our Country has many other things to do, and many crimes to fight. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-17T15:00:29+00:00",
+      "published": "2026-12-17T15:19:49+00:00",
       "image": "https://i.guim.co.uk/img/media/cdf37d950016407d737ca39198bf61da1c38cdf9/986_0_6604_5282/master/6604.jpg?width=140&quality=85&auto=format&fit=max&s=0921f8f760f48f57dbdddae3535f61d4"
     },
     {
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3fcd/live/900e16b0-fa0c-11f1-83aa-1be806eb3ef7.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
