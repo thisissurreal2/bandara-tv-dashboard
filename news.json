@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-17T19:00:45.787631+00:00",
+  "updated_at": "2026-12-17T19:15:28.636078+00:00",
   "national": [
     {
-      "title": "Penjelasan Ibunda Tersangka Kasus Silva Malang yang Mohon Praperadilan",
-      "summary": "Satu tersangka perundungan maut Silva Malang ajukan praperadilan. Ibundanya bantah terlibat penganiyaan, malah jadi korban keroyok saat ingin selamatkan Aca.",
-      "url": "https://www.cnnindonesia.com/nasional/20261217122001-12-1439968/penjelasan-ibunda-tersangka-kasus-silva-malang-yang-mohon-praperadilan",
+      "title": "Waspada Cuaca Ekstrem Nataru, Jatim Tetapkan Siaga Darurat Bencana",
+      "summary": "Jawa Timur siaga darurat bencana jelang libur Nataru 2026-2027. OMC dan alat berat disiapkan untuk mitigasi risiko hujan ekstrem dan longsor.",
+      "url": "https://www.cnnindonesia.com/nasional/20261217194228-20-1440195/waspada-cuaca-ekstrem-nataru-jatim-tetapkan-siaga-darurat-bencana",
       "source": "CNN Indonesia",
-      "published": "2026-12-17T18:45:56+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/16/bantah-pancing-silva-tersangka-byp-ngaku-dijebak-dan-dihajar-15-pria-1797418190304_169.jpeg?w=360&q=90"
+      "published": "2026-12-17T19:00:58+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2017/02/04/f8e89c04-2343-4cbe-9638-57dad5f24437_169.jpg?w=360&q=90"
     },
     {
       "title": "Bejat! Pria di Sampang Coba Perkosa Sejumlah Lansia Termasuk Eks Mertua",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "With his blueprint for Britain, Burnham is turning left as Europe veers right",
-      "summary": "PM’s progressive 10-year plan represents a huge gamble that a bold, interventionist platform can unite the country In a cavernous museum storage depot in east London, surrounded by historic cultural artefacts, Britain’s prime minister made his pitch for the future. While technically Andy Burnham was setting out his 10-year plan for the country, the gravity of the occasion felt every bit like the launch of an election manifesto. Continue reading...",
-      "url": "https://www.theguardian.com/politics/2026/dec/17/blueprint-for-britain-burnham-turning-left-europe-veers-right-10-year-plan",
+      "title": "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – UK politics live",
+      "summary": "Buckingham Palace spokesperson issues statement after PM announces plan to replace upper chamber with indirectly elected senate Burnham’s plan to replace Lords risks royal showdown Another care worker follows Sam. Gracie says she is from Angola and proud to be part of the “diverse social care workforce”. She has been a care worker for a decade, she says. For me, social care is so much more than a job. It’s about compassion, dignity, making sure everyone has a voice. I was particularly moved when the prime minister spoke about his late father experience with dementia because behind every person we care for is a lifetime of experience, relationships and achievements. The people we support have been doctors, nurses, teachers, parents and so much more. A diagnosis should never take away someone’s identity, dignity or value. For far too long, social care has been overlooked and we have been treated as a poor relation to the NHS. This is why we need change. And it’s not all about pay. It’s about terms and conditions, respect for our profession and being recognised across the whole of the social care workforce. Continue reading...",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-17T18:49:22+00:00",
-      "image": "https://i.guim.co.uk/img/media/a38a12ff606af2d22ec2f1cd442393aa079555b5/662_0_3507_2806/master/3507.jpg?width=140&quality=85&auto=format&fit=max&s=864dcb33af3968388de0c09dc3a51b4e"
+      "published": "2026-12-17T18:56:10+00:00",
+      "image": "https://i.guim.co.uk/img/media/ec19a0baf9d42ef73e023488dd877b680687b5cf/382_0_3154_2524/master/3154.jpg?width=140&quality=85&auto=format&fit=max&s=03d54b8d7b406704575110d08c8f2f7b"
     },
     {
       "title": "Key moments: Lutnick grilled in Senate over Nvidia chips",
@@ -53,7 +53,7 @@
     }
   ],
   "feed_warnings": [
-    "Detik: URLError",
+    "Detik: TimeoutError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
