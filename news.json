@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-17T00:30:37.437536+00:00",
+  "updated_at": "2026-12-17T00:45:40.396995+00:00",
   "national": [
     {
-      "title": "Sulsel Larang Petasan dan Kembang Api saat Perayaan Tahun Baru",
-      "summary": "Pemprov Sulsel melarang penggunaan petasan dan kembang api saat perayaan malam tahun baru untuk mencegah gangguan keamanan dan risiko kebakaran.",
-      "url": "https://www.cnnindonesia.com/nasional/20261217070303-20-1439832/sulsel-larang-petasan-dan-kembang-api-saat-perayaan-tahun-baru",
+      "title": "79 RT di Jakarta Terendam Banjir Kamis Pagi",
+      "summary": "BPBD DKI Jakarta laporkan 79 RT dan 2 ruas jalan terendam banjir dengan ketinggian air 10-210 cm akibat curah hujan tinggi. Warga mengungsi.",
+      "url": "https://www.cnnindonesia.com/nasional/20261217071536-20-1439844/79-rt-di-jakarta-terendam-banjir-kamis-pagi",
       "source": "CNN Indonesia",
-      "published": "2026-12-17T00:27:02+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/07/13/penutupan-jakarta-fair-2026-1783898942967_169.jpeg?w=360&q=90"
+      "published": "2026-12-17T00:32:07+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/03/22/banjir-saat-lebaran-di-ciracas-jaktim-1774156209748_169.jpeg?w=360&q=90"
     },
     {
       "title": "Titik Banjir Jakarta Meluas Jadi 79 RT Pagi Ini, Tinggi Air Capai 2 Meter",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Another miserable night in Gaza",
-      "summary": "Thunder, lightning and heavy rain has swept through Gaza, making a miserable winter’s night even worse.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza?traffic_source=rss",
+      "title": "Israeli attack on UN troops raises questions over Syria mission",
+      "summary": "A deadly Israeli attack on UN peacekeepers in southern Syria has raised questions about the future of their mission.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-17T00:07:52+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797465988.jpg?resize=1746%2C1080&quality=80"
+      "published": "2026-12-17T00:24:27+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797467055.jpg?resize=1920%2C1080&quality=80"
     },
     {
-      "title": "Blair wished to do business with Putin despite Chechen casualties, archives reveal",
-      "summary": "Two leaders first spoke in December 1999 when concerns over civilian victims of Russia’s war in Chechnya were growing Tony Blair wished to “create a firm basis for doing business” with Vladimir Putin despite international concerns over civilian casualties in Russia’s war against Chechnya at the time, newly released files show. The two men first spoke on the telephone in December 1999, four months after Putin, then a relative unknown, was appointed prime minister, and shortly before he became acting president of the Russian Federation upon Boris Yeltsin’s surprise New Year’s Eve resignation. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/17/blair-putin-files-chechen-casualties-national-archives",
+      "title": "US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live",
+      "summary": "US prosecutor Jeanine Pirro claims Trump and his related businesses were denied banking due to ‘lawful beliefs, lawful speech,’ and ‘lawful associations’ Sign up for the Breaking News US email Also from the US supreme court today, justices have agreed to hear a bid by Donald Trump ’s administration to throw out an $83.3m jury verdict ⁠against him for defaming New York-based writer E Jean Carroll in 2019 when he denied her rape allegation and said she made up the claim to boost sales of her book. The ⁠high court took up the ⁠justice department’s appeal of ​a lower court’s decision rejecting its attempt to substitute the US government in place of Trump as the defendant in the case. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-17T00:01:58+00:00",
-      "image": "https://i.guim.co.uk/img/media/c30dc03a1639368d0f7cc95f3e993e9eab162396/99_0_1591_1273/master/1591.jpg?width=140&quality=85&auto=format&fit=max&s=21e448cc3d56b7938dbe6fb11e1198cf"
+      "published": "2026-12-17T00:18:08+00:00",
+      "image": "https://i.guim.co.uk/img/media/6ee289839dfd3bda7df1b0b79caf47cee9fdf00a/711_0_5419_4334/master/5419.jpg?width=140&quality=85&auto=format&fit=max&s=7dca20b90666623014f52b101aa73ebb"
     },
     {
       "title": "Latvian security guard jailed for spying for Russia",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5278/live/b9e8a270-f98a-11f1-b462-6bbda1ac84cb.png"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
