@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-17T00:00:45.782020+00:00",
+  "updated_at": "2026-12-17T00:15:29.141027+00:00",
   "national": [
     {
-      "title": "Yorrys Raweyai: Pemerintah Terlalu Reaktif Menyikapi Kerusuhan Papua",
-      "summary": "Wakil Ketua DPD RI Yorrys Raweyai menilai pemerintah terlalu reaktif dalam menangani kerusuhan di Papua. Ia mendorong kolaborasi untuk menyelesaikan masalah.",
-      "url": "https://www.cnnindonesia.com/nasional/20261216222754-32-1439787/yorrys-raweyai-pemerintah-terlalu-reaktif-menyikapi-kerusuhan-papua",
+      "title": "Polisi: Macet Parah Bundaran HI Gara-gara Pengunjung Mal Membeludak",
+      "summary": "Kemacetan parah di Bundaran HI disebabkan lonjakan pengunjung di sejumlah pusat perbelanjaan. Para pengunjung disebut datang memburu diskon akhir tahun.",
+      "url": "https://www.cnnindonesia.com/nasional/20261217061910-20-1439802/polisi-macet-parah-bundaran-hi-gara-gara-pengunjung-mal-membeludak",
       "source": "CNN Indonesia",
-      "published": "2026-12-16T23:48:04+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/02/wakil-ketua-dpd-ri-yorrys-raweyai-1796207539633_169.jpeg?w=360&q=90"
+      "published": "2026-12-17T00:01:04+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2016/06/13/a2217517-57e7-42af-a7e0-90c3511dfa43_169.jpg?w=360&q=90"
     },
     {
       "title": "Komisi III DPR Yakin Banyak Pihak Terlibat Kasus Makar: Usut Sampai Akar",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Another miserable night in Gaza",
+      "summary": "Thunder, lightning and heavy rain has swept through Gaza, making a miserable winter’s night even worse.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-17T00:07:52+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797465988.jpg?resize=1746%2C1080&quality=80"
+    },
+    {
       "title": "Family of Olivia Kim Quinn says she had ‘psychological’ issues and agent who killed her should have ‘de-escalated’",
       "summary": "Killing of San Francisco paraeducator by off-duty federal officer has sparked widespread scrutiny and vigils The family of the San Francisco educator killed by an off-duty US Customs and Border Protection (CBP) agent has released a statement saying she struggled with “psychological challenges” and that the agent should have “de-escalated” the conflict that led to her death. Olivia Kim Quinn, a paraeducator at a local high school and mother of two, was fatally shot by the agent on Friday night. The killing has sparked widespread scrutiny and vigils, and on Tuesday, the San Francisco police department released footage of the events preceding the shooting. Continue reading...",
       "url": "https://www.theguardian.com/us-news/2026/dec/16/olivia-kim-quinn-killed-by-officer-psychological-issues",
       "source": "The Guardian",
       "published": "2026-12-16T23:44:59+00:00",
       "image": "https://i.guim.co.uk/img/media/6b16082d20375ccd4d4f61c70768cab05d9691fd/484_0_4501_3602/master/4501.jpg?width=140&quality=85&auto=format&fit=max&s=603e766bdee6d3da7bfbe5b91303da39"
-    },
-    {
-      "title": "US to end temporary legal status for Sudan despite humanitarian disaster",
-      "summary": "Homeland Security Secretary Markwayne Mullin defends ending TPS for Sudan, citing the programme's original intent.",
-      "url": "https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-16T22:38:57+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b22f25244561-1797452370.jpg?resize=1920%2C1440"
     },
     {
       "title": "Latvian security guard jailed for spying for Russia",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5278/live/b9e8a270-f98a-11f1-b462-6bbda1ac84cb.png"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: TimeoutError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
