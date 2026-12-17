@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-17T03:45:38.790959+00:00",
+  "updated_at": "2026-12-17T04:00:43.174608+00:00",
   "national": [
+    {
+      "title": "Paripurna Terakhir 2026 Hari Ini, DPR Akan Sahkan RUU Pidana Mati",
+      "summary": "DPR RI menggelar rapat paripurna ke-15 hari ini. Rapat membahas pengesahan sejumlah RUU termasuk RUU Tata Cara Pelaksanaan Pidana Mati",
+      "url": "https://www.cnnindonesia.com/nasional/20261217104001-32-1439925/paripurna-terakhir-2026-hari-ini-dpr-akan-sahkan-ruu-pidana-mati",
+      "source": "CNN Indonesia",
+      "published": "2026-12-17T03:49:10+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/19/dpr-setujui-ruu-perampasan-aset-menjadi-undang-undang-1795070083598_169.jpeg?w=360&q=90"
+    },
     {
       "title": "DPR Sahkan RUU Pidana Mati Jadi Undang-Undang",
       "summary": "DPR RI resmi mengesahkan Rancangan Undang-Undang (RUU) tentang Tata Cara Pelaksanaan Pidana Mati.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-17T03:43:03+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/17/rapat-paripurna-dpr-adrialdetikcom-1797477768438_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Eks Kadiv Propam Polri Irjen Abdul Karim Disidang Etik Hari Ini",
-      "summary": "Mabes Polri menggelar sidang KKEP terhadap mantan Kadiv Propam Irjen Abdul Karim. Sidang ini menyoroti dugaan penyalahgunaan wewenang dalam mutasi jabatan.",
-      "url": "https://www.cnnindonesia.com/nasional/20261217101712-12-1439918/eks-kadiv-propam-polri-irjen-abdul-karim-disidang-etik-hari-ini",
-      "source": "CNN Indonesia",
-      "published": "2026-12-17T03:26:28+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2025/08/29/kadiv-propam-polri-irjen-pol-abdul-karim-menyebut-akan-menangani-kasus-penabrakan-driver-ojol-tersebut-secara-transparan-1756401246961_169.png?w=360&q=90"
     },
     {
       "title": "IHSG Kamis dibuka menguat 12,51 poin ke posisi 5.088",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "PSG beat Sundowns to retain Intercontinental Cup title",
+      "summary": "Paris Saint Germain have defended their Fifa Intercontinental Cup title after beating Sundowns in Doha.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/psg-beat-sundowns-to-retain-intercontinental-cup-title?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-17T03:48:46+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797479288.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
       "title": "Australia cyber-attack live updates: ANZ reveals bank fended off hacking surge as chairman says businesses ‘can never relax’",
       "summary": "Follow the latest news about data breaches today Parliamentary inquiry weighing up Australia’s preparedness in face of crises Liberal senator Dave Sharma , who is the deputy chair of a parliamentary inquiry into the nation’s civil preparedness and resilience, said diversity of supply was important. In Australia, we do have a relatively concentrated market structure, particularly in areas like supermarkets, telecommunications and banking, for instance. But those are some of the issues we will be looking at. How do you improve whole of nation preparedness and resilience for something that’s either conflict driven or it’s crisis driven, like what we’re seeing with cyber-attacks. The advice is actually what I call ‘enduring advice’ because New Zealand is quite different from Australia in terms of the hazards we have, which is earthquakes, volcano, tsunamis and so on. And we have always had this enduring advice to have at least three days of supplies, a plan in terms of where you are going to meet people, and writing down things like phone numbers and so on, so that a cascading effects that happen from any of these events and cyber is just a new sort of more prevalent and public threat right now, but the cascading effects of those can take out a sector or a system and all of the critical infrastructure that we take for granted everyday. Continue reading...",
       "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
       "source": "The Guardian",
-      "published": "2026-12-17T03:23:27+00:00",
+      "published": "2026-12-17T03:43:46+00:00",
       "image": "https://i.guim.co.uk/img/media/c77470c9b2a769f2f838fa5b44c93cfae5e16de3/797_486_2234_1786/master/2234.jpg?width=140&quality=85&auto=format&fit=max&s=1134bdc77bbb7169ef4af6006135a538"
-    },
-    {
-      "title": "Venezuelan shot by ICE sentenced to time served, faces deportation",
-      "summary": "Immigration lawyer says delivery driver will likely be transferred imminently into US immigration custody.",
-      "url": "https://www.aljazeera.com/news/2026/12/17/venezuelan-shot-by-ice-sentenced-to-time-served-faces-deportation?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-17T02:50:50+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b232dc2b9625-1797467586.jpg?resize=1920%2C1440"
     },
     {
       "title": "Two catchy songs, one familiar tune and a $10m dispute",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee0b/live/a9e08420-f9bb-11f1-b462-6bbda1ac84cb.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
