@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-17T09:15:32.110723+00:00",
+  "updated_at": "2026-12-17T09:30:35.898737+00:00",
   "national": [
     {
-      "title": "Tito Larang Kepala Daerah ke Luar Negeri Selama Nataru",
-      "summary": "Mendagri Tito Karnavian meminta kepala daerah tidak bepergian ke luar negeri selama libur Natal dan Tahun Baru 2026/2027 untuk menjaga stabilitas daerah.",
-      "url": "https://www.cnnindonesia.com/nasional/20261217151253-20-1440072/tito-larang-kepala-daerah-ke-luar-negeri-selama-nataru",
+      "title": "Banjir Rendam Wilayah Bekasi Imbas Luapan Sungai",
+      "summary": "Banjir merendam kawasan permukiman di Tambun Utara, Kabupaten Bekasi, akibat luapan sungai pada Kamis (17/12) pagi.",
+      "url": "https://www.cnnindonesia.com/nasional/20261217160508-24-1440090/banjir-rendam-wilayah-bekasi-imbas-luapan-sungai",
       "source": "CNN Indonesia",
-      "published": "2026-12-17T09:13:25+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/09/02/mendagri-tito-karnavian-1788342834344_169.jpeg?w=360&q=90"
+      "published": "2026-12-17T09:29:10+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/17/thumbnail-video-1797498545217_169.jpeg?w=360&q=90"
     },
     {
       "title": "Komisi II DPR Kaji Wacana Syarat Capres-Caleg Minimal S1",
@@ -23,7 +23,7 @@
       "url": "https://www.antaranews.com/berita/5925665/komisi-ii-sebut-anggota-dpr-kemungkinan-bertambah-82-orang-pada-2029",
       "source": "ANTARA",
       "published": "2026-12-17T08:55:25+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/11/17/rapat-baleg-dpr-bersama-pimpinan-komisi-2908579.jpg"
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/17/rapat-baleg-dpr-bersama-pimpinan-komisi-2908543.jpg"
     }
   ],
   "international": [
@@ -36,21 +36,25 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/186d/live/67bae720-f9f2-11f1-a051-a35bc9f6d60d.jpg"
     },
     {
+      "title": "Andy Burnham gives speech as he launches ‘Hope for Britain’ 10-year plan – UK politics live",
+      "summary": "Burnham says plan represents ‘biggest change to running Britain in our lifetimes’ ahead of speech in Stratford Another care worker follows Sam. Gracie says she is from Angola and proud to be part of the “diverse social care workforce”. She has been a care worker for a decade, she says. For me, social care is so much more than a job. It’s about compassion, dignity, making sure everyone has a voice. I was particularly moved when the prime minister spoke about his late father experience with dementia because behind every person we care for is a lifetime of experience, relationships and achievements. The people we support have been doctors, nurses, teachers, parents and so much more. A diagnosis should never take away someone’s identity, dignity or value. For far too long, social care has been overlooked and we have been treated as a poor relation to the NHS. This is why we need change. And it’s not all about pay. It’s about terms and conditions, respect for our profession and being recognised across the whole of the social care workforce. Continue reading...",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
+      "source": "The Guardian",
+      "published": "2026-12-17T09:12:29+00:00",
+      "image": "https://i.guim.co.uk/img/media/6d8ab8bf1b5b5510dee702656ea48789b30ad824/0_0_4753_3802/master/4753.jpg?width=140&quality=85&auto=format&fit=max&s=4eec9adb1b5e2ca4d66cf3b97578474d"
+    },
+    {
       "title": "Israel’s new cabinet promises change. What have members said on Palestine?",
       "summary": "From calls to starve Gaza to rejecting Palestinian statehood, what Israel’s new ministers have said.",
       "url": "https://www.aljazeera.com/news/2026/12/17/israels-new-cabinet-promises-change-what-have-members-said-on-palestine?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-17T09:07:21+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1babcb-1796975563.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Zelenskyy visits Brussels to discuss continued financial support for Ukraine – Europe live",
-      "summary": "Ukrainian president to sign memo on ‘strategic industrial partnership’ as he looks for aid as relationship with US falters That’s the three-way handshake ( 9:43 ), captured just as they were trying to figure it out… Separately, during his visit to Brussels Zelenskyy is also expected to meet with Nato’s secretary general Mark Rutte later today. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
-      "source": "The Guardian",
-      "published": "2026-12-17T09:04:35+00:00",
-      "image": "https://i.guim.co.uk/img/media/73baa001e23fd488936e3f81fc6eca44d622a00b/774_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=34b2e1b9f5bc8b61916510214d548138"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
