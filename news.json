@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T23:45:33.318496+00:00",
+  "updated_at": "2026-12-17T23:56:22.172988+00:00",
   "national": [
     {
       "title": "Eks Kadiv Propam Abdul Karim Tak Terima Dipecat, Ajukan Banding",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
+      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-17T23:45:51+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg"
+    },
+    {
+      "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – live",
+      "summary": "Epstein files bill automatically becomes law despite president’s veto after Senate and House pass measure by significantly higher margins than the two-thirds required Full report: US House and Senate override Trump’s veto of Epstein bill to make it law without his approval Sign up for the Breaking News US email The House debate on overriding Donald Trump ’s 11th-hour veto of a bill that would have accelerated the release of additional files held by his administration related to Jeffrey Epstein will kick off at 9am ET . That will be followed by the vote which is scheduled for 10.15am . Under Article 1, Section 7 of the US constitution, Congress can override the president’s veto with a two-thirds vote in both chambers. For 4 years, the Biden Administration did NOTHING on Epstein, primarily because his friends were all Democrats. On the other hand, for the Last 2 years, the DOJ was consumed with Epstein, releasing millions of pages of documents, all on display, and easy to view. The DOJ will again be consumed if my rather courageous VETO of this completely Unconstitutional Bill is overturned - And I will VETO again and again if it is resubmitted. I wanted to hear the alleged victims testify, under oath, but sadly, they refused to do so. Everyone thought that was the end of this years long saga. But apparently, it wasn’t. Our Country has many other things to do, and many crimes to fight. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+      "source": "The Guardian",
+      "published": "2026-12-17T23:43:01+00:00",
+      "image": "https://i.guim.co.uk/img/media/16ca5c72db4173fb7b83ae0931ed9ff8c3e9773c/830_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=32883fb1036903d22e80a238d98658c8"
+    },
+    {
       "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
       "summary": "In an onstage interview, the Canadian leader warned it was possible to see 'urban centres and others being shut off'.",
       "url": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-17T23:28:08+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2458fe-1797544190.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-      "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-17T23:22:33+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg"
-    },
-    {
-      "title": "Trump once again becomes his own worst enemy with inexplicable Epstein veto",
-      "summary": "Instead of quietly letting it pass, US president set himself up for historic override by both House and Senate US politics – live Some of Donald Trump’s decisions are on brand. Others defy conventional wisdom and turn out to be ahead of the game. Even his most baffling moves can usually be explained by self-interest. But lately the US president appears to be motivated by political masochism. He attacked Iran despite promising no more foreign wars, declaring: “I don’t think about Americans’ financial situation.” He turned Republicans’ best asset, immigration enforcement, into an electoral liability . He urged voters to pretend he was on the midterm ballot despite his own desperately weak standing. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-act",
-      "source": "The Guardian",
-      "published": "2026-12-17T23:11:40+00:00",
-      "image": "https://i.guim.co.uk/img/media/7ccdeb5d6fd969918abc1e3a5985a1164063f01b/138_0_3334_2667/master/3334.jpg?width=140&quality=85&auto=format&fit=max&s=f5e4a2e684dd042b5aed4f7be898d249"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
