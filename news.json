@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-18T19:00:51.174291+00:00",
+  "updated_at": "2026-12-18T19:15:54.392335+00:00",
   "national": [
     {
-      "title": "Banjir dan Longsor Terjang Mandailing Natal, Akses 6 Kecamatan Lumpuh",
-      "summary": "Hujan deras di Mandailing Natal, Sumut, menyebabkan banjir dan longsor, memutus akses jalan di enam kecamatan. Penanganan bencana masih berlangsung.",
-      "url": "https://www.cnnindonesia.com/nasional/20261218224955-20-1440717/banjir-dan-longsor-terjang-mandailing-natal-akses-6-kecamatan-lumpuh",
+      "title": "Wali Kota Larang Perayaan Tahun Baru di Pantai Losari Makassar",
+      "summary": "Wali Kota Makassar, Munafri Arifuddin, larang perayaan Tahun Baru di Pantai Losari untuk menjaga ketenangan masyarakat dan pasien rumah sakit.",
+      "url": "https://www.cnnindonesia.com/nasional/20261218185907-20-1440649/wali-kota-larang-perayaan-tahun-baru-di-pantai-losari-makassar",
       "source": "CNN Indonesia",
-      "published": "2026-12-18T18:30:55+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2025/11/26/banjir-dan-longsor-terjang-6-daerah-di-sumut-10-orang-meninggal-dunia-1764112159633_169.jpeg?w=360&q=90"
+      "published": "2026-12-18T19:00:24+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2015/01/01/3b6c5c9d-9be6-4b37-bbd5-270a1a5817ea_169.jpg?w=360&q=90"
     },
     {
       "title": "Tersambar Petir Saat Main Bola, Bocah di Banyumas Alami Penurunan Kesadaran",
@@ -28,33 +28,29 @@
   ],
   "international": [
     {
-      "title": "Mauritius agrees ‘roadmap’ with UK over Chagos islands: PM",
-      "summary": "US opposition stalled a deal for UK to return the islands to Mauritius and lease back military base.",
-      "url": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-18T18:50:52+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20260107__89W88FX__v1__HighRes__BritainMauritiusDiplomacyChagos-1797611156.jpg?resize=1920%2C1440"
+      "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+      "summary": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-18T19:09:26+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b91/live/e2ad5c60-fb00-11f1-ab45-c5c33df3b5a5.jpg"
     },
     {
       "title": "Luigi Mangione sentencing updates: Brian Thompson’s family gives emotional impact statements - live",
       "summary": "Mangione faces a potential life sentence after he pleaded guilty to federal stalking charges Mangione to be sentenced in Manhattan at the Manhattan courthouse Luigi Mangione is expected to wear normal attire to court rather than jail garb. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
       "source": "The Guardian",
-      "published": "2026-12-18T18:48:58+00:00",
+      "published": "2026-12-18T19:04:52+00:00",
       "image": "https://i.guim.co.uk/img/media/7df582b882ca12ff992d390e68810bede4b6591f/333_0_3180_2544/master/3180.jpg?width=140&quality=85&auto=format&fit=max&s=6357bd20d7d83992b2f11b4fdc867643"
     },
     {
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-18T18:22:59+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg"
+      "title": "Mauritius agrees ‘roadmap’ with UK over Chagos islands: PM",
+      "summary": "US opposition stalled a deal for UK to return the islands to Mauritius and lease back military base.",
+      "url": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-18T18:50:52+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20260107__89W88FX__v1__HighRes__BritainMauritiusDiplomacyChagos-1797611156.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
