@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-18T23:01:03.984270+00:00",
+  "updated_at": "2026-12-18T23:15:35.127759+00:00",
   "national": [
+    {
+      "title": "Rekam Jejak 3 Majelis Hakim Sidang Pembunuhan Silva PN Surabaya",
+      "summary": "Pengadilan Negeri Surabaya menetapkan majelis hakim untuk mengadili kasus pembunuhan siswi SMAN 7 Malang, Silva Nur Intania Putri. Berikut rekam jejak hakim.",
+      "url": "https://www.cnnindonesia.com/nasional/20261218213105-12-1440705/rekam-jejak-3-majelis-hakim-sidang-pembunuhan-silva-pn-surabaya",
+      "source": "CNN Indonesia",
+      "published": "2026-12-18T23:10:19+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/18/sidang-perdana-4-terdakwa-pembunuh-silva-digelar-22-desember-2026-di-surabaya-1797582453235_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Permukiman Warga di Babelan Bekasi Terendam Banjir Akibat Luapan Sungai",
       "summary": "Permukiman di Gerbang Taman Kebalen, Bekasi terendam banjir akibat luapan Sungai Cileungsi dan Cikeas. Ketinggian air mencapai hampir satu meter.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-18T22:50:45+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/19/permukiman-di-gerbang-taman-kebalen-bekasi-terendam-banjir-akibat-luapan-sungai-cileungsi-dan-cikeas-dok-istimewa-1797634198919_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Peran Kombes Ferli di Kasus Makar: Bawa Pesan hingga Pelapor ke Listyo",
-      "summary": "Bareskrim Polri ungkap peran Kombes Ferli Hidayat dalam kasus makar terhadap Presiden Prabowo. Sepuluh anggota polisi ditetapkan sebagai tersangka.",
-      "url": "https://www.cnnindonesia.com/nasional/20261218211451-12-1440702/peran-kombes-ferli-di-kasus-makar-bawa-pesan-hingga-pelapor-ke-listyo",
-      "source": "CNN Indonesia",
-      "published": "2026-12-18T22:30:26+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2023/01/20/eks-kapolres-malang-akbp-ferli-hidayat-saat-memberikan-kesaksian-di-persidangan-dua-terdakwa-tragedi-kanjuruhan-1_169.jpeg?w=360&q=90"
     },
     {
       "title": "Pemerintah beri insentif tarif Rp0 angkutan barang via Celukan Bawang",
@@ -28,20 +28,12 @@
   ],
   "international": [
     {
-      "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
-      "summary": "The US announced new sanctions targeting financial services, manufacturing and energy sectors in Cuba.",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-18T22:43:57+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b259ed8-1797627608.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "summary": "The sentence followed an emotional day in court where Brian Thompson's family detailed their heartbreak and Mangione offered a detailed apology in the targeted killing.",
-      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+      "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+      "summary": "The Hong Kong activist's letters to friends have become a way to hold onto the city as his world stopped.",
+      "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-18T22:41:40+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg"
+      "published": "2026-12-18T23:01:59+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cc8/live/5e593c70-fae4-11f1-9a3b-5d1eca5dc5f4.jpg"
     },
     {
       "title": "Trump’s Epstein bill veto was ‘worst thing he could have done for country, party and himself’, says critic Thomas Massie – US politics live",
@@ -50,7 +42,19 @@
       "source": "The Guardian",
       "published": "2026-12-18T22:38:29+00:00",
       "image": "https://i.guim.co.uk/img/media/efeff617e2b1df899f811923c662adb9eb28409d/372_0_3724_2979/master/3724.jpg?width=140&quality=85&auto=format&fit=max&s=ac642219abf52cc2e6e21e3735d2f097"
+    },
+    {
+      "title": "How UNESCO’s intangible heritage list became a political flashpoint",
+      "summary": "UNESCO set out to help communities pass down their traditions, but heritage listings routinely cause disputes.",
+      "url": "https://www.aljazeera.com/features/2026/12/18/how-unescos-intangible-heritage-list-became-a-political-flashpoint?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-18T22:21:51+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2596a09a135-1797625504.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
