@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-18T17:15:34.884941+00:00",
+  "updated_at": "2026-12-18T17:30:43.112671+00:00",
   "national": [
+    {
+      "title": "Mendagri: 21 Dam Dibangun di Tanah Datar, Lindungi Warga dari Banjir Bandang",
+      "summary": "Mendagri Tito Karnavian mengungkapkan tiga sabo dam di Sungai Batang Malana beroperasi untuk mengurangi risiko banjir. Target 21 sabo dam rampung 2027.",
+      "url": "https://news.detik.com/berita/d-8804598/mendagri-21-dam-dibangun-di-tanah-datar-lindungi-warga-dari-banjir-bandang",
+      "source": "Detik",
+      "published": "2026-12-18T17:26:42+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/19/mendagri-tito-karnavian-saat-meninjau-sabo-dam-batang-malana-di-nagari-sungai-jambu-kecamatan-pariangan-kabupaten-tanah-datar--1797614782677_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Menko Airlangga: RI amankan batas atas tarif tambahan AS 18 persen",
       "summary": "Menteri Koordinator Bidang Perekonomian Airlangga Hartarto mengatakan, Indonesia berhasil mengamankan batas atas tarif ...",
@@ -8,14 +16,6 @@
       "source": "ANTARA",
       "published": "2026-12-18T16:45:45+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/18/WhatsApp-Image-2026-12-18-at-23.36.14.jpeg"
-    },
-    {
-      "title": "Jelang Perayaan Natal, Gereja di Bogor Mulai Disterilisasi Gegana",
-      "summary": "Satuan Jibom Polri melakukan sterilisasi gereja di Bogor menjelang Natal 2026. Pemeriksaan memastikan keamanan umat Kristiani saat beribadah.",
-      "url": "https://news.detik.com/berita/d-8804578/jelang-perayaan-natal-gereja-di-bogor-mulai-disterilisasi-gegana",
-      "source": "Detik",
-      "published": "2026-12-18T16:36:35+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/18/polisi-strerilisasi-gereja-di-bogor-jelang-natal-1797611752070_169.jpeg?w=360&q=90"
     },
     {
       "title": "Bareskrim Ungkap 5 Sosok Pemberi Info Prabowo: Pekerja di Hambalang",
@@ -32,16 +32,16 @@
       "summary": "Prosecutors want judge Margaret Garnett to impose a life sentence after Mangione pleaded guilty to federal stalking charges Mangione to be sentenced in Manhattan at the Manhattan courthouse Luigi Mangione is expected to wear normal attire to court rather than jail garb. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
       "source": "The Guardian",
-      "published": "2026-12-18T17:04:38+00:00",
+      "published": "2026-12-18T17:19:12+00:00",
       "image": "https://i.guim.co.uk/img/media/7df582b882ca12ff992d390e68810bede4b6591f/333_0_3180_2544/master/3180.jpg?width=140&quality=85&auto=format&fit=max&s=6357bd20d7d83992b2f11b4fdc867643"
     },
     {
-      "title": "Israel returns Palestinian teenagers’ bodies after months of withholding",
-      "summary": "Palestinian families in the occupied West Bank have buried two teenagers after Israel returned their bodies.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss",
+      "title": "Belgian forgery investigators seize thousands of artworks",
+      "summary": "Investigation focuses on counterfeits of works by Pablo Picasso, Claude Monet and Salvador Dali, among others.",
+      "url": "https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-18T16:35:11+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797611654.jpg?resize=1920%2C934&quality=80"
+      "published": "2026-12-18T17:04:16+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2020/03/91b4880e0f0d44ed9d3688a2f418561f_18.jpeg?resize=1200%2C675"
     },
     {
       "title": "We have never seen this many cyber-attacks. This is why they're happening",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
