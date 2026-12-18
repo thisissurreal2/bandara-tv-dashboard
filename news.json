@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T21:45:35.960527+00:00",
+  "updated_at": "2026-12-18T22:00:43.268972+00:00",
   "national": [
     {
       "title": "Razia Balap Liar, Polisi Angkut Sejumlah Motor Berknalpot Brong di Bogor",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Trump’s Epstein bill veto was ‘worst thing he could have done for country, party and himself’, says critic Thomas Massie – US politics live",
+      "summary": "Outgoing congressman, who co-sponsored the legislation, says Trump ‘came out looking horrible’; survivors begin applications to force release of more files Sign up for the Breaking News US email Further to my last post, the House ethics committee said it had examined bank records that showed Cory Mills making a series of deposits at ATMs, “frequently made within days of each other, and sometimes on the same day,” in increments under $10,000 – a federal threshold for mandatory bank reporting – “suggesting an intent to evade federal money laundering safeguards”. The committee added in its report that it could not determine the source of the funds. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
+      "source": "The Guardian",
+      "published": "2026-12-18T21:48:13+00:00",
+      "image": "https://i.guim.co.uk/img/media/efeff617e2b1df899f811923c662adb9eb28409d/372_0_3724_2979/master/3724.jpg?width=140&quality=85&auto=format&fit=max&s=ac642219abf52cc2e6e21e3735d2f097"
+    },
+    {
       "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
       "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
       "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
@@ -36,21 +44,17 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg"
     },
     {
-      "title": "Luigi Mangione sentenced to more than 35 years in prison – live updates",
-      "summary": "Mangione had faced a potential life sentence for stalking UnitedHealthcare CEO Brian Thompson Mangione to be sentenced in Manhattan at the Manhattan courthouse Luigi Mangione is expected to wear normal attire to court rather than jail garb. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
-      "source": "The Guardian",
-      "published": "2026-12-18T21:34:21+00:00",
-      "image": "https://i.guim.co.uk/img/media/5220e0243a5486614a599af5bb1df17fa890100d/187_0_2813_2250/master/2813.jpg?width=140&quality=85&auto=format&fit=max&s=721a21b7c34d9395b2f913f374bad769"
-    },
-    {
-      "title": "‘We are one’: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang",
-      "summary": "Liang’s family and New York officials, including Mamdani, honoured the chef who died after a subway attack in November.",
-      "url": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang?traffic_source=rss",
+      "title": "Luigi Mangione sentenced to over 35 years after health exec killing",
+      "summary": "The case has fuelled a broader debate over public anger towards the US healthcare industry.",
+      "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-18T21:29:35+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26352637159990-1797624206.jpg?resize=1920%2C1440"
+      "published": "2026-12-18T21:38:49+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2551952f3da-1797607829.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
