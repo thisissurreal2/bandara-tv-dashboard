@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T19:45:35.979216+00:00",
+  "updated_at": "2026-12-18T20:01:08.321934+00:00",
   "national": [
     {
       "title": "Perludem Kritik Rumus Penambahan Anggota DPR Jadi 662 Kursi",
@@ -28,11 +28,19 @@
   ],
   "international": [
     {
+      "title": "Serbia raises death toll from arms factory explosions to 16 people",
+      "summary": "Searches continue as European experts assess whether evacuated residents can safely return home.",
+      "url": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-18T19:47:42+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-18T174240Z_1413529956_RC2L7PABI46G_RTRMADP_3_SERBIA-BLAST-1797616088.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "Luigi Mangione sentencing updates: Brian Thompson’s family gives emotional impact statements - live",
       "summary": "Mangione faces a potential life sentence after he pleaded guilty to federal stalking charges Mangione to be sentenced in Manhattan at the Manhattan courthouse Luigi Mangione is expected to wear normal attire to court rather than jail garb. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
       "source": "The Guardian",
-      "published": "2026-12-18T19:33:44+00:00",
+      "published": "2026-12-18T19:47:39+00:00",
       "image": "https://i.guim.co.uk/img/media/7df582b882ca12ff992d390e68810bede4b6591f/333_0_3180_2544/master/3180.jpg?width=140&quality=85&auto=format&fit=max&s=6357bd20d7d83992b2f11b4fdc867643"
     },
     {
@@ -42,19 +50,7 @@
       "source": "BBC",
       "published": "2026-12-18T19:09:26+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b91/live/e2ad5c60-fb00-11f1-ab45-c5c33df3b5a5.jpg"
-    },
-    {
-      "title": "Mauritius agrees ‘roadmap’ with UK over Chagos islands: PM",
-      "summary": "US opposition stalled a deal for UK to return the islands to Mauritius and lease back military base.",
-      "url": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-18T18:50:52+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20260107__89W88FX__v1__HighRes__BritainMauritiusDiplomacyChagos-1797611156.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
