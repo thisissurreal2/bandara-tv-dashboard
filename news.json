@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-18T13:45:34.339545+00:00",
+  "updated_at": "2026-12-18T14:00:58.048904+00:00",
   "national": [
+    {
+      "title": "Bareskrim Tetapkan Kombes Ferli Hidayat Tersangka Baru Kasus Makar",
+      "summary": "Polri menetapkan Kombes Ferly Hidayat sebagai tersangka kasus dugaan makar terhadap Presiden Prabowo. Sejauh ini total ada 10 tersangka dalam kasus ini.",
+      "url": "https://news.detik.com/berita/d-8804450/bareskrim-tetapkan-kombes-ferli-hidayat-tersangka-baru-kasus-makar",
+      "source": "Detik",
+      "published": "2026-12-18T13:53:10+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/15/tiga-tersangka-baru-kasus-dugaan-makar-polisi-sita-37-senjata-api-1797349616137_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Bareskrim Tetapkan Kombes Ferli Tersangka Baru Kasus Makar",
       "summary": "Bareskrim Polri menetapkan Kombes Pol Ferli Hidayat sebagai tersangka baru dalam kasus makar terhadap Presiden Prabowo. Namanya juga masuk grup Garda Melati.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-18T13:42:08+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/08/perkembangan-penanganan-perkara-dugaan-tindak-pidana-makar-1796705193116_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Mekar Kasus Makar 'Listyogate'",
-      "summary": "Kasus makar dan penyadapan ilegal terus berkembang. Tiga lagi perwira polisi jadi tersangka. Sumber detikX menyebut empat perwira lain berpotensi menyusul.",
-      "url": "https://news.detik.com/spotlight/d-8804391/mekar-kasus-makar-listyogate",
-      "source": "Detik",
-      "published": "2026-12-18T13:12:13+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/18/ilustrasi-tiga-tersangka-baru-kasus-makar-1797598647184.jpeg?w=360&q=90"
     },
     {
       "title": "BP BUMN perkuat layanan publik melalui transformasi perum",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Britain can’t be a ‘museum state’, says PM as he denies rift with king over Lords reform – UK politics live",
+      "summary": "The prime minister wants to replace the House of Lords with an indirectly elected senate of nations as part of his 10-year plan Zack Polanksi said the king made a “huge mistake” in responding to Burnhham’s plans for reform to the House of Lords. Polanski said earlier that he supported the plan but that he also wanted to see electoral reform in the Commons. To have an unelected monarch wade into this conversation in the way that he has, I think, demonstrates why we need more democracy in this country. We need to make sure that the people who speak for us are representative and are elected. I think the king’s made a huge mistake. I think it’s a massive overreach.” The Lord speaker should perhaps be a little more careful there. They’ve got some fantastic people in the House of Lords who do a great job in scrutinising and amending and finessing government legislation. Continue reading...",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
+      "source": "The Guardian",
+      "published": "2026-12-18T13:48:32+00:00",
+      "image": "https://i.guim.co.uk/img/media/480234dc8f2c7028fe6af68979e8d67d250ec1b1/437_69_2694_2157/master/2694.jpg?width=140&quality=85&auto=format&fit=max&s=17e287692f952546070f206e7ab99299"
+    },
+    {
       "title": "Israeli forces fire stun grenades at Al Jazeera crew",
       "summary": "Israeli forces fire stun grenades at Al Jazeera crew",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israeli-forces-fire-stun-grenades-at-al-jazeera-crew?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-18T13:27:16+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797600425.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Burnham says Britain can’t be a ‘museum state’ as he denies rift with king over Lords reform – UK politics live",
-      "summary": "The prime minister wants to replace the House of Lords with an indirectly elected senate of nations as part of his 10-year plan Zack Polanksi said the king made a “huge mistake” in responding to Burnhham’s plans for reform to the House of Lords. Polanski said earlier that he supported the plan but that he also wanted to see electoral reform in the Commons. To have an unelected monarch wade into this conversation in the way that he has, I think, demonstrates why we need more democracy in this country. We need to make sure that the people who speak for us are representative and are elected. I think the king’s made a huge mistake. I think it’s a massive overreach.” The Lord speaker should perhaps be a little more careful there. They’ve got some fantastic people in the House of Lords who do a great job in scrutinising and amending and finessing government legislation. Continue reading...",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
-      "source": "The Guardian",
-      "published": "2026-12-18T13:25:54+00:00",
-      "image": "https://i.guim.co.uk/img/media/480234dc8f2c7028fe6af68979e8d67d250ec1b1/437_69_2694_2157/master/2694.jpg?width=140&quality=85&auto=format&fit=max&s=17e287692f952546070f206e7ab99299"
     },
     {
       "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
