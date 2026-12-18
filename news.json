@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T08:30:51.090917+00:00",
+  "updated_at": "2026-12-18T08:45:37.616004+00:00",
   "national": [
     {
       "title": "Bea Cukai Bontang Musnahkan Rokok dan Miras Ilegal Senilai Rp 533 Juta",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Burnham proposes 400-member UK Senate and vows to consult with King Charles",
+      "summary": "PM says new upper chamber will retain ‘expertise’ of the Lords as Tory leader claims plans are ‘half-baked’ Parliament’s new upper chamber will have about 400 members, the prime minister has said, as he vowed to work with Buckingham Palace to allay King Charles’s concerns over its formation. A day after announcing his intention to take on one of the greatest constitutional changes in a generation , and the monarch’s extraordinary intervention on a political issue, Andy Burnham said his Senate of the Nations and Regions could retain many of the current House of Lords’ strengths. Continue reading...",
+      "url": "https://www.theguardian.com/politics/2026/dec/18/burnham-proposes-400-member-uk-senate-consult-king-charles-lords",
+      "source": "The Guardian",
+      "published": "2026-12-18T08:33:24+00:00",
+      "image": "https://i.guim.co.uk/img/media/7abc5163e0b46da11e7ec537d83a74954fef18a4/886_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=6ce3074186d34cdee0bcd65bbd846d5f"
+    },
+    {
       "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
       "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
       "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-18T08:22:27+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/10a2/live/6a98efa0-fa88-11f1-8d8a-73ac6882da44.jpg"
-    },
-    {
-      "title": "Victorian Liberal MP alleged to have groomed teenager sent on leave",
-      "summary": "David Kitchen takes leave after Bayswater MP identifies himself as subject of police investigation, rejecting ‘defamatory’ allegations Get our breaking news email , free app or daily news podcast The Victorian premier, Jess Wilson, has ordered one of her party’s newly elected MPs to take leave after police launched an investigation into allegations he groomed a teenager. The allegations against the Bayswater Member David Kitchen, first reported by the Herald Sun, which did not name him, relate to a complainant who was a teenager at the time and date back almost two decades. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/18/victorian-liberal-mp-grooming-allegations-teenager-police-investigation-ntwnfb",
-      "source": "The Guardian",
-      "published": "2026-12-18T08:18:30+00:00",
-      "image": "https://i.guim.co.uk/img/media/15a5b2f8d6362a73e83f0328d113827a626c1d87/6_0_2319_1856/master/2319.jpg?width=140&quality=85&auto=format&fit=max&s=984643bd61d5579a7056c249384525a3"
     },
     {
       "title": "World Arabic Language Day: The push to promote Modern Standard Arabic",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b24dfa156a0-1797578657.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
