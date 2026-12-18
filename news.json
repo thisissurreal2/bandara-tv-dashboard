@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-18T05:15:32.629794+00:00",
+  "updated_at": "2026-12-18T05:30:43.101172+00:00",
   "national": [
+    {
+      "title": "Satpam di Solo Ini Kerap Pamer Kelamin, Pakai Celana Bolong Tiap Beraksi",
+      "summary": "Polisi menangkap satpam berinisial SB (46) karena kerap melecehkan wanita dengan memamerkan kelamin di Solo, Jawa Tengah. Pelaku bahkan membuat celana khusus.",
+      "url": "https://news.detik.com/berita/d-8803479/satpam-di-solo-ini-kerap-pamer-kelamin-pakai-celana-bolong-tiap-beraksi",
+      "source": "Detik",
+      "published": "2026-12-18T05:11:56+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/17/kapolresta-solo-akbp-condro-1797493271594_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Amran Respons Viral Prajurit TNI Tolak Dikirim ke Papua",
       "summary": "Wakil Presiden Amran Sulaiman menanggapi video viral prajurit TNI menolak tugas di Papua, menekankan pentingnya keterangan resmi TNI dan pemantauan situasi.",
@@ -15,18 +23,18 @@
       "url": "https://www.antaranews.com/berita/5926871/amran-bantuan-yang-dijanjikan-untuk-masyarakat-papua-sudah-tiba",
       "source": "ANTARA",
       "published": "2026-12-18T04:58:00+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/18/IMG_EBB63A38E303-1.jpeg"
-    },
-    {
-      "title": "HP Korban Hilang, Pembunuh Pasutri Bos Toko 175 Masih Misterius",
-      "summary": "Pasangan suami istri (pasutri) tewas di dalam toko mereka di Jalan Suyudono, Bulustalan, Kota Semarang, Jawa Tengah. Pembunuh pasutri itu masih jadi misteri.",
-      "url": "https://news.detik.com/berita/d-8803373/hp-korban-hilang-pembunuh-pasutri-bos-toko-175-masih-misterius",
-      "source": "Detik",
-      "published": "2026-12-18T03:54:16+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/17/pembunuhan-di-semarang-1797499478156_169.jpeg?w=360&q=90"
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/18/Wapres-Siapkan-Laboratorium-Raksasa-Pertanian-Di-Pegunungan-Papua-181226-IES-4.jpg"
     }
   ],
   "international": [
+    {
+      "title": "Europe’s far-right movements are gaining power. Can they work together?",
+      "summary": "Far-right leaders gather in Rome but there are splits over Ukraine and EU budget.",
+      "url": "https://www.aljazeera.com/news/2026/12/18/europes-far-right-movements-are-gaining-power-can-they-work-together?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-18T05:06:11+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b192c682f02-1796811880.jpg?resize=1920%2C1440"
+    },
     {
       "title": "Women’s shelters in AfD-run German state fear for future despite funding U-turn",
       "summary": "Some centres in Saxony-Anhalt say they may have to turn away women fleeing violence before Christmas despite assurance from premier Ulrich Siegmund Women’s shelters in the east German state of Saxony-Anhalt have said their futures remain in doubt despite its far-right premier appearing to reverse a plan to freeze their funding after a torrent of criticism and a warning he would be “a danger to women” if it went ahead. Ulrich Siegmund, the new state leader for the Alternative für Deutschland (AfD), announced a budget freeze as soon as the party came to power last week. Police and schools would be exempt, but not Saxony-Anhalt’s 19 shelters for women and children fleeing violence, the party indicated. Continue reading...",
@@ -34,14 +42,6 @@
       "source": "The Guardian",
       "published": "2026-12-18T05:00:03+00:00",
       "image": "https://i.guim.co.uk/img/media/0029dc91eed1d28ed1c388a3e38d85a4cc870e48/661_0_6630_5304/master/6630.jpg?width=140&quality=85&auto=format&fit=max&s=be5e9eb0de9f551e65819eeda07d3b04"
-    },
-    {
-      "title": "Israelis block roads in violent anti-government protests",
-      "summary": "Israeli police used water cannons and stun grenades against anti-government protesters blocking roads in Jerusalem.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-18T03:53:14+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-18-at-03.46.25-1797565749.png?resize=1200%2C675"
     },
     {
       "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
