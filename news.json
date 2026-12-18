@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-18T09:01:05.248569+00:00",
+  "updated_at": "2026-12-18T09:15:32.694566+00:00",
   "national": [
     {
-      "title": "Polisi Ungkap Kronologi Kematian Bos Showroom di Rumah Enji Baskoro",
-      "summary": "Polisi mengungkap kronologi kematian pengusaha Showroom berinisial S di rumah anak mantan Kapolri Bambang Hendarso Danuri, Hendri Baskoro Hendarso alias Enji.",
-      "url": "https://www.cnnindonesia.com/nasional/20261218155113-12-1440544/polisi-ungkap-kronologi-kematian-bos-showroom-di-rumah-enji-baskoro",
+      "title": "Sidang 4 Tersangka Pembunuhan Silva Digelar 22 Desember di PN Surabaya",
+      "summary": "Persidangan empat tersangka kasus perundungan maut siswi SMAN 7 Malang, Silva Nur Intania, akan digelar di PN Surabaya pada 22 Desember.",
+      "url": "https://www.cnnindonesia.com/nasional/20261218153239-12-1440524/sidang-4-tersangka-pembunuhan-silva-digelar-22-desember-di-pn-surabaya",
       "source": "CNN Indonesia",
-      "published": "2026-12-18T08:55:22+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/18/puslabfor-olah-tkp-penembakan-di-depok-1797583993411_169.jpeg?w=360&q=90"
+      "published": "2026-12-18T09:02:12+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/12/polisi-limpahkan-4-tersangka-kasus-silva-ke-jaksa-1797042895726_169.jpeg?w=360&q=90"
     },
     {
       "title": "Bea Cukai Ungkap Penindakan Narkotika di 4 Jalur, Sita Barang Bukti 5,3 Ton",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Burnham says he will ‘work closely’ with the king over Lords reform – UK politics live",
-      "summary": "The prime minister wants to replace the House of Lords with an indirectly elected senate of nations as part of his 10-year plan Andy Burnham said he does not believe it is “justifiable” for the House of Lords to have more than 800 members, saying he wanted the new chamber to be “half the size”. Speaking to the BBC last night, he said: This is a manifesto commitment that I am implementing it, and I think the majority of people in the country would think, going into the 2030s, still with half of our national parliament unelected would be a strange thing to do given how many commitments there have been to reform the Lords. Of course, I will work closely with the palace, as I always do, and take their concerns on board. ” Continue reading...",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
+      "title": "UK immigration used child refugees’ images without consent to test AI age verification",
+      "summary": "Home Office’s biased AI technology misidentifies hundreds of minor asylum seekers as adults, rights groups say The British government used images of children without consent to test AI technology designed to verify the ages of asylum seekers, according to an official response to concerns about the “ racist bias ” in its “flawed” system. The Home Office said 2.5m images from its internal immigration IT systems were taken “from across different demographics” for the tests. Continue reading...",
+      "url": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
       "source": "The Guardian",
-      "published": "2026-12-18T08:48:05+00:00",
-      "image": "https://i.guim.co.uk/img/media/480234dc8f2c7028fe6af68979e8d67d250ec1b1/457_19_2692_2154/master/2692.jpg?width=140&quality=85&auto=format&fit=max&s=316cc2416dfbee721f6295d09c2881be"
+      "published": "2026-12-18T09:00:02+00:00",
+      "image": "https://i.guim.co.uk/img/media/39952824b3751d8fe2de000c9f6162a4e0db60ca/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=1b5e85e98436a7e71984761b9cc892a8"
     },
     {
-      "title": "Japan hikes interest rates to highest level since 1995",
-      "summary": "Bank of Japan lifts key rate to 1.5 percent amid AI boom and higher energy costs.",
-      "url": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss",
+      "title": "Philippines’ ousted VP Sara Duterte calls impeachment ‘no surprise’",
+      "summary": "Former Philippine VP Sara Duterte said her impeachment came as no surprise, and that she hadn’t lobbied senators.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/philippines-ousted-vp-sara-duterte-calls-impeachment-no?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-18T08:44:43+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26261163167466-1797576862.jpg?resize=1920%2C1440"
+      "published": "2026-12-18T08:59:27+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797584341.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/10a2/live/6a98efa0-fa88-11f1-8d8a-73ac6882da44.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
