@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-18T22:15:39.830057+00:00",
+  "updated_at": "2026-12-18T22:30:39.997895+00:00",
   "national": [
     {
-      "title": "Razia Balap Liar, Polisi Angkut Sejumlah Motor Berknalpot Brong di Bogor",
-      "summary": "Polres Bogor menggelar razia balap liar, mengamankan sepeda motor berknalpot brong. Razia dilakukan di beberapa lokasi untuk menjaga keamanan dan ketertiban.",
-      "url": "https://news.detik.com/berita/d-8804614/razia-balap-liar-polisi-angkut-sejumlah-motor-berknalpot-brong-di-bogor",
+      "title": "Daftar 10 Tersangka Makar, Terbaru Eks Sespri Listyo Sigit",
+      "summary": "Bareskrim Polri menetapkan Kombes Ferli Hidayat sebagai tersangka makar terhadap Presiden Prabowo Subianto. Ferli tersangka ke-10 dalam kasus ini.",
+      "url": "https://news.detik.com/berita/d-8804632/daftar-10-tersangka-makar-terbaru-eks-sespri-listyo-sigit",
       "source": "Detik",
-      "published": "2026-12-18T20:39:02+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/19/polres-bogor-razia-balap-liar-rizkydetik-1797626321889_169.jpeg?w=360&q=90"
+      "published": "2026-12-18T22:21:30+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/18/konferensi-mabes-polri-terkait-dugaan-kasus-makar-jumat-18122026-1797600997031_169.jpeg?w=360&q=90"
     },
     {
       "title": "Komisi I Soroti Sistem Penempatan TNI Usai Prajurit Tolak ke Papua",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "How UNESCO’s intangible heritage list became a political flashpoint",
+      "summary": "UNESCO set out to help communities pass down their traditions, but heritage listings routinely cause disputes.",
+      "url": "https://www.aljazeera.com/features/2026/12/18/how-unescos-intangible-heritage-list-became-a-political-flashpoint?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-18T22:21:51+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2596a09a135-1797625504.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "Trump’s Epstein bill veto was ‘worst thing he could have done for country, party and himself’, says critic Thomas Massie – US politics live",
       "summary": "Outgoing congressman, who co-sponsored the legislation, says Trump ‘came out looking horrible’; survivors begin applications to force release of more files Sign up for the Breaking News US email Further to my last post, the House ethics committee said it had examined bank records that showed Cory Mills making a series of deposits at ATMs, “frequently made within days of each other, and sometimes on the same day,” in increments under $10,000 – a federal threshold for mandatory bank reporting – “suggesting an intent to evade federal money laundering safeguards”. The committee added in its report that it could not determine the source of the funds. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
@@ -42,19 +50,7 @@
       "source": "BBC",
       "published": "2026-12-18T21:45:15+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg"
-    },
-    {
-      "title": "Luigi Mangione sentenced to over 35 years after health exec killing",
-      "summary": "The case has fuelled a broader debate over public anger towards the US healthcare industry.",
-      "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-18T21:38:49+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2551952f3da-1797607829.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
