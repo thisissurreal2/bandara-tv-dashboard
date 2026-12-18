@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T16:45:44.096255+00:00",
+  "updated_at": "2026-12-18T16:49:44.128667+00:00",
   "national": [
     {
       "title": "Jelang Perayaan Natal, Gereja di Bogor Mulai Disterilisasi Gegana",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Israel returns Palestinian teenagers’ bodies after months of withholding",
+      "summary": "Palestinian families in the occupied West Bank have buried two teenagers after Israel returned their bodies.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-18T16:35:11+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797611654.jpg?resize=1920%2C934&quality=80"
+    },
+    {
       "title": "Luigi Mangione arrives in court to be sentenced in killing of UnitedHealthcare CEO Brian Thompson – live",
       "summary": "Prosecutors want judge Margaret Garnett to impose a life sentence, while Mangione’s defense requested a prison term of no more than 25 years Mangione to be sentenced in Manhattan at the Manhattan courthouse Luigi Mangione is expected to wear normal attire to court rather than jail garb. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
@@ -42,19 +50,11 @@
       "source": "BBC",
       "published": "2026-12-18T16:25:48+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg"
-    },
-    {
-      "title": "Argentine lawmaker tears UK flag during Falklands debate",
-      "summary": "An Argentine opposition lawmaker and Falklands war veteran, Aldo Leiva, tore up the UK flag in parliament.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/argentine-lawmaker-tears-uk-flag-during-falklands-debate?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-18T15:38:16+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797608263.jpg?resize=1200%2C675"
     }
   ],
   "feed_warnings": [
-    "ANTARA: URLError",
-    "ANTARA: no fresh stories",
-    "ANTARA: keeping previous story"
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
   ]
 }
