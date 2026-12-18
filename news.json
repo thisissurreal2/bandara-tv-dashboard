@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T21:15:52.713483+00:00",
+  "updated_at": "2026-12-18T21:30:38.401417+00:00",
   "national": [
     {
       "title": "Razia Balap Liar, Polisi Angkut Sejumlah Motor Berknalpot Brong di Bogor",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
-      "title": "Luigi Mangione appears in Manhattan federal court for sentencing",
-      "summary": "Prosecutors ask for life sentence after Mangione pleaded guilty to fatally shooting UnitedHealthcare CEO in 2024 Luigi Mangione sentencing – live Luigi Mangione appeared in the federal courtroom in Manhattan on Friday before his sentencing in the New York City killing of Brian Thompson, CEO of the US health insurance giant UnitedHealthcare. Mangione, during the hearing, responded to emotional statements from Thompson’s family by saying: “I feel for you – my apology is real.” Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing",
+      "title": "Luigi Mangione says ‘nothing about what I did took strength’ as he awaits sentencing - live updates",
+      "summary": "Mangione faces a potential life sentence after he pleaded guilty to federal stalking charges Mangione to be sentenced in Manhattan at the Manhattan courthouse Luigi Mangione is expected to wear normal attire to court rather than jail garb. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
       "source": "The Guardian",
-      "published": "2026-12-18T21:01:20+00:00",
-      "image": "https://i.guim.co.uk/img/media/2c80591f3051809bc64597de71771e5ea13ef5e4/1458_576_4257_3405/master/4257.jpg?width=140&quality=85&auto=format&fit=max&s=24b62472c5938513d03118b05c348d20"
+      "published": "2026-12-18T21:19:15+00:00",
+      "image": "https://i.guim.co.uk/img/media/5220e0243a5486614a599af5bb1df17fa890100d/187_0_2813_2250/master/2813.jpg?width=140&quality=85&auto=format&fit=max&s=721a21b7c34d9395b2f913f374bad769"
     },
     {
-      "title": "Drones, arms exports: What’s in Japan’s new national security strategy?",
-      "summary": "On Friday, Japan approved revisions to its security strategy documents, including a sharp increase in defence spending.",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-18T20:47:45+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2563a17549-1797612449.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
-      "summary": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+      "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+      "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-18T20:23:54+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg"
+      "published": "2026-12-18T21:18:24+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc02/live/1941a3d0-1a76-11ef-80aa-699d54c46324.png"
+    },
+    {
+      "title": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
+      "summary": "Megaspeed Indonesia flagged for aiding 'users of concern', triggering restrictions on access to advanced US technology.",
+      "url": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-18T20:53:31+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b259452-1797624914.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
