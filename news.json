@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T10:30:34.146334+00:00",
+  "updated_at": "2026-12-18T10:45:36.980655+00:00",
   "national": [
     {
       "title": "Profil Enji Anak Mantan Kapolri yang Diperiksa Terkait Bos Showroom Tewas",
@@ -28,33 +28,33 @@
   ],
   "international": [
     {
-      "title": "‘Unauthorised viewing’ of body of man killed by tiger in UK wildlife park criticised by parents",
-      "summary": "Revelation at Doncaster court comes after disclosure two medics attempted to access records of William Chapman The parents of a man who died after being mauled by a tiger at a wildlife park in Yorkshire have described their “profound disappointment” after it was revealed that his body was viewed by unauthorised medical professionals. William Chapman, 24, was killed by an Amur tiger named Altai, after he climbed into an enclosure at Yorkshire Wildlife Park (YWP) on 10 October. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/18/unauthorised-viewing-body-william-chapman-killed-tiger-uk-wildlife-park",
-      "source": "The Guardian",
-      "published": "2026-12-18T10:19:26+00:00",
-      "image": "https://i.guim.co.uk/img/media/14ad9c78655c112db57c2b50ccbc1ddc2fc3298e/0_1_1681_1345/master/1681.jpg?width=140&quality=85&auto=format&fit=max&s=1c10862e73a85b1aceb4b3dec303c364"
-    },
-    {
-      "title": "UK plans to abolish 700-year-old House of Lords: What happens next?",
-      "summary": "Labour leaders, as far back as the early 1900s, have sought to eliminate the unelected House of Lords.",
-      "url": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-18T10:10:17+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-17T141749Z_1582957956_RC2AYGABNQ57_RTRMADP_3_BRITAIN-POLITICS-BURNHAM-PARLIAMENT-1797580928.jpg?resize=1920%2C1440"
-    },
-    {
       "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
       "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
       "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-18T09:47:36+00:00",
+      "published": "2026-12-18T10:44:25+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg"
+    },
+    {
+      "title": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
+      "summary": "A surge in tanker strikes and a US aircraft carrier kept at sea raise questions over how long the US can last.",
+      "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-18T10:35:35+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b24b369263c-1797567337.jpg?resize=1920%2C1440"
+    },
+    {
+      "title": "Ukraine launches fresh strike on Kerch bridge linking annexed Crimea to Russia",
+      "summary": "Train traffic on railway section of the bridge suspended as Russian transport ministry describes ‘overnight attack’ Ukrainian drones on Friday attacked the bridge linking the annexed Crimean peninsula to Russia, Moscow said, after similar strikes last month caused severe damage and halted road traffic. The multibillion-dollar 19km (12 mile) bridge is seen as a symbol of Vladimir Putin’s rule over the region which was seized from Ukraine in 2014. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+      "source": "The Guardian",
+      "published": "2026-12-18T10:34:15+00:00",
+      "image": "https://i.guim.co.uk/img/media/837ac8ca3a27a45dee26d320ecf97615c59c9b6d/296_0_2950_2361/master/2950.jpg?width=140&quality=85&auto=format&fit=max&s=c841e372e80c16f63e6b1202ac1e60b1"
     }
   ],
   "feed_warnings": [
-    "ANTARA: HTTPError",
-    "ANTARA: no fresh stories",
-    "ANTARA: keeping previous story"
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
   ]
 }
