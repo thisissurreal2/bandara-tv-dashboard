@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-18T17:45:49.862932+00:00",
+  "updated_at": "2026-12-18T18:00:46.164226+00:00",
   "national": [
+    {
+      "title": "Andy Royan borong tiga emas dan tiga perak di Track Asia Cup II",
+      "summary": "Pebalap sepeda Indonesia Muhammad Andy Royan meraih enam medali dengan rincian tiga emas dan tiga perak pada Track Asia ...",
+      "url": "https://www.antaranews.com/berita/5928326/andy-royan-borong-tiga-emas-dan-tiga-perak-di-track-asia-cup-ii",
+      "source": "ANTARA",
+      "published": "2026-12-18T17:40:10+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/05/02/medali-emas-indonesia-track-cup-i-2026-2782389.jpg"
+    },
     {
       "title": "Kapolri Perkuat Pencegahan Karhutla, Target Zero Kebakaran pada 2027",
       "summary": "Kapolri Jenderal Suyudi Ario Seto memperkuat pencegahan karhutla menjelang 2027. Kerja sama lintas sektor diharapkan capai target zero karhutla.",
@@ -16,17 +24,17 @@
       "source": "Detik",
       "published": "2026-12-18T17:26:42+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/19/mendagri-tito-karnavian-saat-meninjau-sabo-dam-batang-malana-di-nagari-sungai-jambu-kecamatan-pariangan-kabupaten-tanah-datar--1797614782677_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Menko Airlangga: RI amankan batas atas tarif tambahan AS 18 persen",
-      "summary": "Menteri Koordinator Bidang Perekonomian Airlangga Hartarto mengatakan, Indonesia berhasil mengamankan batas atas tarif ...",
-      "url": "https://www.antaranews.com/berita/5928317/menko-airlangga-ri-amankan-batas-atas-tarif-tambahan-as-18-persen",
-      "source": "ANTARA",
-      "published": "2026-12-18T16:45:45+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/18/WhatsApp-Image-2026-12-18-at-23.36.14.jpeg"
     }
   ],
   "international": [
+    {
+      "title": "Trump says he has ‘nothing to hide’ as Congress overrides veto on release of Epstein files – US politics live",
+      "summary": "Survivors have begun applications to force the Department of Justice to release more files related to the disgraced financier and sex offender Sign up for the Breaking News US email Further to my last post, the House ethics committee said it had examined bank records that showed Cory Mills making a series of deposits at ATMs, “frequently made within days of each other, and sometimes on the same day,” in increments under $10,000 – a federal threshold for mandatory bank reporting – “suggesting an intent to evade federal money laundering safeguards”. The committee added in its report that it could not determine the source of the funds. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
+      "source": "The Guardian",
+      "published": "2026-12-18T17:49:40+00:00",
+      "image": "https://i.guim.co.uk/img/media/1888c5a399397bd2352bbb6067fd0f435896f69e/266_0_2663_2131/master/2663.jpg?width=140&quality=85&auto=format&fit=max&s=43e82913c0630a67eddd36595e76f4cb"
+    },
     {
       "title": "Jerusalem Daily: Gaza baby dies from extreme cold",
       "summary": "A 33-day-old Palestinian baby dies from extreme cold in Gaza.",
@@ -34,14 +42,6 @@
       "source": "Al Jazeera",
       "published": "2026-12-18T17:38:45+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797615503.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Indiana appeals court overturns 130-year sentence of man in teen murder case",
-      "summary": "Court overturns murder conviction and orders a new trial for Richard Allen who was accused of killing two teen girls An appeals court in Indiana on Friday overturned the murder conviction and ordered a new trial for a man in an infamous case in the state who was sentenced two years ago to 130 years in prison for killing two teenage girls. The Indiana court of appeals issued a majority ruling from the three-judge bench concluding that Richard Allen did not receive a fair trial. The court found that his confessions were improperly admitted in the case and also that vital defense evidence was excluded. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/indiana-richard-allen-overturn-murder-conviction",
-      "source": "The Guardian",
-      "published": "2026-12-18T17:34:43+00:00",
-      "image": "https://i.guim.co.uk/img/media/063d3f88700fdd0d429172233302ce3afecf3efe/320_162_1459_1167/master/1459.jpg?width=140&quality=85&auto=format&fit=max&s=0973c2514b0ef0b47f5e3dbb81786ba2"
     },
     {
       "title": "We have never seen this many cyber-attacks. This is why they're happening",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
