@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-18T06:30:41.011958+00:00",
+  "updated_at": "2026-12-18T06:45:32.529432+00:00",
   "national": [
+    {
+      "title": "Kronologi Prajurit Tolak Tugas Penempatan Papua, Ini Penjelasan TNI AD",
+      "summary": "Rekaman viral prajurit TNI AD protes penempatan di Papua. TNI menyebut aksi tersebut sebagai spontanitas dan menegaskan pentingnya tugas pengabdian.",
+      "url": "https://www.cnnindonesia.com/nasional/20261218131703-20-1440446/kronologi-prajurit-tolak-tugas-penempatan-papua-ini-penjelasan-tni-ad",
+      "source": "CNN Indonesia",
+      "published": "2026-12-18T06:40:07+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2024/10/18/tni-terjunkan-100-ribu-prajurit-amankan-pelantikan-presiden-2_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Ibu Ingin Sidang Digelar Terbuka di Malang: Keadilan Buat Silva",
       "summary": "Orang tua Silva (17), siswi SMA Negeri 7 Malang, meminta sidang kasus pembunuhan anaknya digelar di Kota Malang. Dia berharap sidang digelar terbuka.",
@@ -16,24 +24,16 @@
       "source": "ANTARA",
       "published": "2026-12-18T06:17:33+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/18/IMG_5834.jpeg"
-    },
-    {
-      "title": "Perempuan di Tangerang Diduga Jadi Korban Penyiraman Air Keras",
-      "summary": "Seorang perempuan di Kota Tangerang diduga menjadi korban penyiraman air keras. Terduga pelaku disebut merupakan mantan kekasih korban.",
-      "url": "https://www.cnnindonesia.com/nasional/20261218130400-12-1440435/perempuan-di-tangerang-diduga-jadi-korban-penyiraman-air-keras",
-      "source": "CNN Indonesia",
-      "published": "2026-12-18T06:15:58+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2022/09/07/ilustrasi-pelaku-kejahatan_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
     {
-      "title": "FIFA confirms Netflix wins US broadcasting rights for 2030, 2034 World Cups",
-      "summary": "Netflix wins US rights for the next two editions of the men's World Cup after a bidding war with broadcaster Fox.",
-      "url": "https://www.aljazeera.com/sports/2026/12/18/fifa-world-cup-2030-2034-netflix-broadcasting-rights-united-states-fox?traffic_source=rss",
+      "title": "Everton crush Fleetwood Town’s League Cup dream to reach semifinals",
+      "summary": "Everton will face Man City in the last four as they seek to end a trophy drought stretching back more than 30 years.",
+      "url": "https://www.aljazeera.com/sports/2026/12/18/everton-league-cup-fleetwood-town-semifinals-barry-tarkowski?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-18T06:07:13+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-25T190543Z_154700131_MT1USATODAY30447159_RTRMADP_3_NFL-GREEN-BAY-PACKERS-AT-LOS-ANGELES-RAMS-1797019889.jpg?resize=1920%2C1440"
+      "published": "2026-12-18T06:21:35+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2310410650-1797573235.jpg?resize=1920%2C1440"
     },
     {
       "title": "Plenty to cheer for climate in 10-year plan but key questions left unanswered",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
