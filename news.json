@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-18T19:15:54.392335+00:00",
+  "updated_at": "2026-12-18T19:30:42.615612+00:00",
   "national": [
+    {
+      "title": "Gempa M 7,2 Guncang Hokkaido, Jepang Keluarkan Peringatan Megaquake",
+      "summary": "Gempa magnitudo 7,2 mengguncang lepas pantai Hokkaido, Jepang. Badan Meteorologi Jepang mengeluarkan peringatan potensi megaquake.",
+      "url": "https://news.detik.com/internasional/d-8804610/gempa-m-7-2-guncang-hokkaido-jepang-keluarkan-peringatan-megaquake",
+      "source": "Detik",
+      "published": "2026-12-18T19:23:05+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/06/08/ilustrasi-gempa-1780909642348_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Wali Kota Larang Perayaan Tahun Baru di Pantai Losari Makassar",
       "summary": "Wali Kota Makassar, Munafri Arifuddin, larang perayaan Tahun Baru di Pantai Losari untuk menjaga ketenangan masyarakat dan pasien rumah sakit.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-18T19:00:24+00:00",
       "image": "https://akcdn.detik.net.id/visual/2015/01/01/3b6c5c9d-9be6-4b37-bbd5-270a1a5817ea_169.jpg?w=360&q=90"
-    },
-    {
-      "title": "Tersambar Petir Saat Main Bola, Bocah di Banyumas Alami Penurunan Kesadaran",
-      "summary": "Pelajar SMP di Banyumas, Haldist Reven Pratikno (13), tersambar petir saat bermain sepak bola. Ia kini dirawat di rumah sakit akibat penurunan kesadaran.",
-      "url": "https://news.detik.com/berita/d-8804605/tersambar-petir-saat-main-bola-bocah-di-banyumas-alami-penurunan-kesadaran",
-      "source": "Detik",
-      "published": "2026-12-18T18:22:56+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/18/rekaman-cctv-sesaat-sebelum-remaja-di-lapangan-krido-sariro-desa-klapagading-kulon-kecamatan-wangon-kabupaten-banyumas-tersamb-1797602921328_169.jpeg?w=360&q=90"
     },
     {
       "title": "Andy Royan borong tiga emas dan tiga perak di Track Asia Cup II",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Luigi Mangione sentencing updates: Brian Thompson’s family gives emotional impact statements - live",
+      "summary": "Mangione faces a potential life sentence after he pleaded guilty to federal stalking charges Mangione to be sentenced in Manhattan at the Manhattan courthouse Luigi Mangione is expected to wear normal attire to court rather than jail garb. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
+      "source": "The Guardian",
+      "published": "2026-12-18T19:19:41+00:00",
+      "image": "https://i.guim.co.uk/img/media/7df582b882ca12ff992d390e68810bede4b6591f/333_0_3180_2544/master/3180.jpg?width=140&quality=85&auto=format&fit=max&s=6357bd20d7d83992b2f11b4fdc867643"
+    },
+    {
       "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
       "summary": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
       "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-18T19:09:26+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b91/live/e2ad5c60-fb00-11f1-ab45-c5c33df3b5a5.jpg"
-    },
-    {
-      "title": "Luigi Mangione sentencing updates: Brian Thompson’s family gives emotional impact statements - live",
-      "summary": "Mangione faces a potential life sentence after he pleaded guilty to federal stalking charges Mangione to be sentenced in Manhattan at the Manhattan courthouse Luigi Mangione is expected to wear normal attire to court rather than jail garb. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
-      "source": "The Guardian",
-      "published": "2026-12-18T19:04:52+00:00",
-      "image": "https://i.guim.co.uk/img/media/7df582b882ca12ff992d390e68810bede4b6591f/333_0_3180_2544/master/3180.jpg?width=140&quality=85&auto=format&fit=max&s=6357bd20d7d83992b2f11b4fdc867643"
     },
     {
       "title": "Mauritius agrees ‘roadmap’ with UK over Chagos islands: PM",
