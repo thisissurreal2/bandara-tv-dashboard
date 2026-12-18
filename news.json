@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-18T01:00:50.479334+00:00",
+  "updated_at": "2026-12-18T01:15:29.965286+00:00",
   "national": [
+    {
+      "title": "Kapolri Bidik Kejahatan Keuangan hingga Pengabaian Hak Pekerja",
+      "summary": "Bareskrim Polri menandatangani 12 perjanjian kerja sama dengan 10 mitra untuk penanganan kejahatan keuangan, perlindungan hak pekerja, dan narkotika.",
+      "url": "https://www.cnnindonesia.com/nasional/20261218072105-12-1440275/kapolri-bidik-kejahatan-keuangan-hingga-pengabaian-hak-pekerja",
+      "source": "CNN Indonesia",
+      "published": "2026-12-18T01:00:54+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/14/rakor-lintas-sektoral-kesiapan-pelayanan-nataru-1797251502365_169.jpeg?w=360&q=90"
+    },
     {
       "title": "200 Orang Makan Daging Kuda Nil Terinfeksi Antraks di Kenya, 5 Tewas",
       "summary": "Sebanyak 200 orang di Kenya mengonsumsi daging kuda nil terinfeksi antraks. Akibatnya, 5 orang meninggal, termasuk seorang anak. Ratusan lainnya terpapar.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-18T00:50:13+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/20/sedih-kuda-nil-ikonik-fiona-mati-gegara-telan-topi-pengunjung-1795161083895_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Wapres Amran Kembali Rapat Bahas soal Papua, Tito Hadir",
-      "summary": "Wakil Presiden Andi Amran Sulaiman memimpin rapat terkait masalah Papua, membahas anggaran Rp796 miliar untuk perbaikan fasilitas pasca-kerusuhan.",
-      "url": "https://www.cnnindonesia.com/nasional/20261218073535-32-1440279/wapres-amran-kembali-rapat-bahas-soal-papua-tito-hadir",
-      "source": "CNN Indonesia",
-      "published": "2026-12-18T00:44:54+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/12/keterangan-pers-wakil-presiden-andi-amran-sulaiman-1797051489978_169.jpeg?w=360&q=90"
     },
     {
       "title": "BMKG: Mayoritas kota besar hujan ringan-lebat disertai petir, Jumat",
@@ -27,6 +27,14 @@
     }
   ],
   "international": [
+    {
+      "title": "Republicans defy Trump and override veto to release Epstein files",
+      "summary": "Republican lawmakers have joined Democrats to override Trump's veto of a law forcing the release of more Epstein files.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-18T01:01:40+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-18-at-00.49.40-1797555407.png?resize=1200%2C675"
+    },
     {
       "title": "US to ban Chinese car sales until at least 2042 if Trump signs bill into law",
       "summary": "Congress on Thursday gave final approval to a bill banning vehicles from China, Russia, Iran and North Korea for at least 15 years The US House overwhelmingly passed legislation ⁠Thursday that would ban Chinese cars until at least 2042 over national security and job concerns, sending the most significant ⁠US auto legislation ⁠in decades ​to President Donald Trump. The bill would ban the import, manufacture and sale of vehicles and certain automotive software and hardware linked to China, Russia, Iran or North Korea. Continue reading...",
@@ -42,15 +50,11 @@
       "source": "BBC",
       "published": "2026-12-18T00:42:48+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg"
-    },
-    {
-      "title": "Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds",
-      "summary": "The US House Ethics Committee has accused the outgoing Republican lawmaker of violating campaign finance law.",
-      "url": "https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-18T00:21:30+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b246083-1797546115.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
