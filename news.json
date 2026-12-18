@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-18T11:00:47.163812+00:00",
+  "updated_at": "2026-12-18T11:10:14.337385+00:00",
   "national": [
     {
-      "title": "Kementerian PU Tangani Longsor Jalan dan Lereng Rel di Sukabumi",
-      "summary": "Menteri Dody menyatakan Kementerian PU bersiap siaga menangani banjir dan longsor pada musim hujan akhir tahun ini.",
-      "url": "https://www.cnnindonesia.com/nasional/20261218172156-25-1440606/kementerian-pu-tangani-longsor-jalan-dan-lereng-rel-di-sukabumi",
+      "title": "Arif Kurniawan Ditetapkan Jadi Tersangka Kasus Korupsi Nikel",
+      "summary": "Kejaksaan Agung (Kejagung) menetapkan tiga tersangka baru kasus dugaan korupsi dan TPPU tata kelola nikel di Sulawesi Tenggara (Sultra) periode 2013-2025.",
+      "url": "https://www.cnnindonesia.com/nasional/20261218180055-12-1440630/arif-kurniawan-ditetapkan-jadi-tersangka-kasus-korupsi-nikel",
       "source": "CNN Indonesia",
-      "published": "2026-12-18T10:52:51+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/18/kementerian-pu-1797589691344_169.jpeg?w=360&q=90"
+      "published": "2026-12-18T11:07:16+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/18/arif-kurniawan-hingga-korporasi-jadi-tersangka-baru-kasus-korupsi-dan-tppu-nikel-1797591909000_169.jpeg?w=360&q=90"
     },
     {
       "title": "Mencuat Wacana Jumlah Anggota DPR Jadi 662 Kursi, KPU Bilang Begini",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it",
+      "summary": "Kennedy’s testimony about his 2019 trip is under investigation in the Senate. An examination of exclusively obtained records reveals the untold story of why he went there Robert F Kennedy Jr flew to Samoa in 2019 as part of an apparent effort to conduct questionable research about vaccines, according to a review of exclusive records of the trip, publicly available information and interviews with scientists who read the documents at the Guardian’s request. What Kennedy – then a leader of an anti-vaccine advocacy group – proposed doing there would not have helped the Samoan people, the scientists said. Instead, some of them told the Guardian, they believe he took advantage of a vaccination crisis to try to manufacture scientific-seeming evidence to support a false narrative: that vaccines are not very safe. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-samoa-measles",
+      "source": "The Guardian",
+      "published": "2026-12-18T11:00:06+00:00",
+      "image": "https://i.guim.co.uk/img/media/84f30d4adbcfa41fee44763d0d67e0ec9cf30c1b/320_0_2678_2143/master/2678.jpg?width=140&quality=85&auto=format&fit=max&s=47af7a24c369f5a67c6540e1e041bfa5"
+    },
+    {
       "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
       "summary": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
       "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-18T10:55:10+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg"
-    },
-    {
-      "title": "Burnham says he will ‘work closely’ with the king over Lords reform – UK politics live",
-      "summary": "The prime minister wants to replace the House of Lords with an indirectly elected senate of nations as part of his 10-year plan Zack Polanksi said the king made a “huge mistake” in responding to Burnhham’s plans for reform to the House of Lords. Polanski said earlier that he supported the plan but that he also wanted to see electoral reform in the Commons. To have an unelected monarch wade into this conversation in the way that he has, I think, demonstrates why we need more democracy in this country. We need to make sure that the people who speak for us are representative and are elected. I think the king’s made a huge mistake. I think it’s a massive overreach.” The Lord speaker should perhaps be a little more careful there. They’ve got some fantastic people in the House of Lords who do a great job in scrutinising and amending and finessing government legislation. Continue reading...",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
-      "source": "The Guardian",
-      "published": "2026-12-18T10:45:41+00:00",
-      "image": "https://i.guim.co.uk/img/media/480234dc8f2c7028fe6af68979e8d67d250ec1b1/437_69_2694_2157/master/2694.jpg?width=140&quality=85&auto=format&fit=max&s=17e287692f952546070f206e7ab99299"
     },
     {
       "title": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b24b369263c-1797567337.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
