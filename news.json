@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T21:30:38.401417+00:00",
+  "updated_at": "2026-12-18T21:45:35.960527+00:00",
   "national": [
     {
       "title": "Razia Balap Liar, Polisi Angkut Sejumlah Motor Berknalpot Brong di Bogor",
@@ -28,33 +28,29 @@
   ],
   "international": [
     {
-      "title": "Luigi Mangione says ‘nothing about what I did took strength’ as he awaits sentencing - live updates",
-      "summary": "Mangione faces a potential life sentence after he pleaded guilty to federal stalking charges Mangione to be sentenced in Manhattan at the Manhattan courthouse Luigi Mangione is expected to wear normal attire to court rather than jail garb. Continue reading...",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-18T21:45:15+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg"
+    },
+    {
+      "title": "Luigi Mangione sentenced to more than 35 years in prison – live updates",
+      "summary": "Mangione had faced a potential life sentence for stalking UnitedHealthcare CEO Brian Thompson Mangione to be sentenced in Manhattan at the Manhattan courthouse Luigi Mangione is expected to wear normal attire to court rather than jail garb. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
       "source": "The Guardian",
-      "published": "2026-12-18T21:19:15+00:00",
+      "published": "2026-12-18T21:34:21+00:00",
       "image": "https://i.guim.co.uk/img/media/5220e0243a5486614a599af5bb1df17fa890100d/187_0_2813_2250/master/2813.jpg?width=140&quality=85&auto=format&fit=max&s=721a21b7c34d9395b2f913f374bad769"
     },
     {
-      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-      "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
-      "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-18T21:18:24+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc02/live/1941a3d0-1a76-11ef-80aa-699d54c46324.png"
-    },
-    {
-      "title": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
-      "summary": "Megaspeed Indonesia flagged for aiding 'users of concern', triggering restrictions on access to advanced US technology.",
-      "url": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss",
+      "title": "‘We are one’: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang",
+      "summary": "Liang’s family and New York officials, including Mamdani, honoured the chef who died after a subway attack in November.",
+      "url": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-18T20:53:31+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b259452-1797624914.jpg?resize=1920%2C1440"
+      "published": "2026-12-18T21:29:35+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26352637159990-1797624206.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
