@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-18T05:30:43.101172+00:00",
+  "updated_at": "2026-12-18T05:45:40.969895+00:00",
   "national": [
+    {
+      "title": "Ahmad Muzani: Usul Wapres Dipilih MPR Harus Lewat Amendemen",
+      "summary": "Ketua MPR Ahmad Muzani menanggapi usulan Jimly Asshiddiqie agar wakil presiden dipilih oleh MPR. Usulan ini memerlukan amendemen UUD 1945.",
+      "url": "https://www.cnnindonesia.com/nasional/20261218113142-32-1440394/ahmad-muzani-usul-wapres-dipilih-mpr-harus-lewat-amendemen",
+      "source": "CNN Indonesia",
+      "published": "2026-12-18T05:32:42+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/17/sudaryono-disebut-berpeluang-gantikan-amran-ini-respons-muzani-1797506812675_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Satpam di Solo Ini Kerap Pamer Kelamin, Pakai Celana Bolong Tiap Beraksi",
       "summary": "Polisi menangkap satpam berinisial SB (46) karena kerap melecehkan wanita dengan memamerkan kelamin di Solo, Jawa Tengah. Pelaku bahkan membuat celana khusus.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-18T05:11:56+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/17/kapolresta-solo-akbp-condro-1797493271594_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Amran Respons Viral Prajurit TNI Tolak Dikirim ke Papua",
-      "summary": "Wakil Presiden Amran Sulaiman menanggapi video viral prajurit TNI menolak tugas di Papua, menekankan pentingnya keterangan resmi TNI dan pemantauan situasi.",
-      "url": "https://www.cnnindonesia.com/nasional/20261218112432-20-1440392/amran-respons-viral-prajurit-tni-tolak-dikirim-ke-papua",
-      "source": "CNN Indonesia",
-      "published": "2026-12-18T05:03:33+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/14/wapres-amran-kunjungi-wamena-pastikan-percepatan-pemulihan-dan-kesejahteraan-rakyat-1797235513286_169.jpeg?w=360&q=90"
     },
     {
       "title": "Amran: Bantuan yang dijanjikan untuk masyarakat Papua sudah tiba",
@@ -27,6 +27,14 @@
     }
   ],
   "international": [
+    {
+      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+      "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-18T05:44:39+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg"
+    },
     {
       "title": "Europe’s far-right movements are gaining power. Can they work together?",
       "summary": "Far-right leaders gather in Rome but there are splits over Ukraine and EU budget.",
@@ -42,15 +50,11 @@
       "source": "The Guardian",
       "published": "2026-12-18T05:00:03+00:00",
       "image": "https://i.guim.co.uk/img/media/0029dc91eed1d28ed1c388a3e38d85a4cc870e48/661_0_6630_5304/master/6630.jpg?width=140&quality=85&auto=format&fit=max&s=be5e9eb0de9f551e65819eeda07d3b04"
-    },
-    {
-      "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
-      "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
-      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-18T02:38:57+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
