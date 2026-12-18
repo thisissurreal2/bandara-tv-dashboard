@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T04:00:50.324141+00:00",
+  "updated_at": "2026-12-18T04:15:34.151743+00:00",
   "national": [
     {
       "title": "HP Korban Hilang, Pembunuh Pasutri Bos Toko 175 Masih Misterius",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Cuba strengthens defences as US military pressure mounts",
-      "summary": "Havana says it has updated plans for possible air strikes as Cuban lawmakers warn against US military intervention.",
-      "url": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-18T03:46:28+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20260128__94992CT__v2__HighRes__TopshotCubaPoliticsAnniversaryMarti-1796631200.jpg?resize=1920%2C1440"
+      "title": "Coles urges Christmas grocery shopping be done by Monday amid fears over already stretched supply lines",
+      "summary": "Supermarket says ‘Christmas shopping experience may look different’ after Woolworths hack, as NAB says online banking issue unrelated to cyber-attacks on Australian businesses Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Coles has urged customers to get their Christmas grocery shopping done this weekend, as supply lines are stretched even further while Woolworths struggles to recover from cyber-attacks . About 30% more milk, bread and fresh produce was being pushed into Coles stores ahead of the pre-Christmas weekend, which the company said was traditionally one of the busiest shopping weekends of the year. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/18/coles-urges-christmas-grocery-shopping-by-monday-stretched-supply-lines-woolworths-cyber-attacks",
+      "source": "The Guardian",
+      "published": "2026-12-18T04:02:24+00:00",
+      "image": "https://i.guim.co.uk/img/media/9aea6a679b71b5891eef22b9c7ad606b44c22042/418_0_4164_3333/master/4164.jpg?width=140&quality=85&auto=format&fit=max&s=3b78c422d2b2e9ae365dd37939fae1ef"
     },
     {
-      "title": "US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan",
-      "summary": "Chinese foreign ministry claimed Trump told Xi the US ‘does not support the views and actions’ of Taiwan’s leader The US has described China’s description of a conversation between Xi Jinping and Donald Trump as “inaccurate” in comments that are likely to irritate Beijing. After a dinner between the US and Chinese presidents in Miami on Tuesday, China’s ministry of foreign affairs described Trump as saying: “The United States does not support the views and actions of the leader of the Taiwan region.” Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate",
-      "source": "The Guardian",
-      "published": "2026-12-18T03:33:59+00:00",
-      "image": "https://i.guim.co.uk/img/media/86680c4249b667ca7b33d93262604760372b43a8/229_0_1554_1244/master/1554.jpg?width=140&quality=85&auto=format&fit=max&s=dbf6fcda120e5efa9d29d861f5c8b106"
+      "title": "Israelis block roads in violent anti-government protests",
+      "summary": "Israeli police used water cannons and stun grenades against anti-government protesters blocking roads in Jerusalem.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-18T03:53:14+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-18-at-03.46.25-1797565749.png?resize=1200%2C675"
     },
     {
       "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
