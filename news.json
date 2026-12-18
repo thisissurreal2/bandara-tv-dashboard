@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-18T01:30:38.552808+00:00",
+  "updated_at": "2026-12-18T01:45:36.170490+00:00",
   "national": [
+    {
+      "title": "Poin Penting UU Tata Cara Pelaksanaan Pidana Mati",
+      "summary": "DPR bersama pemerintah resmi mengesahkan RUU tentang Tata Cara Pelaksanaan Pidana Mati menjadi Undang-undang. Berikut sejumlah poin pentingnya.",
+      "url": "https://www.cnnindonesia.com/nasional/20261218072830-12-1440277/poin-penting-uu-tata-cara-pelaksanaan-pidana-mati",
+      "source": "CNN Indonesia",
+      "published": "2026-12-18T01:43:26+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/19/dpr-setujui-ruu-perampasan-aset-menjadi-undang-undang-1795070083598_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Wapres minta pembangunan Papua sesuai kebutuhan masyarakat lokal",
+      "summary": "Wakil Presiden (Wapres) Andi Amran Sulaiman meminta pembangunan di Papua dilakukan dengan memperhatikan kebutuhan ...",
+      "url": "https://www.antaranews.com/berita/5926664/wapres-minta-pembangunan-papua-sesuai-kebutuhan-masyarakat-lokal",
+      "source": "ANTARA",
+      "published": "2026-12-18T01:31:13+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/18/IMG_5798.jpeg"
+    },
     {
       "title": "TP PKK & PAM JAYA Tuntaskan Distribusi 5.000 Toren Gratis ke Warga Jakarta",
       "summary": "TP PKK DKI Jakarta dan Daya Wanita PAM JAYA distribusikan 5.000 toren air gratis untuk masyarakat. Program ini mendukung ketersediaan air bersih di Jakarta.",
@@ -8,32 +24,16 @@
       "source": "Detik",
       "published": "2026-12-18T01:28:36+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/18/pam-jaya-1797557193753_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Polri Bantah Pandji Materi Komika Disetor ke Polisi Sebelum Tampil",
-      "summary": "Polri membantah kewajiban komika menyerahkan materi stand up untuk izin acara. Penjelasan terkait Perpol Nomor 7 Tahun 2023 disampaikan oleh Brigjen Trunoyudo.",
-      "url": "https://www.cnnindonesia.com/nasional/20261218074801-12-1440281/polri-bantah-pandji-materi-komika-disetor-ke-polisi-sebelum-tampil",
-      "source": "CNN Indonesia",
-      "published": "2026-12-18T01:20:07+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/11/30/sidang-etik-digelar-tanpa-kehadiran-lsp-1796034747216_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "BMKG: Mayoritas kota besar hujan ringan-lebat disertai petir, Jumat",
-      "summary": "Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) mengeluarkan peringatan dini berupa potensi hujan ringan, sedang ...",
-      "url": "https://www.antaranews.com/berita/5926607/bmkg-mayoritas-kota-besar-hujan-ringan-lebat-disertai-petir-jumat",
-      "source": "ANTARA",
-      "published": "2026-12-17T23:58:24+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/17/IMG-20261120-WA0017.jpg"
     }
   ],
   "international": [
     {
-      "title": "Venezuela’s Maduro seeks dismissal of US charges, citing sovereign immunity",
-      "summary": "The judge has yet to rule on immunity claims by Maduro and his wife, who face drug trafficking and torture charges.",
-      "url": "https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity?traffic_source=rss",
+      "title": "Canada suggests Iran link to Toronto shootings, offers few details",
+      "summary": "Spy chief says attacks bear ‘hallmarks of Iranian tradecraft’ but stops short of directly blaming Tehran.",
+      "url": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-18T01:20:38+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/03/WIDE-THUMB-Maduro-in-court-1774573579.jpg?resize=1920%2C1440"
+      "published": "2026-12-18T01:28:51+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/06/AFP__20260310__A2P94U8__v1__HighRes__ShotsFiredAtUsConsulateInToronto-1781193640.jpg?resize=1920%2C1440"
     },
     {
       "title": "Flawed processes led to firearms licence being granted to Bondi beach shooter, royal commission finds",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
