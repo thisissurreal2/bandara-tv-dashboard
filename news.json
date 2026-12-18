@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-18T20:15:35.331102+00:00",
+  "updated_at": "2026-12-18T20:30:40.251731+00:00",
   "national": [
     {
-      "title": "Perludem Kritik Rumus Penambahan Anggota DPR Jadi 662 Kursi",
-      "summary": "Perludem kritik rumus penambahan kursi DPR menjadi 662. Perludem menilai rumus tersebut tidak menyelesaikan ketimpangan representasi.",
-      "url": "https://www.cnnindonesia.com/nasional/20261218162757-32-1440568/perludem-kritik-rumus-penambahan-anggota-dpr-jadi-662-kursi",
+      "title": "Komisi I Soroti Sistem Penempatan TNI Usai Prajurit Tolak ke Papua",
+      "summary": "Wakil Ketua Komisi I DPR, Dave Laksono, minta TNI evaluasi sistem pembinaan setelah viral prajurit menolak tugas ke Papua.",
+      "url": "https://www.cnnindonesia.com/nasional/20261218164153-32-1440582/komisi-i-soroti-sistem-penempatan-tni-usai-prajurit-tolak-ke-papua",
       "source": "CNN Indonesia",
-      "published": "2026-12-18T19:30:07+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2024/08/22/sidang-paripurna-dpr-bahas-ruu-pilkada-ditunda-6_169.jpeg?w=360&q=90"
+      "published": "2026-12-18T20:30:32+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/09/08/pacu-adrenalin-menembak-lorong-jadi-latihan-menantang-di-super-garuda-shield-2026-1788823820722_169.jpeg?w=360&q=90"
     },
     {
       "title": "Gempa M 7,2 Guncang Hokkaido, Jepang Keluarkan Peringatan Megaquake",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
+      "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+      "summary": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-18T20:23:54+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg"
+    },
+    {
       "title": "Luigi Mangione sentencing updates: Brian Thompson’s family gives emotional impact statements - live",
       "summary": "Mangione faces a potential life sentence after he pleaded guilty to federal stalking charges Mangione to be sentenced in Manhattan at the Manhattan courthouse Luigi Mangione is expected to wear normal attire to court rather than jail garb. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
       "source": "The Guardian",
-      "published": "2026-12-18T20:00:49+00:00",
+      "published": "2026-12-18T20:19:07+00:00",
       "image": "https://i.guim.co.uk/img/media/7df582b882ca12ff992d390e68810bede4b6591f/333_0_3180_2544/master/3180.jpg?width=140&quality=85&auto=format&fit=max&s=6357bd20d7d83992b2f11b4fdc867643"
     },
     {
-      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-      "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-18T19:57:35+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ddbe/live/feea8d00-fb17-11f1-ba4c-1bc97b323afe.jpg"
-    },
-    {
-      "title": "Serbia raises death toll from arms factory explosions to 16 people",
-      "summary": "Searches continue as European experts assess whether evacuated residents can safely return home.",
-      "url": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people?traffic_source=rss",
+      "title": "How tricky will it be to scrap the House of Lords?",
+      "summary": "UK PM Andy Burnham's surprise announcement raises rare royal reaction to political question.",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/18/how-tricky-will-it-be-to-scrap-the-house-of-lords?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-18T19:47:42+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-18T174240Z_1413529956_RC2L7PABI46G_RTRMADP_3_SERBIA-BLAST-1797616088.jpg?resize=1920%2C1440"
+      "published": "2026-12-18T20:08:53+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b24f65c0abd-1797584476.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
