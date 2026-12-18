@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-18T09:45:33.257614+00:00",
+  "updated_at": "2026-12-18T10:01:04.287993+00:00",
   "national": [
+    {
+      "title": "Tito Apresiasi Gotong Royong Kementerian PU-TNI/Polri Pulihkan Tanah Datar",
+      "summary": "Kasatgas PRR Tito Karnavian apresiasi sinergi TNI, Polri, dan kementerian dalam pemulihan infrastruktur Tanah Datar pascabencana.",
+      "url": "https://news.detik.com/berita/d-8804051/tito-apresiasi-gotong-royong-kementerian-pu-tni-polri-pulihkan-tanah-datar",
+      "source": "Detik",
+      "published": "2026-12-18T09:50:20+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/18/kemendagri-1797585937789_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Kasus Bos Showroom Tewas di Rumah Enji Depok Dilimpahkan ke Polda",
       "summary": "Kasus pengusaha showroom mobil SS tewas di Depok kini ditangani Polda Metro. Semula kasus itu ditangani Polrestro Depok, dan disebut aksi akhiri hidup sendiri.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-18T09:43:41+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/18/puslabfor-olah-tkp-penembakan-di-depok-1797584754122_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Bea Cukai Ungkap Penindakan Narkotika di 4 Jalur, Sita Barang Bukti 5,3 Ton",
-      "summary": "Operasi GERHANA 2026 oleh Bea Cukai berhasil menindak 91 kasus narkotika dengan total barang bukti 5.354 kg. Sinergi dengan Polri dan BNN memperkuat pengawasan.",
-      "url": "https://news.detik.com/berita/d-8803953/bea-cukai-ungkap-penindakan-narkotika-di-4-jalur-sita-barang-bukti-5-3-ton",
-      "source": "Detik",
-      "published": "2026-12-18T08:50:04+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/18/bea-cukai-1797583777397_169.jpeg?w=360&q=90"
     },
     {
       "title": "Yusril: Dwikewarganegaraan untuk fasilitasi talenta RI di luar negeri",
@@ -28,33 +28,29 @@
   ],
   "international": [
     {
-      "title": "In the country that renamed Christmas, what place is left for the Church?",
-      "summary": "In Uruguay, the Church retains a social role, even as its influence over public life and personal choices has waned.",
-      "url": "https://www.aljazeera.com/features/longform/2026/12/18/in-the-country-that-renamed-christmas-what-place-is-left-for-the-church?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-18T09:34:04+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/20261028MZINA_2652-1794836814.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-      "summary": "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene.",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+      "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-18T09:30:56+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg"
+      "published": "2026-12-18T09:47:36+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg"
     },
     {
-      "title": "Burnham says he will ‘work closely’ with the king over Lords reform – UK politics live",
-      "summary": "The prime minister wants to replace the House of Lords with an indirectly elected senate of nations as part of his 10-year plan The Green party leader, Zack Polanski, said he supported plans to replace the House of Lords but that he also wanted to see electoral reform in the Commons. Speaking to the Press Association, he said: I think this is a really important step in the right direction. The fact that we have an unelected chamber has been a stain on our so-called democracy for a long time. I would like to see the prime minister go further: for instance we should have proportional representation in the House of Commons too, and if we are going to have a House of Lords that’s elected, it would make sense to me for it to be directly elected. I think what’s so baffling for us is that clearly there are lots of proposals on the table, Andy Burnham himself has said in the past that he is keen on some of these reforms, and this proposal does seem quite half baked.” It’s not entirely clear which kind of voting system it’s going to use, it’s not entirely clear what is defined as a region, it’s not clear whether people will vote once or twice. It’s not clear how many people there will be in the House of Lords, it’s not clear how many of them will be directly elected in the first instance, how many will be indirectly elected. There’s a lot of details still to be worked out.” Continue reading...",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
+      "title": "India mine blast exposes safety lapses as death toll climbs",
+      "summary": "Six days after a coal mine explosion in eastern India, the death toll has risen to 42.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/india-mine-blast-exposes-safety-lapses-as-death-toll-climbs?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-18T09:45:03+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-thumb-1812-mine-update-india-1797587030.png?resize=1920%2C1080&quality=80"
+    },
+    {
+      "title": "Retail sales in Great Britain rise as Grand Theft Auto VI helps defy expected fall",
+      "summary": "Volume of goods rose 0.3% in November, despite food sales falling 1.1% as rush from stockpiling campaign petered out Business live – latest updates Retail sales unexpectedly rose again last month as a rush to get hold of Grand Theft Auto VI replaced a spike in food sales from the government’s Be Ready campaign. The Office for National Statistics (ONS) said the volume of goods sold in Great Britain increased 0.3% month on month in November, defying economists’ expectations of a 0.2% fall. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/18/retail-sales-expected-rise-november-great-britain-grand-theft-auto-vi",
       "source": "The Guardian",
-      "published": "2026-12-18T09:18:54+00:00",
-      "image": "https://i.guim.co.uk/img/media/480234dc8f2c7028fe6af68979e8d67d250ec1b1/457_19_2692_2154/master/2692.jpg?width=140&quality=85&auto=format&fit=max&s=316cc2416dfbee721f6295d09c2881be"
+      "published": "2026-12-18T09:41:21+00:00",
+      "image": "https://i.guim.co.uk/img/media/fdf1433105c683b553aae21ca9689ce2e06376f8/514_0_4729_3783/master/4729.jpg?width=140&quality=85&auto=format&fit=max&s=941d01f90daf7082fb29ad0adfe11093"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
