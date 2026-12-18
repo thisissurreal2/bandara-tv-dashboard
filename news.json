@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-18T17:30:43.112671+00:00",
+  "updated_at": "2026-12-18T17:45:49.862932+00:00",
   "national": [
+    {
+      "title": "Kapolri Perkuat Pencegahan Karhutla, Target Zero Kebakaran pada 2027",
+      "summary": "Kapolri Jenderal Suyudi Ario Seto memperkuat pencegahan karhutla menjelang 2027. Kerja sama lintas sektor diharapkan capai target zero karhutla.",
+      "url": "https://www.cnnindonesia.com/nasional/20261218214838-12-1440709/kapolri-perkuat-pencegahan-karhutla-target-zero-kebakaran-pada-2027",
+      "source": "CNN Indonesia",
+      "published": "2026-12-18T17:30:14+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/10/19/karhutla-masih-landa-empat-gunung-jatim-1792396157764_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Mendagri: 21 Dam Dibangun di Tanah Datar, Lindungi Warga dari Banjir Bandang",
       "summary": "Mendagri Tito Karnavian mengungkapkan tiga sabo dam di Sungai Batang Malana beroperasi untuk mengurangi risiko banjir. Target 21 sabo dam rampung 2027.",
@@ -16,32 +24,24 @@
       "source": "ANTARA",
       "published": "2026-12-18T16:45:45+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/18/WhatsApp-Image-2026-12-18-at-23.36.14.jpeg"
-    },
-    {
-      "title": "Bareskrim Ungkap 5 Sosok Pemberi Info Prabowo: Pekerja di Hambalang",
-      "summary": "Bareskrim Polri ungkap identitas pemberi informasi kepada tersangka makar terkait Presiden Prabowo. Lima pekerja di kediaman Prabowo diperiksa tanpa paksaan.",
-      "url": "https://www.cnnindonesia.com/nasional/20261218223611-12-1440715/bareskrim-ungkap-5-sosok-pemberi-info-prabowo-pekerja-di-hambalang",
-      "source": "CNN Indonesia",
-      "published": "2026-12-18T16:30:36+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/11/24/konferensi-pers-bareksrim-polri-terkait-dugaan-tindak-pidana-makar-1795489195328_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
     {
-      "title": "Luigi Mangione arrives in court to be sentenced in killing of UnitedHealthcare CEO Brian Thompson – live",
-      "summary": "Prosecutors want judge Margaret Garnett to impose a life sentence after Mangione pleaded guilty to federal stalking charges Mangione to be sentenced in Manhattan at the Manhattan courthouse Luigi Mangione is expected to wear normal attire to court rather than jail garb. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
-      "source": "The Guardian",
-      "published": "2026-12-18T17:19:12+00:00",
-      "image": "https://i.guim.co.uk/img/media/7df582b882ca12ff992d390e68810bede4b6591f/333_0_3180_2544/master/3180.jpg?width=140&quality=85&auto=format&fit=max&s=6357bd20d7d83992b2f11b4fdc867643"
+      "title": "Jerusalem Daily: Gaza baby dies from extreme cold",
+      "summary": "A 33-day-old Palestinian baby dies from extreme cold in Gaza.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-18T17:38:45+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797615503.jpg?resize=1920%2C1080&quality=80"
     },
     {
-      "title": "Belgian forgery investigators seize thousands of artworks",
-      "summary": "Investigation focuses on counterfeits of works by Pablo Picasso, Claude Monet and Salvador Dali, among others.",
-      "url": "https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-18T17:04:16+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2020/03/91b4880e0f0d44ed9d3688a2f418561f_18.jpeg?resize=1200%2C675"
+      "title": "Indiana appeals court overturns 130-year sentence of man in teen murder case",
+      "summary": "Court overturns murder conviction and orders a new trial for Richard Allen who was accused of killing two teen girls An appeals court in Indiana on Friday overturned the murder conviction and ordered a new trial for a man in an infamous case in the state who was sentenced two years ago to 130 years in prison for killing two teenage girls. The Indiana court of appeals issued a majority ruling from the three-judge bench concluding that Richard Allen did not receive a fair trial. The court found that his confessions were improperly admitted in the case and also that vital defense evidence was excluded. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/indiana-richard-allen-overturn-murder-conviction",
+      "source": "The Guardian",
+      "published": "2026-12-18T17:34:43+00:00",
+      "image": "https://i.guim.co.uk/img/media/063d3f88700fdd0d429172233302ce3afecf3efe/320_162_1459_1167/master/1459.jpg?width=140&quality=85&auto=format&fit=max&s=0973c2514b0ef0b47f5e3dbb81786ba2"
     },
     {
       "title": "We have never seen this many cyber-attacks. This is why they're happening",
