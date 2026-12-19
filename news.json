@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-19T10:45:30.741783+00:00",
+  "updated_at": "2026-12-19T11:00:43.986654+00:00",
   "national": [
     {
-      "title": "Imbas Pohon Tumbang, Perjalanan KRL Bogor Sempat Terganggu",
-      "summary": "Perjalanan KRL Bogor terganggu akibat pohon tumbang yang mengenai listrik aliran atas. Penanganan selesai, namun antrean kepadatan masih berlangsung.",
-      "url": "https://www.cnnindonesia.com/nasional/20261219172830-20-1440922/imbas-pohon-tumbang-perjalanan-krl-bogor-sempat-terganggu",
+      "title": "FOTO: Tanah Longsor di Kulon Progo, Tiga Mobil Tertimbun",
+      "summary": "Longsor di ruas Jalan Pucung-Sulur, Gebang, Sidoharjo, Samigaluh, D.I. Yogyakarta, menyebabkan korban jiwa.",
+      "url": "https://www.cnnindonesia.com/nasional/20261219150741-22-1440882/foto-tanah-longsor-di-kulon-progo-tiga-mobil-tertimbun",
       "source": "CNN Indonesia",
-      "published": "2026-12-19T10:32:57+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2022/05/09/jumlah-penumpang-krl-commuter-line-di-stasiun-bogor-1_169.jpeg?w=360&q=90"
+      "published": "2026-12-19T11:00:01+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/19/tanah-longsor-di-kulon-progo-1797667157046_169.jpeg?w=360&q=90"
     },
     {
       "title": "Baharkam Polri Siapkan 900 Motor untuk Bhabin, Fokus Penanganan Karhutla",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Powerful floods leave 11 dead and more missing in Ecuador",
-      "summary": "Intense flooding in western Ecuadoran towns of San Vicente and Manta is linked to El Nino storms.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss",
+      "title": "Israeli air attack on central Gaza kills mother and her teenage daughter",
+      "summary": "People in Gaza struggle amid Israeli curbs and winter cold, with rising child fatalities and limited aid entering.",
+      "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-19T10:17:20+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2653ee881a-1797673966.jpg?resize=1920%2C1440"
+      "published": "2026-12-19T10:35:14+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b263847-1797666887.jpg?resize=1920%2C1440"
     },
     {
       "title": "Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
