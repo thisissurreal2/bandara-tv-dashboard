@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-19T00:30:46.529486+00:00",
+  "updated_at": "2026-12-19T00:45:34.470429+00:00",
   "national": [
+    {
+      "title": "Sstt... Ini Kisi-kisi Terbaru di RUU Pemilu!",
+      "summary": "Penyusunan revisi Undang-Undang (RUU) Pemilu terus digodok. Terbaru, ada kisi-kisi yang muncul dari RUU Pemilu ini.",
+      "url": "https://news.detik.com/berita/d-8804692/sstt-ini-kisi-kisi-terbaru-di-ruu-pemilu",
+      "source": "Detik",
+      "published": "2026-12-19T00:40:38+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/02/rapat-komisi-ii-dpr-dengan-brin-bahas-ruu-pemilu-dwidetikcom-1796198280434_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Bakom Sebut Arahan Presiden Beri Manfaat ke Diaspora RI dan Bangsa",
       "summary": "Bakom mengatakan rencana pemerintah merevisi UU Kewarganegaraan akan membuka peluang bagi anak-anak dari perkawinan campuran mendapat kewarganegaraan ganda.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-19T00:25:47+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/02/syahganda-nainggolan-1796189800534_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Blokade Maritim AS Berbalas Ancaman Operasi Ofensif Iran",
-      "summary": "Angkatan Laut AS memblokade pelabuhan Iran, memicu ancaman operasi ofensif dari Teheran.",
-      "url": "https://news.detik.com/internasional/d-8804663/blokade-maritim-as-berbalas-ancaman-operasi-ofensif-iran",
-      "source": "Detik",
-      "published": "2026-12-18T23:50:37+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/04/16/iran-balik-ancam-as-yang-blokade-pelabuhan-pelabuhan-iran-guna-membuka-selat-hormuz-1776305911826_169.png?w=360&q=90"
     },
     {
       "title": "Piala Prancis: Strasbourg pesta delapan gol, Angers dan Nantes gugur",
@@ -28,33 +28,29 @@
   ],
   "international": [
     {
-      "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
-      "summary": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
-      "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+      "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-19T00:28:59+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7795/live/91d21850-fad1-11f1-b462-6bbda1ac84cb.jpg"
+      "published": "2026-12-19T00:33:50+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg"
     },
     {
-      "title": "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
-      "summary": "Science minister Tim Ayres says government’s offer to ESA reflects the ‘challenging fiscal environment’ Get our breaking news email , free app or daily news podcast The Australian government has failed to reach a funding deal with the European Space Agency (ESA) to send Australian of the Year, astronaut Katherine Bennell-Pegg, to the International Space Station. The science minister, Tim Ayres, said “competing pressures” on the federal budget had complicated the government’s ESA offer. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
+      "title": "Trump claims his Epstein bill veto was ‘popular’ with Republican lawmakers who called to thank him – live",
+      "summary": "President claims he is ‘taking the heat for something that they would have liked to have done’ one day after 255 Republican lawmakers voted to override his veto Sign up for the Breaking News US email Further to my last post, the House ethics committee said it had examined bank records that showed Cory Mills making a series of deposits at ATMs, “frequently made within days of each other, and sometimes on the same day,” in increments under $10,000 – a federal threshold for mandatory bank reporting – “suggesting an intent to evade federal money laundering safeguards”. The committee added in its report that it could not determine the source of the funds. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-19T00:16:00+00:00",
-      "image": "https://i.guim.co.uk/img/media/c6baf78604459d8fb5c9a31d3660562e2b810638/2549_920_4733_3787/master/4733.jpg?width=140&quality=85&auto=format&fit=max&s=765de6579d1365b59f599351d229e652"
+      "published": "2026-12-19T00:24:13+00:00",
+      "image": "https://i.guim.co.uk/img/media/07addb95863de98ea226ed9c7f75594fdf0ea1f8/1061_0_5330_4264/master/5330.jpg?width=140&quality=85&auto=format&fit=max&s=121a5e935dd7094c12847c9e66ee2fb2"
     },
     {
-      "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
-      "summary": "Iran claims the US continues to arm dissidents, saying nearly 500 smuggled weapons have been seized in a month.",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
+      "title": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
+      "summary": "Luigi Mangione has been sentenced to more than 35 years in federal prison for stalking and killing UnitedHealthcare CEO.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-19T00:00:00+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20260516__2276598660__v1__HighRes__IranianAmericansRallyInWashingtonForDemocrat-1797631981.jpg?resize=1920%2C1440"
+      "published": "2026-12-19T00:22:17+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-19-at-00.17.14-1797639523.png?resize=1200%2C675"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
