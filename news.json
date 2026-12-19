@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-19T15:37:24.142150+00:00",
+  "updated_at": "2026-12-19T15:45:33.337941+00:00",
   "national": [
+    {
+      "title": "Polda Metro Jaya Tetapkan Enji Tersangka Kepemilikan Senjata Api",
+      "summary": "Polda Metro Jaya menetapkan Enji sebagai tersangka kepemilikan senjata api terkait kasus kematian pemilik showroom mobil Steven Stefanus.",
+      "url": "https://news.detik.com/foto-news/d-8805520/polda-metro-jaya-tetapkan-enji-tersangka-kepemilikan-senjata-api",
+      "source": "Detik",
+      "published": "2026-12-19T15:37:31+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/19/hbh-ditetapkan-sebagai-tersangka-kepemilikan-senjata-api-1797694124663_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Kompolnas soal Kasus Penembakan Bos Showroom: Wajar Orang Curiga",
       "summary": "Kompolnas Choirul Anam menyatakan polisi belum mengungkap tujuan kedatangan korban SS ke rumah Enji. Penelusuran jejak digital perlu untuk mengungkap kasus",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-19T15:35:11+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/18/puslabfor-olah-tkp-penembakan-di-depok-1797583993190_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Pengacara Yakin Bos Showroom Tak Bunuh Diri: Senpi Itu Milik Enji",
-      "summary": "Keluarga bos showroom mobil SS menolak dugaan bunuh diri setelah ditemukan tewas dengan luka tembak. Mereka menunggu hasil autopsi dan penyelidikan polisi.",
-      "url": "https://news.detik.com/berita/d-8805516/pengacara-yakin-bos-showroom-tak-bunuh-diri-senpi-itu-milik-enji",
-      "source": "Detik",
-      "published": "2026-12-19T15:23:26+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/18/penembakan-terjadi-di-perumahan-di-depok-jawa-barat-seorang-pria-diduga-pengusaha-showroom-mobil-ditemukan-tewas-di-rumah-seor-1797578140057_169.jpeg?w=360&q=90"
     },
     {
       "title": "Migrant Expo tawarkan 14 ribu lowongan kerja luar negeri terverifikasi",
@@ -28,20 +28,12 @@
   ],
   "international": [
     {
-      "title": "Shoplifter jailed for eight years over flamethrower attacks on supermarket staff",
-      "summary": "James Bexton blasted flames at staff as he stole from Co-op and Tesco Express in Nottingham A shoplifter who used a homemade flamethrower on two security guards in Nottingham has been jailed for eight years. James Bexton blasted flames at staff who challenged him while he was stealing items at a Co-op and a Tesco Express in the city. The 47-year-old used a lighter and an aerosol can to create the improvised flamethrower, police said. Both incidents were captured on CCTV footage. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/19/shoplifter-jailed-eight-years-flamethrower-attacks-supermarket-staff-nottingham",
+      "title": "One of two girls allegedly fatally shot by Ohio mother was running away, prosecutors say",
+      "summary": "Allesha De’One Young charged with murder after allegedly shooting dead two girls involved in fight with her children An Ohio woman accused of fatally shooting two girls involved in a fight with her daughter struck one in the back as she fled the scene, prosecutors said on Friday. Allesha De’One Young, 37, was indicted by a grand jury in Columbus, Ohio, on counts that include aggravated murder, murder and felonious assault in a shooting near a Columbus elementary school on 8 December. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/ohio-mother-school-shooting",
       "source": "The Guardian",
-      "published": "2026-12-19T15:19:00+00:00",
-      "image": "https://i.guim.co.uk/img/media/988f53c45fb638b5eabe82d87ca1deaa9756e451/717_154_2413_1931/master/2413.jpg?width=140&quality=85&auto=format&fit=max&s=9902a6031f025f838f2dbc533b615e4e"
-    },
-    {
-      "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
-      "summary": "Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-19T15:11:58+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-1797693059.jpg?resize=1920%2C1080&quality=80"
+      "published": "2026-12-19T15:30:15+00:00",
+      "image": "https://i.guim.co.uk/img/media/cc73642d24fd487f203b8de453c4595ac607a7db/126_0_3780_3024/master/3780.jpg?width=140&quality=85&auto=format&fit=max&s=7ace12f693d9337d9483319a436b29b2"
     },
     {
       "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
@@ -50,6 +42,14 @@
       "source": "BBC",
       "published": "2026-12-19T15:05:05+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a30/live/55e22230-fbbd-11f1-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "title": "Liverpool vs Tottenham Hotspur LIVE: Premier League",
+      "summary": "Follow updates from the Premier League clash, including the build-up, analysis and live text commentary of the game.",
+      "url": "https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-19T14:30:00+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b26a21b81-1797693979.jpg?resize=1920%2C1440"
     }
   ],
   "feed_warnings": []
