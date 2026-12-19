@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-19T13:15:41.029621+00:00",
+  "updated_at": "2026-12-19T13:30:54.159486+00:00",
   "national": [
     {
-      "title": "Wali Kota Bogor Yakinkan Beras SPHP di KDKMP Berkualitas Baik",
-      "summary": "Wali Kota Bogor Dedie Rachim dan Dirut BULOG Ahmad Rizal meninjau kualitas beras SPHP di Koperasi Merah Putih, memastikan kualitas dan stabilitas pangan.",
-      "url": "https://news.detik.com/berita/d-8805370/wali-kota-bogor-yakinkan-beras-sphp-di-kdkmp-berkualitas-baik",
-      "source": "Detik",
-      "published": "2026-12-19T12:29:21+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/19/bulog-1797683340620_169.png?w=360&q=90"
+      "title": "Sembilan Desa Terendam Banjir Luapan Sungai di Pidie Jaya Aceh",
+      "summary": "BPBD Pidie Jaya melaporkan sembilan desa terdampak banjir luapan Krueng Meureudu. Ketinggian air mencapai 150 cm, masyarakat diminta waspada.",
+      "url": "https://www.cnnindonesia.com/nasional/20261219195648-20-1440949/sembilan-desa-terendam-banjir-luapan-sungai-di-pidie-jaya-aceh",
+      "source": "CNN Indonesia",
+      "published": "2026-12-19T13:25:45+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/28/banjir-luapan-aliran-sungai-di-aceh-barat-1795836765925_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Imbas Banjir, Listrik di Blok M Hub Dipadamkan Sementara",
-      "summary": "PT MRT Jakarta mengatasi genangan air di Blok M Hub akibat hujan deras dengan langkah mitigasi, termasuk pemadaman listrik dan pemasangan flood barrier.",
-      "url": "https://www.cnnindonesia.com/nasional/20261219191003-20-1440943/imbas-banjir-listrik-di-blok-m-hub-dipadamkan-sementara",
-      "source": "CNN Indonesia",
-      "published": "2026-12-19T12:15:43+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/10/07/mrt-jadi-penggerak-mobilitas-warga-25-ribu-orang-padati-blok-m-setiap-hari-1791367371972_169.jpeg?w=360&q=90"
+      "title": "Partai Beda Pendapat soal Jimly Usul Pilpres Hanya Pilih Presiden",
+      "summary": "Mantan Ketua MK Jimly Asshiddiqie usulkan pilpres tanpa wakil presiden, dipilih MPR. Beragam tanggapan dari partai politik muncul terkait usulan ini.",
+      "url": "https://news.detik.com/berita/d-8805410/partai-beda-pendapat-soal-jimly-usul-pilpres-hanya-pilih-presiden",
+      "source": "Detik",
+      "published": "2026-12-19T13:22:47+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2023/02/06/ilustrasi-pemilu_169.jpeg?w=360&q=90"
     },
     {
       "title": "Migrant Expo tawarkan 14 ribu lowongan kerja luar negeri terverifikasi",
@@ -49,12 +49,8 @@
       "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-19T12:37:58+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4952/live/48a17c60-fbae-11f1-9e45-9b61e08bd868.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
