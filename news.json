@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T18:15:31.203667+00:00",
+  "updated_at": "2026-12-19T18:30:39.476647+00:00",
   "national": [
     {
       "title": "Kompolnas Apresiasi Polda Metro Transparan Proses Kasus Bos Showroom Ditembak",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
+      "summary": "Tickets remain on sale for the film’s nationwide release despite the cancellation of advance screenings.",
+      "url": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-19T18:04:30+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-19T111716Z_162608700_RC2YAPA348M7_RTRMADP_3_CHINA-FILM-REGULATION-1797699290.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
       "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
       "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-19T17:22:40+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg"
-    },
-    {
-      "title": "Gas station explosion injures several and destroys cars in Nigeria",
-      "summary": "An explosion and fire started in NIPCO gas station in Lagos on Saturday, injuring three people and damaging vehicles.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-19T17:22:24+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797700858.jpg?resize=1200%2C675"
     },
     {
       "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
@@ -52,9 +52,5 @@
       "image": "https://i.guim.co.uk/img/media/e2bbadd1263b2d2bf9efd1c4f2a7d26ce7095709/0_0_6017_4814/master/6017.jpg?width=140&quality=85&auto=format&fit=max&s=28be39670064e731d44943db00bfc40f"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
