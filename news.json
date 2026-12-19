@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-19T09:45:32.549711+00:00",
+  "updated_at": "2026-12-19T10:00:44.352569+00:00",
   "national": [
+    {
+      "title": "Kapolri Viral Lepas Paksa-Lempar Kalung ke Muka Perwira Remaja Akpol",
+      "summary": "Aksi Kapolri Jenderal Syudi Ario Seto melepas paksa kalung yang dikenakan perwira remaja saat kelulusan siswa Akademi Kepolisian (Akpol) viral di media sosial.",
+      "url": "https://www.cnnindonesia.com/nasional/20261219164257-12-1440903/kapolri-viral-lepas-paksa-lempar-kalung-ke-muka-perwira-remaja-akpol",
+      "source": "CNN Indonesia",
+      "published": "2026-12-19T09:52:33+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/10/01/kapolri-suyudi-ario-seto-1790847557098_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Potret Kerusakan Rumah Warga Usai Diterjang Banjir Bandang",
       "summary": "Banjir bandang menerjang Padang Pariaman, Sumatera Barat, menyebabkan sembilan rumah rusak dan 54 warga mengungsi.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-19T09:28:19+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/19/dampak-banjir-bandang-di-padang-pariaman-1797664410525.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Komisi III Desak Polisi Usut Tuntas Kematian Bos Showroom di Depok",
-      "summary": "Anggota DPR Soedeson Tandra mendesak polisi usut tuntas kematian bos showroom SS. Penyelidikan saintifik diperlukan untuk memastikan penyebab kematian.",
-      "url": "https://www.cnnindonesia.com/nasional/20261219135446-12-1440844/komisi-iii-desak-polisi-usut-tuntas-kematian-bos-showroom-di-depok",
-      "source": "CNN Indonesia",
-      "published": "2026-12-19T09:20:33+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/18/puslabfor-olah-tkp-penembakan-di-depok-1797584754122_169.jpeg?w=360&q=90"
     },
     {
       "title": "Kalahkan Makedonia Utara 2-0, Timnas Indonesia lolos ke final DOTA 2 IESF WEC 2026",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
