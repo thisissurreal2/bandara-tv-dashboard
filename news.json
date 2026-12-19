@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-19T22:00:38.933411+00:00",
+  "updated_at": "2026-12-19T22:15:32.405593+00:00",
   "national": [
+    {
+      "title": "FOTO: Mengintip Isi Posko Pusat Pantau Angkutan Nataru 2026/2027",
+      "summary": "Posko Pusat Angkutan Natal 2026 dan Tahun Baru 2027 (Nataru) mulai beroperasi di Kantor Pusat Kementerian Perhubungan, Jakarta, Sabtu (19/12)",
+      "url": "https://www.cnnindonesia.com/nasional/20261219165727-22-1440908/foto-mengintip-isi-posko-pusat-pantau-angkutan-nataru-2026-2027",
+      "source": "CNN Indonesia",
+      "published": "2026-12-19T22:00:03+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/19/posko-pusat-pantau-angkutan-natal-dan-tahun-baru-20262027-1797667370787_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Seskab: Presiden Prabowo Atensi Khusus Keselamatan Masyarakat Jelang Nataru",
       "summary": "Presiden Prabowo Subianto fokus pada keselamatan masyarakat menjelang Natal dan Tahun Baru. Koordinasi lintas sektor diperlukan untuk antisipasi cuaca ekstrem.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-19T21:28:52+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/11/presiden-prabowo-subianto-1797007334680_169.png?w=360&q=90"
-    },
-    {
-      "title": "PDIP Usul Penyelenggara Pemilu Diserahkan ke Kampus",
-      "summary": "Sekjen PDIP Hasto Kristiyanto mengusulkan agar penyelenggara pemilu, seperti KPU, diberikan ke orang-orang dari institusi perguruan tinggi.",
-      "url": "https://www.cnnindonesia.com/nasional/20261219153706-32-1440892/pdip-usul-penyelenggara-pemilu-diserahkan-ke-kampus",
-      "source": "CNN Indonesia",
-      "published": "2026-12-19T17:00:11+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/07/20/hasto-tunggu-jawaban-bgn-soal-kader-pdip-terlibat-proyek-mbg-1784532554386_169.jpeg?w=360&q=90"
     },
     {
       "title": "Migrant Expo tawarkan 14 ribu lowongan kerja luar negeri terverifikasi",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Three survivors rescued after US boat strike in Pacific",
-      "summary": "Three survivors rescued after US military strike on vessel allegedly linked to drug trafficking in Pacific waters.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
+      "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
+      "summary": "Security forces in Bangladesh clashed with supporters of ousted leader Sheikh Hasina at a protest.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-19T21:10:29+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b26f26329d52-1797714531.jpg?resize=1920%2C1440"
+      "published": "2026-12-19T22:00:39+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797717425.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
@@ -53,7 +53,7 @@
     }
   ],
   "feed_warnings": [
-    "Detik: URLError",
+    "Detik: TimeoutError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
