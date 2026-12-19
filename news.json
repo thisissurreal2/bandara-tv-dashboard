@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T07:15:36.460930+00:00",
+  "updated_at": "2026-12-19T07:30:37.097756+00:00",
   "national": [
     {
       "title": "Terima Ketua NPC China, Ketua MPR Bahas Semangat Dasasila Bandung",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "‘My son struggles to breathe’: Sudan’s displaced face medicine shortages",
-      "summary": "Charitable efforts in Sudan fund vital treatment as medicine prices rise 500% due to conflict and infrastructure damage.",
-      "url": "https://www.aljazeera.com/features/2026/12/19/my-son-struggles-to-breathe-sudans-displaced-face-medicine-shortages?traffic_source=rss",
+      "title": "Diaz scores to put Bayern back on the winning trail against Bremen",
+      "summary": "Vincent Kompany's Bayern Munich are one point behind leaders Borussia Dortmund, who have a game in hand.",
+      "url": "https://www.aljazeera.com/sports/2026/12/19/bayern-munich-werder-bremen-bundesliga-luis-diaz-dalot-upamecano?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-19T06:52:02+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_5218-1797595155.jpg?resize=1200%2C630"
+      "published": "2026-12-19T07:24:33+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2310575336-1797663524_2a7a9b-1797664170.jpg?resize=1200%2C630&quality=80"
     },
     {
       "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
