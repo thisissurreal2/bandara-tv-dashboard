@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-19T05:30:40.353973+00:00",
+  "updated_at": "2026-12-19T05:45:41.034704+00:00",
   "national": [
     {
-      "title": "Eks Pj Gubernur Sulsel Didakwa Rugikan Negara Rp 52 M di Kasus Bibit",
-      "summary": "Mantan Pj Gubernur Sulsel Bahtiar Baharuddin, didakwa melakukan tindak pidana korupsi dalam kasus pengadaan 4 juta batang bibit nanas senilai Rp60 miliar.",
-      "url": "https://www.cnnindonesia.com/nasional/20261219121215-12-1440816/eks-pj-gubernur-sulsel-didakwa-rugikan-negara-rp-52-m-di-kasus-bibit",
-      "source": "CNN Indonesia",
-      "published": "2026-12-19T05:20:50+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2022/02/21/ilustrasi-korupsi_169.jpeg?w=360&q=90"
+      "title": "Dapat Bintang Bhayangkara Utama dari Kapolri, Habiburokhman Harap Polri Makin Baik",
+      "summary": "Habiburokhman menerima penghargaan Bintang Bhayangkara Utama dari Kapolri. Dia mengatakan penghargaan itu simbol kemitraan antara Komisi III DPR dan Polri.",
+      "url": "https://news.detik.com/berita/d-8804923/dapat-bintang-bhayangkara-utama-dari-kapolri-habiburokhman-harap-polri-makin-baik",
+      "source": "Detik",
+      "published": "2026-12-19T05:33:40+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/19/ketua-komisi-iii-dpr-ri-habiburokhman-menerima-penghargaan-bintang-bhayangkara-utama-dari-kapolri-1797653106705_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Pemerintah Kebut Pembangunan 21 Sabo Dam Rp 1,1 T di Tanah Datar",
-      "summary": "Pemerintah percepat pembangunan 21 sabo dam di Tanah Datar, Sumbar, dengan anggaran Rp 1,1 triliun untuk mengurangi risiko bencana.",
-      "url": "https://news.detik.com/berita/d-8804858/pemerintah-kebut-pembangunan-21-sabo-dam-rp-1-1-t-di-tanah-datar",
-      "source": "Detik",
-      "published": "2026-12-19T04:50:57+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/19/pembangunan-21-sabo-dam-perkuat-pelindungan-warga-tanah-datar-1797654618570.jpeg?w=360&q=90"
+      "title": "Longsor Seret 3 Mobil ke Jurang di Kulon Progo, 2 Orang Tewas",
+      "summary": "Dua orang meninggal akibat longsor yang menyeret tiga mobil ke jurang di Kulon Progo. Hujan deras picu bencana, evakuasi melibatkan berbagai pihak.",
+      "url": "https://www.cnnindonesia.com/nasional/20261219121421-20-1440817/longsor-seret-3-mobil-ke-jurang-di-kulon-progo-2-orang-tewas",
+      "source": "CNN Indonesia",
+      "published": "2026-12-19T05:30:56+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/01/longsor-putuskan-jalan-di-kabupaten-tasikmalaya-1796116513210_169.jpeg?w=360&q=90"
     },
     {
       "title": "Komnas HAM minta pengadilan beri akses keluarga Silva hadiri sidang",
@@ -27,6 +27,14 @@
     }
   ],
   "international": [
+    {
+      "title": "‘Shielding families from collapse’: Yemeni women take on low-paid jobs",
+      "summary": "As wartime prices rise and the economy severely contracts, women are increasingly burdened.",
+      "url": "https://www.aljazeera.com/economy/2026/12/19/shielding-families-from-collapse-yemeni-women-take-on-low-paid-jobs?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-19T05:22:54+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/ap_6ace5a0bad1a6-1791908363.jpg?resize=1920%2C1440"
+    },
     {
       "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
       "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
@@ -42,19 +50,7 @@
       "source": "The Guardian",
       "published": "2026-12-19T05:08:46+00:00",
       "image": "https://i.guim.co.uk/img/media/fff9b22904fe63977fc7baedd48818fde0425f3a/557_0_5574_4459/master/5574.jpg?width=140&quality=85&auto=format&fit=max&s=69ef1a554613e00e2fc44d16e974d08e"
-    },
-    {
-      "title": "Rubio clears way to deport Somali refugees without permanent residence",
-      "summary": "US State Department deems Somali refugees who lack green cards a potential threat to national security.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-19T04:57:37+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26349833918471-1797651267.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
