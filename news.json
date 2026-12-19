@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-19T15:30:37.564250+00:00",
+  "updated_at": "2026-12-19T15:37:24.142150+00:00",
   "national": [
     {
-      "title": "Dua Batalyon TNI di Bogor Disiapkan Topang Pengamanan Ibu Kota",
-      "summary": "Menteri Pertahanan Sjafrie Sjamsoeddin kunjungi Yonif TP 347 di Bogor untuk tinjau kesiapan pangkalan dan sinergi pembangunan wilayah.",
-      "url": "https://www.cnnindonesia.com/nasional/20261219214832-20-1440966/dua-batalyon-tni-di-bogor-disiapkan-topang-pengamanan-ibu-kota",
+      "title": "Kompolnas soal Kasus Penembakan Bos Showroom: Wajar Orang Curiga",
+      "summary": "Kompolnas Choirul Anam menyatakan polisi belum mengungkap tujuan kedatangan korban SS ke rumah Enji. Penelusuran jejak digital perlu untuk mengungkap kasus",
+      "url": "https://www.cnnindonesia.com/nasional/20261219223123-12-1440975/kompolnas-soal-kasus-penembakan-bos-showroom-wajar-orang-curiga",
       "source": "CNN Indonesia",
-      "published": "2026-12-19T15:16:35+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/15/menteri-pertahanan-republik-indonesia-menhan-ri-sjafrie-sjamsoeddin-akan-menambah-alokasi-tiga-unit-truk-pemadam-kebakaran-dam-1797317563800_169.jpeg?w=360&q=90"
+      "published": "2026-12-19T15:35:11+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/18/puslabfor-olah-tkp-penembakan-di-depok-1797583993190_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Enji Masih Diperiksa di Ditreskrimum Polda Metro di Kasus Bos Showroom Tewas",
-      "summary": "Polda Metro Jaya menetapkan Enji sebagai tersangka kepemilikan senjata api ilegal terkait tewasnya bos showroom mobil. Enji terancam 15 tahun penjara.",
-      "url": "https://news.detik.com/berita/d-8805493/enji-masih-diperiksa-di-ditreskrimum-polda-metro-di-kasus-bos-showroom-tewas",
+      "title": "Pengacara Yakin Bos Showroom Tak Bunuh Diri: Senpi Itu Milik Enji",
+      "summary": "Keluarga bos showroom mobil SS menolak dugaan bunuh diri setelah ditemukan tewas dengan luka tembak. Mereka menunggu hasil autopsi dan penyelidikan polisi.",
+      "url": "https://news.detik.com/berita/d-8805516/pengacara-yakin-bos-showroom-tak-bunuh-diri-senpi-itu-milik-enji",
       "source": "Detik",
-      "published": "2026-12-19T14:59:52+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/18/enji-baskoro-1797582403222_169.jpeg?w=360&q=90"
+      "published": "2026-12-19T15:23:26+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/18/penembakan-terjadi-di-perumahan-di-depok-jawa-barat-seorang-pria-diduga-pengusaha-showroom-mobil-ditemukan-tewas-di-rumah-seor-1797578140057_169.jpeg?w=360&q=90"
     },
     {
       "title": "Migrant Expo tawarkan 14 ribu lowongan kerja luar negeri terverifikasi",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a30/live/55e22230-fbbd-11f1-b462-6bbda1ac84cb.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: TimeoutError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
