@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T19:45:31.123155+00:00",
+  "updated_at": "2026-12-19T20:00:48.821545+00:00",
   "national": [
     {
       "title": "Tembok Bangunan Tua Ambruk Timpa Rumah di Bogor, Penghuni Diungsikan",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Why Nigeria’s battleground state is split ahead of January elections",
-      "summary": "Kano State tends to swing one way in presidential elections, but a split has put voters on opposing sides.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections?traffic_source=rss",
+      "title": "Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace",
+      "summary": "Gakpo scores two goal either side of a James Maddison strike for Tottenham, as Spurs let down by wasteful finishing.",
+      "url": "https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-19T19:33:09+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2017-08-25T180009Z_683188320_RC1AC323B0D0_RTRMADP_3_NIGERIA-DAILY-LIFE-1797700049.jpg?resize=1920%2C1440"
+      "published": "2026-12-19T19:53:00+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b26c9af-1797704111.jpg?resize=1920%2C1440"
     },
     {
       "title": "Police and courts crack down on France’s pre-Christmas protests",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: TimeoutError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
