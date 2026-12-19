@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T22:15:32.405593+00:00",
+  "updated_at": "2026-12-19T22:18:06.497378+00:00",
   "national": [
     {
       "title": "FOTO: Mengintip Isi Posko Pusat Pantau Angkutan Nataru 2026/2027",
@@ -10,9 +10,9 @@
       "image": "https://akcdn.detik.net.id/visual/2026/12/19/posko-pusat-pantau-angkutan-natal-dan-tahun-baru-20262027-1797667370787_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Seskab: Presiden Prabowo Atensi Khusus Keselamatan Masyarakat Jelang Nataru",
+      "title": "Seskab: Presiden Prabowo Atensi Khusus Potensi Cuaca Ekstrem Saat Nataru",
       "summary": "Presiden Prabowo Subianto fokus pada keselamatan masyarakat menjelang Natal dan Tahun Baru. Koordinasi lintas sektor diperlukan untuk antisipasi cuaca ekstrem.",
-      "url": "https://news.detik.com/berita/d-8805644/seskab-presiden-prabowo-atensi-khusus-keselamatan-masyarakat-jelang-nataru",
+      "url": "https://news.detik.com/berita/d-8805644/seskab-presiden-prabowo-atensi-khusus-potensi-cuaca-ekstrem-saat-nataru",
       "source": "Detik",
       "published": "2026-12-19T21:28:52+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/11/presiden-prabowo-subianto-1797007334680_169.png?w=360&q=90"
@@ -52,9 +52,5 @@
       "image": "https://i.guim.co.uk/img/media/583bcc1313ca61cbac4607d6d50a604fcb581226/369_0_4531_3624/master/4531.jpg?width=140&quality=85&auto=format&fit=max&s=8e9ac1e5b9b6ff5630bb5c45aa32779c"
     }
   ],
-  "feed_warnings": [
-    "Detik: TimeoutError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
