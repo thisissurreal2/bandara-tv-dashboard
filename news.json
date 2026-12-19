@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-19T15:15:31.772199+00:00",
+  "updated_at": "2026-12-19T15:30:37.564250+00:00",
   "national": [
     {
-      "title": "Enji Sempat Berbincang dengan Bos Showroom Sebelum Tewas",
-      "summary": "Polisi mengonfirmasi interaksi antara bos showroom SS dan Enji sebelum kematian SS. Enji kini jadi tersangka kepemilikan senjata ilegal.",
-      "url": "https://www.cnnindonesia.com/nasional/20261219220330-12-1440969/enji-sempat-berbincang-dengan-bos-showroom-sebelum-tewas",
+      "title": "Dua Batalyon TNI di Bogor Disiapkan Topang Pengamanan Ibu Kota",
+      "summary": "Menteri Pertahanan Sjafrie Sjamsoeddin kunjungi Yonif TP 347 di Bogor untuk tinjau kesiapan pangkalan dan sinergi pembangunan wilayah.",
+      "url": "https://www.cnnindonesia.com/nasional/20261219214832-20-1440966/dua-batalyon-tni-di-bogor-disiapkan-topang-pengamanan-ibu-kota",
       "source": "CNN Indonesia",
-      "published": "2026-12-19T15:07:04+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/18/enji-baskoro-1797584007945_169.jpeg?w=360&q=90"
+      "published": "2026-12-19T15:16:35+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/15/menteri-pertahanan-republik-indonesia-menhan-ri-sjafrie-sjamsoeddin-akan-menambah-alokasi-tiga-unit-truk-pemadam-kebakaran-dam-1797317563800_169.jpeg?w=360&q=90"
     },
     {
       "title": "Enji Masih Diperiksa di Ditreskrimum Polda Metro di Kasus Bos Showroom Tewas",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Shoplifter jailed for eight years over flamethrower attacks on supermarket staff",
+      "summary": "James Bexton blasted flames at staff as he stole from Co-op and Tesco Express in Nottingham A shoplifter who used a homemade flamethrower on two security guards in Nottingham has been jailed for eight years. James Bexton blasted flames at staff who challenged him while he was stealing items at a Co-op and a Tesco Express in the city. The 47-year-old used a lighter and an aerosol can to create the improvised flamethrower, police said. Both incidents were captured on CCTV footage. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/19/shoplifter-jailed-eight-years-flamethrower-attacks-supermarket-staff-nottingham",
+      "source": "The Guardian",
+      "published": "2026-12-19T15:19:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/988f53c45fb638b5eabe82d87ca1deaa9756e451/717_154_2413_1931/master/2413.jpg?width=140&quality=85&auto=format&fit=max&s=9902a6031f025f838f2dbc533b615e4e"
+    },
+    {
       "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
       "summary": "Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians.",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
@@ -42,18 +50,10 @@
       "source": "BBC",
       "published": "2026-12-19T15:05:05+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a30/live/55e22230-fbbd-11f1-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "title": "NHS to trial ‘game-changing’ treatment for alcohol dependence",
-      "summary": "About 500 problem drinkers in Kent, Surrey and Sussex to take part in £2m trial of Australia programme • You’re getting your life back’: success stories from alcohol addiction scheme Dependent drinkers in England will be offered a “game-changing” new way of treating alcohol addiction in an NHS trial where they will be remotely monitored at home instead of spending weeks in rehabilitation. The £2m study, which is about to launch, will examine if that approach helps people who drink dangerously large amounts of alcohol to dramatically reduce their consumption or quit altogether. Continue reading...",
-      "url": "https://www.theguardian.com/society/2026/dec/19/nhs-to-trial-game-changing-treatment-for-alcohol-dependence",
-      "source": "The Guardian",
-      "published": "2026-12-19T15:00:40+00:00",
-      "image": "https://i.guim.co.uk/img/media/3d23327e0603b4f489a9c39f1d3e4f038a1487ad/722_0_7217_5773/master/7217.jpg?width=140&quality=85&auto=format&fit=max&s=050a85b58bb58c3a450595679547fba7"
     }
   ],
   "feed_warnings": [
-    "Detik: URLError",
+    "Detik: TimeoutError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
