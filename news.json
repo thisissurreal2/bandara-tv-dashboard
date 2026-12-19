@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-12-19T08:00:46.552247+00:00",
+  "updated_at": "2026-12-19T08:15:33.141438+00:00",
   "national": [
     {
-      "title": "Polisi Dalami Dugaan Guru Berbuat Cabul pada 8 Siswi",
-      "summary": "Polisi menahan terduga pelaku pada Kamis (17/12) setelah cukup kuat bukti dan saksi.",
-      "url": "https://www.cnnindonesia.com/nasional/20261219145045-12-1440879/polisi-dalami-dugaan-guru-berbuat-cabul-pada-8-siswi",
+      "title": "Viral Bali Disebut Ditinggalkan Turis Jelang Nataru, Koster Tegaskan Hoax",
+      "summary": "I Wayan Koster membantah kabar yang beredar di media sosial mengenai kondisi Pulau Dewata disebut sepi dan mulai ditinggalkan wisatawan menjelang libur Nataru.",
+      "url": "https://news.detik.com/berita/d-8805057/viral-bali-disebut-ditinggalkan-turis-jelang-nataru-koster-tegaskan-hoax",
+      "source": "Detik",
+      "published": "2026-12-19T08:10:24+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/08/03/bali-tetap-jadi-magnet-wisata-32-juta-turis-asing-berkunjung-di-awal-2026-1785757784397_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Pemilik Sabu 83 Kg Kabur dari Polres Majene, Kasat Narkoba Dicopot",
+      "summary": "Jabatan Kasat Narkoba Polres Majene dicopot setelah Santo, pemilik 83 kg sabu, kabur saat diperiksa. Iptu Bhakti Heriawan kini menjabat.",
+      "url": "https://www.cnnindonesia.com/nasional/20261219125708-12-1440828/pemilik-sabu-83-kg-kabur-dari-polres-majene-kasat-narkoba-dicopot",
       "source": "CNN Indonesia",
-      "published": "2026-12-19T07:54:18+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2018/07/09/4747ac44-6fda-4cd5-928a-8388913591ea_169.jpeg?w=360&q=90"
+      "published": "2026-12-19T08:00:03+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2015/07/24/0676200f-0af8-4c87-a754-bff6467e55d7_169.jpg?w=360&q=90"
     },
     {
       "title": "Longsor di Samigaluh Yogyakarta timbun tiga mobil, dua orang meninggal",
@@ -16,24 +24,16 @@
       "source": "ANTARA",
       "published": "2026-12-19T07:32:45+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/19/Bencana-tanah-longsor-di-Kulon-Progo-191226-afa-2.jpg"
-    },
-    {
-      "title": "Terima Ketua NPC China, Ketua MPR Bahas Semangat Dasasila Bandung",
-      "summary": "MPR RI dan NPC Tiongkok bertemu untuk membahas semangat Dasasila Bandung dan strategi pengentasan kemiskinan. Kerja sama lintas sektor diperkuat.",
-      "url": "https://news.detik.com/berita/d-8805009/terima-ketua-npc-china-ketua-mpr-bahas-semangat-dasasila-bandung",
-      "source": "Detik",
-      "published": "2026-12-19T07:08:45+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/19/terima-ketua-npc-china-ketua-mpr-bahas-semangat-dasasila-bandung-1797664046178.jpeg?w=360&q=90"
     }
   ],
   "international": [
     {
-      "title": "Diaz scores to put Bayern back on the winning trail against Bremen",
-      "summary": "Vincent Kompany's Bayern Munich are one point behind leaders Borussia Dortmund, who have a game in hand.",
-      "url": "https://www.aljazeera.com/sports/2026/12/19/bayern-munich-werder-bremen-bundesliga-luis-diaz-dalot-upamecano?traffic_source=rss",
+      "title": "White House accused of ‘bypassing Congress’ in $6bn arms sale to Israel",
+      "summary": "Senior Democrats have accused the Trump administration of waiting until the holidays to push through the reported deal.",
+      "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-19T07:24:33+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2310575336-1797663524_2a7a9b-1797664170.jpg?resize=1200%2C630&quality=80"
+      "published": "2026-12-19T07:49:57+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2024/07/12387310-1721882176.jpg?resize=1200%2C675"
     },
     {
       "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
