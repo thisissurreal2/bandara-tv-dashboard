@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T08:45:32.380426+00:00",
+  "updated_at": "2026-12-19T09:00:45.294320+00:00",
   "national": [
     {
       "title": "Viral Bali Disebut Ditinggalkan Turis Jelang Nataru, Koster Tegaskan Hoax",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Israeli army shuts roads, tightens restrictions across occupied West Bank",
+      "summary": "Israeli forces impose widespread restrictions on movement across the territory, claiming unspecified 'security threats'.",
+      "url": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-19T08:31:49+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/afp_6adf9372ee25-1793037170.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "Home Office accused of ‘intimidation’ over Palestine Action film screening",
       "summary": "Showing of Operation Recomply, which follows families of pro-Palestine prisoners, in Derby was cancelled after department intervened The Home Office has been accused of “intimidation tactics” after the screening of a film following families of pro-Palestine prisoners was cancelled following an intervention from the department. Operation Recomply, which focuses on relatives of defendants in jail awaiting trial over a 2024 Palestine Action raid on an Israeli arms factory in Filton, near Bristol, was pulled by the Quad in Derby, two days before it was due to be shown. Continue reading...",
       "url": "https://www.theguardian.com/uk-news/2026/dec/19/home-office-accused-of-intimidation-over-palestine-action-film-screening",
       "source": "The Guardian",
       "published": "2026-12-19T08:25:03+00:00",
       "image": "https://i.guim.co.uk/img/media/20ef31f054e1d8cc13589745ae76d836909a0662/0_0_2362_1891/master/2362.jpg?width=140&quality=85&auto=format&fit=max&s=0281b42e10c4cddb888c98d8f07fead0"
-    },
-    {
-      "title": "Amid the rubble, Gaza’s ‘red gold’ strawberries grow again",
-      "summary": "Hashem Khudair's modest strawberry farm seeks to revive Gaza's agricultural spirit after years of destruction from war.",
-      "url": "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-19T08:11:10+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/strabeey-1-1797171495-1797318846.jpeg?resize=1200%2C675"
     },
     {
       "title": "Chinese premiere of Dune: Part Three cancelled",
@@ -53,7 +53,7 @@
     }
   ],
   "feed_warnings": [
-    "Detik: URLError",
+    "Detik: TimeoutError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
