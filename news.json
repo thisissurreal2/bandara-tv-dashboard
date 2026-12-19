@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-19T14:30:53.902506+00:00",
+  "updated_at": "2026-12-19T14:45:32.896454+00:00",
   "national": [
+    {
+      "title": "Polisi Sita 133 Peluru dari Kasus Senpi Ilegal Enji",
+      "summary": "Polisi menyita barang bukti senjata hingga peluru dalam kasus kepemilikan senjata ilegal oleh Enji. Enji ditetapkan tersangka usai kematian pengusaha SS",
+      "url": "https://www.cnnindonesia.com/nasional/20261219213121-12-1440965/polisi-sita-133-peluru-dari-kasus-senpi-ilegal-enji",
+      "source": "CNN Indonesia",
+      "published": "2026-12-19T14:36:54+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/18/enji-baskoro-1797584340314_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Cegah Bencana Berulang, 21 Sabo Dam Dibangun di Tanah Datar",
       "summary": "Pemerintah Tanah Datar bangun 21 sabo dam untuk mitigasi bencana senilai Rp 1,1 triliun. Pemulihan infrastruktur dan layanan publik hampir 80% selesai.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-19T14:25:36+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/19/kemendagri-1797690172449.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Kasus Senpi Ilegal, Enji Anak Eks Kapolri Terancam 15 Tahun Penjara",
-      "summary": "Henry Baskoro Hendarso, anak mantan Kapolri, terancam 15 tahun penjara atas kepemilikan senjata api ilegal. Polda Metro Jaya menetapkannya sebagai tersangka.",
-      "url": "https://www.cnnindonesia.com/nasional/20261219210734-12-1440963/kasus-senpi-ilegal-enji-anak-eks-kapolri-terancam-15-tahun-penjara",
-      "source": "CNN Indonesia",
-      "published": "2026-12-19T14:19:58+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/18/penembakan-terjadi-di-perumahan-di-depok-jawa-barat-seorang-pria-diduga-pengusaha-showroom-mobil-ditemukan-tewas-di-rumah-seor-1797580195217_169.jpeg?w=360&q=90"
     },
     {
       "title": "Migrant Expo tawarkan 14 ribu lowongan kerja luar negeri terverifikasi",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68f9/live/c6b55a90-fb77-11f1-83aa-1be806eb3ef7.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
