@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T10:38:07.726700+00:00",
+  "updated_at": "2026-12-19T10:45:30.741783+00:00",
   "national": [
     {
       "title": "Imbas Pohon Tumbang, Perjalanan KRL Bogor Sempat Terganggu",
@@ -10,12 +10,12 @@
       "image": "https://akcdn.detik.net.id/visual/2022/05/09/jumlah-penumpang-krl-commuter-line-di-stasiun-bogor-1_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Seskab Ungkap Prabowo Bawa Pulang Peluang Investasi USD 94 M Dalam 2 Bulan",
-      "summary": "Presiden Prabowo membawa pulang peluang investasi USD 95 miliar dalam 2 bulan. Kunjungan ke KTT G20 dan APEC hasilkan investasi signifikan untuk Indonesia.",
-      "url": "https://news.detik.com/berita/d-8805208/seskab-ungkap-prabowo-bawa-pulang-peluang-investasi-usd-94-m-dalam-2-bulan",
+      "title": "Baharkam Polri Siapkan 900 Motor untuk Bhabin, Fokus Penanganan Karhutla",
+      "summary": "Polri siapkan 900 sepeda motor untuk Bhabinkamtibmas guna memperkuat mobilitas dalam pencegahan kebakaran hutan dan lahan di seluruh Indonesia.",
+      "url": "https://news.detik.com/berita/d-8805241/baharkam-polri-siapkan-900-motor-untuk-bhabin-fokus-penanganan-karhutla",
       "source": "Detik",
-      "published": "2026-12-19T10:09:25+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/01/22/seskab-teddy-indra-wijaya-1769042751588_169.jpeg?w=360&q=90"
+      "published": "2026-12-19T10:32:00+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/19/polri-siapkan-900-sepeda-motor-untuk-bhabinkamtibmas-mei-ameliadetikcom-1797676283564_169.jpeg?w=360&q=90"
     },
     {
       "title": "Kalahkan Makedonia Utara 2-0, Timnas Indonesia lolos ke final DOTA 2 IESF WEC 2026",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
