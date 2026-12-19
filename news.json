@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T02:15:35.776566+00:00",
+  "updated_at": "2026-12-19T02:30:36.060328+00:00",
   "national": [
     {
       "title": "Tito Harap Warga Korban Bencana di Tanah Datar Bisa Beradaptasi di Huntap",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
