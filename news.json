@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T12:45:32.372677+00:00",
+  "updated_at": "2026-12-19T13:00:46.173322+00:00",
   "national": [
     {
       "title": "Wali Kota Bogor Yakinkan Beras SPHP di KDKMP Berkualitas Baik",
@@ -36,12 +36,12 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg"
     },
     {
-      "title": "Displaced Iraqis return home as Kataib Hezbollah withdraws",
-      "summary": "Fighters from Iran-backed Kataib Hezbollah have withdrawn from their stronghold of Jurf al-Sakhar in central Iraq.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws?traffic_source=rss",
+      "title": "Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US",
+      "summary": "Prime Minister al-Zaidi criticised for targeting Iran-backed groups as part of disarmament campaign amid US pressure.",
+      "url": "https://www.aljazeera.com/news/2026/12/19/senior-iranian-scholar-says-iraqs-pm-has-no-legitimacy-is-obeying-us?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-19T12:10:09+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Horizontal-thumbnail-1797682159.jpg?resize=1920%2C1080&quality=80"
+      "published": "2026-12-19T12:35:33+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/07/2026-07-14T164952Z_80663356_RC2SDMA9JLKS_RTRMADP_3_USA-TRUMP-1784073108.jpg?resize=1920%2C1440"
     },
     {
       "title": "Julie Walters criticises Samaritans’ decision to close 100 branches",
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/75f906e01b21ac87e8efca0fc123e6b473a2bc5d/252_0_2881_2305/master/2881.jpg?width=140&quality=85&auto=format&fit=max&s=d2eddbe59d5fa060fb935bd46dd0d41c"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
