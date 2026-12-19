@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T18:00:51.697661+00:00",
+  "updated_at": "2026-12-19T18:15:31.203667+00:00",
   "national": [
     {
       "title": "Kompolnas Apresiasi Polda Metro Transparan Proses Kasus Bos Showroom Ditembak",
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/e2bbadd1263b2d2bf9efd1c4f2a7d26ce7095709/0_0_6017_4814/master/6017.jpg?width=140&quality=85&auto=format&fit=max&s=28be39670064e731d44943db00bfc40f"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
