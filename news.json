@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-19T17:15:50.848098+00:00",
+  "updated_at": "2026-12-19T17:30:40.805979+00:00",
   "national": [
     {
-      "title": "Relawan Bagikan 3 Ribu Paket Bingkisan Natal: Ungkapan Kasih dari Prabowo",
-      "summary": "Ketua DPP Relawan ABP, Michael Umbas, menyerahkan 3.000 paket sembako Natal dari Presiden Prabowo di Langowan, Sulut, sebagai ungkapan kasih untuk warga.",
-      "url": "https://news.detik.com/berita/d-8805611/relawan-bagikan-3-ribu-paket-bingkisan-natal-ungkapan-kasih-dari-prabowo",
+      "title": "Truk Muatan Asam Sulfat Terguling di Cikampek, Bikin Macet 15 Km",
+      "summary": "Kecelakaan truk muatan asam sulfat di Tol Jakarta-Cikampek menyebabkan kemacetan 15 km. Insiden terjadi saat pembatasan truk sumbu tiga berlaku.",
+      "url": "https://news.detik.com/berita/d-8805617/truk-muatan-asam-sulfat-terguling-di-cikampek-bikin-macet-15-km",
       "source": "Detik",
-      "published": "2026-12-19T17:08:10+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/20/ketua-umum-relawan-arus-bawah-prabowo-abp-michael-umbas-memimpin-penyerahan-tali-kasih-natal-dari-presiden-prabowo-subianto-ke-1797700048214_169.jpeg?w=360&q=90"
+      "published": "2026-12-19T17:17:24+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/20/kecelakaan-truk-sumbu-tiga-di-tol-jakarta-cikampek-1797700502785_169.jpeg?w=360&q=90"
     },
     {
       "title": "PDIP Usul Penyelenggara Pemilu Diserahkan ke Kampus",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-19T17:22:40+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg"
+    },
+    {
       "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
       "summary": "Organisations face a ‘very rough year’ due to emergence of AI systems that can direct attacks, industry experts say A wave of AI-enabled hacking attacks is leaving cybersecurity firms “maxed out”, according to professionals, with one industry executive warning of a “very rough year” ahead for companies and organisations. Cybersecurity companies specialising in helping organisations deal with hacks are reporting a dramatic rise in incidents due to the emergence of AI systems that can direct autonomous attacks. One such product, Artex, deploys systems that carry out tasks without human intervention, and is wreaking havoc with scores of organisations. Continue reading...",
       "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
@@ -42,14 +50,6 @@
       "source": "Al Jazeera",
       "published": "2026-12-19T16:46:55+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797698805.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-19T16:20:25+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg"
     }
   ],
   "feed_warnings": []
