@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-19T16:45:34.072428+00:00",
+  "updated_at": "2026-12-19T17:00:45.054315+00:00",
   "national": [
+    {
+      "title": "PDIP Usul Penyelenggara Pemilu Diserahkan ke Kampus",
+      "summary": "Sekjen PDIP Hasto Kristiyanto mengusulkan agar penyelenggara pemilu, seperti KPU, diberikan ke orang-orang dari institusi perguruan tinggi.",
+      "url": "https://www.cnnindonesia.com/nasional/20261219153706-32-1440892/pdip-usul-penyelenggara-pemilu-diserahkan-ke-kampus",
+      "source": "CNN Indonesia",
+      "published": "2026-12-19T17:00:11+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/07/20/hasto-tunggu-jawaban-bgn-soal-kader-pdip-terlibat-proyek-mbg-1784532554386_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Andre Rosiade Dorong BTS di Bukit Bais Solok Dibangun: 2027 Warga Nikmati Sinyal",
       "summary": "Andre Rosiade berkomitmen memperjuangkan pembangunan menara BTS di Bukit Bais, Solok, untuk akses telekomunikasi yang lebih baik pada 2027.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-19T16:38:59+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/19/wakil-ketua-komisi-vi-dpr-ri-fraksi-gerindra-andre-rosiade-saat-menerima-proposal-pembangunan-menara-bts-1797698293478_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "FOTO: Padang Pariaman Tetapkan Tanggap Darurat Banjir dan Longsor",
-      "summary": "Pemerintah Kabupaten Padang Pariaman, Sumatra Barat menetapkan tanggap darurat bencana dua pekan ke depan imbas banjir dan longsor pada Kamis (19/12)",
-      "url": "https://www.cnnindonesia.com/nasional/20261219141128-22-1440866/foto-padang-pariaman-tetapkan-tanggap-darurat-banjir-dan-longsor",
-      "source": "CNN Indonesia",
-      "published": "2026-12-19T16:20:08+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/19/dampak-banjir-bandang-di-padang-pariaman-1797664264734_169.jpeg?w=360&q=90"
     },
     {
       "title": "Migrant Expo tawarkan 14 ribu lowongan kerja luar negeri terverifikasi",
@@ -27,6 +27,14 @@
     }
   ],
   "international": [
+    {
+      "title": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
+      "summary": "Protesters gathered at Israel’s London embassy to protest Israel's amended death penalty law.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-19T16:46:55+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797698805.jpg?resize=1920%2C1080&quality=80"
+    },
     {
       "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
       "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
@@ -42,14 +50,6 @@
       "source": "The Guardian",
       "published": "2026-12-19T16:16:45+00:00",
       "image": "https://i.guim.co.uk/img/media/3909ab81ab8a444b8ba7a5ffe0a4ec308a0159e0/425_0_4514_3611/master/4514.jpg?width=140&quality=85&auto=format&fit=max&s=57d6fc609c2ace65b6f13bc581d53b42"
-    },
-    {
-      "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
-      "summary": "The attack comes as UN peacekeepers prepare to leave southern Lebanon, where Israel continues to occupy territory.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-19T15:45:05+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-18T155518Z_729477929_RC2WYOA3CQZO_RTRMADP_3_IRAN-CRISIS-LEBANON-PEACEKEEPING-SOUTH-1-1797688331.jpg?resize=1920%2C1440"
     }
   ],
   "feed_warnings": []
