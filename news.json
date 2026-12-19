@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-12-19T04:15:30.140564+00:00",
+  "updated_at": "2026-12-19T04:30:43.488948+00:00",
   "national": [
     {
-      "title": "Momen Prabowo Tiba di Indonesia usai Hadiri KTT G20 Miami",
-      "summary": "Presiden RI Prabowo Subianto tiba kembali di Indonesia pada Jumat (18/12) usai menghadiri KTT G20 di Miami.",
-      "url": "https://www.cnnindonesia.com/nasional/20261219103608-24-1440784/momen-prabowo-tiba-di-indonesia-usai-hadiri-ktt-g20-miami",
+      "title": "Gubernur DKI Percepat Revitalisasi Pasar Minggu, Tetapkan 3 Prioritas",
+      "summary": "Tiga prioritas revitalisasi Pasar Minggu mencakup percepatan revitalisasi pasar, penanganan banjir, dan pembangunan Puskesmas Pembantu di Kelurahan Jati Padang.",
+      "url": "https://www.cnnindonesia.com/nasional/20261219110051-25-1440793/gubernur-dki-percepat-revitalisasi-pasar-minggu-tetapkan-3-prioritas",
       "source": "CNN Indonesia",
-      "published": "2026-12-19T04:10:32+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/19/thumbnail-video-1797651585160_169.jpeg?w=360&q=90"
+      "published": "2026-12-19T04:20:51+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/19/pemprov-dki-1797652966418_169.png?w=360&q=90"
+    },
+    {
+      "title": "Komnas HAM minta pengadilan beri akses keluarga Silva hadiri sidang",
+      "summary": "Komisi Nasional Hak Asasi Manusia (Komnas HAM) meminta Pengadilan Negeri Surabaya untuk mempertimbangkan pemberian ...",
+      "url": "https://www.antaranews.com/berita/5928557/komnas-ham-minta-pengadilan-beri-akses-keluarga-silva-hadiri-sidang",
+      "source": "ANTARA",
+      "published": "2026-12-19T04:09:11+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/09/penilaian-ham-pemerintah-daerah-2926079.jpg"
     },
     {
       "title": "2 Penembak Polisi Saat Bonceng Anak dan Istri di Palembang Ditangkap",
@@ -16,17 +24,17 @@
       "source": "Detik",
       "published": "2026-12-19T04:04:07+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/19/pelaku-yang-menembak-polisi-saat-akan-dihadirkan-di-pres-rilis-ungkap-kasus-polrestabes-palembang-1797640060681_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "ASDP berikan tarif Rp0 untuk angkutan logistik selama Nataru",
-      "summary": "PT ASDP Indonesia Ferry (Persero) dalam upaya mendukung kelancaran distribusi logistik selama periode Natal 2026 dan ...",
-      "url": "https://www.antaranews.com/berita/5928518/asdp-berikan-tarif-rp0-untuk-angkutan-logistik-selama-nataru",
-      "source": "ANTARA",
-      "published": "2026-12-19T03:43:25+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/19/ASDP10.jpg"
     }
   ],
   "international": [
+    {
+      "title": "Hezbollah supporters launch fireworks toward govt headquarters",
+      "summary": "Hezbollah supporters launch fireworks toward govt headquarters",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hezbollah-supporters-launch-fireworks-toward-govt-headquarters?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-19T04:06:15+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/thumb-Large-1797653082.jpeg?resize=1200%2C630"
+    },
     {
       "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
       "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
@@ -34,14 +42,6 @@
       "source": "BBC",
       "published": "2026-12-19T03:33:24+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5dc/live/8234cd50-fb50-11f1-a65a-110f865d5ef2.jpg"
-    },
-    {
-      "title": "UN to appoint caretaker leader after failing to pick new secretary-general",
-      "summary": "Diplomats say Catherine Pollard has been put forward as interim UN chief as Antonio Guterres's term ends on December 31.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-19T03:28:14+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b25e70cb082-1797646092.jpg?resize=1920%2C1440"
     },
     {
       "title": "Trump claims his Epstein bill veto was ‘popular’ with Republican lawmakers who called to thank him – as it happened",
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/07addb95863de98ea226ed9c7f75594fdf0ea1f8/1061_0_5330_4264/master/5330.jpg?width=140&quality=85&auto=format&fit=max&s=121a5e935dd7094c12847c9e66ee2fb2"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
