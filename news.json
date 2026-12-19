@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T22:45:31.611423+00:00",
+  "updated_at": "2026-12-19T23:00:46.318740+00:00",
   "national": [
     {
       "title": "FOTO: Mengintip Isi Posko Pusat Pantau Angkutan Nataru 2026/2027",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "US strike on alleged drug vessel in Pacific Ocean leaves three survivors",
+      "summary": "The attack is the latest in the Trump administration’s deadly campaign against alleged drug traffickers The US military says its latest attack on a small vessel in the eastern Pacific Ocean left three survivors, marking another strike in the Trump administration’s campaign against alleged drug traffickers in Latin America. US Southern Command said in a statement Saturday that the low profile vessel was “operating along established narco trafficking routes” and that “confirmed intelligence” revealed its involvement in the drug trade. Southern Command said it notified the US Coast Guard to activate the search-and-rescue system for the survivors from Friday’s strike. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
+      "source": "The Guardian",
+      "published": "2026-12-19T22:47:05+00:00",
+      "image": "https://i.guim.co.uk/img/media/70490da989c7b82acc4fce94e7a1c942e39275ff/296_180_2394_1917/master/2394.jpg?width=140&quality=85&auto=format&fit=max&s=2669cc66ce74f0c810fcbe99fa8ae67e"
+    },
+    {
       "title": "Arsenal vs Manchester United: Premier League – teams, prediction, lineups",
       "summary": "Man United could spend Christmas at the bottom of the EPL table, but Arsenal manager says rivals will not be relegated.",
       "url": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
@@ -42,15 +50,11 @@
       "source": "BBC",
       "published": "2026-12-19T20:38:17+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg"
-    },
-    {
-      "title": "Burnham demands anonymous briefings against King Charles ‘stop immediately’",
-      "summary": "PM resists call for ‘leak inquiry’ after government sources quoted criticising king’s intervention over proposals for Lords reform Andy Burnham has said unauthorised briefings against King Charles must “stop immediately” as the row over his plan to abolish the House of Lords deepened on Saturday. The prime minister is facing opposition calls for a “leak inquiry” after anonymous government sources were quoted as being critical of Buckingham Palace’s intervention over the proposals. Continue reading...",
-      "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately",
-      "source": "The Guardian",
-      "published": "2026-12-19T20:11:49+00:00",
-      "image": "https://i.guim.co.uk/img/media/583bcc1313ca61cbac4607d6d50a604fcb581226/369_0_4531_3624/master/4531.jpg?width=140&quality=85&auto=format&fit=max&s=8e9ac1e5b9b6ff5630bb5c45aa32779c"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
