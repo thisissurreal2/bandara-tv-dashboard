@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T21:45:32.118529+00:00",
+  "updated_at": "2026-12-19T22:00:38.933411+00:00",
   "national": [
     {
       "title": "Seskab: Presiden Prabowo Atensi Khusus Keselamatan Masyarakat Jelang Nataru",
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/583bcc1313ca61cbac4607d6d50a604fcb581226/369_0_4531_3624/master/4531.jpg?width=140&quality=85&auto=format&fit=max&s=8e9ac1e5b9b6ff5630bb5c45aa32779c"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
