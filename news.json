@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-19T12:15:31.287286+00:00",
+  "updated_at": "2026-12-19T12:30:40.720608+00:00",
   "national": [
     {
-      "title": "Pohon di Istana Tumbang, Timpa Pos dan Gerbang Sampai Roboh",
-      "summary": "Pohon angsana tumbang di Kompleks Istana Kepresidenan Jakarta akibat hujan deras dan angin kencang. BPBD DKI juga mencatat banjir di beberapa wilayah.",
-      "url": "https://www.cnnindonesia.com/nasional/20261219184757-20-1440939/pohon-di-istana-tumbang-timpa-pos-dan-gerbang-sampai-roboh",
+      "title": "Imbas Banjir, Listrik di Blok M Hub Dipadamkan Sementara",
+      "summary": "PT MRT Jakarta mengatasi genangan air di Blok M Hub akibat hujan deras dengan langkah mitigasi, termasuk pemadaman listrik dan pemasangan flood barrier.",
+      "url": "https://www.cnnindonesia.com/nasional/20261219191003-20-1440943/imbas-banjir-listrik-di-blok-m-hub-dipadamkan-sementara",
       "source": "CNN Indonesia",
-      "published": "2026-12-19T12:08:38+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/19/pohon-tumbang-timpa-pos-keamanan-di-jalan-veteran-iii-jakarta-1797678730876_169.jpeg?w=360&q=90"
+      "published": "2026-12-19T12:15:43+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/10/07/mrt-jadi-penggerak-mobilitas-warga-25-ribu-orang-padati-blok-m-setiap-hari-1791367371972_169.jpeg?w=360&q=90"
     },
     {
       "title": "Negara di Eropa Ini Pernah Dilanda Badai, Pulau Sampai Terbelah!",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
