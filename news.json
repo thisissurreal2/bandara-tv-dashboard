@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-18T23:57:00.684704+00:00",
+  "updated_at": "2026-12-19T00:00:48.113551+00:00",
   "national": [
     {
-      "title": "Rangkaian Info Kematian Bos Showroom di Rumah Enji Anak Eks Kapolri",
-      "summary": "Seorang pengusaha showroom mobil ditemukan tewas di rumah orang lain di Depok. Kasus kini ditangani Polda Metro Jaya.",
-      "url": "https://www.cnnindonesia.com/nasional/20261218175020-12-1440616/rangkaian-info-kematian-bos-showroom-di-rumah-enji-anak-eks-kapolri",
+      "title": "Banjir 1,5 Meter Rendam Kampung Lengkak Bekasi, Warga Dievakuasi",
+      "summary": "Banjir setinggi 1-1,5 meter merendam Kampung Lengkak, Kelurahan Bekasi Jaya, Kecamatan Bekasi Timur, Bekasi.",
+      "url": "https://www.cnnindonesia.com/nasional/20261219064955-20-1440725/banjir-15-meter-rendam-kampung-lengkak-bekasi-warga-dievakuasi",
       "source": "CNN Indonesia",
-      "published": "2026-12-18T23:46:15+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/18/puslabfor-olah-tkp-penembakan-di-depok-1797583993277_169.jpeg?w=360&q=90"
+      "published": "2026-12-18T23:55:33+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/27/banjir-luapan-sungai-citarum-1795754726273_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Jembatan Bailey Wika di Kabupaten Bogor Hanyut Diterjang Banjir",
-      "summary": "Jembatan Bailey Wika di Bogor hanyut akibat banjir, terputus setelah luapan sungai Cileungsi. Peristiwa terjadi pada 18 Desember 2026.",
-      "url": "https://news.detik.com/berita/d-8804659/jembatan-bailey-wika-di-kabupaten-bogor-hanyut-diterjang-banjir",
+      "title": "Blokade Maritim AS Berbalas Ancaman Operasi Ofensif Iran",
+      "summary": "Angkatan Laut AS memblokade pelabuhan Iran, memicu ancaman operasi ofensif dari Teheran.",
+      "url": "https://news.detik.com/internasional/d-8804663/blokade-maritim-as-berbalas-ancaman-operasi-ofensif-iran",
       "source": "Detik",
-      "published": "2026-12-18T23:42:07+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/19/jembatan-bailey-wika-di-kabupaten-bogor-penghubung-citereup-cileungsi-hanyut-dok-media-sosial-1797637309491_169.jpeg?w=360&q=90"
+      "published": "2026-12-18T23:50:37+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/04/16/iran-balik-ancam-as-yang-blokade-pelabuhan-pelabuhan-iran-guna-membuka-selat-hormuz-1776305911826_169.png?w=360&q=90"
     },
     {
       "title": "Bungkam Bremen 2-0, Bayern tempel ketat Dortmund di puncak",
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b25c177-1797636471.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
