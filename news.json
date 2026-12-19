@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-12-19T07:00:42.680793+00:00",
+  "updated_at": "2026-12-19T07:15:36.460930+00:00",
   "national": [
     {
-      "title": "Amran: Papua Sekarang Sudah Aman, Alhamdulillah Damai",
-      "summary": "Wakil Presiden Andi Amran Sulaiman menyatakan Papua kini aman pasca kericuhan. Ia laporkan situasi ke Presiden Prabowo dan fokus pada pembangunan kesejahteraan.",
-      "url": "https://www.cnnindonesia.com/nasional/20261219131649-32-1440830/amran-papua-sekarang-sudah-aman-alhamdulillah-damai",
+      "title": "Terima Ketua NPC China, Ketua MPR Bahas Semangat Dasasila Bandung",
+      "summary": "MPR RI dan NPC Tiongkok bertemu untuk membahas semangat Dasasila Bandung dan strategi pengentasan kemiskinan. Kerja sama lintas sektor diperkuat.",
+      "url": "https://news.detik.com/berita/d-8805009/terima-ketua-npc-china-ketua-mpr-bahas-semangat-dasasila-bandung",
+      "source": "Detik",
+      "published": "2026-12-19T07:08:45+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/19/terima-ketua-npc-china-ketua-mpr-bahas-semangat-dasasila-bandung-1797664046178.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Hujan Deras, Jalan Menuju Wisata Simbelulu Sumut Tertutup Longsor",
+      "summary": "Hujan deras menyebabkan tanah longsor di Dusun Santar, Pakpak Bharat, menutup akses jalan menuju Wisata Simbelulu.",
+      "url": "https://www.cnnindonesia.com/nasional/20261219123328-20-1440824/hujan-deras-jalan-menuju-wisata-simbelulu-sumut-tertutup-longsor",
       "source": "CNN Indonesia",
-      "published": "2026-12-19T06:46:08+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/18/wapres-amran-pimpin-rakor-pemulihan-pascakonflik-papua-1797568821361_169.jpeg?w=360&q=90"
+      "published": "2026-12-19T07:01:28+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/04/10/bencana-longsor-di-sembahe-deli-serdang-1775779352321_169.jpeg?w=360&q=90"
     },
     {
       "title": "Wamenpar minta pemda cegah pungli di tempat wisata jelang liburan",
@@ -16,14 +24,6 @@
       "source": "ANTARA",
       "published": "2026-12-19T06:39:40+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/19/IMG-20261219-WA0023.jpg"
-    },
-    {
-      "title": "Pramono Resmikan Lapangan Multifungsi di Manggarai, Harap Redam Tawuran",
-      "summary": "Gubernur DKI Jakarta Pramono Anung meresmikan lapangan multifungsi dan balai warga di Manggarai, Jakarta Selatan.",
-      "url": "https://news.detik.com/berita/d-8804977/pramono-resmikan-lapangan-multifungsi-di-manggarai-harap-redam-tawuran",
-      "source": "Detik",
-      "published": "2026-12-19T06:38:23+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/19/pramono-saat-meresmikan-lapangan-multifungsi-di-manggarai-beliadetikcom-1797662289967_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
@@ -37,7 +37,7 @@
     },
     {
       "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-      "summary": "Separate flooding also killed 11 in Ecuador and displaced more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño. The climate phenomenon, in which the eastern Pacific warms every few years, occurs naturally, but this year is at its strongest in decades and possibly centuries , causing devastating floods in some areas and severe droughts, record heat and wildfires in others. Continue reading...",
+      "summary": "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño. The climate phenomenon, in which the eastern Pacific warms every few years, occurs naturally, but this year is at its strongest in decades and possibly centuries , causing devastating floods in some areas and severe droughts, record heat and wildfires in others. Continue reading...",
       "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
       "source": "The Guardian",
       "published": "2026-12-19T06:49:56+00:00",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
