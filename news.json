@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-19T20:15:31.878216+00:00",
+  "updated_at": "2026-12-19T20:30:37.910610+00:00",
   "national": [
     {
-      "title": "Tembok Bangunan Tua Ambruk Timpa Rumah di Bogor, Penghuni Diungsikan",
-      "summary": "Tembok bangunan tua ambruk di Desa Limusnunggal, Bogor, akibat hujan deras dan angin kencang. Beberapa rumah rusak, namun tidak ada korban jiwa.",
-      "url": "https://news.detik.com/berita/d-8805638/tembok-bangunan-tua-ambruk-timpa-rumah-di-bogor-penghuni-diungsikan",
+      "title": "Perahu Nelayan Tenggelam di Puger Jember, 1 ABK Hilang",
+      "summary": "Perahu nelayan payangan tenggelam di Pantai Puger, Jember. Seorang ABK hilang, 17 selamat. Insiden terjadi akibat arus kuat saat kembali ke pelabuhan.",
+      "url": "https://news.detik.com/berita/d-8805641/perahu-nelayan-tenggelam-di-puger-jember-1-abk-hilang",
       "source": "Detik",
-      "published": "2026-12-19T19:01:58+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/20/sebuah-tembok-bangunan-tua-ambruk-menimpa-rumah-warga-di-desa-limusnunggal-kecamatan-cileungsi-bogor-jawa-barat-jabar-1797706903252_169.jpeg?w=360&q=90"
+      "published": "2026-12-19T19:44:49+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/19/perahu-nelayan-terbalik-di-pantai-puger-jember-1797668702036_169.jpeg?w=360&q=90"
     },
     {
       "title": "PDIP Usul Penyelenggara Pemilu Diserahkan ke Kampus",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Burnham demands anonymous briefings against King Charles ‘stop immediately’",
+      "summary": "PM resists call for ‘leak inquiry’ after government sources quoted criticising king’s intervention over proposals for Lords reform Andy Burnham has said unauthorised briefings against King Charles must “stop immediately” as the row over his plan to abolish the House of Lords deepened on Saturday. But Downing Street has resisted opposition calls for a “leak inquiry” after anonymous government sources were quoted as being critical of Buckingham Palace’s intervention over the proposals. Continue reading...",
+      "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately",
+      "source": "The Guardian",
+      "published": "2026-12-19T20:11:49+00:00",
+      "image": "https://i.guim.co.uk/img/media/583bcc1313ca61cbac4607d6d50a604fcb581226/369_0_4531_3624/master/4531.jpg?width=140&quality=85&auto=format&fit=max&s=8e9ac1e5b9b6ff5630bb5c45aa32779c"
+    },
+    {
       "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
       "summary": "Houthi-run media blames Saudi Arabia for deadly strikes on Yemen’s capital as fighting intensifies.",
       "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-19T20:02:06+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-19T083615Z_1287303194_RC2UAPAA9XCU_RTRMADP_3_IRAN-CRISIS-YEMEN-AIRSTRIKES-1797702058.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Police and courts crack down on France’s pre-Christmas protests",
-      "summary": "Courts ban planned march through Paris, while police check bags at train stations and use teargas in clashes with protesters French police using teargas clashed with protesters Saturday as authorities used a mass presence of security forces and court orders to prevent unrest on a critical shopping day before Christmas. Police, who stepped up checks of people and bags notably at large train stations, apprehended 370 people nationwide, the interior ministry said. It also published figures that showed turnout at 73,000 nationwide was down on previous weekends of protest. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests",
-      "source": "The Guardian",
-      "published": "2026-12-19T19:19:10+00:00",
-      "image": "https://i.guim.co.uk/img/media/d9c32eac280734e0ef363eb8db6aa159c8e71176/989_0_5200_4160/master/5200.jpg?width=140&quality=85&auto=format&fit=max&s=605e47bff1495fc45d1bf6cdd213c93a"
     },
     {
       "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
