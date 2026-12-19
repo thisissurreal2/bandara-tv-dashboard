@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-19T14:00:44.691949+00:00",
+  "updated_at": "2026-12-19T14:15:34.314561+00:00",
   "national": [
     {
-      "title": "Enji Anak Eks Kapolri Ditetapkan Tersangka Kepemilikan Senpi Ilegal",
-      "summary": "Polda Metro menetapkan Henry Baskoro Hendarso, anak mantan Kapolri, sebagai tersangka kepemilikan senjata ilegal terkait kematian pengusaha showroom di Depok.",
-      "url": "https://www.cnnindonesia.com/nasional/20261218200755-12-1440674/enji-anak-eks-kapolri-ditetapkan-tersangka-kepemilikan-senpi-ilegal",
+      "title": "Enji Tersangka, Polisi Sebut Kematian Bos Showroom Masih Didalami",
+      "summary": "Kematian bos showroom mobil SS masih diselidiki. Enji Baskoro ditetapkan tersangka kepemilikan senjata ilegal. Polisi temukan bukti di TKP.",
+      "url": "https://www.cnnindonesia.com/nasional/20261219210837-12-1440964/enji-tersangka-polisi-sebut-kematian-bos-showroom-masih-didalami",
       "source": "CNN Indonesia",
-      "published": "2026-12-19T13:58:40+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/18/penembakan-terjadi-di-perumahan-di-depok-jawa-barat-seorang-pria-diduga-pengusaha-showroom-mobil-ditemukan-tewas-di-rumah-seor-1797580195032_169.jpeg?w=360&q=90"
+      "published": "2026-12-19T14:11:20+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/18/puslabfor-olah-tkp-penembakan-di-depok-1797584754122_169.jpeg?w=360&q=90"
     },
     {
       "title": "Pemprov DKI Jakarta Pastikan Kesiapsiagaan Penanganan Genangan",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Refugee in Hull filmed beng kicked in face launches legal bid after police shut case",
+      "summary": "Mustafa Yagoub Bashara was knocked unconscious by a white man in filmed attack Warning: this article contains graphic content that some people may find upsetting A Sudanese refugee who was kicked in the face by a white man and knocked unconscious has vowed to seek justice after police closed an investigation into the assault. Mustafa Yagoub Bashara, 28, a college student and delivery driver, left his home in Hull on 1 September to call his family. He was lying on the grass speaking on his phone when the white man started verbally abusing him, filming him and accusing him of looking at children in a play area of the park and “looking like a dodgy pervert”. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/19/sudanese-refugee-hull-legal-challenge-police-shut-assault-case",
+      "source": "The Guardian",
+      "published": "2026-12-19T14:00:39+00:00",
+      "image": "https://i.guim.co.uk/img/media/651697c72be9f5fc5ff9203a4c66b4661d40a13e/527_0_5746_4596/master/5746.jpg?width=140&quality=85&auto=format&fit=max&s=766543d21aed66d83b1b46c30e6004bf"
+    },
+    {
       "title": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
       "summary": "Nepal and Syria are demanding accountability from Israel over the killing of four Nepali peacekeepers this week.",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-19T13:41:45+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-thumb-israel-1912-1797687654.png?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Married at First Sight UK contestants demand wider investigation into show’s welfare",
-      "summary": "Channel 4 axed reality show after female participants made allegations of rape and sexual misconduct during production Former contestants on Married at First Sight UK have called for a “full and independent” investigation into welfare on the show after allegations of rape and sexual misconduct. Last month, Channel 4 axed its popular reality show after female participants made the claims of abuse during its production. Continue reading...",
-      "url": "https://www.theguardian.com/media/2026/dec/19/married-at-first-sight-uk-contestants-demand-wider-investigation-into-welfare-on-show",
-      "source": "The Guardian",
-      "published": "2026-12-19T13:34:33+00:00",
-      "image": "https://i.guim.co.uk/img/media/a6b67ef3e1652e2fd5bcd2d331cbf005965d2bc1/66_0_4778_3824/master/4778.jpg?width=140&quality=85&auto=format&fit=max&s=82d5665e2c417e4046b6e722e1691a24"
     },
     {
       "title": "Dune apologises for costume designer's comments after China premiere cancelled",
@@ -53,7 +53,7 @@
     }
   ],
   "feed_warnings": [
-    "Detik: TimeoutError",
+    "Detik: URLError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
