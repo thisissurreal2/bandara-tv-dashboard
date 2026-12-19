@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-19T12:30:40.720608+00:00",
+  "updated_at": "2026-12-19T12:45:32.372677+00:00",
   "national": [
+    {
+      "title": "Wali Kota Bogor Yakinkan Beras SPHP di KDKMP Berkualitas Baik",
+      "summary": "Wali Kota Bogor Dedie Rachim dan Dirut BULOG Ahmad Rizal meninjau kualitas beras SPHP di Koperasi Merah Putih, memastikan kualitas dan stabilitas pangan.",
+      "url": "https://news.detik.com/berita/d-8805370/wali-kota-bogor-yakinkan-beras-sphp-di-kdkmp-berkualitas-baik",
+      "source": "Detik",
+      "published": "2026-12-19T12:29:21+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/19/bulog-1797683340620_169.png?w=360&q=90"
+    },
     {
       "title": "Imbas Banjir, Listrik di Blok M Hub Dipadamkan Sementara",
       "summary": "PT MRT Jakarta mengatasi genangan air di Blok M Hub akibat hujan deras dengan langkah mitigasi, termasuk pemadaman listrik dan pemasangan flood barrier.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-19T12:15:43+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/10/07/mrt-jadi-penggerak-mobilitas-warga-25-ribu-orang-padati-blok-m-setiap-hari-1791367371972_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Negara di Eropa Ini Pernah Dilanda Badai, Pulau Sampai Terbelah!",
-      "summary": "Peta pesisir Nordfriesland di Schleswig-Holstein, Jerman, tidak pernah diam. Sebuah bencana hebat pada tahun 1634 pernah membelah pulau ini.",
-      "url": "https://news.detik.com/berita/d-8805345/negara-di-eropa-ini-pernah-dilanda-badai-pulau-sampai-terbelah",
-      "source": "Detik",
-      "published": "2026-12-19T12:06:09+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/19/wattenmer-dan-nordfriesland-1797647264643_169.jpeg?w=360&q=90"
     },
     {
       "title": "Migrant Expo tawarkan 14 ribu lowongan kerja luar negeri terverifikasi",
@@ -28,33 +28,29 @@
   ],
   "international": [
     {
+      "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-19T12:37:58+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg"
+    },
+    {
+      "title": "Displaced Iraqis return home as Kataib Hezbollah withdraws",
+      "summary": "Fighters from Iran-backed Kataib Hezbollah have withdrawn from their stronghold of Jurf al-Sakhar in central Iraq.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-19T12:10:09+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Horizontal-thumbnail-1797682159.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
       "title": "Julie Walters criticises Samaritans’ decision to close 100 branches",
       "summary": "Longtime ambassador urges charity’s board to publish evidence for its strategy amid growing unrest among volunteers The actor Julie Walters has spoken out against the Samaritans’ decision to shut 100 of its local branches, amid growing unrest among volunteers over the suicide prevention charity’s future strategy. Walters, a longtime Samaritans ambassador , urged the charity’s board to pause its plans or risk losing “vital connections” with volunteers and the public. “Before any more irreversible decisions are taken, I urge Samaritans leadership to pause, listen and publish the evidence,” she said. “How will those who depend on this service be protected?” Continue reading...",
       "url": "https://www.theguardian.com/culture/2026/dec/19/julie-walters-criticises-samaritans-decision-to-close-100-branches",
       "source": "The Guardian",
       "published": "2026-12-19T12:00:36+00:00",
       "image": "https://i.guim.co.uk/img/media/75f906e01b21ac87e8efca0fc123e6b473a2bc5d/252_0_2881_2305/master/2881.jpg?width=140&quality=85&auto=format&fit=max&s=d2eddbe59d5fa060fb935bd46dd0d41c"
-    },
-    {
-      "title": "Mourinho rules out Endrick exit from Real Madrid amid game time concerns",
-      "summary": "Earlier this week, Brazil international Endrick said he wanted to leave Real because of a lack of ​playing time.",
-      "url": "https://www.aljazeera.com/sports/2026/12/19/endrick-real-madrid-transfer-january-jose-mourinho-la-liga-football?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-19T11:55:53+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2309810934-1797679488.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Dune apologises for costume designer's comments after China premiere cancelled",
-      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-19T11:55:10+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
