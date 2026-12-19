@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-19T23:15:32.028941+00:00",
+  "updated_at": "2026-12-19T23:30:38.438383+00:00",
   "national": [
+    {
+      "title": "KSP Mendekat serap langsung pengaduan warga di Pemalang",
+      "summary": "Kantor Staf Presiden (KSP) melalui program KSP Mendekat membuka posko pengaduan di tingkat kecamatan untuk mendengar ...",
+      "url": "https://www.antaranews.com/berita/5929379/ksp-mendekat-serap-langsung-pengaduan-warga-di-pemalang",
+      "source": "ANTARA",
+      "published": "2026-12-19T23:09:12+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/20/1000501250.jpg"
+    },
     {
       "title": "Penataan Kawasan AA Maramis Hadirkan Ruang Publik Baru di Jakarta",
       "summary": "Pembangunan jalur pedestrian AA Maramis yang menghubungkan kawasan Gedung AA Maramis dan Lapangan Banteng, Jakarta Pusat, memasuki tahap akhir.",
@@ -16,17 +24,17 @@
       "source": "CNN Indonesia",
       "published": "2026-12-19T22:00:03+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/19/posko-pusat-pantau-angkutan-natal-dan-tahun-baru-20262027-1797667370787_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Cody Gakpo antar Liverpool tekuk Tottenham Hotspur 2-1",
-      "summary": "Cody Gakpo menjadi penentu kemenangan Liverpool dengan dua golnya ke gawang Tottenham Hotspur dalam laga Liga ...",
-      "url": "https://www.antaranews.com/berita/5929367/cody-gakpo-antar-liverpool-tekuk-tottenham-hotspur-2-1",
-      "source": "ANTARA",
-      "published": "2026-12-19T21:48:33+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/13/image-2026-12-13T004128.351.jpg"
     }
   ],
   "international": [
+    {
+      "title": "King Charles to give Christmas message from Highgrove home for first time",
+      "summary": "Annual broadcast will give viewers glimpses of inside of Gloucestershire property, which is not open to the public The king’s Christmas message has been recorded at his Highgrove home for the first time. Charles, 78, has varied the location for his traditional festive speech to the country and the Commonwealth since becoming king in 2022, and this year has picked his Gloucestershire residence. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/19/king-charles-to-give-christmas-message-from-highgrove-home-for-first-time",
+      "source": "The Guardian",
+      "published": "2026-12-19T23:16:17+00:00",
+      "image": "https://i.guim.co.uk/img/media/e29d4f311ffee8e5cefb2dab0d0c2e9674f49006/19_466_3726_2981/master/3726.jpg?width=140&quality=85&auto=format&fit=max&s=5715038251dfe736e8942faada00724f"
+    },
     {
       "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
       "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
@@ -34,14 +42,6 @@
       "source": "BBC",
       "published": "2026-12-19T23:05:29+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg"
-    },
-    {
-      "title": "US strike on alleged drug vessel in Pacific Ocean leaves three survivors",
-      "summary": "The attack is the latest in the Trump administration’s deadly campaign against alleged drug traffickers The US military says its latest attack on a small vessel in the eastern Pacific Ocean left three survivors, marking another strike in the Trump administration’s campaign against alleged drug traffickers in Latin America. US Southern Command said in a statement Saturday that the low profile vessel was “operating along established narco trafficking routes” and that “confirmed intelligence” revealed its involvement in the drug trade. Southern Command said it notified the US Coast Guard to activate the search-and-rescue system for the survivors from Friday’s strike. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
-      "source": "The Guardian",
-      "published": "2026-12-19T22:47:05+00:00",
-      "image": "https://i.guim.co.uk/img/media/70490da989c7b82acc4fce94e7a1c942e39275ff/296_180_2394_1917/master/2394.jpg?width=140&quality=85&auto=format&fit=max&s=2669cc66ce74f0c810fcbe99fa8ae67e"
     },
     {
       "title": "Arsenal vs Manchester United: Premier League – teams, prediction, lineups",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-13T143253Z_38712325_UP1EMCD14ERDK_RTRMADP_3_SOCCER-ENGLAND-ARS-BOU-1797714983.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
