@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T04:55:20.252622+00:00",
+  "updated_at": "2026-12-19T05:00:44.739545+00:00",
   "national": [
     {
       "title": "Pemerintah Kebut Pembangunan 21 Sabo Dam Rp 1,1 T di Tanah Datar",
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/07addb95863de98ea226ed9c7f75594fdf0ea1f8/1061_0_5330_4264/master/5330.jpg?width=140&quality=85&auto=format&fit=max&s=121a5e935dd7094c12847c9e66ee2fb2"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
