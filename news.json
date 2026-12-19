@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-19T04:45:32.871712+00:00",
+  "updated_at": "2026-12-19T04:55:20.252622+00:00",
   "national": [
+    {
+      "title": "Pemerintah Kebut Pembangunan 21 Sabo Dam Rp 1,1 T di Tanah Datar",
+      "summary": "Pemerintah percepat pembangunan 21 sabo dam di Tanah Datar, Sumbar, dengan anggaran Rp 1,1 triliun untuk mengurangi risiko bencana.",
+      "url": "https://news.detik.com/berita/d-8804858/pemerintah-kebut-pembangunan-21-sabo-dam-rp-1-1-t-di-tanah-datar",
+      "source": "Detik",
+      "published": "2026-12-19T04:50:57+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/19/pembangunan-21-sabo-dam-perkuat-pelindungan-warga-tanah-datar-1797654618570.jpeg?w=360&q=90"
+    },
     {
       "title": "Gubernur DKI Percepat Revitalisasi Pasar Minggu, Tetapkan 3 Prioritas",
       "summary": "Tiga prioritas revitalisasi Pasar Minggu mencakup percepatan revitalisasi pasar, penanganan banjir, dan pembangunan Puskesmas Pembantu di Kelurahan Jati Padang.",
@@ -16,17 +24,17 @@
       "source": "ANTARA",
       "published": "2026-12-19T04:09:11+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/09/penilaian-ham-pemerintah-daerah-2926079.jpg"
-    },
-    {
-      "title": "2 Penembak Polisi Saat Bonceng Anak dan Istri di Palembang Ditangkap",
-      "summary": "Dua pelaku penembakan anggota Polrestabes Palembang ditangkap. Satu pelaku diberi tindakan tegas karena melawan.",
-      "url": "https://news.detik.com/berita/d-8804834/2-penembak-polisi-saat-bonceng-anak-dan-istri-di-palembang-ditangkap",
-      "source": "Detik",
-      "published": "2026-12-19T04:04:07+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/19/pelaku-yang-menembak-polisi-saat-akan-dihadirkan-di-pres-rilis-ungkap-kasus-polrestabes-palembang-1797640060681_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
+    {
+      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+      "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
+      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-19T04:47:47+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e4d/live/5a9eb7f0-fb51-11f1-99a4-bff8334eb232.jpg"
+    },
     {
       "title": "Hezbollah supporters launch fireworks toward govt headquarters",
       "summary": "Hezbollah supporters launch fireworks toward govt headquarters",
@@ -34,14 +42,6 @@
       "source": "Al Jazeera",
       "published": "2026-12-19T04:06:15+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/thumb-Large-1797653082.jpeg?resize=1200%2C630"
-    },
-    {
-      "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
-      "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-      "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-19T03:33:24+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5dc/live/8234cd50-fb50-11f1-a65a-110f865d5ef2.jpg"
     },
     {
       "title": "Trump claims his Epstein bill veto was ‘popular’ with Republican lawmakers who called to thank him – as it happened",
@@ -52,9 +52,5 @@
       "image": "https://i.guim.co.uk/img/media/07addb95863de98ea226ed9c7f75594fdf0ea1f8/1061_0_5330_4264/master/5330.jpg?width=140&quality=85&auto=format&fit=max&s=121a5e935dd7094c12847c9e66ee2fb2"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
