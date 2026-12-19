@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T19:30:39.733530+00:00",
+  "updated_at": "2026-12-19T19:45:31.123155+00:00",
   "national": [
     {
       "title": "Tembok Bangunan Tua Ambruk Timpa Rumah di Bogor, Penghuni Diungsikan",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Why Nigeria’s battleground state is split ahead of January elections",
+      "summary": "Kano State tends to swing one way in presidential elections, but a split has put voters on opposing sides.",
+      "url": "https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-19T19:33:09+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2017-08-25T180009Z_683188320_RC1AC323B0D0_RTRMADP_3_NIGERIA-DAILY-LIFE-1797700049.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "Police and courts crack down on France’s pre-Christmas protests",
       "summary": "Courts ban planned march through Paris, while police check bags at train stations and use teargas in clashes with protesters French police using teargas clashed with protesters Saturday as authorities used a mass presence of security forces and court orders to prevent unrest on a critical shopping day before Christmas. Police, who stepped up checks of people and bags notably at large train stations, apprehended 370 people nationwide, the interior ministry said. It also published figures that showed turnout at 73,000 nationwide was down on previous weekends of protest. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests",
@@ -42,19 +50,7 @@
       "source": "BBC",
       "published": "2026-12-19T19:12:38+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg"
-    },
-    {
-      "title": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
-      "summary": "Tickets remain on sale for the film’s nationwide release despite the cancellation of advance screenings.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-19T18:04:30+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-19T111716Z_162608700_RC2YAPA348M7_RTRMADP_3_CHINA-FILM-REGULATION-1797699290.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
