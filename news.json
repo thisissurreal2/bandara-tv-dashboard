@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T23:30:38.438383+00:00",
+  "updated_at": "2026-12-19T23:45:33.426589+00:00",
   "national": [
     {
       "title": "KSP Mendekat serap langsung pengaduan warga di Pemalang",
@@ -29,11 +29,19 @@
   "international": [
     {
       "title": "King Charles to give Christmas message from Highgrove home for first time",
-      "summary": "Annual broadcast will give viewers glimpses of inside of Gloucestershire property, which is not open to the public The king’s Christmas message has been recorded at his Highgrove home for the first time. Charles, 78, has varied the location for his traditional festive speech to the country and the Commonwealth since becoming king in 2022, and this year has picked his Gloucestershire residence. Continue reading...",
+      "summary": "Annual broadcast will give viewers glimpses of Gloucestershire property interior, which is not open to the public The king’s Christmas message has been recorded at his Highgrove home for the first time. KIng Charles, 78, has varied the location for his traditional festive speech to the country and the Commonwealth since becoming king in 2022, and this year he has picked his Gloucestershire residence. Continue reading...",
       "url": "https://www.theguardian.com/uk-news/2026/dec/19/king-charles-to-give-christmas-message-from-highgrove-home-for-first-time",
       "source": "The Guardian",
       "published": "2026-12-19T23:16:17+00:00",
       "image": "https://i.guim.co.uk/img/media/e29d4f311ffee8e5cefb2dab0d0c2e9674f49006/19_466_3726_2981/master/3726.jpg?width=140&quality=85&auto=format&fit=max&s=5715038251dfe736e8942faada00724f"
+    },
+    {
+      "title": "UN set for caretaker leader: Here’s what we know",
+      "summary": "Members of the UN Security Council will meet on Monday to formalise their choice for the interim leader.",
+      "url": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-19T23:11:19+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b26fb329819-1797716786.jpg?resize=1920%2C1440"
     },
     {
       "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
@@ -42,18 +50,10 @@
       "source": "BBC",
       "published": "2026-12-19T23:05:29+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg"
-    },
-    {
-      "title": "Arsenal vs Manchester United: Premier League – teams, prediction, lineups",
-      "summary": "Man United could spend Christmas at the bottom of the EPL table, but Arsenal manager says rivals will not be relegated.",
-      "url": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-19T22:11:36+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-13T143253Z_38712325_UP1EMCD14ERDK_RTRMADP_3_SOCCER-ENGLAND-ARS-BOU-1797714983.jpg?resize=1920%2C1440"
     }
   ],
   "feed_warnings": [
-    "Detik: URLError",
+    "Detik: TimeoutError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
