@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T20:00:48.821545+00:00",
+  "updated_at": "2026-12-19T20:15:31.878216+00:00",
   "national": [
     {
       "title": "Tembok Bangunan Tua Ambruk Timpa Rumah di Bogor, Penghuni Diungsikan",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace",
-      "summary": "Gakpo scores two goal either side of a James Maddison strike for Tottenham, as Spurs let down by wasteful finishing.",
-      "url": "https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace?traffic_source=rss",
+      "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+      "summary": "Houthi-run media blames Saudi Arabia for deadly strikes on Yemen’s capital as fighting intensifies.",
+      "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-19T19:53:00+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b26c9af-1797704111.jpg?resize=1920%2C1440"
+      "published": "2026-12-19T20:02:06+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-19T083615Z_1287303194_RC2UAPAA9XCU_RTRMADP_3_IRAN-CRISIS-YEMEN-AIRSTRIKES-1797702058.jpg?resize=1920%2C1440"
     },
     {
       "title": "Police and courts crack down on France’s pre-Christmas protests",
@@ -53,7 +53,7 @@
     }
   ],
   "feed_warnings": [
-    "Detik: TimeoutError",
+    "Detik: URLError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
