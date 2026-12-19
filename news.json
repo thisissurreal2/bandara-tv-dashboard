@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-19T13:45:32.716503+00:00",
+  "updated_at": "2026-12-19T14:00:44.691949+00:00",
   "national": [
+    {
+      "title": "Enji Anak Eks Kapolri Ditetapkan Tersangka Kepemilikan Senpi Ilegal",
+      "summary": "Polda Metro menetapkan Henry Baskoro Hendarso, anak mantan Kapolri, sebagai tersangka kepemilikan senjata ilegal terkait kematian pengusaha showroom di Depok.",
+      "url": "https://www.cnnindonesia.com/nasional/20261218200755-12-1440674/enji-anak-eks-kapolri-ditetapkan-tersangka-kepemilikan-senpi-ilegal",
+      "source": "CNN Indonesia",
+      "published": "2026-12-19T13:58:40+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/18/penembakan-terjadi-di-perumahan-di-depok-jawa-barat-seorang-pria-diduga-pengusaha-showroom-mobil-ditemukan-tewas-di-rumah-seor-1797580195032_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Pemprov DKI Jakarta Pastikan Kesiapsiagaan Penanganan Genangan",
       "summary": "Pemprov DKI Jakarta melalui BPBD terus pantau dan tangani genangan akibat hujan lebat. Warga diimbau waspada dan hindari aktivitas di luar rumah.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-19T13:31:23+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2025/06/24/staf-khusus-gubernur-jakarta-chico-hakim-taufiqdetikcom-1750766788694_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Sembilan Desa Terendam Banjir Luapan Sungai di Pidie Jaya Aceh",
-      "summary": "BPBD Pidie Jaya melaporkan sembilan desa terdampak banjir luapan Krueng Meureudu. Ketinggian air mencapai 150 cm, masyarakat diminta waspada.",
-      "url": "https://www.cnnindonesia.com/nasional/20261219195648-20-1440949/sembilan-desa-terendam-banjir-luapan-sungai-di-pidie-jaya-aceh",
-      "source": "CNN Indonesia",
-      "published": "2026-12-19T13:25:45+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/11/28/banjir-luapan-aliran-sungai-di-aceh-barat-1795836765925_169.jpeg?w=360&q=90"
     },
     {
       "title": "Migrant Expo tawarkan 14 ribu lowongan kerja luar negeri terverifikasi",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Married at First Sight UK contestants demand wider investigation into welfare on show",
-      "summary": "Channel 4 axed reality show after female participants made allegations of rape and sexual misconduct during production Former contestants on Married at First Sight UK have called for a “full and independent” investigation into welfare on the show after allegations of rape and sexual misconduct. Last month, Channel 4 axed its money-spinning reality show after female participants made the claims of abuse during its production. Continue reading...",
+      "title": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
+      "summary": "Nepal and Syria are demanding accountability from Israel over the killing of four Nepali peacekeepers this week.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-19T13:41:45+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-thumb-israel-1912-1797687654.png?resize=1920%2C1080&quality=80"
+    },
+    {
+      "title": "Married at First Sight UK contestants demand wider investigation into show’s welfare",
+      "summary": "Channel 4 axed reality show after female participants made allegations of rape and sexual misconduct during production Former contestants on Married at First Sight UK have called for a “full and independent” investigation into welfare on the show after allegations of rape and sexual misconduct. Last month, Channel 4 axed its popular reality show after female participants made the claims of abuse during its production. Continue reading...",
       "url": "https://www.theguardian.com/media/2026/dec/19/married-at-first-sight-uk-contestants-demand-wider-investigation-into-welfare-on-show",
       "source": "The Guardian",
       "published": "2026-12-19T13:34:33+00:00",
       "image": "https://i.guim.co.uk/img/media/a6b67ef3e1652e2fd5bcd2d331cbf005965d2bc1/66_0_4778_3824/master/4778.jpg?width=140&quality=85&auto=format&fit=max&s=82d5665e2c417e4046b6e722e1691a24"
-    },
-    {
-      "title": "Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia",
-      "summary": "Ukrainian drone attacks overnight injured several people in Russia's Rostov region and damaged power lines.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-19T13:21:25+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b267bc90e00-1797684169.jpg?resize=1920%2C1440"
     },
     {
       "title": "Dune apologises for costume designer's comments after China premiere cancelled",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4952/live/48a17c60-fbae-11f1-9e45-9b61e08bd868.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: TimeoutError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
