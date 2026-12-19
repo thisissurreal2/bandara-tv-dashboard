@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-19T01:00:44.140613+00:00",
+  "updated_at": "2026-12-19T01:15:30.039086+00:00",
   "national": [
+    {
+      "title": "Anggota DPR Sebut Kualitas Caleg Tak Bisa Hanya Dilihat dari Gelar Akademik",
+      "summary": "Komisi II DPR mengkaji usulan syarat pendidikan minimal S1 bagi caleg. Anggota DPR Ujang Bey menilai pendidikan memang penting untuk seorang caleg.",
+      "url": "https://news.detik.com/berita/d-8804704/anggota-dpr-sebut-kualitas-caleg-tak-bisa-hanya-dilihat-dari-gelar-akademik",
+      "source": "Detik",
+      "published": "2026-12-19T01:10:57+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2025/12/14/kapoksi-komisi-ii-dpr-fraksi-nasdem-ujang-bey-1765691178496_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Fakta-fakta Kematian Bos Showroom di Rumah Anak Eks Kapolri",
       "summary": "Sejauh ini, berikut beberapa fakta yang ditemukan dalam kematian bos showroom berinisial SS (26), yang ditemukan tewas di rumah anak eks kapolri.",
@@ -10,20 +18,12 @@
       "image": "https://akcdn.detik.net.id/visual/2026/12/18/penembakan-terjadi-di-perumahan-di-depok-jawa-barat-seorang-pria-diduga-pengusaha-showroom-mobil-ditemukan-tewas-di-rumah-seor-1797580195217_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Sstt... Ini Kisi-kisi Terbaru di RUU Pemilu!",
-      "summary": "Penyusunan revisi Undang-Undang (RUU) Pemilu terus digodok. Terbaru, ada kisi-kisi yang muncul dari RUU Pemilu ini.",
-      "url": "https://news.detik.com/berita/d-8804692/sstt-ini-kisi-kisi-terbaru-di-ruu-pemilu",
-      "source": "Detik",
-      "published": "2026-12-19T00:40:38+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/02/rapat-komisi-ii-dpr-dengan-brin-bahas-ruu-pemilu-dwidetikcom-1796198280434_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Piala Prancis: Strasbourg pesta delapan gol, Angers dan Nantes gugur",
-      "summary": "Strasbourg meraih kemenangan telak, sedangkan dua klub kasta tertinggi Liga Prancis, Angers dan Nantes, tersingkir pada ...",
-      "url": "https://www.antaranews.com/berita/5928401/piala-prancis-strasbourg-pesta-delapan-gol-angers-dan-nantes-gugur",
+      "title": "Mensos pastikan keamanan siswa SR dari kekerasan hingga intoleransi",
+      "summary": "Menteri Sosial Saifullah Yusuf atau Gus Ipul menegaskan lingkungan Sekolah Rakyat (SR) dipastikan aman bagi seluruh ...",
+      "url": "https://www.antaranews.com/berita/5928428/mensos-pastikan-keamanan-siswa-sr-dari-kekerasan-hingga-intoleransi",
       "source": "ANTARA",
-      "published": "2026-12-18T23:38:35+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/19/image-2026-12-19T060618.153.jpg"
+      "published": "2026-12-19T00:42:30+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/19/1000649619.jpg"
     }
   ],
   "international": [
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
