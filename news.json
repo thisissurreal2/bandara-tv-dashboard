@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-19T11:45:32.986269+00:00",
+  "updated_at": "2026-12-19T12:00:45.795600+00:00",
   "national": [
     {
-      "title": "Hujan Deras di Jakarta, Blok M hingga GBK Banjir",
-      "summary": "Hujan deras di Jabodetabek pada Sabtu (19/12) mengakibatkan banjir di sejumlah wilayah.",
-      "url": "https://www.cnnindonesia.com/nasional/20261219183414-24-1440935/hujan-deras-di-jakarta-blok-m-hingga-gbk-banjir",
+      "title": "Akpol Tanggapi Suyudi Lepas Paksa Kalung Perwira Siswa Akpol",
+      "summary": "Akpol tanggapi viralnya momen Kapolri melepas kalung perwira remaja. Gubernur Akpol menegaskan tindakan tersebut sebagai pembinaan kedisiplinan.",
+      "url": "https://www.cnnindonesia.com/nasional/20261219185146-12-1440940/akpol-tanggapi-suyudi-lepas-paksa-kalung-perwira-siswa-akpol",
       "source": "CNN Indonesia",
-      "published": "2026-12-19T11:44:11+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/19/thumbnail-video-1797680221769_169.jpeg?w=360&q=90"
+      "published": "2026-12-19T11:58:40+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/12/raker-kapolri-dan-komisi-3-dpr-1794450472115_169.jpeg?w=360&q=90"
     },
     {
       "title": "Pesan Kabaharkam di HUT ke-81 Meranti: Jaga Lahan Gambut Tetap Basah",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "UNIFIL’s 48 years in Lebanon: A history of the UN’s deadliest mission",
-      "summary": "UNIFIL is set to withdraw from Lebanon after 48 years. Al Jazeera revisits some of the deadliest attacks on its force.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/unifils-48-years-in-lebanon-a-history-of-the-uns-deadliest-mission?traffic_source=rss",
+      "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-19T11:55:10+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg"
+    },
+    {
+      "title": "Why is the world fighting over AI chips?",
+      "summary": "Governments are stopping shipments of advanced computer chips at borders.",
+      "url": "https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-19T11:20:58+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/cms-wide-UNIFIL-1912-1797679196.png?resize=1920%2C1080&quality=80"
+      "published": "2026-12-19T11:30:48+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AP26316465392119-1795493874.jpg?resize=1920%2C1440"
     },
     {
       "title": "Rio beaches zero-tolerance operation ’targeting Black and poor people’",
@@ -42,14 +50,6 @@
       "source": "The Guardian",
       "published": "2026-12-19T11:00:36+00:00",
       "image": "https://i.guim.co.uk/img/media/6037f1c15aa4d556952b52674d18017b952825db/378_0_2478_1983/master/2478.jpg?width=140&quality=85&auto=format&fit=max&s=7d3efdb1c363145bd04090c04431ee54"
-    },
-    {
-      "title": "Chinese premiere of Dune: Part Three cancelled",
-      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-19T08:04:25+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg"
     }
   ],
   "feed_warnings": [
