@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T08:15:33.141438+00:00",
+  "updated_at": "2026-12-19T08:30:39.822058+00:00",
   "national": [
     {
       "title": "Viral Bali Disebut Ditinggalkan Turis Jelang Nataru, Koster Tegaskan Hoax",
@@ -18,22 +18,30 @@
       "image": "https://akcdn.detik.net.id/visual/2015/07/24/0676200f-0af8-4c87-a754-bff6467e55d7_169.jpg?w=360&q=90"
     },
     {
-      "title": "Longsor di Samigaluh Yogyakarta timbun tiga mobil, dua orang meninggal",
-      "summary": "Sebuah mobil tertimbun material longsor di ruas Jalan Pucung–Sulur, Gebang, Sidoharjo, Samigaluh, D.I. ...",
-      "url": "https://www.antaranews.com/foto/5928725/longsor-di-samigaluh-yogyakarta-timbun-tiga-mobil-dua-orang-meninggal",
+      "title": "Jepang imbau kewaspadaan pasca gempa magnitudo 7,4 guncang Hokkaido",
+      "summary": "Badan Meteorologi Jepang (JMA) mengatakan gempa bumi dengan magnitudo awal 7,4 mengguncang wilayah lepas pantai ...",
+      "url": "https://www.antaranews.com/berita/5928749/jepang-imbau-kewaspadaan-pasca-gempa-magnitudo-74-guncang-hokkaido",
       "source": "ANTARA",
-      "published": "2026-12-19T07:32:45+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/19/Bencana-tanah-longsor-di-Kulon-Progo-191226-afa-2.jpg"
+      "published": "2026-12-19T07:57:44+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/19/261219-JMA.jpg"
     }
   ],
   "international": [
     {
-      "title": "White House accused of ‘bypassing Congress’ in $6bn arms sale to Israel",
-      "summary": "Senior Democrats have accused the Trump administration of waiting until the holidays to push through the reported deal.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss",
+      "title": "Amid the rubble, Gaza’s ‘red gold’ strawberries grow again",
+      "summary": "Hashem Khudair's modest strawberry farm seeks to revive Gaza's agricultural spirit after years of destruction from war.",
+      "url": "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-19T07:49:57+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2024/07/12387310-1721882176.jpg?resize=1200%2C675"
+      "published": "2026-12-19T08:11:10+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/strabeey-1-1797171495-1797318846.jpeg?resize=1200%2C675"
+    },
+    {
+      "title": "Chinese premiere of Dune: Part Three cancelled",
+      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-19T08:04:25+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg"
     },
     {
       "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
@@ -42,15 +50,11 @@
       "source": "The Guardian",
       "published": "2026-12-19T06:49:56+00:00",
       "image": "https://i.guim.co.uk/img/media/fff9b22904fe63977fc7baedd48818fde0425f3a/557_0_5574_4459/master/5574.jpg?width=140&quality=85&auto=format&fit=max&s=69ef1a554613e00e2fc44d16e974d08e"
-    },
-    {
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-19T05:13:33+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
