@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-19T23:00:46.318740+00:00",
+  "updated_at": "2026-12-19T23:15:32.028941+00:00",
   "national": [
+    {
+      "title": "Penataan Kawasan AA Maramis Hadirkan Ruang Publik Baru di Jakarta",
+      "summary": "Pembangunan jalur pedestrian AA Maramis yang menghubungkan kawasan Gedung AA Maramis dan Lapangan Banteng, Jakarta Pusat, memasuki tahap akhir.",
+      "url": "https://news.detik.com/foto-news/d-8804999/penataan-kawasan-aa-maramis-hadirkan-ruang-publik-baru-di-jakarta",
+      "source": "Detik",
+      "published": "2026-12-19T23:06:22+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/19/penataan-kawasan-aa-maramis-hadirkan-ruang-publik-baru-di-jakarta-1797663612917.jpeg?w=360&q=90"
+    },
     {
       "title": "FOTO: Mengintip Isi Posko Pusat Pantau Angkutan Nataru 2026/2027",
       "summary": "Posko Pusat Angkutan Natal 2026 dan Tahun Baru 2027 (Nataru) mulai beroperasi di Kantor Pusat Kementerian Perhubungan, Jakarta, Sabtu (19/12)",
@@ -16,17 +24,17 @@
       "source": "ANTARA",
       "published": "2026-12-19T21:48:33+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/13/image-2026-12-13T004128.351.jpg"
-    },
-    {
-      "title": "Seskab: Presiden Prabowo Atensi Khusus Potensi Cuaca Ekstrem Saat Nataru",
-      "summary": "Presiden Prabowo Subianto fokus pada keselamatan masyarakat menjelang Natal dan Tahun Baru. Koordinasi lintas sektor diperlukan untuk antisipasi cuaca ekstrem.",
-      "url": "https://news.detik.com/berita/d-8805644/seskab-presiden-prabowo-atensi-khusus-potensi-cuaca-ekstrem-saat-nataru",
-      "source": "Detik",
-      "published": "2026-12-19T21:28:52+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/11/presiden-prabowo-subianto-1797007334680_169.png?w=360&q=90"
     }
   ],
   "international": [
+    {
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-19T23:05:29+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg"
+    },
     {
       "title": "US strike on alleged drug vessel in Pacific Ocean leaves three survivors",
       "summary": "The attack is the latest in the Trump administration’s deadly campaign against alleged drug traffickers The US military says its latest attack on a small vessel in the eastern Pacific Ocean left three survivors, marking another strike in the Trump administration’s campaign against alleged drug traffickers in Latin America. US Southern Command said in a statement Saturday that the low profile vessel was “operating along established narco trafficking routes” and that “confirmed intelligence” revealed its involvement in the drug trade. Southern Command said it notified the US Coast Guard to activate the search-and-rescue system for the survivors from Friday’s strike. Continue reading...",
@@ -42,19 +50,7 @@
       "source": "Al Jazeera",
       "published": "2026-12-19T22:11:36+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-13T143253Z_38712325_UP1EMCD14ERDK_RTRMADP_3_SOCCER-ENGLAND-ARS-BOU-1797714983.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
-      "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-19T20:38:17+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
