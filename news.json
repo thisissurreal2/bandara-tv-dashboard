@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T21:15:35.084323+00:00",
+  "updated_at": "2026-12-20T21:30:40.982186+00:00",
   "national": [
     {
       "title": "Drone Houthi Serang Perusahaan Gas Arab Saudi di Jeddah",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
-      "summary": "Jerusalem's Latin Patriarch Cardinal Pizzaballa led Gaza's pre-Christmas Mass.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
+      "title": "What will the end of the UN mission in Lebanon mean?",
+      "summary": "United Nations peacekeepers are to leave Lebanon in a phased withdrawal, but the UN mission in Syria has been extended.",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-20T20:47:08+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797799606.jpg?resize=1620%2C1080&quality=80"
+      "published": "2026-12-20T21:16:55+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797799997.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "New White House staffer Caroline Wren publicly mocked Trump in 2012 tweets",
@@ -53,7 +53,7 @@
     }
   ],
   "feed_warnings": [
-    "Detik: TimeoutError",
+    "Detik: URLError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
