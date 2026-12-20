@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-20T23:15:32.065149+00:00",
+  "updated_at": "2026-12-20T23:30:37.661609+00:00",
   "national": [
+    {
+      "title": "Rangkuman Bencana 19-20 Desember: Banjir di Mana-mana",
+      "summary": "BNPB mencatat bencana banjir terjadi di banyak daerah di Indonesia akibat hujan deras pada Sabtu, 19 Desember 2026. Banjir di NTB menewaskan satu balita.",
+      "url": "https://www.cnnindonesia.com/nasional/20261220183649-20-1441155/rangkuman-bencana-19-20-desember-banjir-di-mana-mana",
+      "source": "CNN Indonesia",
+      "published": "2026-12-20T23:25:07+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/20/banjir-di-kawasan-wijaya-timur-jaksel-1797734964407_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Waspada Cuaca Ekstrem, Pemerintah Siaga Jelang Nataru",
       "summary": "Presiden Prabowo meminta jajaran menteri meningkatkan kesiapsiagaan menghadapi cuaca ekstrem demi menjaga keselamatan masyarakat selama libur Nataru 2026/2027.",
@@ -16,17 +24,17 @@
       "source": "ANTARA",
       "published": "2026-12-20T22:40:44+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/21/1000101827.jpg"
-    },
-    {
-      "title": "Jelang Vonis Kuota Haji, KPK Yakin Hakim Objektif Cermati Fakta Hukum",
-      "summary": "KPK meyakini majelis hakim Pengadilan Tipikor Jakarta akan mencermati secara objektif fakta hukum persidangan dugaan korupsi kuota haji tambahan 2023-2024.",
-      "url": "https://www.cnnindonesia.com/nasional/20261220160702-12-1441127/jelang-vonis-kuota-haji-kpk-yakin-hakim-objektif-cermati-fakta-hukum",
-      "source": "CNN Indonesia",
-      "published": "2026-12-20T18:45:08+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/10/16/thumbnail-video-1792129724073_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
+    {
+      "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+      "summary": "Upstate New York governments dispute what they call ‘petty, unlawful’ discarding of Indigenous-derived name Two local governments in upstate New York are challenging what they call the Trump administration ’s “petty and unlawful” renaming of Lake Ontario to Lake America. Amid an escalating trade war with Canada that he started, Donald Trump signed an executive order in August directing the interior department to change the name of the smallest of the five Great Lakes on the US-Canadian border “within 30 days”. In the Oval Office that day, the US president signed the order at his desk, beside a map propped up on an easel that bore the slogan: “Making the Great Lakes Even Greater”. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+      "source": "The Guardian",
+      "published": "2026-12-20T23:07:02+00:00",
+      "image": "https://i.guim.co.uk/img/media/e44905997f5cadb38f09f93a87fc8f2f8d371861/74_0_4006_3207/master/4006.jpg?width=140&quality=85&auto=format&fit=max&s=b6a2b12afea94fdfae2d6bbc2e3d77ac"
+    },
     {
       "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
       "summary": "Authorities urged families of missing miners to prepare for the worst, a week after coal mine explosion in West Bengal.",
@@ -42,15 +50,11 @@
       "source": "BBC",
       "published": "2026-12-20T22:19:15+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg"
-    },
-    {
-      "title": "New White House staffer Caroline Wren publicly mocked Trump in 2012 tweets",
-      "summary": "Communications aide offered biting criticism of Trump during 2012 election, before becoming ‘a true Maga warrior’ Caroline Wren – a newly appointed White House political and communications staffer, hired to work alongside new press secretary Mike Waltz – is “ a true Maga warrior ”, according to the Donald Trump ally Steve Bannon. But a review of her social media history reveals that she, like Waltz , was very publicly against the US president before she was for him. Her most stinging criticism of Trump came in late 2012, when Wren, who had worked on the failed presidential campaign of Republican Jon Huntsman, twice mocked the New York reality star on Twitter. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-staffer-caroline-wren-mocking-tweets",
-      "source": "The Guardian",
-      "published": "2026-12-20T20:29:16+00:00",
-      "image": "https://i.guim.co.uk/img/media/438cc3f58d4abad0b61cc91622c10dceae00ac55/0_0_1440_1152/master/1440.jpg?width=140&quality=85&auto=format&fit=max&s=a27f46344d6d9394069b160b3bd31892"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
