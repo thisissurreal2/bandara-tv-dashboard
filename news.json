@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T08:15:29.266800+00:00",
+  "updated_at": "2026-12-20T08:30:38.168867+00:00",
   "national": [
     {
       "title": "Nataru, KemenPU Fungsikan 2 Ruas Tol di Jatim hingga Januari 2027",
@@ -18,12 +18,12 @@
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/20/wakil-presiden-andi-amran-sulaiman-1797740505313_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Timnas DOTA 2 Indonesia juara IESF WEC 2026",
-      "summary": "Timnas DOTA 2 Indonesia berhasil menjuarai International Esports Federation (IESF) World Esports Championship (WEC) ...",
-      "url": "https://www.antaranews.com/berita/5929598/timnas-dota-2-indonesia-juara-iesf-wec-2026",
+      "title": "Pramono: curah hujan tinggi sebabkan Jakarta banjir, tapi surut dalam empat jam",
+      "summary": "Gubernur DKI Jakarta, Pramono Anung menyebut curah hujan di Jakarta pada Sabtu (19/12) mencapai 190 mm atau kategori ...",
+      "url": "https://www.antaranews.com/berita/5929649/pramono-curah-hujan-tinggi-sebabkan-jakarta-banjir-tapi-surut-dalam-empat-jam",
       "source": "ANTARA",
-      "published": "2026-12-20T06:25:27+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/20/1000632705.jpg"
+      "published": "2026-12-20T08:08:03+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/20/IMG_4414.jpeg"
     }
   ],
   "international": [
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
