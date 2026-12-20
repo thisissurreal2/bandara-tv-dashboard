@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T18:45:40.123585+00:00",
+  "updated_at": "2026-12-20T19:01:02.577490+00:00",
   "national": [
     {
       "title": "Jelang Vonis Kuota Haji, KPK Yakin Hakim Objektif Cermati Fakta Hukum",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Some Labour peers push back on Burnham plan to scrap House of Lords",
+      "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
+      "summary": "The arrests coincided with a string of settler attacks across the territory, as France condemns 'acts of terror'.",
+      "url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-20T18:37:44+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b28116ad49a-1797788010.jpg?resize=1920%2C1440"
+    },
+    {
+      "title": "Labour peers push back on Burnham plan to scrap House of Lords",
       "summary": "Concerns raised over lack of detail and whether it is right priority but others are very supportive of PM’s goal Andy Burnham is facing resistance from some Labour peers over his plan to scrap the House of Lords, with some worried about the timetable and a lack of detail in the proposals. The prime minister put replacing the Lords with an elected second chamber by 2030 at the heart of his flagship 10-year plan last week, after the Labour manifesto had pledged to consult on changing the system. Continue reading...",
       "url": "https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords",
       "source": "The Guardian",
       "published": "2026-12-20T18:13:58+00:00",
       "image": "https://i.guim.co.uk/img/media/2f9afabfcc4ca9f7d809a89a1f8060f4b5520eaf/1606_1545_4949_3959/master/4949.jpg?width=140&quality=85&auto=format&fit=max&s=d96c0f9e1402cdece9ff59d23dd349f1"
-    },
-    {
-      "title": "Chile suspends Anglo American copper mine after toxic river spill",
-      "summary": "Chile ordered Anglo American's Los Bronces copper mine to suspend its operations after it polluted the Mapocho river.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-20T18:09:55+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797790117.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
