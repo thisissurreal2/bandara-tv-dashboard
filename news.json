@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-20T04:15:34.379651+00:00",
+  "updated_at": "2026-12-20T04:30:40.847832+00:00",
   "national": [
+    {
+      "title": "Pria Jaksel Tewas Terseret Arus Kali Pesanggrahan Saat Cari Ikan",
+      "summary": "Sunyoto (43) ditemukan tewas setelah hilang lima hari terseret arus Kali Pesanggrahan. Tim SAR berhasil menemukan korban 5,7 km dari lokasi kejadian.",
+      "url": "https://news.detik.com/berita/d-8805918/pria-jaksel-tewas-terseret-arus-kali-pesanggrahan-saat-cari-ikan",
+      "source": "Detik",
+      "published": "2026-12-20T04:22:09+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/20/pria-jaksel-tewas-terseret-arus-kali-pesanggrahan-saat-mencari-ikan-1797740494502_169.jpeg?w=360&q=90"
+    },
     {
       "title": "FOTO: Banjir di Kawasan Wijaya Timur Jaksel",
       "summary": "Hujan deras yang mengguyur Jakarta menyebabkan banjir di sejumlah wilayah pada Sabtu (19/12).",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-20T03:55:00+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/20/banjir-di-kawasan-wijaya-timur-jaksel-1797733340777_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Viral Donut, Kucing Tuli yang Meongnya Pecahkan Rekor Dunia",
-      "summary": "Viral kucing tuli bernama Donut yang memecahkan rekor dunia Guinness World Records. Donut memiliki suara mengeong paling keras di dunia.",
-      "url": "https://news.detik.com/internasional/d-8805854/viral-donut-kucing-tuli-yang-meongnya-pecahkan-rekor-dunia",
-      "source": "Detik",
-      "published": "2026-12-20T03:20:48+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/20/viral-kucing-tuli-bernama-donut-yang-memecahkan-rekor-dunia-guinness-world-records-1797736737532_169.webp?w=360&q=90"
     },
     {
       "title": "Kanada kenakan tarif 25 persen untuk baja dan aluminium Rusia",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
