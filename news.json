@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-20T22:45:48.450837+00:00",
+  "updated_at": "2026-12-20T23:00:48.425669+00:00",
   "national": [
+    {
+      "title": "Kylian Mbappe dua gol, Real Madrid hajar Deportivo A Coruna 3-0",
+      "summary": "Real Madrid membawa pulang tiga poin setelah menghajar tuan rumah Deportivo A Coruna 3-0 dalam pertandingan pekan ke-18 ...",
+      "url": "https://www.antaranews.com/berita/5930105/kylian-mbappe-dua-gol-real-madrid-hajar-deportivo-a-coruna-3-0",
+      "source": "ANTARA",
+      "published": "2026-12-20T22:40:44+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/21/1000101827.jpg"
+    },
     {
       "title": "Golkar Kaltim Nonaktifkan Bendahara Partai yang Jadi Tersangka Korupsi Alkes",
       "summary": "Partai Golkar Kaltim nonaktifkan bendahara Khairuddin alias Iing setelah ditetapkan sebagai tersangka korupsi pengadaan alat kesehatan.",
@@ -16,17 +24,17 @@
       "source": "CNN Indonesia",
       "published": "2026-12-20T18:45:08+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/10/16/thumbnail-video-1792129724073_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Perahu karam di Bulungan, dua orang meninggal dunia dan empat hilang",
-      "summary": "Sebuah perahu penyeberangan membawa puluhan orang karam di Sungai Kayan, Kecamatan Peso, Kabupaten Bulungan, Kalimantan ...",
-      "url": "https://www.antaranews.com/berita/5930048/perahu-karam-di-bulungan-dua-orang-meninggal-dunia-dan-empat-hilang",
-      "source": "ANTARA",
-      "published": "2026-12-20T17:22:00+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/21/1000668176.jpg"
     }
   ],
   "international": [
+    {
+      "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
+      "summary": "Authorities urged families of missing miners to prepare for the worst, a week after coal mine explosion in West Bengal.",
+      "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-20T22:28:58+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b283737f06f-1797797687.jpg?resize=1920%2C1440"
+    },
     {
       "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
       "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
@@ -34,14 +42,6 @@
       "source": "BBC",
       "published": "2026-12-20T22:19:15+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg"
-    },
-    {
-      "title": "What will the end of the UN mission in Lebanon mean?",
-      "summary": "United Nations peacekeepers are to leave Lebanon in a phased withdrawal, but the UN mission in Syria has been extended.",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-20T21:16:55+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797799997.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "New White House staffer Caroline Wren publicly mocked Trump in 2012 tweets",
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/438cc3f58d4abad0b61cc91622c10dceae00ac55/0_0_1440_1152/master/1440.jpg?width=140&quality=85&auto=format&fit=max&s=a27f46344d6d9394069b160b3bd31892"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
