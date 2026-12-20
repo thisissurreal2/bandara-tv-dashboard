@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-20T07:30:56.206846+00:00",
+  "updated_at": "2026-12-20T07:45:31.711779+00:00",
   "national": [
+    {
+      "title": "Kejagung Ungkap Pengaturan Tender Alkes Seret Adik Gubernur Kaltim",
+      "summary": "Kejagung ungkap dugaan korupsi tender alat kesehatan di Kalimantan Timur. Tiga tersangka ditahan, termasuk adik Gubernur Kaltim Rudy Mas'ud.",
+      "url": "https://www.cnnindonesia.com/nasional/20261220141159-12-1441096/kejagung-ungkap-pengaturan-tender-alkes-seret-adik-gubernur-kaltim",
+      "source": "CNN Indonesia",
+      "published": "2026-12-20T07:38:59+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/20/konpers-kasus-dugaan-korupsi-alkes-kaltim-1797748469334_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Respons Ahmad Dhani soal Caleg Minimal S1: Ya Saya Nyapres Aja",
       "summary": "Ahmad Dhani menanggapi usulan syarat pendidikan minimal S1 untuk caleg. Ia menyinggung pendidikan tak menjamin kualitas manusia.",
@@ -10,20 +18,12 @@
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/04/24/ahmad-dhani-1777010483706_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Barbuk OTT Kasus Dugaan Korupsi Alkes Kaltim: Uang Rp1 Miliar",
-      "summary": "Kejaksaan Agung menemukan uang Rp1 miliar saat melakukan Operasi Tangkap Tangan (OTT) terhadap adik Gubernur Kalimantan Timur Rudy Mas'ud, Hijrah Mas'ud dkk.",
-      "url": "https://www.cnnindonesia.com/nasional/20261220134910-12-1441079/barbuk-ott-kasus-dugaan-korupsi-alkes-kaltim-uang-rp1-miliar",
-      "source": "CNN Indonesia",
-      "published": "2026-12-20T07:18:07+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/20/konpers-kasus-dugaan-korupsi-alkes-kaltim-1797748469266_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Amran minta masyarakat jaga lisan dan jari agar tak pecah belah bangsa",
-      "summary": "Wakil Presiden Andi Amran Sulaiman mengingatkan masyarakat untuk menjaga perkataan dan aktivitas di ruang digital agar ...",
-      "url": "https://www.antaranews.com/berita/5929520/amran-minta-masyarakat-jaga-lisan-dan-jari-agar-tak-pecah-belah-bangsa",
+      "title": "Kejagung tetapkan adik Gubernur Kaltim tersangka korupsi alkes",
+      "summary": "Kejaksaan Agung menetapkan HMSD, adik Gubernur Kalimantan Timur Rudy Mas'ud, sebagai tersangka dugaan korupsi ...",
+      "url": "https://www.antaranews.com/berita/5929580/kejagung-tetapkan-adik-gubernur-kaltim-tersangka-korupsi-alkes",
       "source": "ANTARA",
-      "published": "2026-12-20T04:31:01+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/20/1000047988_1.jpg"
+      "published": "2026-12-20T06:02:44+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/20/1001499971.jpg"
     }
   ],
   "international": [
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
