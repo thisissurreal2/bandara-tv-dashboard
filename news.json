@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T21:00:42.455595+00:00",
+  "updated_at": "2026-12-20T21:15:35.084323+00:00",
   "national": [
     {
       "title": "Drone Houthi Serang Perusahaan Gas Arab Saudi di Jeddah",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
+      "summary": "Jerusalem's Latin Patriarch Cardinal Pizzaballa led Gaza's pre-Christmas Mass.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-20T20:47:08+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797799606.jpg?resize=1620%2C1080&quality=80"
+    },
+    {
       "title": "New White House staffer Caroline Wren publicly mocked Trump in 2012 tweets",
       "summary": "Communications aide offered biting criticism of Trump during 2012 election, before becoming ‘a true Maga warrior’ Caroline Wren – a newly appointed White House political and communications staffer, hired to work alongside new press secretary Mike Waltz – is “ a true Maga warrior ”, according to the Donald Trump ally Steve Bannon. But a review of her social media history reveals that she, like Waltz , was very publicly against the US president before she was for him. Her most stinging criticism of Trump came in late 2012, when Wren, who had worked on the failed presidential campaign of Republican Jon Huntsman, twice mocked the New York reality star on Twitter. Continue reading...",
       "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-staffer-caroline-wren-mocking-tweets",
       "source": "The Guardian",
       "published": "2026-12-20T20:29:16+00:00",
       "image": "https://i.guim.co.uk/img/media/438cc3f58d4abad0b61cc91622c10dceae00ac55/0_0_1440_1152/master/1440.jpg?width=140&quality=85&auto=format&fit=max&s=a27f46344d6d9394069b160b3bd31892"
-    },
-    {
-      "title": "Who is Iran’s new oil minister, Hamid Bovard?",
-      "summary": "Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.",
-      "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-20T20:19:08+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b280fda-1797787610.jpg?resize=1920%2C1440"
     },
     {
       "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
@@ -53,7 +53,7 @@
     }
   ],
   "feed_warnings": [
-    "Detik: URLError",
+    "Detik: TimeoutError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
