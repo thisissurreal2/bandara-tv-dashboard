@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-20T12:30:42.044981+00:00",
+  "updated_at": "2026-12-20T12:45:50.168494+00:00",
   "national": [
     {
-      "title": "Banjir Bandang dan Longsor Terjang Mamasa Sulbar, 2 Desa Terisolir",
-      "summary": "Banjir bandang dan tanah longsor di Kecamatan Aralle, Mamasa, Sulawesi Barat, mengisolasi dua desa.",
-      "url": "https://www.cnnindonesia.com/nasional/20261220181902-20-1441153/banjir-bandang-dan-longsor-terjang-mamasa-sulbar-2-desa-terisolir",
+      "title": "Banjir Terjang Blora hingga Solok: Rumah Roboh hingga Dikepung Lumpur",
+      "summary": "Empat desa di Blora, Jateng, dilanda banjir bandang. Sementara banjir di Solok Sumbar membuat warga hingga tempat tinggal terdampak.",
+      "url": "https://www.cnnindonesia.com/nasional/20261220191229-20-1441159/banjir-terjang-blora-hingga-solok-rumah-roboh-hingga-dikepung-lumpur",
       "source": "CNN Indonesia",
-      "published": "2026-12-20T12:05:48+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/19/dampak-banjir-bandang-di-padang-pariaman-1797664264734_169.jpeg?w=360&q=90"
+      "published": "2026-12-20T12:44:00+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/19/banjir-bandang-terjang-padang-pariaman-1797664264463_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Pramono Siapkan 3.800 Personel hingga 1.250 Pompa Hadapi Cuaca Ekstrem",
-      "summary": "Pemprov DKI Jakarta siagakan 1.250 pompa dan 3.800 personel untuk hadapi puncak musim hujan 2026/2027. Fokus pada pengawasan wilayah rawan banjir.",
-      "url": "https://news.detik.com/berita/d-8806419/pramono-siapkan-3-800-personel-hingga-1-250-pompa-hadapi-cuaca-ekstrem",
+      "title": "Kemensos & Pemprov DKI Perluas Akses Pendidikan Lewat Sekolah Rakyat",
+      "summary": "Pemprov DKI Jakarta dan Kemensos RI memperluas akses pendidikan bagi masyarakat prasejahtera melalui Sekolah Rakyat dan Perlinsos Digital.",
+      "url": "https://news.detik.com/berita/d-8806481/kemensos-pemprov-dki-perluas-akses-pendidikan-lewat-sekolah-rakyat",
       "source": "Detik",
-      "published": "2026-12-20T11:53:44+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/18/gubernur-dki-jakarta-pramono-anung-1797596835520_169.jpeg?w=360&q=90"
+      "published": "2026-12-20T12:41:32+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/20/kemensos-1797770029487.jpeg?w=360&q=90"
     },
     {
       "title": "Bungkam Sumsel United 1-0, PSPS gusur PSMS dari puncak klasemen",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Drone attack in Sudan kills 13 civilians, rights group says",
+      "summary": "Emergency Lawyers blames Sudan’s army for deadly drone attack on displacement camp football field in Nyala.",
+      "url": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-20T12:33:11+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261219__E2ZE6ZU__v1__HighRes__SudanEthiopiaConflict-1797766162.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "Israel security minister accuses Netanyahu of fuelling ‘violence and chaos’ after protesters injure police – latest updates",
       "summary": "At least 45 people were injured after a night of protests stoked by former leader Benjamin Netanyahu The new government is under siege by Netanyahu – Saturday’s rally is the fourth the former prime minister has called for and he’s urged supporters to turn out again next week to “bring down” the government. So what does it look like at the moment? Attempts to set the streets of Israel ablaze are dangerous and could exact a heavy toll in blood. Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
       "source": "The Guardian",
       "published": "2026-12-20T12:18:54+00:00",
       "image": "https://i.guim.co.uk/img/media/202b341a9a412a4f66b9f06855986cf44aae0e6d/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=edebd81e43469b8abaaf4b6af44f6274"
-    },
-    {
-      "title": "How severe is Iran’s energy crisis as winter sets in?",
-      "summary": "Iran's president calls to conserve energy as parts of country faced subzero temperature over the weekend.",
-      "url": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-20T12:08:06+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b27a20cd10e-1797759500.jpg?resize=1920%2C1440"
     },
     {
       "title": "Jordan executes three men over deadly church shooting",
@@ -53,8 +53,8 @@
     }
   ],
   "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
+    "ANTARA: URLError",
+    "ANTARA: no fresh stories",
+    "ANTARA: keeping previous story"
   ]
 }
