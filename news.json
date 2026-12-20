@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-20T06:45:44.463618+00:00",
+  "updated_at": "2026-12-20T07:00:43.512322+00:00",
   "national": [
     {
-      "title": "Diperiksa Terkait Narkoba, Aa Juju Makanlurrr Ajukan Rehab",
-      "summary": "Satresnarkoba Polres Metro Jakarta Barat memeriksa influencer Aa Juju terkait dugaan penyalahgunaan narkotika jenis sabu. Keluarga mengajukan rehabilitasi.",
-      "url": "https://www.cnnindonesia.com/nasional/20261220133030-12-1441078/diperiksa-terkait-narkoba-aa-juju-makanlurrr-ajukan-rehab",
+      "title": "Kasus Alkes Kaltim: 4 Lokasi Digeledah, Uang Miliaran dan 4 Mobil Disita",
+      "summary": "Kejaksaan Agung menggeledah empat lokasi dan menemukan banyak barang bukti dalam penanganan perkara dugaan korupsi yang menyeret adik Gubernur Kaltim.",
+      "url": "https://www.cnnindonesia.com/nasional/20261220132552-12-1441077/kasus-alkes-kaltim-4-lokasi-digeledah-uang-miliaran-4-mobil-disita",
       "source": "CNN Indonesia",
-      "published": "2026-12-20T06:43:27+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2015/07/24/0676200f-0af8-4c87-a754-bff6467e55d7_169.jpg?w=360&q=90"
+      "published": "2026-12-20T06:46:27+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/20/konpers-kasus-dugaan-korupsi-alkes-kaltim-1797748210765_169.jpeg?w=360&q=90"
     },
     {
       "title": "Amran Pastikan Natal-Tahun Baru Tak Ada Gangguan: Insyaallah Damai",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Heavy rain triggers powerful mudslide in Ecuador",
+      "summary": "Rescue workers are trying to find survivors after torrents of heavy rain swept away streets and homes in Ecuador.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/heavy-rain-triggers-powerful-mudslide-in-ecuador?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-20T06:26:42+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797747986.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
       "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
       "summary": "The Indigenous minority has condemned researchers for publishing traditional knowledge without consent An academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of Kenya’s Indigenous Ogiek minority, who say their traditional knowledge was published without their collective consent. The study, published in the journal Scientific Reports in September, documented observations of how African elephants are thought to use dozens of medicinal plants to treat their ailments. The research was conducted on the middle and upper slopes of Mount Elgon, on Kenya’s border with Uganda, an area its authors note is “sparsely populated, predominantly with people who identify as Ogiek”. Continue reading...",
       "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
@@ -42,15 +50,11 @@
       "source": "BBC",
       "published": "2026-12-20T05:48:41+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg"
-    },
-    {
-      "title": "Virat Kohli, Shubman Gill tons guide India to ODI series win over Sri Lanka",
-      "summary": "India lost the opener of the three-match series but bounced back in the next two to clinch victory in style.",
-      "url": "https://www.aljazeera.com/sports/2026/12/20/virat-kohli-shubman-gill-india-sri-lanka-odi-series-win-cricket?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-20T05:44:55+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261219__E2ZV8FD__v1__HighRes__CricketIndSriOdi-1797743796_11355f-1797744380.jpg?resize=1200%2C630&quality=80"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
