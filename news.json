@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-20T00:00:45.848320+00:00",
+  "updated_at": "2026-12-20T00:15:29.708283+00:00",
   "national": [
+    {
+      "title": "Pergolakan Batin Tentara AS dalam Perang Lawan Iran",
+      "summary": "Perang melawan Iran picu tekanan psikologis di kalangan tentara AS. Kasus bunuh diri pertama tercatat, sementara seorang perwira mundur karena keyakinan moral.",
+      "url": "https://news.detik.com/internasional/d-8805700/pergolakan-batin-tentara-as-dalam-perang-lawan-iran",
+      "source": "Detik",
+      "published": "2026-12-19T23:53:02+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/07/13/as-kerahkan-pesawat-kapal-hingga-drone-untuk-serang-iran-1783921815939_169.png?w=360&q=90"
+    },
     {
       "title": "KSP Mendekat serap langsung pengaduan warga di Pemalang",
       "summary": "Kantor Staf Presiden (KSP) melalui program KSP Mendekat membuka posko pengaduan di tingkat kecamatan untuk mendengar ...",
@@ -8,14 +16,6 @@
       "source": "ANTARA",
       "published": "2026-12-19T23:09:12+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/20/1000501250.jpg"
-    },
-    {
-      "title": "Penataan Kawasan AA Maramis Hadirkan Ruang Publik Baru di Jakarta",
-      "summary": "Pembangunan jalur pedestrian AA Maramis yang menghubungkan kawasan Gedung AA Maramis dan Lapangan Banteng, Jakarta Pusat, memasuki tahap akhir.",
-      "url": "https://news.detik.com/foto-news/d-8804999/penataan-kawasan-aa-maramis-hadirkan-ruang-publik-baru-di-jakarta",
-      "source": "Detik",
-      "published": "2026-12-19T23:06:22+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/19/penataan-kawasan-aa-maramis-hadirkan-ruang-publik-baru-di-jakarta-1797663612917.jpeg?w=360&q=90"
     },
     {
       "title": "FOTO: Mengintip Isi Posko Pusat Pantau Angkutan Nataru 2026/2027",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Why has Nigeria’s national power grid crashed again?",
-      "summary": "Electricity cuts hit Africa's most populous nation and largest oil producer.",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss",
+      "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+      "summary": "Warning comes as Syria and Nepal demand accountability for an Israeli strike that killed four Nepali peacekeepers.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-19T23:48:26+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b27076227c4f-1797719906.jpg?resize=1920%2C1440"
+      "published": "2026-12-20T00:00:26+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-02T070516Z_483173335_RC2GZOAI0V1L_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ-1796334901.jpg?resize=1920%2C1440"
     },
     {
       "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
