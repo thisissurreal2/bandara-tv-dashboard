@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T19:15:46.298963+00:00",
+  "updated_at": "2026-12-20T19:30:37.939707+00:00",
   "national": [
     {
       "title": "Bocah SD di Bogor Hilang Terseret Arus Kali Bojong Rangkas",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Can Andy Burnham’s House of Lords reforms succeed where others have failed?",
+      "summary": "PM’s ambition to scrap the Lords has provoked a fierce row with the establishment – but perhaps that’s exactly what Burnham wants Keir Starmer started calling the House of Lords “indefensible” back in 2022 – so it can hardly come as too much of a surprise to Labour peers that Andy Burnham would also like to get rid of the institution. It was an era when a departing Liz Truss had been bulking up the chamber with cronies from her short-lived time in No 10. Boris Johnson had recently ennobled his own brother, a historian who had written favourably about him and a defeated MP who had given him a free holiday. And Rishi Sunak was before long to hand a peerage to his former chief of staff, who now combines his role making laws in the chamber with working as head of European policy for AI giant Anthropic. Since then, the Guardian’s reporting on the House of Lords has exposed numerous further hard-to-stomach facts about the second chamber – from the peers double-jobbing for corporate lobbying firms to the proliferation of party donors taking up seats on the red benches. It revealed former army chief Lord Richard Dannatt and businessman Lord David Evans had breached the rules on “payment for reward”, resulting in suspensions. Meanwhile, former Labour general secretary Lord Iain McNicol had to apologise for writing to the Treasury to promote a crypto company that was paying him. The list of problems with the House of Lords is almost endless and acknowledged even by some of its defenders. Its make-up is based on patronage and privilege; it is still difficult to eject disgraced peers; it is too large, unwieldy and skewed towards the elderly; some barely turn up; and many have additional jobs with private companies – which is allowed. Despite all this, so many attempts to reform the chamber have collapsed – most recently when Starmer repeatedly watered down his original ambition for an elected second chamber in the first term of a parliament. Continue reading...",
+      "url": "https://www.theguardian.com/politics/2026/dec/20/can-andy-burnhams-house-of-lords-reforms-succeed-where-others-have-failed",
+      "source": "The Guardian",
+      "published": "2026-12-20T19:09:32+00:00",
+      "image": "https://i.guim.co.uk/img/media/c2c09a9afa586e194921595ec42c51258026009b/0_804_1575_1260/master/1575.jpg?width=140&quality=85&auto=format&fit=max&s=69a3f54336a6a1852dad70a0c9b715fc"
+    },
+    {
       "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
       "summary": "The arrests coincided with a string of settler attacks across the territory, as France condemns 'acts of terror'.",
       "url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-20T18:37:44+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b28116ad49a-1797788010.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Labour peers push back on Burnham plan to scrap House of Lords",
-      "summary": "Concerns raised over lack of detail and whether it is right priority but others are very supportive of PM’s goal Andy Burnham is facing resistance from some Labour peers over his plan to scrap the House of Lords, with some worried about the timetable and a lack of detail in the proposals. The prime minister put replacing the Lords with an elected second chamber by 2030 at the heart of his flagship 10-year plan last week, after the Labour manifesto had pledged to consult on changing the system. Continue reading...",
-      "url": "https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords",
-      "source": "The Guardian",
-      "published": "2026-12-20T18:13:58+00:00",
-      "image": "https://i.guim.co.uk/img/media/2f9afabfcc4ca9f7d809a89a1f8060f4b5520eaf/1606_1545_4949_3959/master/4949.jpg?width=140&quality=85&auto=format&fit=max&s=d96c0f9e1402cdece9ff59d23dd349f1"
     },
     {
       "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
