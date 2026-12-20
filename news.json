@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-20T16:15:34.140020+00:00",
+  "updated_at": "2026-12-20T16:45:32.625866+00:00",
   "national": [
     {
-      "title": "Prabowo Ratas di Hambalang Bahas Kesiapan Pasokan Energi Saat Nataru",
-      "summary": "Presiden Prabowo Subianto gelar rapat terbatas (ratas) bersama Wakil Presiden Andi Amran Sulaiman beserta sejumlah menteri Kabinet Merah Putih, Minggu (20/12).",
-      "url": "https://www.cnnindonesia.com/nasional/20261220221840-32-1441180/prabowo-ratas-di-hambalang-bahas-kesiapan-pasokan-energi-saat-nataru",
+      "title": "Gunung Merapi Erupsi 4 Kali, Luncurkan Awan Panas 2,5 Km",
+      "summary": "Gunung Merapi yang berada di perbatasan Provinsi Daerah Istimewa Yogyakarta (DIY) dan Jawa Tengah dilaporkan empat kali memuntahkan awan panas.",
+      "url": "https://www.cnnindonesia.com/nasional/20261220231830-20-1441184/gunung-merapi-erupsi-4-kali-luncurkan-awan-panas-25-km",
       "source": "CNN Indonesia",
-      "published": "2026-12-20T16:00:11+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/11/prabowo-subianto-1796977806580_169.jpeg?w=360&q=90"
+      "published": "2026-12-20T16:29:22+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2023/03/13/lava-pijar-gunung-merapi_169.jpeg?w=360&q=90"
     },
     {
       "title": "Sopir Truk Blokade Pelabuhan Gilimanuk, Antrean Kendaraan Tembus 10 Km",
@@ -28,28 +28,28 @@
   ],
   "international": [
     {
+      "title": "Trump says US report on election fraud and foreign interference submitted",
+      "summary": "Trump says report ‘will be declassified at ​the ​appropriate ⁠time’ without giving further ⁠details Donald Trump said ⁠on Sunday that ⁠a ​report on election fraud ⁠and foreign election interference had ⁠been submitted ​in ‌a ‌timely manner. “It is ‌both comprehensive and highly accurate and, it is also, at ‌this moment, temporarily classified, ​but will be declassified at the appropriate ⁠time,” the president ​added in ​a ​Truth Social post, ​without ‌giving further ​details. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference",
+      "source": "The Guardian",
+      "published": "2026-12-20T16:10:12+00:00",
+      "image": "https://i.guim.co.uk/img/media/7d6653e7f62633b4b580f73a9916cd4de5d79a0c/369_0_6139_4912/master/6139.jpg?width=140&quality=85&auto=format&fit=max&s=e6481b6905316b81d2d883ca95df7dab"
+    },
+    {
+      "title": "Fourth baby dies from severe cold in Gaza",
+      "summary": "NGOs warn that Israel's obstruction of humanitarian aid into Gaza is putting children and families at risk.",
+      "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-20T16:02:09+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-02T075226Z_947804697_RC2IZOAYMVO4_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-1796218498.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
       "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
       "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-20T15:59:49+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-      "title": "Ranulph Fiennes stepson calls for overhaul of power of attorney system",
-      "summary": "Alex Millington-Cotes says court case against his mother, Fiennes’ wife, was unfortunate but necessary Ranulph Fiennes’ stepson has called for the system of power of attorney to be overhauled, after a court suspended Fiennes’ wife’s lasting power of attorney (LPA) over the 82-year-old explorer. Alex Millington-Cotes was one of four of Fiennes’ relatives who applied to the court of protection this month over claims that the adventurer’s wife, Louise Millington-Cotes, had not been exercising her LPA over him appropriately. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/20/ranulph-fiennes-stepson-power-of-attorney-overhaul",
-      "source": "The Guardian",
-      "published": "2026-12-20T15:57:53+00:00",
-      "image": "https://i.guim.co.uk/img/media/247c411c9864ccfa5f266a8e8244386ab52e1a96/442_0_4835_3868/master/4835.jpg?width=140&quality=85&auto=format&fit=max&s=003caafaf517f54c7e9df0a6426970a2"
-    },
-    {
-      "title": "US Senate scraps Trump’s Colombia ambassador pick, stalls Saudi nomination",
-      "summary": "In its waning days, Republican-controlled Senate lets more than 100 Trump nominations sail through.",
-      "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-scraps-trumps-colombia-ambassador-pick-stalls-saudi-nomination?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-20T15:40:39+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b27d99b-1797773723.jpg?resize=1920%2C1440"
     }
   ],
   "feed_warnings": [
