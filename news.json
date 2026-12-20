@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T12:45:50.168494+00:00",
+  "updated_at": "2026-12-20T12:49:38.279837+00:00",
   "national": [
     {
       "title": "Banjir Terjang Blora hingga Solok: Rumah Roboh hingga Dikepung Lumpur",
@@ -23,17 +23,17 @@
       "url": "https://www.antaranews.com/berita/5929793/bungkam-sumsel-united-1-0-psps-gusur-psms-dari-puncak-klasemen",
       "source": "ANTARA",
       "published": "2026-12-20T11:23:15+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/20/1000869344.jpg"
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/20/PSPSPekanbaru.jpg"
     }
   ],
   "international": [
     {
-      "title": "Drone attack in Sudan kills 13 civilians, rights group says",
-      "summary": "Emergency Lawyers blames Sudan’s army for deadly drone attack on displacement camp football field in Nyala.",
-      "url": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss",
+      "title": "Algerian goalkeeper praised for helping collapsed opponent",
+      "summary": "Algerian goalkeeper praised for helping collapsed opponent",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/algerian-goalkeeper-praised-for-helping-collapsed-opponent?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-20T12:33:11+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261219__E2ZE6ZU__v1__HighRes__SudanEthiopiaConflict-1797766162.jpg?resize=1920%2C1440"
+      "published": "2026-12-20T12:31:29+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/defender-collapsed-horizontal-thumb-1797769662.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Israel security minister accuses Netanyahu of fuelling ‘violence and chaos’ after protesters injure police – latest updates",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8316/live/0ba106a0-fc58-11f1-857b-116d6e26972c.jpg"
     }
   ],
-  "feed_warnings": [
-    "ANTARA: URLError",
-    "ANTARA: no fresh stories",
-    "ANTARA: keeping previous story"
-  ]
+  "feed_warnings": []
 }
