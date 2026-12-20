@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-20T21:30:40.982186+00:00",
+  "updated_at": "2026-12-20T21:45:41.080364+00:00",
   "national": [
     {
-      "title": "Drone Houthi Serang Perusahaan Gas Arab Saudi di Jeddah",
-      "summary": "Kelompok Houthi menyerang Khazeen Gas Co di Jeddah dengan drone, meningkatkan ketegangan dengan Saudi. Koalisi Arab berjanji akan merespons tegas.",
-      "url": "https://news.detik.com/internasional/d-8806724/drone-houthi-serang-perusahaan-gas-arab-saudi-di-jeddah",
+      "title": "Pemuda Mabuk Rusak Kaca Rumah Ortu di Makassar, Kabur saat Polisi Datang",
+      "summary": "Pria mabuk berinisial AMR mengamuk dan merusak kaca rumah orang tuanya di Makassar. Pelaku melarikan diri saat polisi tiba. Motif belum diketahui.",
+      "url": "https://news.detik.com/berita/d-8806729/pemuda-mabuk-rusak-kaca-rumah-ortu-di-makassar-kabur-saat-polisi-datang",
       "source": "Detik",
-      "published": "2026-12-20T19:33:10+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2020/01/23/4ea440cb-26c9-4a9b-a5d6-fc418de59fe6_169.jpeg?w=360&q=90"
+      "published": "2026-12-20T21:30:07+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/20/polisi-mendatangi-tkp-pemuda-rusak-kaca-rumah-orang-tua-di-makassar-1797769200650_169.jpeg?w=360&q=90"
     },
     {
       "title": "Jelang Vonis Kuota Haji, KPK Yakin Hakim Objektif Cermati Fakta Hukum",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
