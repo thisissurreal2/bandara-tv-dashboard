@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-20T10:30:39.411979+00:00",
+  "updated_at": "2026-12-20T10:45:32.314021+00:00",
   "national": [
     {
-      "title": "Aktor Adly Fairuz Kenal Kartel Narkoba Maboy dari Video Call",
-      "summary": "BNN ungkap Adly Fairuz terlibat kasus narkoba setelah dikenalkan oleh kaki tangan kartel melalui video call.",
-      "url": "https://www.cnnindonesia.com/nasional/20261220170234-12-1441134/aktor-adly-fairuz-kenal-kartel-narkoba-maboy-dari-video-call",
+      "title": "Jelang Vonis, Pengacara Yaqut Harap Hakim Memutus Tanpa Tekanan Publik",
+      "summary": "Kubu Yaqut Cholil Qoumas berharap majelis hakim Pengadilan Tipikor Jakarta Pusat mengesampingkan tekanan publik dan politik dalam memutus kasus kuota haji.",
+      "url": "https://www.cnnindonesia.com/nasional/20261220165540-12-1441132/jelang-vonis-pengacara-yaqut-harap-hakim-memutus-tanpa-tekanan-publik",
       "source": "CNN Indonesia",
-      "published": "2026-12-20T10:25:53+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/14/aktor-adly-fairuz-sindikat-narkoba-bandar-bad-boy-1797240461238_169.jpeg?w=360&q=90"
+      "published": "2026-12-20T10:41:36+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/10/08/sidang-lanjutan-kasus-dugaan-korupsi-kuota-haji-1791456503711_169.jpeg?w=360&q=90"
     },
     {
       "title": "Andre Rosiade Cek Proyek Jalan Simpang Bukit-Piliang Rp 17,7 M, Rampung Juni 2027",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Israel security minister accuses Netanyahu of fuelling ‘violence and chaos’ after protesters injure police – latest updates",
-      "summary": "At least 45 people were injured after a night of protests stoked by former leader Benjamin Netanyahu There had been scattered protests all week but Saturday’s demonstration was the largest, drawing thousands of supporters of Netanyahu and his far-right allies to protest against the new government. Trains were packed with Netanyahu supporters on the way to the rally on Saturday, with young people, families with young children and older people wearing kippahs. Many also wore Israeli flags draped around their shoulders emblazoned with Netanyahu’s photo. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
-      "source": "The Guardian",
-      "published": "2026-12-20T10:16:31+00:00",
-      "image": "https://i.guim.co.uk/img/media/202b341a9a412a4f66b9f06855986cf44aae0e6d/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=edebd81e43469b8abaaf4b6af44f6274"
+      "title": "Pakistan and India summon diplomats over border incident",
+      "summary": "Islamabad rejects New Delhi’s claims of cross-border infiltration, claims Indian forces fired on an unarmed civilian.",
+      "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-20T10:38:22+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2025-05-14T171719Z_64379619_RC2CHEAZV0V3_RTRMADP_3_INDIA-PAKISTAN-1797760240.jpg?resize=1920%2C1440"
     },
     {
-      "title": "Huge storm threatening Christmas travels in US East Coast: What to know",
-      "summary": "Severe weather is sweeping across the United States, with the risk of travel disruptions over the holiday period.",
-      "url": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-20T10:05:09+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/03/AP26081489324932-1774206001.jpg?resize=1920%2C1440"
+      "title": "Israel security minister accuses Netanyahu of fuelling ‘violence and chaos’ after protesters injure police – latest updates",
+      "summary": "At least 45 people were injured after a night of protests stoked by former leader Benjamin Netanyahu The former leader had been expected in person at the rally but didn’t attend in the end. Instead he appeared on a video live-stream from what appeared to be a nearby location to the Kaplan street rally. He continued his argument that the vote had been “stolen”, and again called for protests to continue until Eisenkot’s government is brought down. We will fight in the Knesset, in the streets, and everywhere for our identity and our very existence. We will uphold the truth of our people. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+      "source": "The Guardian",
+      "published": "2026-12-20T10:33:55+00:00",
+      "image": "https://i.guim.co.uk/img/media/202b341a9a412a4f66b9f06855986cf44aae0e6d/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=edebd81e43469b8abaaf4b6af44f6274"
     },
     {
       "title": "Iran bans sale of GTA 6 over violence and nudity",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb19/live/fd3fb1c0-fc4c-11f1-83aa-1be806eb3ef7.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
