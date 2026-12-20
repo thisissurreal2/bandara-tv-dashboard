@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-12-20T15:00:40.411412+00:00",
+  "updated_at": "2026-12-20T15:15:39.145718+00:00",
   "national": [
     {
-      "title": "Hujan Disertai Angin Kencang Bikin Pohon Tumbang hingga Banjir di Kota Bogor",
-      "summary": "BPBD Kota Bogor melaporkan 18 bencana akibat hujan deras dan angin kencang, termasuk pohon tumbang dan longsor. Tidak ada korban jiwa dilaporkan.",
-      "url": "https://news.detik.com/berita/d-8806591/hujan-disertai-angin-kencang-bikin-pohon-tumbang-hingga-banjir-di-kota-bogor",
+      "title": "Event Lari di Danau Toba Ricuh Diduga karena Penipuan, 2 Panitia Ditangkap",
+      "summary": "Event lari Lake Toba Cross Island Run 2026 dibatalkan akibat kericuhan. Polisi tangkap dua panitia karena dugaan penipuan. Pelari kecewa atas penyelenggaraan.",
+      "url": "https://news.detik.com/berita/d-8806630/event-lari-di-danau-toba-ricuh-diduga-karena-penipuan-2-panitia-ditangkap",
       "source": "Detik",
-      "published": "2026-12-20T14:05:27+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/20/bpbd-kota-bogor-mencatat-18-bencana-di-sejumlah-titik-imbas-hujan-deras-disertai-angin-kencang-di-kota-bogor-jawa-barat-pada-s-1797775290723_169.jpeg?w=360&q=90"
+      "published": "2026-12-20T15:04:11+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/20/kericuhan-di-acara-lake-tibq-cross-island-run-2026-foto-dok-media-sosial-1797744922863_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Prabowo ratas di Hambalang pastikan pasokan energi siap jelang Nataru",
+      "summary": "Presiden Prabowo Subianto menggelar rapat terbatas bersama Wakil Presiden Andi Amran Sulaiman beserta sejumlah menteri ...",
+      "url": "https://www.antaranews.com/berita/5929988/prabowo-ratas-di-hambalang-pastikan-pasokan-energi-siap-jelang-nataru",
+      "source": "ANTARA",
+      "published": "2026-12-20T14:57:45+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/20/1000048079.jpg"
     },
     {
       "title": "Divonis 15 Tahun Bui, 2 Bos Robot Trading NET89 Masih Buron",
@@ -16,24 +24,16 @@
       "source": "CNN Indonesia",
       "published": "2026-12-20T14:00:15+00:00",
       "image": "https://akcdn.detik.net.id/visual/2025/01/22/penampakan-tumpukan-uang-52-m-kasus-investasi-bodong-6_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Drama sembilan gol, Persib bangkit dan hajar Arema 6-3",
-      "summary": "Persib Bandung bangkit dari ketertinggalan dengan mencetak empat gol pada pengujung pertandingan untuk mengalahkan tuan ...",
-      "url": "https://www.antaranews.com/berita/5929859/drama-sembilan-gol-persib-bangkit-dan-hajar-arema-6-3",
-      "source": "ANTARA",
-      "published": "2026-12-20T12:40:03+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/20/Persib-menang-atas-Arema-FC-201226-abs-3.jpg"
     }
   ],
   "international": [
     {
-      "title": "Nine Months of Lies",
-      "summary": "Women exploited and parents defrauded. We investigate Georgia’s surrogacy Wild West.",
-      "url": "https://www.aljazeera.com/video/people-power/2026/12/20/nine-months-of-lies?traffic_source=rss",
+      "title": "Rohingya ‘held for ransom’ on uninhabited Thai island",
+      "summary": "Over 100 people from Bangladesh, Myanmar, and ethnic Rohingya, have been found on an uninhabited island in Thailand.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/rohingya-held-for-ransom-on-uninhabited-thai-island?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-20T14:51:39+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797778293.jpg?resize=1920%2C1080&quality=80"
+      "published": "2026-12-20T15:03:17+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/clean-1797778967.jpg?resize=1920%2C1081&quality=80"
     },
     {
       "title": "Christmas Day temperatures in UK could hit 15C, says Met Office",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
