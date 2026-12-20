@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T16:01:01.411112+00:00",
+  "updated_at": "2026-12-20T16:15:34.140020+00:00",
   "national": [
     {
       "title": "Prabowo Ratas di Hambalang Bahas Kesiapan Pasokan Energi Saat Nataru",
@@ -23,7 +23,7 @@
       "url": "https://www.antaranews.com/berita/5929988/prabowo-ratas-di-hambalang-pastikan-pasokan-energi-siap-jelang-nataru",
       "source": "ANTARA",
       "published": "2026-12-20T14:57:45+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/20/1000048079.jpg"
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/20/1000048079_1.jpg"
     }
   ],
   "international": [
@@ -36,21 +36,25 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg"
     },
     {
-      "title": "Hidden In Plain Sight | True Crime Reports",
-      "summary": "A house fire leads to a shocking discovery: a 32-year-old man who says his parents hid him away for nearly 20 years.",
-      "url": "https://www.aljazeera.com/video/true-crime-reports/2026/12/20/hidden-in-plain-sight-true-crime-reports?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-20T15:58:26+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797779200.jpg?resize=1920%2C1080&quality=80"
+      "title": "Ranulph Fiennes stepson calls for overhaul of power of attorney system",
+      "summary": "Alex Millington-Cotes says court case against his mother, Fiennes’ wife, was unfortunate but necessary Ranulph Fiennes’ stepson has called for the system of power of attorney to be overhauled, after a court suspended Fiennes’ wife’s lasting power of attorney (LPA) over the 82-year-old explorer. Alex Millington-Cotes was one of four of Fiennes’ relatives who applied to the court of protection this month over claims that the adventurer’s wife, Louise Millington-Cotes, had not been exercising her LPA over him appropriately. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/20/ranulph-fiennes-stepson-power-of-attorney-overhaul",
+      "source": "The Guardian",
+      "published": "2026-12-20T15:57:53+00:00",
+      "image": "https://i.guim.co.uk/img/media/247c411c9864ccfa5f266a8e8244386ab52e1a96/442_0_4835_3868/master/4835.jpg?width=140&quality=85&auto=format&fit=max&s=003caafaf517f54c7e9df0a6426970a2"
     },
     {
-      "title": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – latest updates",
-      "summary": "At least 45 people, including many officers, were injured after a night of protests in Tel Aviv We have video from the streets of Tel Aviv yesterday, where violent protesters wounded a number of police officers. Police responded by deploying water cannon, mounted officers and stun grenades to break up and dispel rioters. Ibrahim Amash: The resident of Jisr az-Zarqa said his armed attackers beat him, shouted racist slogans and extensively damaged his car, and despite his calls for help, police only arrived after considerable delay. They also refused to register his complaint after he was discharged from hospital. Nouran Farra was with her husband and two children in their car when they were surrounded by attacker who identified her by her hijab. “The attackers surrounded their car, attempted to open its doors and shouted racist slogans. When a bystander urged them to stop because young children were inside, they responded: ‘They’re Arabs’ children, let them die too’, the NGO says. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
-      "source": "The Guardian",
-      "published": "2026-12-20T15:39:34+00:00",
-      "image": "https://i.guim.co.uk/img/media/fb1692c1fedc4ae4b626a6b466f224ff30f64ba8/371_0_4299_3440/master/4299.jpg?width=140&quality=85&auto=format&fit=max&s=4781220b8a3d67c2377dbacbc8801520"
+      "title": "US Senate scraps Trump’s Colombia ambassador pick, stalls Saudi nomination",
+      "summary": "In its waning days, Republican-controlled Senate lets more than 100 Trump nominations sail through.",
+      "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-scraps-trumps-colombia-ambassador-pick-stalls-saudi-nomination?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-20T15:40:39+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b27d99b-1797773723.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
