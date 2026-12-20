@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T02:30:41.606232+00:00",
+  "updated_at": "2026-12-20T02:45:36.292300+00:00",
   "national": [
     {
       "title": "Pendukung Eks PM Hasina Bentrok dengan Aparat di Bangladesh, 6 Orang Tewas",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
+      "summary": "With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breaches Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks As December rolls on, the arrival each day of the now-familiar “we are informing you we have been the victim of a cyber-attack and your information was compromised” email from seemingly every retailer we’ve ever bought something from has some comparing it to an advent calendar but for hackers. It could just be the start. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
+      "source": "The Guardian",
+      "published": "2026-12-20T02:27:23+00:00",
+      "image": "https://i.guim.co.uk/img/media/016b42ef5b3365037da639af246c11a0b8ad800a/468_0_4680_3744/master/4680.jpg?width=140&quality=85&auto=format&fit=max&s=91ddf935c7c2a9268a249e199cc83801"
+    },
+    {
       "title": "Thousands join Israel’s biggest protest yet against new government",
       "summary": "Police say 29 officers injured and more than 20 people arrested as demonstrators light bonfires and block a highway.",
       "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
@@ -42,15 +50,11 @@
       "source": "BBC",
       "published": "2026-12-20T01:15:27+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5ad/live/fe104e00-f492-11f1-95e4-7551c3b45a6e.jpg"
-    },
-    {
-      "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-      "summary": "The government department said it had taken some online forms and portals offline on Sunday as fallout over widespread hacks continues Get our breaking news email , free app or daily news podcast The home affairs department has taken some services offline as cyber-attacks continue to hit Australian businesses and organisations, with Kmart and Aldi among the latest affected. A notice on the government department’s website on Sunday morning apologised for the inconvenience and said home affairs was: “responding to a cyber incident affecting a limited number of non-core online services”. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
-      "source": "The Guardian",
-      "published": "2026-12-20T00:29:45+00:00",
-      "image": "https://i.guim.co.uk/img/media/5eaf1544f02bd8ec45b5f4b2624afa6699f028c9/583_580_2043_1634/master/2043.jpg?width=140&quality=85&auto=format&fit=max&s=3837d168f9b5ffdc13fe246fb6a7c43f"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
