@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-20T00:15:29.708283+00:00",
+  "updated_at": "2026-12-20T00:30:36.851702+00:00",
   "national": [
+    {
+      "title": "Prabowo Minta Jajaran Waspadai Cuaca Ekstrem Jelang Libur Nataru",
+      "summary": "Presiden Prabowo Subianto meminta seluruh jajaran pemerintah meningkatkan kewaspadaan terhadap potensi cuaca ekstrem menjelang libur Nataru.",
+      "url": "https://www.cnnindonesia.com/nasional/20261220065307-20-1440991/prabowo-minta-jajaran-waspadai-cuaca-ekstrem-jelang-libur-nataru",
+      "source": "CNN Indonesia",
+      "published": "2026-12-20T00:15:30+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/12/sidang-kabinet-paripurna-di-istana-negara-1797051490302_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Pergolakan Batin Tentara AS dalam Perang Lawan Iran",
       "summary": "Perang melawan Iran picu tekanan psikologis di kalangan tentara AS. Kasus bunuh diri pertama tercatat, sementara seorang perwira mundur karena keyakinan moral.",
@@ -16,24 +24,16 @@
       "source": "ANTARA",
       "published": "2026-12-19T23:09:12+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/20/1000501250.jpg"
-    },
-    {
-      "title": "FOTO: Mengintip Isi Posko Pusat Pantau Angkutan Nataru 2026/2027",
-      "summary": "Posko Pusat Angkutan Natal 2026 dan Tahun Baru 2027 (Nataru) mulai beroperasi di Kantor Pusat Kementerian Perhubungan, Jakarta, Sabtu (19/12)",
-      "url": "https://www.cnnindonesia.com/nasional/20261219165727-22-1440908/foto-mengintip-isi-posko-pusat-pantau-angkutan-nataru-2026-2027",
-      "source": "CNN Indonesia",
-      "published": "2026-12-19T22:00:03+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/19/posko-pusat-pantau-angkutan-natal-dan-tahun-baru-20262027-1797667370787_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
     {
-      "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
-      "summary": "Warning comes as Syria and Nepal demand accountability for an Israeli strike that killed four Nepali peacekeepers.",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+      "title": "Cuban president warns of ‘Hell on Earth’ if US invades",
+      "summary": "Cuban President Miguel Diaz-Canel says warns that there will be ‘Hell on Earth’ if anyone attacks the island nation.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-20T00:00:26+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-02T070516Z_483173335_RC2GZOAI0V1L_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ-1796334901.jpg?resize=1920%2C1440"
+      "published": "2026-12-20T00:05:33+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797725122.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
