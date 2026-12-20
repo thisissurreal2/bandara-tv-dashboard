@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-20T17:45:30.098672+00:00",
+  "updated_at": "2026-12-20T18:00:45.773811+00:00",
   "national": [
+    {
+      "title": "Mensos Sebut Data Desil Belum Tentu Akurat, Ajak Masyarakat untuk Koreksi",
+      "summary": "Menteri Sosial Gus Ipul minta masyarakat kirim data akurat ke Perlinsos Digital. Sistem ini dinamis dan memungkinkan protes terhadap data desil.",
+      "url": "https://news.detik.com/berita/d-8806714/mensos-sebut-data-desil-belum-tentu-akurat-ajak-masyarakat-untuk-koreksi",
+      "source": "Detik",
+      "published": "2026-12-20T17:46:01+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/mensos-saifullah-yusuf-alias-gus-ipul-1797788078359_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Perahu karam di Bulungan, dua orang meninggal dunia dan empat hilang",
       "summary": "Sebuah perahu penyeberangan membawa puluhan orang karam di Sungai Kayan, Kecamatan Peso, Kabupaten Bulungan, Kalimantan ...",
@@ -8,14 +16,6 @@
       "source": "ANTARA",
       "published": "2026-12-20T17:22:00+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/21/1000668176.jpg"
-    },
-    {
-      "title": "Geger Penemuan Mayat Bayi di Halaman Masjid Bogor, Ada Surat Minta Dikuburkan",
-      "summary": "Mayat bayi ditemukan terbungkus kain dalam plastik merah di masjid Tenjo, Bogor. Ditemukan uang dan surat permintaan untuk penguburan.",
-      "url": "https://news.detik.com/berita/d-8806681/geger-penemuan-mayat-bayi-di-halaman-masjid-bogor-ada-surat-minta-dikuburkan",
-      "source": "Detik",
-      "published": "2026-12-20T17:10:36+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2017/07/07/ad74c05f-f503-42fe-812b-0e539c1e0926_169.jpg?w=360&q=90"
     },
     {
       "title": "Gunung Merapi Erupsi 4 Kali, Luncurkan Awan Panas 2,5 Km",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
-      "summary": "The WHO chief calls for a ceasefire during his visit to an Ebola-hit district in eastern DRC.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-20T17:39:17+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797788349.jpg?resize=1620%2C1080&quality=80"
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-20T17:57:08+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg"
     },
     {
       "title": "Kylie Minogue: festive No 1 with new version of last year’s hit would be ‘Christmas miracle’",
@@ -44,17 +44,13 @@
       "image": "https://i.guim.co.uk/img/media/b2baee4ff5ddc5986ea8a046caa4e69e99c9886b/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=98588f0a3ae5afbae7f69c461fb29872"
     },
     {
-      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-      "summary": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\".",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-20T17:12:28+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg"
+      "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+      "summary": "More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July.",
+      "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-20T16:46:28+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/afp_6ae63d00d524-1793473792.jpg?resize=1200%2C630"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
