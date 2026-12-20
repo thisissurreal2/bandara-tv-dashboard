@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-20T09:45:32.232969+00:00",
+  "updated_at": "2026-12-20T10:00:43.306212+00:00",
   "national": [
     {
-      "title": "Pramono: Curah Hujan di Jakarta Kemarin 190 Milimeter, Cukup Tinggi",
-      "summary": "Gubernur DKI Jakarta Pramono Anung mengatakan curah hujan di Jakarta kemarin cukup tinggi mencapai 190 milimeter.",
-      "url": "https://news.detik.com/berita/d-8806233/pramono-curah-hujan-di-jakarta-kemarin-190-milimeter-cukup-tinggi",
+      "title": "Andre Rosiade Tinjau Proyek Jalan Tanah Datar Rp 15,98 M, Terbesar di Sumbar",
+      "summary": "Wakil Ketua Komisi VI DPR Andre Rosiade mengungkapkan Tanah Datar menerima alokasi IJD terbesar di Sumbar 2026, total Rp93 miliar untuk infrastruktur jalan.",
+      "url": "https://news.detik.com/berita/d-8806281/andre-rosiade-tinjau-proyek-jalan-tanah-datar-rp-15-98-m-terbesar-di-sumbar",
       "source": "Detik",
-      "published": "2026-12-20T09:16:48+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/18/gubernur-dki-jakarta-pramono-anung-1797596835520_169.jpeg?w=360&q=90"
+      "published": "2026-12-20T09:57:27+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/20/andre-rosiade-1797760594796_169.jpeg?w=360&q=90"
     },
     {
-      "title": "BNN Tetapkan 2 Tersangka Baru Kasus Perintangan Narkoba Adly Fairuz",
-      "summary": "BNN menetapkan dua orang sebagai tersangka baru kasus dugaan perintangan penyidikan dalam penanganan perkara narkoba Bad Boy.",
-      "url": "https://www.cnnindonesia.com/nasional/20261220154519-12-1441114/bnn-tetapkan-2-tersangka-baru-kasus-perintangan-narkoba-adly-fairuz",
+      "title": "Ayah Ungkap Memar Bos Showroom yang Tewas di Rumah Anak Eks Kapolri",
+      "summary": "Bos showroom mobil mewah, Steven, tewas tertembak di rumah anak mantan Kapolri. Ayahnya menegaskan ada penganiayaan sebelum kematian.",
+      "url": "https://www.cnnindonesia.com/nasional/20261220161555-12-1441128/ayah-ungkap-memar-bos-showroom-yang-tewas-di-rumah-anak-eks-kapolri",
       "source": "CNN Indonesia",
-      "published": "2026-12-20T09:16:21+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/14/aktor-adly-fairuz-sindikat-narkoba-bandar-bad-boy-1797240461378_169.jpeg?w=360&q=90"
+      "published": "2026-12-20T09:50:56+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/18/puslabfor-olah-tkp-penembakan-di-depok-1797583993190_169.jpeg?w=360&q=90"
     },
     {
       "title": "Pramono: curah hujan tinggi sebabkan Jakarta banjir, tapi surut dalam empat jam",
@@ -52,9 +52,5 @@
       "image": "https://i.guim.co.uk/img/media/549007ee6276d73715166b93ec3d395b0252e900/500_0_5003_4003/master/5003.jpg?width=140&quality=85&auto=format&fit=max&s=00f3d4e1a0677ee012f38d932ad98162"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
