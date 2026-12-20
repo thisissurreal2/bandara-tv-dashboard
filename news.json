@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T21:45:41.080364+00:00",
+  "updated_at": "2026-12-20T22:00:43.188646+00:00",
   "national": [
     {
       "title": "Pemuda Mabuk Rusak Kaca Rumah Ortu di Makassar, Kabur saat Polisi Datang",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
