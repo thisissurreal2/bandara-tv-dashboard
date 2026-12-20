@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-20T18:30:39.384854+00:00",
+  "updated_at": "2026-12-20T18:45:40.123585+00:00",
   "national": [
+    {
+      "title": "Jelang Vonis Kuota Haji, KPK Yakin Hakim Objektif Cermati Fakta Hukum",
+      "summary": "KPK meyakini majelis hakim Pengadilan Tipikor Jakarta akan mencermati secara objektif fakta hukum persidangan dugaan korupsi kuota haji tambahan 2023-2024.",
+      "url": "https://www.cnnindonesia.com/nasional/20261220160702-12-1441127/jelang-vonis-kuota-haji-kpk-yakin-hakim-objektif-cermati-fakta-hukum",
+      "source": "CNN Indonesia",
+      "published": "2026-12-20T18:45:08+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/10/16/thumbnail-video-1792129724073_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Mobil Pikap Meledak di Dekat Teheran, 2 Orang Tewas",
       "summary": "Dua orang tewas akibat ledakan mobil pikap di Safadasht, Iran. Penyebabnya belum jelas, dan penyelidikan sedang dilakukan oleh pihak berwenang.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-20T18:26:07+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2024/08/05/ilustrasi-police-line_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Bela Negara Tak Perlu Bawa Senjata, Anak Muda Diajak Aktif Cegah Hoaks",
-      "summary": "Bela negara disebut tidak selalu diwujudkan melalui perjuangan bersenjata. Anak muda diajak untuk aktif menangkal hoaks dan jaga kerukunan.",
-      "url": "https://www.cnnindonesia.com/nasional/20261220203425-20-1441172/bela-negara-tak-perlu-bawa-senjata-anak-muda-diajak-aktif-cegah-hoaks",
-      "source": "CNN Indonesia",
-      "published": "2026-12-20T18:25:36+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2023/04/14/ilustrasi-tentara_169.jpeg?w=360&q=90"
     },
     {
       "title": "Perahu karam di Bulungan, dua orang meninggal dunia dan empat hilang",
@@ -36,21 +36,25 @@
       "image": "https://i.guim.co.uk/img/media/2f9afabfcc4ca9f7d809a89a1f8060f4b5520eaf/1606_1545_4949_3959/master/4949.jpg?width=140&quality=85&auto=format&fit=max&s=d96c0f9e1402cdece9ff59d23dd349f1"
     },
     {
+      "title": "Chile suspends Anglo American copper mine after toxic river spill",
+      "summary": "Chile ordered Anglo American's Los Bronces copper mine to suspend its operations after it polluted the Mapocho river.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-20T18:09:55+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797790117.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
       "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
       "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
       "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-20T17:57:08+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-      "title": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
-      "summary": "US Senate approves FISA renewal, extending spy powers amid heated debates over privacy and national security concerns.",
-      "url": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-20T17:55:17+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2802fcd1aab-1797784316.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
