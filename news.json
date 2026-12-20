@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-20T05:30:42.874541+00:00",
+  "updated_at": "2026-12-20T05:45:37.750428+00:00",
   "national": [
     {
-      "title": "Amran soal Harga Tepung Tapioka Melonjak: Pasti Petani Tanam Singkong",
-      "summary": "Wakil Presiden Andi Amran Sulaiman merespons lonjakan harga tepung tapioka yang dikeluhkan pelaku industri dan usaha mikro, kecil, dan menengah (UMKM).",
-      "url": "https://www.cnnindonesia.com/nasional/20261220113321-20-1441059/amran-soal-harga-tepung-tapioka-melonjak-pasti-petani-tanam-singkong",
+      "title": "Pemerintah Siapkan Rp5,6 T untuk Perbaikan Papua, Target Beres Setahun",
+      "summary": "Wapres Amran Sulaiman umumkan anggaran Rp5,6 triliun untuk perbaikan dan pembangunan jalan di Papua, ditargetkan rampung dalam satu tahun.",
+      "url": "https://www.cnnindonesia.com/nasional/20261220122552-32-1441065/pemerintah-siapkan-rp56-t-untuk-perbaikan-papua-target-beres-setahun",
       "source": "CNN Indonesia",
-      "published": "2026-12-20T05:10:05+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/20/amran-soal-harga-tepung-tapioka-melonjak-1797738828051_169.png?w=360&q=90"
+      "published": "2026-12-20T05:38:59+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/18/wapres-pimpin-rakor-lanjutan-pemulihan-pascakonflik-dan-pembangunan-papua-1797568821067_169.jpeg?w=360&q=90"
     },
     {
       "title": "Berburu Bahagia Lewat Pernak-pernik",
@@ -23,7 +23,7 @@
       "url": "https://www.antaranews.com/berita/5929520/amran-minta-masyarakat-jaga-lisan-dan-jari-agar-tak-pecah-belah-bangsa",
       "source": "ANTARA",
       "published": "2026-12-20T04:31:01+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/20/1000047988.jpg"
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/20/1000047988_1.jpg"
     }
   ],
   "international": [
@@ -52,9 +52,5 @@
       "image": "https://i.guim.co.uk/img/media/5eaf1544f02bd8ec45b5f4b2624afa6699f028c9/583_580_2043_1634/master/2043.jpg?width=140&quality=85&auto=format&fit=max&s=3837d168f9b5ffdc13fe246fb6a7c43f"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
