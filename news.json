@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-20T07:15:30.178248+00:00",
+  "updated_at": "2026-12-20T07:30:56.206846+00:00",
   "national": [
     {
-      "title": "5 Mata Uang Asing Disita di Kasus Korupsi Alkes Seret Adik Rudy Mas'ud",
-      "summary": "Kejagung sita Rp4,06 miliar dan mata uang asing dalam kasus korupsi pengadaan alat kesehatan di Kaltim, melibatkan adik Gubernur Rudy Mas'ud.",
-      "url": "https://www.cnnindonesia.com/nasional/20261220135132-12-1441080/5-mata-uang-asing-disita-di-kasus-korupsi-alkes-seret-adik-rudy-masud",
-      "source": "CNN Indonesia",
-      "published": "2026-12-20T07:11:12+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2018/09/05/6e4615bd-de7b-4257-bf3f-723891d0efdb_169.jpeg?w=360&q=90"
+      "title": "Respons Ahmad Dhani soal Caleg Minimal S1: Ya Saya Nyapres Aja",
+      "summary": "Ahmad Dhani menanggapi usulan syarat pendidikan minimal S1 untuk caleg. Ia menyinggung pendidikan tak menjamin kualitas manusia.",
+      "url": "https://news.detik.com/berita/d-8806091/respons-ahmad-dhani-soal-caleg-minimal-s1-ya-saya-nyapres-aja",
+      "source": "Detik",
+      "published": "2026-12-20T07:21:44+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/04/24/ahmad-dhani-1777010483706_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Amran Pastikan Natal-Tahun Baru Tak Ada Gangguan: Insyaallah Damai",
-      "summary": "Wapres Andi Amran Sulaiman pastikan Natal dan Tahun Baru berjalan aman. Sejumlah antisipasi sudah disiapkan pemerintah.",
-      "url": "https://news.detik.com/berita/d-8806063/amran-pastikan-natal-tahun-baru-tak-ada-gangguan-insyaallah-damai",
-      "source": "Detik",
-      "published": "2026-12-20T06:39:48+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/20/wakil-presiden-andi-amran-sulaiman-1797740505232_169.jpeg?w=360&q=90"
+      "title": "Barbuk OTT Kasus Dugaan Korupsi Alkes Kaltim: Uang Rp1 Miliar",
+      "summary": "Kejaksaan Agung menemukan uang Rp1 miliar saat melakukan Operasi Tangkap Tangan (OTT) terhadap adik Gubernur Kalimantan Timur Rudy Mas'ud, Hijrah Mas'ud dkk.",
+      "url": "https://www.cnnindonesia.com/nasional/20261220134910-12-1441079/barbuk-ott-kasus-dugaan-korupsi-alkes-kaltim-uang-rp1-miliar",
+      "source": "CNN Indonesia",
+      "published": "2026-12-20T07:18:07+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/20/konpers-kasus-dugaan-korupsi-alkes-kaltim-1797748469266_169.jpeg?w=360&q=90"
     },
     {
       "title": "Amran minta masyarakat jaga lisan dan jari agar tak pecah belah bangsa",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
