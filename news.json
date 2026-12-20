@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-20T17:00:48.530711+00:00",
+  "updated_at": "2026-12-20T17:15:31.542794+00:00",
   "national": [
+    {
+      "title": "Geger Penemuan Mayat Bayi di Halaman Masjid Bogor, Ada Surat Minta Dikuburkan",
+      "summary": "Mayat bayi ditemukan terbungkus kain dalam plastik merah di masjid Tenjo, Bogor. Ditemukan uang dan surat permintaan untuk penguburan.",
+      "url": "https://news.detik.com/berita/d-8806681/geger-penemuan-mayat-bayi-di-halaman-masjid-bogor-ada-surat-minta-dikuburkan",
+      "source": "Detik",
+      "published": "2026-12-20T17:10:36+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2017/07/07/ad74c05f-f503-42fe-812b-0e539c1e0926_169.jpg?w=360&q=90"
+    },
     {
       "title": "Gunung Merapi Erupsi 4 Kali, Luncurkan Awan Panas 2,5 Km",
       "summary": "Gunung Merapi yang berada di perbatasan Provinsi Daerah Istimewa Yogyakarta (DIY) dan Jawa Tengah dilaporkan empat kali memuntahkan awan panas.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-20T16:29:22+00:00",
       "image": "https://akcdn.detik.net.id/visual/2023/03/13/lava-pijar-gunung-merapi_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Sopir Truk Blokade Pelabuhan Gilimanuk, Antrean Kendaraan Tembus 10 Km",
-      "summary": "Sopir truk melakukan blokade di Pelabuhan Gilimanuk, Bali, dengan antrean mencapai 10 km. Mereka menuntut kejelasan teknis penyeberangan ke Pulau Jawa.",
-      "url": "https://news.detik.com/berita/d-8806660/sopir-truk-blokade-pelabuhan-gilimanuk-antrean-kendaraan-tembus-10-km",
-      "source": "Detik",
-      "published": "2026-12-20T15:49:42+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/20/antrean-kendaraan-akibat-blokade-sopir-truk-di-jalur-menuju-pelabuhan-gilimanuk-jembrana-minggu-20122026-i-putu-adi-budiastraw-1797775900279_169.jpeg?w=360&q=90"
     },
     {
       "title": "Prabowo ratas di Hambalang pastikan pasokan energi siap jelang Nataru",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
-      "summary": "Israeli tanks have advanced into the city of Deir el-Balah and targeted Palestinians.",
-      "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
+      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+      "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-20T17:12:28+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg"
+    },
+    {
+      "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+      "summary": "More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July.",
+      "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-20T16:17:54+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b27aea7-1797762727.jpg?resize=1920%2C1440"
+      "published": "2026-12-20T16:46:28+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/afp_6ae63d00d524-1793473792.jpg?resize=1200%2C630"
     },
     {
       "title": "Trump says US report on election fraud and foreign interference submitted",
@@ -42,19 +50,7 @@
       "source": "The Guardian",
       "published": "2026-12-20T16:10:12+00:00",
       "image": "https://i.guim.co.uk/img/media/7d6653e7f62633b4b580f73a9916cd4de5d79a0c/369_0_6139_4912/master/6139.jpg?width=140&quality=85&auto=format&fit=max&s=e6481b6905316b81d2d883ca95df7dab"
-    },
-    {
-      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-20T15:59:49+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
