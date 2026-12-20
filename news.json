@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-20T23:30:37.661609+00:00",
+  "updated_at": "2026-12-20T23:45:42.744780+00:00",
   "national": [
+    {
+      "title": "Truk Muatan Biji Plastik Terbalik di Tol Japek Arah Cikampek, Lalu Lintas Macet",
+      "summary": "Kecelakaan truk muatan biji plastik terjadi di Tol Jakarta-Cikampek, mengakibatkan kemacetan. Proses evakuasi sedang berlangsung. Hati-hati di lokasi!",
+      "url": "https://news.detik.com/berita/d-8806756/truk-muatan-biji-plastik-terbalik-di-tol-japek-arah-cikampek-lalu-lintas-macet",
+      "source": "Detik",
+      "published": "2026-12-20T23:27:51+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2016/10/31/8d364065-1cf3-4d23-9ac8-67a80595ba66_169.jpg?w=360&q=90"
+    },
     {
       "title": "Rangkuman Bencana 19-20 Desember: Banjir di Mana-mana",
       "summary": "BNPB mencatat bencana banjir terjadi di banyak daerah di Indonesia akibat hujan deras pada Sabtu, 19 Desember 2026. Banjir di NTB menewaskan satu balita.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-20T23:25:07+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/20/banjir-di-kawasan-wijaya-timur-jaksel-1797734964407_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Waspada Cuaca Ekstrem, Pemerintah Siaga Jelang Nataru",
-      "summary": "Presiden Prabowo meminta jajaran menteri meningkatkan kesiapsiagaan menghadapi cuaca ekstrem demi menjaga keselamatan masyarakat selama libur Nataru 2026/2027.",
-      "url": "https://news.detik.com/foto-news/d-8806284/waspada-cuaca-ekstrem-pemerintah-siaga-jelang-nataru",
-      "source": "Detik",
-      "published": "2026-12-20T23:00:52+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/20/waspada-cuaca-ekstrem-pemerintah-siaga-jelang-nataru-1797760608759_169.jpeg?w=360&q=90"
     },
     {
       "title": "Kylian Mbappe dua gol, Real Madrid hajar Deportivo A Coruna 3-0",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
