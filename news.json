@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-20T05:00:47.120556+00:00",
+  "updated_at": "2026-12-20T05:15:34.099657+00:00",
   "national": [
+    {
+      "title": "Amran soal Harga Tepung Tapioka Melonjak: Pasti Petani Tanam Singkong",
+      "summary": "Wakil Presiden Andi Amran Sulaiman merespons lonjakan harga tepung tapioka yang dikeluhkan pelaku industri dan usaha mikro, kecil, dan menengah (UMKM).",
+      "url": "https://www.cnnindonesia.com/nasional/20261220113321-20-1441059/amran-soal-harga-tepung-tapioka-melonjak-pasti-petani-tanam-singkong",
+      "source": "CNN Indonesia",
+      "published": "2026-12-20T05:10:05+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/20/amran-soal-harga-tepung-tapioka-melonjak-1797738828051_169.png?w=360&q=90"
+    },
+    {
+      "title": "Berburu Bahagia Lewat Pernak-pernik",
+      "summary": "Dari gantungan kunci hingga stiker, benda-benda mungil menjadi medium ekspresi diri sekaligus cara sederhana untuk mencari kebahagiaan",
+      "url": "https://news.detik.com/intermeso/d-8805963/berburu-bahagia-lewat-pernak-pernik",
+      "source": "Detik",
+      "published": "2026-12-20T05:04:16+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/20/semasa-di-istana-deandels-1797743073060_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Amran minta masyarakat jaga lisan dan jari agar tak pecah belah bangsa",
       "summary": "Wakil Presiden Andi Amran Sulaiman mengingatkan masyarakat untuk menjaga perkataan dan aktivitas di ruang digital agar ...",
@@ -8,22 +24,6 @@
       "source": "ANTARA",
       "published": "2026-12-20T04:31:01+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/20/1000047988.jpg"
-    },
-    {
-      "title": "Fakta Terbaru Bos Showroom Tewas di Rumah Enji, Anak Eks Kapolri",
-      "summary": "Kasus kematian pengusaha showroom mobil berinisial SS (26) di rumah Henry Baskoro Hendarso alias Enji di Depok, Jawa Barat, masih menjadi perhatian.",
-      "url": "https://www.cnnindonesia.com/nasional/20261220111502-12-1441052/fakta-terbaru-bos-showroom-tewas-di-rumah-enji-anak-eks-kapolri",
-      "source": "CNN Indonesia",
-      "published": "2026-12-20T04:30:30+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/18/enji-baskoro-1797584007945_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Pria Jaksel Tewas Terseret Arus Kali Pesanggrahan Saat Cari Ikan",
-      "summary": "Sunyoto (43) ditemukan tewas setelah hilang lima hari terseret arus Kali Pesanggrahan. Tim SAR berhasil menemukan korban 5,7 km dari lokasi kejadian.",
-      "url": "https://news.detik.com/berita/d-8805918/pria-jaksel-tewas-terseret-arus-kali-pesanggrahan-saat-cari-ikan",
-      "source": "Detik",
-      "published": "2026-12-20T04:22:09+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/20/pria-jaksel-tewas-terseret-arus-kali-pesanggrahan-saat-mencari-ikan-1797740494502_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
