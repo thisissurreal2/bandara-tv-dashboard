@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-20T12:00:45.300586+00:00",
+  "updated_at": "2026-12-20T12:15:33.910145+00:00",
   "national": [
+    {
+      "title": "Banjir Bandang dan Longsor Terjang Mamasa Sulbar, 2 Desa Terisolir",
+      "summary": "Banjir bandang dan tanah longsor di Kecamatan Aralle, Mamasa, Sulawesi Barat, mengisolasi dua desa.",
+      "url": "https://www.cnnindonesia.com/nasional/20261220181902-20-1441153/banjir-bandang-dan-longsor-terjang-mamasa-sulbar-2-desa-terisolir",
+      "source": "CNN Indonesia",
+      "published": "2026-12-20T12:05:48+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/19/dampak-banjir-bandang-di-padang-pariaman-1797664264734_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Pramono Siapkan 3.800 Personel hingga 1.250 Pompa Hadapi Cuaca Ekstrem",
       "summary": "Pemprov DKI Jakarta siagakan 1.250 pompa dan 3.800 personel untuk hadapi puncak musim hujan 2026/2027. Fokus pada pengawasan wilayah rawan banjir.",
@@ -10,23 +18,31 @@
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/18/gubernur-dki-jakarta-pramono-anung-1797596835520_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Remaja Tenggelam saat Banjir Dayeuhkolot Bandung Ditemukan Tewas",
-      "summary": "Seorang remaja 18 tahun, Iki, ditemukan meninggal setelah tenggelam di Sungai Cigede, saat banjir merendam Dayeuhkolot, Bandung.",
-      "url": "https://www.cnnindonesia.com/nasional/20261220181339-20-1441152/remaja-tenggelam-saat-banjir-dayeuhkolot-bandung-ditemukan-tewas",
-      "source": "CNN Indonesia",
-      "published": "2026-12-20T11:29:59+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2025/12/05/banjir-di-kabupaten-bandung-1764928979648_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Sumbar serahkan 16 hunian layak bagi korban galodo Batu Busuk Padang",
-      "summary": "Pemerintah Provinsi (Pemprov) Sumatera Barat (Sumbar) meresmikan dan menyerahkan sebanyak 16 unit hunian sehat layak ...",
-      "url": "https://www.antaranews.com/berita/5929751/sumbar-serahkan-16-hunian-layak-bagi-korban-galodo-batu-busuk-padang",
+      "title": "Bungkam Sumsel United 1-0, PSPS gusur PSMS dari puncak klasemen",
+      "summary": "PSPS Pekanbaru merebut puncak klasemen Grup A Pegadaian Championship 2026/2027 setelah mengalahkan Sumsel United dengan ...",
+      "url": "https://www.antaranews.com/berita/5929793/bungkam-sumsel-united-1-0-psps-gusur-psms-dari-puncak-klasemen",
       "source": "ANTARA",
-      "published": "2026-12-20T10:18:35+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/20/64033_1.jpg"
+      "published": "2026-12-20T11:23:15+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/20/1000869344.jpg"
     }
   ],
   "international": [
+    {
+      "title": "How severe is Iran’s energy crisis as winter sets in?",
+      "summary": "Iran's president calls to conserve energy as parts of country faced subzero temperature over the weekend.",
+      "url": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-20T12:08:06+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b27a20cd10e-1797759500.jpg?resize=1920%2C1440"
+    },
+    {
+      "title": "Israel security minister accuses Netanyahu of fuelling ‘violence and chaos’ after protesters injure police – latest updates",
+      "summary": "At least 45 people were injured after a night of protests stoked by former leader Benjamin Netanyahu The new government is under siege by Netanyahu – Saturday’s rally is the fourth the former prime minister has called for and he’s urged supporters to turn out again next week to “bring down” the government. So what does it look like at the moment? Attempts to set the streets of Israel ablaze are dangerous and could exact a heavy toll in blood. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+      "source": "The Guardian",
+      "published": "2026-12-20T12:00:37+00:00",
+      "image": "https://i.guim.co.uk/img/media/202b341a9a412a4f66b9f06855986cf44aae0e6d/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=edebd81e43469b8abaaf4b6af44f6274"
+    },
     {
       "title": "Jordan executes three men over deadly church shooting",
       "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
@@ -34,23 +50,11 @@
       "source": "BBC",
       "published": "2026-12-20T11:32:25+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8316/live/0ba106a0-fc58-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-      "title": "Israel security minister accuses Netanyahu of fuelling ‘violence and chaos’ after protesters injure police – latest updates",
-      "summary": "At least 45 people were injured after a night of protests stoked by former leader Benjamin Netanyahu On Saturday, protesters had surrounded the house of Mansour Abbas, leader of the Arab-Israeli Ra’am party which supports the government. In Tel Aviv, demonstrators chanted “May your village burn” and “Death to [Arab lawmaker] Ahmad Tibi” as they started a bonfire in the street. Attempts to set the streets of Israel ablaze are dangerous and could exact a heavy toll in blood. The police officers are not the enemies of the people – they are the people. They are our sons and daughters, and they are the ones who stand on the front lines every day to protect the safety of all Israeli citizens. Netanyahu should be ashamed of himself. I hold him responsible for the consequences of his incitement and for any harm to police officers resulting from it. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
-      "source": "The Guardian",
-      "published": "2026-12-20T11:30:12+00:00",
-      "image": "https://i.guim.co.uk/img/media/202b341a9a412a4f66b9f06855986cf44aae0e6d/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=edebd81e43469b8abaaf4b6af44f6274"
-    },
-    {
-      "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
-      "summary": "Supporters gather in Riad al-Solh Square before a televised address by Hezbollah Secretary-General Naim Qassem.",
-      "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-20T11:22:57+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-20T095715Z_5032116_RC2KBPA9MEER_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-1797761485.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
