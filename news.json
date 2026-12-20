@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-20T23:00:48.425669+00:00",
+  "updated_at": "2026-12-20T23:15:32.065149+00:00",
   "national": [
+    {
+      "title": "Waspada Cuaca Ekstrem, Pemerintah Siaga Jelang Nataru",
+      "summary": "Presiden Prabowo meminta jajaran menteri meningkatkan kesiapsiagaan menghadapi cuaca ekstrem demi menjaga keselamatan masyarakat selama libur Nataru 2026/2027.",
+      "url": "https://news.detik.com/foto-news/d-8806284/waspada-cuaca-ekstrem-pemerintah-siaga-jelang-nataru",
+      "source": "Detik",
+      "published": "2026-12-20T23:00:52+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/20/waspada-cuaca-ekstrem-pemerintah-siaga-jelang-nataru-1797760608759_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Kylian Mbappe dua gol, Real Madrid hajar Deportivo A Coruna 3-0",
       "summary": "Real Madrid membawa pulang tiga poin setelah menghajar tuan rumah Deportivo A Coruna 3-0 dalam pertandingan pekan ke-18 ...",
@@ -8,14 +16,6 @@
       "source": "ANTARA",
       "published": "2026-12-20T22:40:44+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/21/1000101827.jpg"
-    },
-    {
-      "title": "Golkar Kaltim Nonaktifkan Bendahara Partai yang Jadi Tersangka Korupsi Alkes",
-      "summary": "Partai Golkar Kaltim nonaktifkan bendahara Khairuddin alias Iing setelah ditetapkan sebagai tersangka korupsi pengadaan alat kesehatan.",
-      "url": "https://news.detik.com/berita/d-8806743/golkar-kaltim-nonaktifkan-bendahara-partai-yang-jadi-tersangka-korupsi-alkes",
-      "source": "Detik",
-      "published": "2026-12-20T22:29:30+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2024/04/16/sekretaris-golkar-kaltim-muhammad-husni-fahruddin-dokumen-istimewa_169.jpeg?w=360&q=90"
     },
     {
       "title": "Jelang Vonis Kuota Haji, KPK Yakin Hakim Objektif Cermati Fakta Hukum",
@@ -52,9 +52,5 @@
       "image": "https://i.guim.co.uk/img/media/438cc3f58d4abad0b61cc91622c10dceae00ac55/0_0_1440_1152/master/1440.jpg?width=140&quality=85&auto=format&fit=max&s=a27f46344d6d9394069b160b3bd31892"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
