@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-21T23:15:33.771770+00:00",
+  "updated_at": "2026-12-21T23:30:43.265418+00:00",
   "national": [
+    {
+      "title": "Ketua DPD Ungkap Dinamika di Balik Layar Pemilihan Wapres Baru",
+      "summary": "Ketua DPD RI, Sultan Baktiar Najamudin, mengungkapkan dinamika yang terjadi pada saat detik-detik pemilihan wakil presiden baru di MPR beberapa waktu lalu.",
+      "url": "https://www.cnnindonesia.com/nasional/20261221195625-32-1441572/ketua-dpd-ungkap-dinamika-di-balik-layar-pemilihan-wapres-baru",
+      "source": "CNN Indonesia",
+      "published": "2026-12-21T23:18:52+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/01/ketua-dewan-perwakilan-daerah-dpd-ri-sultan-baktiar-najamudin-1793526216845_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Klasemen Liga Inggris: Arsenal kokoh di puncak, MU terpuruk",
       "summary": "Arsenal semakin kokoh di puncak klasemen Liga Inggris 2026/2027 setelah menundukkan Manchester United (MU) dengan skor ...",
@@ -16,17 +24,17 @@
       "source": "Detik",
       "published": "2026-12-21T22:10:09+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/video-maling-mengincar-rumah-kosong-di-tangerang-selatan-kembali-beredar-kali-ini-aksi-percobaan-pencurian-itu-terjadi-di-wila-1797833934966_169.png?w=360&q=90"
-    },
-    {
-      "title": "Menhan Lantik 16 Pejabat Komite Kebijakan Industri Pertahanan",
-      "summary": "Menteri Pertahanan Sjafrie Sjamsoeddin melantik 16 pejabat Komite Kebijakan Industri Pertahanan di lingkungan Kementerian Pertahanan RI.",
-      "url": "https://www.cnnindonesia.com/nasional/20261221222755-20-1441611/menhan-lantik-16-pejabat-komite-kebijakan-industri-pertahanan",
-      "source": "CNN Indonesia",
-      "published": "2026-12-21T21:10:17+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/01/kunjungi-yonif-tp-sjafrie-ingatkan-prajurit-tni-tak-jadi-pengkhianat-1796099483452_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
+    {
+      "title": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – live",
+      "summary": "House votes 331-0 to support measure that approves AI chip export controls as Nvidia scandal roils Trump administration; unclear if US president will sign it into law House passes export-control bill in emphatic rebuke to Trump Sign up for the Breaking News US email OpenAI and Anthropic are planning to offer companies multi-million-dollar deals to access their unreleased AI models, according to an Axios report. On Monday, OpenAI announced Voyager, a new program which gives a small group of partners access to its newest model, GPT-Ada, which the company has not released to the public or subscribers. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
+      "source": "The Guardian",
+      "published": "2026-12-21T23:09:42+00:00",
+      "image": "https://i.guim.co.uk/img/media/a8e7842b54526ddcd78567b6b8ac35e2ee3dcb6e/1_0_2918_2334/master/2918.jpg?width=140&quality=85&auto=format&fit=max&s=9fecb3530c86c884e19f4e944599df41"
+    },
     {
       "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
       "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
@@ -34,14 +42,6 @@
       "source": "BBC",
       "published": "2026-12-21T23:06:49+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e294/live/28ab1560-f857-11f1-8532-635291c868b6.jpg"
-    },
-    {
-      "title": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – live",
-      "summary": "House votes 331-0 to support measure that approves AI chip export controls as Nvidia scandal roils Trump administration; unclear if US president will sign it into law House passes export-control bill in emphatic rebuke to Trump Sign up for the Breaking News US email OpenAI and Anthropic are planning to offer companies multi-million-dollar deals to access their unreleased AI models, according to an Axios report. On Monday, OpenAI announced Voyager, a new program which gives a small group of partners access to its newest model, GPT-Ada, which the company has not released to the public or subscribers. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
-      "source": "The Guardian",
-      "published": "2026-12-21T22:51:19+00:00",
-      "image": "https://i.guim.co.uk/img/media/a8e7842b54526ddcd78567b6b8ac35e2ee3dcb6e/1_0_2918_2334/master/2918.jpg?width=140&quality=85&auto=format&fit=max&s=9fecb3530c86c884e19f4e944599df41"
     },
     {
       "title": "Boat carrying ‘over a dozen migrants’ reaches San Diego beach",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-clean-1797890776.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
