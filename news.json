@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-21T20:15:33.957273+00:00",
+  "updated_at": "2026-12-21T20:30:43.029936+00:00",
   "national": [
     {
-      "title": "Nenek 89 Tahun di Gunungkidul Diserang Monyet Liar, Dapat Luka 9 Jahitan",
-      "summary": "Mbah Wasinah, 89 tahun, diserang monyet liar di Gunungkidul, mengalami sembilan jahitan di lengan. Kini kondisinya membaik setelah perawatan.",
-      "url": "https://news.detik.com/berita/d-8808391/nenek-89-tahun-di-gunungkidul-diserang-monyet-liar-dapat-luka-9-jahitan",
+      "title": "Trump Beri Kesempatan Hamas Serahkan Senjata Lewat Jalur Diplomasi",
+      "summary": "Dewan Perdamaian Trump optimis pelucutan senjata Hamas di Gaza lewat diplomasi. Pertemuan dengan PM Israel menegaskan komitmen untuk rencana perdamaian.",
+      "url": "https://news.detik.com/internasional/d-8808406/trump-beri-kesempatan-hamas-serahkan-senjata-lewat-jalur-diplomasi",
       "source": "Detik",
-      "published": "2026-12-21T19:21:10+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/panewu-panggang-sustiwi-ningsih-menjenguk-korban-pengeroyokan-monyet-ekor-panjang-wasinah-89-di-girisuko-gunungkidul-1797837452558_169.jpeg?w=360&q=90"
+      "published": "2026-12-21T20:16:35+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/presiden-as-donald-trump-1797412338437_169.jpeg?w=360&q=90"
     },
     {
       "title": "Bupati Mamuju Tengah Tetapkan Status Siaga Darurat Bencana 16 Hari",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "China threatens ‘resolute measures’ if House passes bill to tighten export controls on advanced chips amid Nvidia scandal – live",
+      "summary": "US lawmakers want to further crack down on Chinese access to advanced chipmaking equipment Sign up for the Breaking News US email OpenAI and Anthropic are planning to offer companies multi-million-dollar deals to access their unreleased AI models, according to an Axios report. On Monday, OpenAI announced Voyager, a new program which gives a small group of partners access to its newest model, GPT-Ada, which the company has not released to the public or subscribers. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
+      "source": "The Guardian",
+      "published": "2026-12-21T20:08:27+00:00",
+      "image": "https://i.guim.co.uk/img/media/a8e7842b54526ddcd78567b6b8ac35e2ee3dcb6e/1_0_2918_2334/master/2918.jpg?width=140&quality=85&auto=format&fit=max&s=9fecb3530c86c884e19f4e944599df41"
+    },
+    {
       "title": "US issues travel restrictions on four members of UK-based Palestine Action",
       "summary": "Cofounder accuses US government of seeking to influence UK appeal of members of pro-Palestine group.",
       "url": "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-21T20:00:50+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/06/AP26118445373931-1781278957.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "China threatens ‘resolute measures’ if House passes bill to tighten export controls on advanced chips amid Nvidia scandal – live",
-      "summary": "US lawmakers want to further crack down on Chinese access to advanced chipmaking equipment Sign up for the Breaking News US email OpenAI and Anthropic are planning to offer companies multi-million-dollar deals to access their unreleased AI models, according to an Axios report. On Monday, OpenAI announced Voyager, a new program which gives a small group of partners access to its newest model, GPT-Ada, which the company has not released to the public or subscribers. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
-      "source": "The Guardian",
-      "published": "2026-12-21T19:43:25+00:00",
-      "image": "https://i.guim.co.uk/img/media/a8e7842b54526ddcd78567b6b8ac35e2ee3dcb6e/1_0_2918_2334/master/2918.jpg?width=140&quality=85&auto=format&fit=max&s=9fecb3530c86c884e19f4e944599df41"
     },
     {
       "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30d1/live/e256b610-fd5f-11f1-bba1-1dc7aaef0ea9.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
