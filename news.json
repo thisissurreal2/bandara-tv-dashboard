@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-21T05:45:33.314095+00:00",
+  "updated_at": "2026-12-21T06:00:44.039904+00:00",
   "national": [
     {
-      "title": "FOTO: Penampakan Enji Berbaju Oranye di TKP Kematian Bos Showroom",
-      "summary": "Polda Metro Jaya menggelar prarekonstruksi kasus kematian pengusaha showroom mobil berinisial SS di kediaman Henry Baskoro Hendarso alias Enji, di Depok.",
-      "url": "https://www.cnnindonesia.com/nasional/20261221120158-14-1441300/foto-penampakan-enji-berbaju-oranye-di-tkp-kematian-bos-showroom",
+      "title": "NasDem Maklumi Usul Caleg Wajib S1: Harus Punya Otak Demi Nasib Rakyat",
+      "summary": "Ketua DPP NasDem Irma Suryani dukung wacana caleg minimal S1. Ia menekankan pentingnya pendidikan untuk kapasitas wakil rakyat dalam menjalankan tugas.",
+      "url": "https://www.cnnindonesia.com/nasional/20261221122021-32-1441318/nasdem-maklumi-usul-caleg-wajib-s1-harus-punya-otak-demi-nasib-rakyat",
       "source": "CNN Indonesia",
-      "published": "2026-12-21T05:44:07+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/21/tersangka-enji-dihadirkan-dalam-kasus-kematian-ss-1797829236272_169.jpeg?w=360&q=90"
+      "published": "2026-12-21T05:52:57+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2019/10/12/5d9aed04-cc98-4545-aa9b-e4e059ba02ed_169.jpeg?w=360&q=90"
     },
     {
       "title": "Polri Pecat 763 Personel Sepanjang 2026",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
-      "summary": "Torrential rains in San Vicente leave one person missing and homes buried under mud, rocks and debris.",
-      "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-21T05:20:53+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b28a78b-1797826443.jpg?resize=1200%2C675"
-    },
-    {
       "title": "What’s the latest on the Woolworths cyber-attack and how is Coles coping with pre-Christmas demand?",
       "summary": "Online shopping at Woolworths is still down more than a week after a second hack at the Australian supermarket Get our breaking news email , free app or daily news podcast Woolworths has now been offline for more than week as one of the worst-affected victims of a cyber-hacking wave that has swept Australia. More than 60 companies and government agencies have reported cyber-attacks so far in December, but the supermarket giant is the only business to take down services for an extended period. Continue reading...",
       "url": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
       "source": "The Guardian",
-      "published": "2026-12-21T05:01:25+00:00",
+      "published": "2026-12-21T05:45:55+00:00",
       "image": "https://i.guim.co.uk/img/media/d68dcc3084d34d5d2cd271afd709eeda6d95c213/671_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=b225f373ae47fa3c463ebb5e78eb75ec"
+    },
+    {
+      "title": "Judge gets emotional freeing man wrongly jailed for 16 years",
+      "summary": "A judge in the US state of Tennessee delivered an emotional speech as he overturned Andrew Hayes’s murder conviction.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/judge-gets-emotional-freeing-man-wrongly-jailed-for-16-years?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-21T05:39:29+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797831542.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae69/live/3dafae70-fce5-11f1-8113-0d52b88a7e4f.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
