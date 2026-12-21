@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T19:30:54.639078+00:00",
+  "updated_at": "2026-12-21T19:45:34.101235+00:00",
   "national": [
     {
       "title": "Nenek 89 Tahun di Gunungkidul Diserang Monyet Liar, Dapat Luka 9 Jahitan",
@@ -33,7 +33,7 @@
       "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
       "source": "The Guardian",
       "published": "2026-12-21T19:14:14+00:00",
-      "image": "https://i.guim.co.uk/img/media/b16d757eec2ac5fe9dc790f1ed1e842992c9ed11/329_0_2668_2135/master/2668.jpg?width=140&quality=85&auto=format&fit=max&s=925cff7efea187e6c5c3e9248c15cf74"
+      "image": "https://i.guim.co.uk/img/media/a8e7842b54526ddcd78567b6b8ac35e2ee3dcb6e/1_0_2918_2334/master/2918.jpg?width=140&quality=85&auto=format&fit=max&s=9fecb3530c86c884e19f4e944599df41"
     },
     {
       "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797876282.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
