@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T23:57:03.582115+00:00",
+  "updated_at": "2026-12-21T00:00:51.336914+00:00",
   "national": [
     {
       "title": "Sopir Truk Blokade Pelabuhan Gilimanuk",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Students narrowly escape university fire in Hama, Syria",
+      "summary": "Videos show the chaos as students escaped a fire at a university housing complex in Hama, Syria.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-20T23:46:22+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797810023.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
       "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
       "summary": "Upstate New York governments dispute what they call ‘petty, unlawful’ discarding of Indigenous-derived name Two local governments in upstate New York are challenging what they call the Trump administration ’s “petty and unlawful” renaming of Lake Ontario to Lake America. Amid an escalating trade war with Canada that he started, Donald Trump signed an executive order in August directing the interior department to change the name of the smallest of the five Great Lakes on the US-Canadian border “within 30 days”. In the Oval Office that day, the US president signed the order at his desk, beside a map propped up on an easel that bore the slogan: “Making the Great Lakes Even Greater”. Continue reading...",
       "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
       "source": "The Guardian",
       "published": "2026-12-20T23:07:02+00:00",
       "image": "https://i.guim.co.uk/img/media/e44905997f5cadb38f09f93a87fc8f2f8d371861/74_0_4006_3207/master/4006.jpg?width=140&quality=85&auto=format&fit=max&s=b6a2b12afea94fdfae2d6bbc2e3d77ac"
-    },
-    {
-      "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
-      "summary": "Authorities urged families of missing miners to prepare for the worst, a week after coal mine explosion in West Bengal.",
-      "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-20T22:28:58+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b283737f06f-1797797687.jpg?resize=1920%2C1440"
     },
     {
       "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
