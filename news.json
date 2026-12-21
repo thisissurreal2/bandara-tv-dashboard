@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T17:15:52.980237+00:00",
+  "updated_at": "2026-12-21T17:30:43.622002+00:00",
   "national": [
     {
       "title": "KPK Periksa 4 Saksi Usut Tersangka Proyek Jalur KA Jatim Simpan Duit Korupsi",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Joanne Young tells men ‘silence isn’t an option’ when women are abused, after ex-husband Young given life sentence for drugging and raping her – latest updates",
-      "summary": "Philip Young, a former Conservative councillor, was jailed for life while four other men who abused her at the couple’s Wiltshire home also sentenced Opening the case against Philip Young, Sarah Jones KC, prosecuting, told Winchester Crown court: Outwardly to his wife, his children, to her family and their friends, Philip Young presented himself as the perfect husband, father, businessman and host. No one in their circle had any notion as to the double life he was leading or the abuse, sexual violence and danger to which he was exposing his wife, least of all Joanne Young herself. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/live/2026/dec/21/joanne-young-philip-young-sentencing-drug-rape-wife-latest-news-updates",
+      "title": "House to vote on bill to tighten export controls on advanced chips after Nvidia scandal – US politics live",
+      "summary": "US lawmakers want to further crack down on Chinese access to advanced chipmaking equipment Sign up for the Breaking News US email OpenAI and Anthropic are planning to offer companies multi-million-dollar deals to access their unreleased AI models, according to an Axios report. On Monday, OpenAI announced Voyager, a new program which gives a small group of partners access to its newest model, GPT-Ada, which the company has not released to the public or subscribers. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-21T16:58:28+00:00",
-      "image": "https://i.guim.co.uk/img/media/9567757abc6e792da6f176a7608a6f8a67fab88f/112_0_2860_2288/master/2860.jpg?width=140&quality=85&auto=format&fit=max&s=bde854559665f5c9d485827706b87c1e"
+      "published": "2026-12-21T17:14:37+00:00",
+      "image": "https://i.guim.co.uk/img/media/b16d757eec2ac5fe9dc790f1ed1e842992c9ed11/329_0_2668_2135/master/2668.jpg?width=140&quality=85&auto=format&fit=max&s=925cff7efea187e6c5c3e9248c15cf74"
     },
     {
-      "title": "France’s foreign minister briefly visits Gaza",
-      "summary": "The French foreign minister visited Gaza alongside a convoy of seven trucks delivering aid to Palestinian families.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
+      "title": "Russia accused of involvement in deadly Serbia factory blasts",
+      "summary": "US intelligence reportedly links Russia’s military intelligence agency to deadly blasts in Serbia.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-21T16:47:53+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797871591.jpg?resize=1920%2C1080&quality=80"
+      "published": "2026-12-21T17:08:05+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797872790.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Greenland's PM says plan made in case he was seized by US",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/48b7/live/b1a3fee0-fd4d-11f1-846a-eb263a05727a.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
