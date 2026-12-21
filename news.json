@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T15:30:41.341670+00:00",
+  "updated_at": "2026-12-21T15:45:31.991022+00:00",
   "national": [
     {
       "title": "Kuasa Hukum Sebut Enji Bakal Kooperatif di Kasus Tewasnya Bos Showroom",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Joanne Young is ‘hero of our times’, judge says, as Philip Young given life sentence for drugging and raping her – latest updates",
+      "summary": "Young, a former Conservative councillor, is being sentenced ahead of five other men who abused her at the couple’s Wiltshire home Opening the case against Philip Young, Sarah Jones KC, prosecuting, told Winchester Crown court: Outwardly to his wife, his children, to her family and their friends, Philip Young presented himself as the perfect husband, father, businessman and host. No one in their circle had any notion as to the double life he was leading or the abuse, sexual violence and danger to which he was exposing his wife, least of all Joanne Young herself. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/live/2026/dec/21/joanne-young-philip-young-sentencing-drug-rape-wife-latest-news-updates",
+      "source": "The Guardian",
+      "published": "2026-12-21T15:29:25+00:00",
+      "image": "https://i.guim.co.uk/img/media/a5b81dcd19155a539ac0008674064e9a8d873f07/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=c1d0fd6572eb7275cb643afee06b3d34"
+    },
+    {
       "title": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
       "summary": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
       "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-21T15:23:05+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dde7/live/5aa4d3e0-fd3d-11f1-bbf3-2f61110603a9.jpg"
-    },
-    {
-      "title": "House to vote on bill to tighten export controls on advanced chips after Nvidia scandal – US politics live",
-      "summary": "US lawmakers want to further crack down on Chinese access to advanced chipmaking equipment Sign up for the Breaking News US email China has warned it will take “resolute measures” ahead of today's House of Representatives vote on bills to tighten US export controls on advanced chips. The House will vote on five bills that would restrict sales of chips and chipmaking equipment, target the theft of AI models and raise penalties for violators, with the aim of curbing foreign nations’ access to American-made technology. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
-      "source": "The Guardian",
-      "published": "2026-12-21T15:13:42+00:00",
-      "image": "https://i.guim.co.uk/img/media/072498959c560560089b9e4c0abd7904e9cd3093/417_0_4167_3334/master/4167.jpg?width=140&quality=85&auto=format&fit=max&s=cfa840ef225a0c3a61a30a35d5389465"
     },
     {
       "title": "Russia rejects links to Serbia blast as EU investigators launch probe",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b291ede22d6-1797856990.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
