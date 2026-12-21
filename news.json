@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T16:00:48.276536+00:00",
+  "updated_at": "2026-12-21T16:15:30.914710+00:00",
   "national": [
     {
       "title": "Polisi: Aa Juju Ketagihan Sabu Sepulang Liburan dari Thailand",
@@ -10,12 +10,12 @@
       "image": "https://akcdn.detik.net.id/visual/2015/07/24/0676200f-0af8-4c87-a754-bff6467e55d7_169.jpg?w=360&q=90"
     },
     {
-      "title": "Kuasa Hukum Sebut Enji Bakal Kooperatif di Kasus Tewasnya Bos Showroom",
-      "summary": "Enji ditahan terkait kepemilikan senjata ilegal setelah kematian bos showroom Steven Stefanus. Enji berkomitmen kooperatif dalam proses hukum.",
-      "url": "https://news.detik.com/berita/d-8808321/kuasa-hukum-sebut-enji-bakal-kooperatif-di-kasus-tewasnya-bos-showroom",
+      "title": "Rocky Gerung: Kendalikan Konsumsi Gambut untuk Pulihkan Kepercayaan Baru",
+      "summary": "Rocky Gerung menekankan pentingnya membangun kepercayaan publik dalam pemulihan ekosistem gambut, melibatkan kolaborasi antara masyarakat dan pemerintah.",
+      "url": "https://news.detik.com/berita/d-8808350/rocky-gerung-kendalikan-konsumsi-gambut-untuk-pulihkan-kepercayaan-baru",
       "source": "Detik",
-      "published": "2026-12-21T15:25:00+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2023/07/20/ikhsan-tualeka-berbaju-garis-garis-dan-justisian-mengenakan-jas-rumondang-naibahodetikcom-1_169.jpeg?w=360&q=90"
+      "published": "2026-12-21T15:45:21+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/rocky-gerung-1797867901878_169.jpeg?w=360&q=90"
     },
     {
       "title": "Tambah kekuatan, Paspampres kini punya Grup E dan Batalyon Zeni",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Joanne Young is ‘hero of our times’, judge says, as Philip Young given life sentence for drugging and raping her – latest updates",
+      "summary": "Young, a former Conservative councillor, is being sentenced ahead of five other men who abused her at the couple’s Wiltshire home Opening the case against Philip Young, Sarah Jones KC, prosecuting, told Winchester Crown court: Outwardly to his wife, his children, to her family and their friends, Philip Young presented himself as the perfect husband, father, businessman and host. No one in their circle had any notion as to the double life he was leading or the abuse, sexual violence and danger to which he was exposing his wife, least of all Joanne Young herself. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/live/2026/dec/21/joanne-young-philip-young-sentencing-drug-rape-wife-latest-news-updates",
+      "source": "The Guardian",
+      "published": "2026-12-21T15:57:54+00:00",
+      "image": "https://i.guim.co.uk/img/media/a5b81dcd19155a539ac0008674064e9a8d873f07/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=c1d0fd6572eb7275cb643afee06b3d34"
+    },
+    {
       "title": "China vows measures against US laws to restrict AI chip exports",
       "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
       "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-21T15:54:41+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg"
-    },
-    {
-      "title": "Burnham says he wants to ‘take action’ against those behind anti-Palace briefings – UK politics live",
-      "summary": "PM says investigation under way as No 10 continues to play down rift over scrapping House of Lords Andy Burnham said his pledge to tackle homelessness “isn’t just for Christmas” but acknowledged some rough sleepers might stay on the streets “because you can’t force anybody to come inside”. As the Press Association reports, almost 6,000 rough sleepers had received at least one offer of a route off the streets by the end of November, new government data has shown. (See 9.29am .) This accounts for just under two thirds of the more than 9,000 people estimated to have been sleeping rough across England in September – the latest month for which published data is available. Of course, there may still be some people sleeping rough because you can’t force anybody to come inside, and sometimes they may be wanting a particular type of accommodation that may not be available. But we’ll keep working at that. This isn’t just for Christmas. You know, this continues into the new year, the funding is there ’til the end of the parliament. Everyone In will be the permanent policy of the government that I lead. I do not like this briefing culture that there is in Westminster. I’ve made that very clear. I want culture change in Westminster, and actually, I want people to be focused on the positives of what we’re doing as a government … Continue reading...",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/21/burnham-labour-homelessness-angela-rayner-kemi-badenoch-conservatives-house-of-lords-latest-news-updates",
-      "source": "The Guardian",
-      "published": "2026-12-21T15:45:02+00:00",
-      "image": "https://i.guim.co.uk/img/media/2ab565bca4de16692765af214cbbe6f271e9bff6/871_230_6033_4826/master/6033.jpg?width=140&quality=85&auto=format&fit=max&s=1719779d083a20789d666bdf45d4a51e"
     },
     {
       "title": "Russia rejects links to Serbia blast as EU investigators launch probe",
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b291ede22d6-1797856990.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
