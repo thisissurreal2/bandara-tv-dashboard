@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-21T16:15:30.914710+00:00",
+  "updated_at": "2026-12-21T16:30:40.717892+00:00",
   "national": [
+    {
+      "title": "KPK Periksa 4 Saksi Usut Tersangka Proyek Jalur KA Jatim Simpan Duit Korupsi",
+      "summary": "KPK memeriksa empat saksi dalam kasus dugaan korupsi proyek jalur kereta api di Jawa Timur. Penyidik mendalami uang yang disimpan oleh tersangka RMM.",
+      "url": "https://news.detik.com/berita/d-8808361/kpk-periksa-4-saksi-usut-tersangka-proyek-jalur-ka-jatim-simpan-duit-korupsi",
+      "source": "Detik",
+      "published": "2026-12-21T16:21:42+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2021/03/02/gedung-baru-kpk-2_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Polisi: Aa Juju Ketagihan Sabu Sepulang Liburan dari Thailand",
       "summary": "Polisi menyebut konten kreator Aa Juju pertama kali mengonsumsi narkotika saat sedang berlibur ke Thailand. Polisi menyebut Aa Juju ketagihan.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-21T15:47:17+00:00",
       "image": "https://akcdn.detik.net.id/visual/2015/07/24/0676200f-0af8-4c87-a754-bff6467e55d7_169.jpg?w=360&q=90"
-    },
-    {
-      "title": "Rocky Gerung: Kendalikan Konsumsi Gambut untuk Pulihkan Kepercayaan Baru",
-      "summary": "Rocky Gerung menekankan pentingnya membangun kepercayaan publik dalam pemulihan ekosistem gambut, melibatkan kolaborasi antara masyarakat dan pemerintah.",
-      "url": "https://news.detik.com/berita/d-8808350/rocky-gerung-kendalikan-konsumsi-gambut-untuk-pulihkan-kepercayaan-baru",
-      "source": "Detik",
-      "published": "2026-12-21T15:45:21+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/rocky-gerung-1797867901878_169.jpeg?w=360&q=90"
     },
     {
       "title": "Tambah kekuatan, Paspampres kini punya Grup E dan Batalyon Zeni",
@@ -29,11 +29,19 @@
   "international": [
     {
       "title": "Joanne Young is ‘hero of our times’, judge says, as Philip Young given life sentence for drugging and raping her – latest updates",
-      "summary": "Young, a former Conservative councillor, is being sentenced ahead of five other men who abused her at the couple’s Wiltshire home Opening the case against Philip Young, Sarah Jones KC, prosecuting, told Winchester Crown court: Outwardly to his wife, his children, to her family and their friends, Philip Young presented himself as the perfect husband, father, businessman and host. No one in their circle had any notion as to the double life he was leading or the abuse, sexual violence and danger to which he was exposing his wife, least of all Joanne Young herself. Continue reading...",
+      "summary": "Philip Young, a former Conservative councillor, was jailed for life while four other men who abused her at the couple’s Wiltshire home also sentenced Opening the case against Philip Young, Sarah Jones KC, prosecuting, told Winchester Crown court: Outwardly to his wife, his children, to her family and their friends, Philip Young presented himself as the perfect husband, father, businessman and host. No one in their circle had any notion as to the double life he was leading or the abuse, sexual violence and danger to which he was exposing his wife, least of all Joanne Young herself. Continue reading...",
       "url": "https://www.theguardian.com/uk-news/live/2026/dec/21/joanne-young-philip-young-sentencing-drug-rape-wife-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-21T15:57:54+00:00",
+      "published": "2026-12-21T16:12:23+00:00",
       "image": "https://i.guim.co.uk/img/media/a5b81dcd19155a539ac0008674064e9a8d873f07/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=c1d0fd6572eb7275cb643afee06b3d34"
+    },
+    {
+      "title": "Serbian police arrest former PM and eight others over corruption",
+      "summary": "The detainees are being held on suspicion of abuse of office, money laundering and tax evasion.",
+      "url": "https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-21T16:08:26+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b294822cf84c-1797867554.jpg?resize=1920%2C1440"
     },
     {
       "title": "China vows measures against US laws to restrict AI chip exports",
@@ -42,14 +50,6 @@
       "source": "BBC",
       "published": "2026-12-21T15:54:41+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg"
-    },
-    {
-      "title": "Russia rejects links to Serbia blast as EU investigators launch probe",
-      "summary": "US intelligence has suggested Moscow was behind the deadly explosions at the factory in Baric.",
-      "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-21T14:34:22+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b291ede22d6-1797856990.jpg?resize=1920%2C1440"
     }
   ],
   "feed_warnings": []
