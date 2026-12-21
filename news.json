@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-21T03:00:47.699767+00:00",
+  "updated_at": "2026-12-21T03:15:35.809263+00:00",
   "national": [
     {
-      "title": "Pramono Siapkan Dua Lokasi Baru Sekolah Rakyat di Jakarta",
-      "summary": "Gubernur DKI Jakarta, Pramono Anung, dukung kolaborasi dengan pemerintah pusat untuk program Sekolah Rakyat dan Perlindungan Sosial Digital.",
-      "url": "https://www.cnnindonesia.com/nasional/20261221093056-25-1441242/pramono-siapkan-dua-lokasi-baru-sekolah-rakyat-di-jakarta",
-      "source": "CNN Indonesia",
-      "published": "2026-12-21T02:55:15+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/21/arsip-pemprov-dki-1797820643304_169.jpeg?w=360&q=90"
+      "title": "Dari Aksara hingga Pangan Lokal, Inovasi Budaya Tampil di BUDAYA GO!",
+      "summary": "Kemenbud luncurkan Kompetisi Inovasi Budaya BUDAYA GO! 2026 untuk dorong hilirisasi budaya sebagai sumber inovasi dan pertumbuhan ekonomi baru.",
+      "url": "https://news.detik.com/berita/d-8806922/dari-aksara-hingga-pangan-lokal-inovasi-budaya-tampil-di-budaya-go",
+      "source": "Detik",
+      "published": "2026-12-21T03:11:55+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/kemenbud-1797822320908_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Eks Kapolda Jateng Irjen Ribut Disidang Etik Terkait Kepemilikan Senpi Ilegal",
-      "summary": "Mabes Polri menggelar sidang Komisi Kode Etik Polri (KKEP) terhadap mantan Kapolda Jawa Tengah (Jateng) Irjen Ribut Hari Wibowo (RHW) hari ini.",
-      "url": "https://news.detik.com/berita/d-8806867/eks-kapolda-jateng-irjen-ribut-disidang-etik-terkait-kepemilikan-senpi-ilegal",
-      "source": "Detik",
-      "published": "2026-12-21T02:35:01+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/karo-penmas-divisi-humas-polri-brigjen-trunoyudo-wisnu-andiko-saat-jumpa-pers-ondangdetikcom-1797820433862_169.jpeg?w=360&q=90"
+      "title": "Berbaju Tahanan, Enji Dibawa ke Lokasi Bos Showroom Tewas",
+      "summary": "Enji Baskoro dihadirkan langsung dalam olah TKP di lokasi penembakan bos showroom.",
+      "url": "https://www.cnnindonesia.com/nasional/20261221100543-12-1441251/berbaju-tahanan-enji-dibawa-ke-lokasi-bos-showroom-tewas",
+      "source": "CNN Indonesia",
+      "published": "2026-12-21T03:11:11+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/18/penembakan-terjadi-di-perumahan-di-depok-jawa-barat-seorang-pria-diduga-pengusaha-showroom-mobil-ditemukan-tewas-di-rumah-seor-1797580195146_169.jpeg?w=360&q=90"
     },
     {
       "title": "Gunung Semeru erupsi tiga kali dengan tinggi letusan hingga 1,2 km",
@@ -29,7 +29,7 @@
   "international": [
     {
       "title": "Mick Gatto charged with fraud and weapons offences",
-      "summary": "Victoria police will allege Gatto and his wife ‘dishonestly reduced debts owed to a government agency’ Get our breaking news email , free app or daily news podcast Underworld figure Mick Gatto and his wife have been charged with fraud and weapons offences as part of a police investigation into criminal behaviour in the construction sector. A home in Mount Martha, in Melbourne’s south-east, and a property in the city centre were raided in June over allegations a 70-year-old man and 72-year-old woman dishonestly reduced debts owed to a government agency, police said on Monday. Continue reading...",
+      "summary": "Victoria police will allege Gatto and his wife ‘dishonestly reduced debts owed to a government agency’ Get our breaking news email , free app or daily news podcast The underworld figure Mick Gatto and his wife have been charged with fraud and weapons offences as part of a Victoria police investigation into criminal behaviour in the construction sector. A home in Mount Martha, in Melbourne’s south-east, and a property in the city centre were raided in June over allegations a 70-year-old man and 72-year-old woman dishonestly reduced debts owed to a government agency, police said on Monday. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/21/mick-gatto-charged-alleged-fraud-weapons-offences-victoria-police-ntwnfb",
       "source": "The Guardian",
       "published": "2026-12-21T02:38:07+00:00",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
