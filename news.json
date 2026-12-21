@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T14:00:47.040291+00:00",
+  "updated_at": "2026-12-21T14:15:30.018829+00:00",
   "national": [
     {
       "title": "Bima Arya Sebut Pentingnya Riset & Inovasi untuk Percepat Pembangunan",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Tatas for Toys strip show breaks own charity record for hospitalized children",
-      "summary": "Organizers say holiday-themed variety show, featuring pole dances and skits, raised $70,000 to buy toys for Oregon kids A group of Portland strippers for years have billed themselves as the top donor of toys to the Oregon city’s hospitalized children – and they say their latest annual Christmas-themed marathon of philanthropic lapdances, pole dances and other performances has broken their own charity record. The organizers of Tatas for Toys say they raised $70,000 to buy toys for children at two local hospitals thanks to their variety show on Friday night at Portland’s Aladdin Theater. They said that topped Tatas for Toys’ prior record of $60,000, achieved at last year’s edition. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/21/portland-tatas-for-toys-christmas-donations",
-      "source": "The Guardian",
-      "published": "2026-12-21T13:44:09+00:00",
-      "image": "https://i.guim.co.uk/img/media/b3c1014f5ef98f66f8627461ba98980add9b33af/334_63_4205_3366/master/4205.jpg?width=140&quality=85&auto=format&fit=max&s=2e6313158a80a377d5ed7f100362e3ef"
+      "title": "Football match in Benin halted after swarm of bees invades pitch",
+      "summary": "A football match in Benin was halted after a swarm of bees invaded the pitch, forcing players to take cover.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/football-match-in-benin-halted-after-swarm-of-bees-invades-pitch?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-21T14:01:14+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/5478467_HD_1080i50.mp4.00_01_17_-1797861657.jpg?resize=1200%2C630"
     },
     {
-      "title": "Killing of Pakistani man by India border forces deepens diplomatic tensions",
-      "summary": "Rift between the nuclear-armed neighbours widens, with hostility also spilling into cricket grounds and OTT platforms.",
-      "url": "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-21T13:40:58+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/05/2025-05-14T171719Z_64379619_RC2CHEAZV0V3_RTRMADP_3_INDIA-PAKISTAN-1779188541.jpg?resize=1920%2C1440"
+      "title": "New York governor Kathy Hochul endorses AOC in US Senate race",
+      "summary": "Hochul backs the progressive Democratic congresswoman’s 2028 bid for the upper chamber of Congress New York governor Kathy Hochul has endorsed Alexandria Ocasio-Cortez in her run for the US Senate , throwing her weight behind the progressive Democratic congresswoman’s 2028 bid for the upper chamber. Ocasio-Cortez – one of her party’s most prominent and well-funded figures – announced last month that she would seek to replace retiring New York senator Chuck Schumer. Speculation around her plans – and whether she would take a bigger gamble, and run for the presidency – had been mounting for months. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/21/aoc-senate-race-hochul",
+      "source": "The Guardian",
+      "published": "2026-12-21T13:57:40+00:00",
+      "image": "https://i.guim.co.uk/img/media/63a5262e75126181f1fd7181be7d9c5e49a26a20/616_0_6155_4926/master/6155.jpg?width=140&quality=85&auto=format&fit=max&s=ff2a8c162c57bdfd35c46d356e09b277"
     },
     {
       "title": "Four Seasons singer Frankie Valli dies aged 92",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c84d/live/28ba2070-fd00-11f1-83aa-1be806eb3ef7.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
