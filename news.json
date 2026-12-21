@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-21T00:45:54.796392+00:00",
+  "updated_at": "2026-12-21T01:00:43.810190+00:00",
   "national": [
     {
-      "title": "Fakta-Fakta Kasus Korupsi Alat Kesehatan Hijrah Adik Gubernur Kaltim",
-      "summary": "Adik Gubernur Kaltim Rudy Mas'ud, Hijrah, ditetapkan Kejagung sebagai tersangka dalam kasus korupsi pengadaan alkes senilai Rp150 miliar.",
-      "url": "https://www.cnnindonesia.com/nasional/20261221061221-12-1441197/fakta-fakta-kasus-korupsi-alat-kesehatan-hijrah-adik-gubernur-kaltim",
+      "title": "FOTO: Bos Showroom Tewas di Rumah Enji Baskoro hingga Banjir Kepung RI",
+      "summary": "Kasus penembakan hingga bos showroom tewas di rumah anak mantan Kapolri hingga aktor Adly Fairuz terseret kasus kartel narkoba.",
+      "url": "https://www.cnnindonesia.com/nasional/20261220180023-22-1441142/foto-bos-showroom-tewas-di-rumah-enji-baskoro-hingga-banjir-kepung-ri",
       "source": "CNN Indonesia",
-      "published": "2026-12-21T00:44:04+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2021/07/14/ilustrasi-dokter-alat-medis-2_169.jpeg?w=360&q=90"
+      "published": "2026-12-21T00:47:59+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/18/puslabfor-olah-tkp-penembakan-di-depok-1797583993411_169.jpeg?w=360&q=90"
     },
     {
       "title": "Deddy PDIP Sambut Wacana Caleg Minimal S1: Implikasinya Syarat Capres",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Cyberattack targets Libya’s government websites, disrupts services",
-      "summary": "Technical teams are investigating the cyberattack on Libya's servers as its origins and full impact remain unclear.",
-      "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
+      "title": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
+      "summary": "Hezbollah leader Naim Qassem says 10,000 people have been killed and at least 30,000 wounded in less than two years.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-21T00:37:47+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2865cc-1797809612.jpg?resize=1920%2C1440"
+      "published": "2026-12-21T00:51:23+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797814253.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "US Senate passes export-control bill amid Nvidia concerns",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
