@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-21T00:00:51.336914+00:00",
+  "updated_at": "2026-12-21T00:30:40.910521+00:00",
   "national": [
     {
-      "title": "Sopir Truk Blokade Pelabuhan Gilimanuk",
-      "summary": "Sopir truk memblokade Pelabuhan Gilimanuk, Jembrana, Bali, Minggu (20/12).",
-      "url": "https://www.cnnindonesia.com/nasional/20261221064234-20-1441206/sopir-truk-blokade-pelabuhan-gilimanuk",
+      "title": "Deret Perkembangan Fakta Bos Showroom Tewas di Rumah Enji Baskoro",
+      "summary": "Kasus tewasnya bos showroom Steven Stefanus di Depok menyeret Enji Baskoro, putra mantan Kapolri BHD. Stevan ditemukan tewas dengan luka tembak di rumah Enji.",
+      "url": "https://www.cnnindonesia.com/nasional/20261221064655-12-1441209/deret-perkembangan-fakta-bos-showroom-tewas-di-rumah-enji-baskoro",
       "source": "CNN Indonesia",
-      "published": "2026-12-20T23:48:58+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/03/18/kemacetan-menuju-pelabuhan-gilimanuk-1773803672929_169.jpeg?w=360&q=90"
+      "published": "2026-12-21T00:11:01+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/18/enji-baskoro-1797584340314_169.jpeg?w=360&q=90"
     },
     {
       "title": "5 Fakta Korupsi Alkes yang Jerat Adik Gubernur Kaltim Jadi Tersangka",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Students narrowly escape university fire in Hama, Syria",
-      "summary": "Videos show the chaos as students escaped a fire at a university housing complex in Hama, Syria.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-20T23:46:22+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797810023.jpg?resize=1920%2C1080&quality=80"
+      "title": "US Senate passes export-control bill amid Nvidia concerns",
+      "summary": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs chipmaker Nvidia and its CEO. The Senate-passed bill – which is expected to be considered by the US House of Representatives on Monday – would give ⁠Congress power over advanced chip exports, impose new requirements for businesses to track their chips to combat smuggling , and require US allies to restrict more sales of chipmaking equipment to China, including ASML’s DUV immersion chipmaking machines. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+      "source": "The Guardian",
+      "published": "2026-12-21T00:19:42+00:00",
+      "image": "https://i.guim.co.uk/img/media/ad3ba3a683f5fbb4b9e6cc29e5bddcace08680ac/205_0_4655_3724/master/4655.jpg?width=140&quality=85&auto=format&fit=max&s=7102d49f307366955474cc6e67f33602"
     },
     {
-      "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
-      "summary": "Upstate New York governments dispute what they call ‘petty, unlawful’ discarding of Indigenous-derived name Two local governments in upstate New York are challenging what they call the Trump administration ’s “petty and unlawful” renaming of Lake Ontario to Lake America. Amid an escalating trade war with Canada that he started, Donald Trump signed an executive order in August directing the interior department to change the name of the smallest of the five Great Lakes on the US-Canadian border “within 30 days”. In the Oval Office that day, the US president signed the order at his desk, beside a map propped up on an easel that bore the slogan: “Making the Great Lakes Even Greater”. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
-      "source": "The Guardian",
-      "published": "2026-12-20T23:07:02+00:00",
-      "image": "https://i.guim.co.uk/img/media/e44905997f5cadb38f09f93a87fc8f2f8d371861/74_0_4006_3207/master/4006.jpg?width=140&quality=85&auto=format&fit=max&s=b6a2b12afea94fdfae2d6bbc2e3d77ac"
+      "title": "Why Mahamid Arabs are fleeing Niger for Nigeria",
+      "summary": "Families sheltering in northeastern Nigeria say they were forced to abandon their homes and livelihoods.",
+      "url": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-21T00:10:26+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG-20261217-WA0045-1-1797694685.jpg?resize=1200%2C630"
     },
     {
       "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
@@ -53,8 +53,11 @@
     }
   ],
   "feed_warnings": [
+    "ANTARA: URLError",
+    "ANTARA: no fresh stories",
     "Detik: URLError",
     "Detik: no fresh stories",
+    "ANTARA: keeping previous story",
     "Detik: keeping previous story"
   ]
 }
