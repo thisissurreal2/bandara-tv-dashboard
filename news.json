@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-21T03:45:30.562397+00:00",
+  "updated_at": "2026-12-21T04:00:46.272560+00:00",
   "national": [
     {
-      "title": "Syarat Bagi Kendaraan Listrik Agar Bisa Menyeberang di Libur Nataru",
-      "summary": "ASDP Indonesia Ferry menetapkan syarat bagi kendaraan listrik untuk menyebrang dari Pelabuhan Merak dan Ciwandan selama libur Natal 2026 dan Tahun Baru 2027.",
-      "url": "https://www.cnnindonesia.com/nasional/20261221073118-20-1441218/syarat-bagi-kendaraan-listrik-agar-bisa-menyeberang-di-libur-nataru",
+      "title": "Kapolda Metro Jaya Pimpin Olah TKP Kematian Bos Showroom di Rumah Enji",
+      "summary": "Kapolda dan Dirreskrimum Polda Metro memimpin olah TKP kasus tewasnya bos showroom mobil, Steven Stefanus di rumah anak eks Kapolri BHD, Enji, di Depok.",
+      "url": "https://www.cnnindonesia.com/nasional/20261221103357-12-1441262/kapolda-metro-jaya-pimpin-olah-tkp-kematian-bos-showroom-di-rumah-enji",
       "source": "CNN Indonesia",
-      "published": "2026-12-21T03:40:48+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2024/04/08/pantauan-udara-arus-mudik-pelabuhan-merak-3_169.jpeg?w=360&q=90"
+      "published": "2026-12-21T03:54:01+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/21/kapolda-metro-jaya-komjen-dadang-hartanto-memimpin-olah-tempat-kejadian-perkara-tkp-kasus-tewasnya-bos-showroom-mobil-mewah-st-1797822618639_169.jpeg?w=360&q=90"
     },
     {
       "title": "Kapolda Metro Pastikan Kematian Bos Showroom Diusut Secara Profesional",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
+      "summary": "Mass rally in Melbourne CBD on first day of new parliament over premier Jess Wilson’s pledge to repeal First Nations treaty Get our breaking news email , free app or daily news podcast In their thousands, protesters descended on Victoria’s parliament. Battling Melbourne’s sharp summer sun, holding signs and draped in Aboriginal flags, they packed Spring Street – stretching from Collins Street to La Trobe Street - their voices rising in protest. Inside, the new premier, Jess Wilson, was taking part in the formalities to mark the opening of the 61st parliament. Standing in the entrance hall – where Victoria’s treaty is displayed – she could hardly have missed the roar from outside. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
+      "source": "The Guardian",
+      "published": "2026-12-21T03:42:43+00:00",
+      "image": "https://i.guim.co.uk/img/media/652447a60b7c6e59a086e11d6fda8347508df53d/1440_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=b08f5da605d1142998c5f46d8c95bb86"
+    },
+    {
       "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
       "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
       "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
@@ -42,15 +50,11 @@
       "source": "Al Jazeera",
       "published": "2026-12-21T03:19:13+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797823135.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Mick Gatto charged with fraud and weapons offences",
-      "summary": "Victoria police will allege Gatto and his wife ‘dishonestly reduced debts owed to a government agency’ Get our breaking news email , free app or daily news podcast The underworld figure Mick Gatto and his wife have been charged with fraud and weapons offences as part of a Victoria police investigation into criminal behaviour in the construction sector. A home in Mount Martha, in Melbourne’s south-east, and a property in the city centre were raided in June over allegations a 70-year-old man and 72-year-old woman dishonestly reduced debts owed to a government agency, police said on Monday. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/21/mick-gatto-charged-alleged-fraud-weapons-offences-victoria-police-ntwnfb",
-      "source": "The Guardian",
-      "published": "2026-12-21T02:38:07+00:00",
-      "image": "https://i.guim.co.uk/img/media/03b287a5399cba69f276393ebc87f41c34bb7d2f/667_0_6673_5338/master/6673.jpg?width=140&quality=85&auto=format&fit=max&s=eebfee72cc8098b382cc534c61fc8e6f"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
