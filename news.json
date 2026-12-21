@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-21T01:30:39.778352+00:00",
+  "updated_at": "2026-12-21T01:45:34.201528+00:00",
   "national": [
+    {
+      "title": "DKI Siapkan Operasi Modifikasi Cuaca Jelang Konser BTS di Jakarta",
+      "summary": "Pemprov DKI Jakarta siapkan rekayasa cuaca untuk konser BTS. Gubernur Pramono Anung pastikan transportasi publik tetap beroperasi. Sambutan spesial untuk ARMY!",
+      "url": "https://www.cnnindonesia.com/nasional/20261221074834-20-1441221/dki-siapkan-operasi-modifikasi-cuaca-jelang-konser-bts-di-jakarta",
+      "source": "CNN Indonesia",
+      "published": "2026-12-21T01:34:59+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2024/09/28/army-menikmati-pengalaman-imersive-bertemu-bts-10_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Kemenhub perkuat pengawasan penerbangan dampak erupsi di Halmahera",
       "summary": "Kementerian Perhubungan (Kemenhub) memperkuat pengawasan keselamatan penerbangan akibat erupsi Gunung Dukono dan Gunung ...",
@@ -8,14 +16,6 @@
       "source": "ANTARA",
       "published": "2026-12-21T00:56:47+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/21/IMG_5239.jpeg"
-    },
-    {
-      "title": "FOTO: Bos Showroom Tewas di Rumah Enji Baskoro hingga Banjir Kepung RI",
-      "summary": "Kasus penembakan hingga bos showroom tewas di rumah anak mantan Kapolri hingga aktor Adly Fairuz terseret kasus kartel narkoba.",
-      "url": "https://www.cnnindonesia.com/nasional/20261220180023-22-1441142/foto-bos-showroom-tewas-di-rumah-enji-baskoro-hingga-banjir-kepung-ri",
-      "source": "CNN Indonesia",
-      "published": "2026-12-21T00:47:59+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/18/puslabfor-olah-tkp-penembakan-di-depok-1797583993411_169.jpeg?w=360&q=90"
     },
     {
       "title": "Deddy PDIP Sambut Wacana Caleg Minimal S1: Implikasinya Syarat Capres",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
+      "summary": "Republican-majority Senate races to fill positions before Democrats take control of Congress in January.",
+      "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-21T01:19:57+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b287605-1797813765.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
       "summary": "Mass rally in Melbourne CBD on first day of new parliament over premier Jess Wilson’s pledge to repeal First Nations treaty Get our breaking news email , free app or daily news podcast In the thousands they came. Battling a sharp Melbourne sun, holding signs and draped in flags, they descended on Victoria’s parliament. Inside, the new premier, Jess Wilson was celebrating the first day of the 61st parliament – but packed outside from Collins Street to La Trobe Street like sardines, tens of thousands had come to roar. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
       "source": "The Guardian",
       "published": "2026-12-21T01:18:53+00:00",
       "image": "https://i.guim.co.uk/img/media/652447a60b7c6e59a086e11d6fda8347508df53d/1440_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=b08f5da605d1142998c5f46d8c95bb86"
-    },
-    {
-      "title": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
-      "summary": "Hezbollah leader Naim Qassem says 10,000 people have been killed and at least 30,000 wounded in less than two years.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-21T00:51:23+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797814253.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
@@ -53,11 +53,8 @@
     }
   ],
   "feed_warnings": [
-    "ANTARA: TimeoutError",
-    "ANTARA: no fresh stories",
-    "Detik: URLError",
+    "Detik: TimeoutError",
     "Detik: no fresh stories",
-    "ANTARA: keeping previous story",
     "Detik: keeping previous story"
   ]
 }
