@@ -1,32 +1,48 @@
 {
-  "updated_at": "2026-12-21T03:15:35.809263+00:00",
+  "updated_at": "2026-12-21T03:30:40.726608+00:00",
   "national": [
     {
-      "title": "Dari Aksara hingga Pangan Lokal, Inovasi Budaya Tampil di BUDAYA GO!",
-      "summary": "Kemenbud luncurkan Kompetisi Inovasi Budaya BUDAYA GO! 2026 untuk dorong hilirisasi budaya sebagai sumber inovasi dan pertumbuhan ekonomi baru.",
-      "url": "https://news.detik.com/berita/d-8806922/dari-aksara-hingga-pangan-lokal-inovasi-budaya-tampil-di-budaya-go",
+      "title": "Kapolda Metro Pastikan Kematian Bos Showroom Diusut Secara Profesional",
+      "summary": "Kapolda Metro Jaya memimpin prarekonstruksi kasus kematian Steven Stefanus di rumah Enji. Proses penanganan kasus dijamin profesional dan transparan.",
+      "url": "https://news.detik.com/berita/d-8806943/kapolda-metro-pastikan-kematian-bos-showroom-diusut-secara-profesional",
       "source": "Detik",
-      "published": "2026-12-21T03:11:55+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/kemenbud-1797822320908_169.jpeg?w=360&q=90"
+      "published": "2026-12-21T03:27:00+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/kapolda-metro-jaya-komjen-dadang-hartanto-memimpin-olah-tempat-kejadian-perkara-tkp-kasus-tewasnya-bos-showroom-mobil-mewah-st-1797821978974_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Berbaju Tahanan, Enji Dibawa ke Lokasi Bos Showroom Tewas",
-      "summary": "Enji Baskoro dihadirkan langsung dalam olah TKP di lokasi penembakan bos showroom.",
-      "url": "https://www.cnnindonesia.com/nasional/20261221100543-12-1441251/berbaju-tahanan-enji-dibawa-ke-lokasi-bos-showroom-tewas",
-      "source": "CNN Indonesia",
-      "published": "2026-12-21T03:11:11+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/18/penembakan-terjadi-di-perumahan-di-depok-jawa-barat-seorang-pria-diduga-pengusaha-showroom-mobil-ditemukan-tewas-di-rumah-seor-1797580195146_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Gunung Semeru erupsi tiga kali dengan tinggi letusan hingga 1,2 km",
-      "summary": "Gunung Semeru di perbatasan Kabupaten Lumajang-Malang, Jawa Timur tercatat tiga kali erupsi dengan tinggi letusan ...",
-      "url": "https://www.antaranews.com/berita/5930168/gunung-semeru-erupsi-tiga-kali-dengan-tinggi-letusan-hingga-12-km",
+      "title": "KAI Daop 6 operasikan delapan KA tambahan selama libur Nataru",
+      "summary": "PT Kereta Api Indonesia (Persero) Daerah Operasi 6 Yogyakarta mengoperasikan delapan kereta api jarak jauh (KAJJ) ...",
+      "url": "https://www.antaranews.com/berita/5930267/kai-daop-6-operasikan-delapan-ka-tambahan-selama-libur-nataru",
       "source": "ANTARA",
-      "published": "2026-12-21T01:35:12+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/21/Gunung-semeru.jpg"
+      "published": "2026-12-21T03:17:32+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/21/1000290922.jpg"
+    },
+    {
+      "title": "Golkar Kaltim Nonaktifkan Bendahara Partai Tersangka Alkes Kaltim",
+      "summary": "DPD Partai Golkar Kaltim nonaktifkan bendahara Khairuddin yang jadi tersangka korupsi pengadaan alkes. Partai siap terima kritik dan perbaikan internal.",
+      "url": "https://www.cnnindonesia.com/nasional/20261221094434-12-1441248/golkar-kaltim-nonaktifkan-bendahara-partai-tersangka-alkes-kaltim",
+      "source": "CNN Indonesia",
+      "published": "2026-12-21T03:17:17+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/20/tersangka-kasus-dugaan-korupsi-alkes-kaltim-1797755609284_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
+    {
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-21T03:20:39+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg"
+    },
+    {
+      "title": "The giant winter waves of Nazare, Portugal are back",
+      "summary": "Surfers from all over the world are battling massive waves off Portugal’s Nazare coast that could swell to 20 metres.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/the-giant-winter-waves-of-nazare-portugal-are-back?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-21T03:19:13+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797823135.jpg?resize=1920%2C1080&quality=80"
+    },
     {
       "title": "Mick Gatto charged with fraud and weapons offences",
       "summary": "Victoria police will allege Gatto and his wife ‘dishonestly reduced debts owed to a government agency’ Get our breaking news email , free app or daily news podcast The underworld figure Mick Gatto and his wife have been charged with fraud and weapons offences as part of a Victoria police investigation into criminal behaviour in the construction sector. A home in Mount Martha, in Melbourne’s south-east, and a property in the city centre were raided in June over allegations a 70-year-old man and 72-year-old woman dishonestly reduced debts owed to a government agency, police said on Monday. Continue reading...",
@@ -34,22 +50,6 @@
       "source": "The Guardian",
       "published": "2026-12-21T02:38:07+00:00",
       "image": "https://i.guim.co.uk/img/media/03b287a5399cba69f276393ebc87f41c34bb7d2f/667_0_6673_5338/master/6673.jpg?width=140&quality=85&auto=format&fit=max&s=eebfee72cc8098b382cc534c61fc8e6f"
-    },
-    {
-      "title": "Saudi-led coalition releases video of Houthi missile interceptions",
-      "summary": "The Saudi-led coalition released footage it says shows the interception of a missile and a drone launched by Houthis.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-21T02:25:07+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797819872.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-20T22:19:15+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg"
     }
   ],
   "feed_warnings": []
