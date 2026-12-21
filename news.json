@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T22:15:34.373673+00:00",
+  "updated_at": "2026-12-21T22:30:41.785757+00:00",
   "national": [
     {
       "title": "Menhan Lantik 16 Pejabat Komite Kebijakan Industri Pertahanan",
@@ -32,25 +32,29 @@
       "summary": "US lawmakers give broad support to crack down on Chinese access to advanced chipmaking equipment; China had threatened ‘resolute measures’ if legislation passed Sign up for the Breaking News US email OpenAI and Anthropic are planning to offer companies multi-million-dollar deals to access their unreleased AI models, according to an Axios report. On Monday, OpenAI announced Voyager, a new program which gives a small group of partners access to its newest model, GPT-Ada, which the company has not released to the public or subscribers. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-21T21:59:10+00:00",
+      "published": "2026-12-21T22:14:26+00:00",
       "image": "https://i.guim.co.uk/img/media/a8e7842b54526ddcd78567b6b8ac35e2ee3dcb6e/1_0_2918_2334/master/2918.jpg?width=140&quality=85&auto=format&fit=max&s=9fecb3530c86c884e19f4e944599df41"
     },
     {
-      "title": "Famine threatens South Sudan as millions face worsening hunger",
-      "summary": "A UN-backed panel warns famine could hit parts of South Sudan by March 2027, as millions face severe hunger.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
+      "title": "Boat carrying ‘over a dozen migrants’ reaches San Diego beach",
+      "summary": "A boat allegedly carrying “over a dozen migrants” has reached a San Diego beach, where people were seen running.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-21T21:41:29+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797889241.jpg?resize=1920%2C1080&quality=80"
+      "published": "2026-12-21T22:07:32+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-clean-1797890776.jpg?resize=1920%2C1080&quality=80"
     },
     {
-      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-      "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-21T19:12:03+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30d1/live/e256b610-fd5f-11f1-bba1-1dc7aaef0ea9.jpg"
+      "published": "2026-12-21T21:43:20+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
