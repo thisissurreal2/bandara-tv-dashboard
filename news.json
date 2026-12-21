@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T05:17:20.420477+00:00",
+  "updated_at": "2026-12-21T05:30:38.738170+00:00",
   "national": [
     {
       "title": "Kapolri: Layanan Terbaik Buat Warga Tak Perlu Kenal Siapa-Siapa",
@@ -53,7 +53,7 @@
     }
   ],
   "feed_warnings": [
-    "Detik: URLError",
+    "Detik: TimeoutError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
