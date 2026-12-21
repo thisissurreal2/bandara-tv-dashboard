@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-12-21T02:15:43.142521+00:00",
+  "updated_at": "2026-12-21T02:30:43.037685+00:00",
   "national": [
     {
-      "title": "PDIP Sambut Wacana Caleg Minimal S1: Dampaknya Syarat Capres-Cawapres",
-      "summary": "Ketua PDIP sambut usulan wacana caleg minimal S1, menurutnya syarat capres-cawapres juga harus sama agar tidak jomplang.",
-      "url": "https://www.cnnindonesia.com/nasional/20261221082646-32-1441228/pdip-sambut-wacana-caleg-minimal-s1-dampaknya-syarat-capres-cawapres",
+      "title": "Eks Kapolda Jateng Irjen Ribut Jalani Sidang Etik Terkait Senpi Ilegal",
+      "summary": "Mabes Polri menggelar sidang KKEP terhadap Irjen Ribut Hari Wibowo terkait dugaan pelanggaran kepemilikan senjata api tanpa dokumen sah.",
+      "url": "https://www.cnnindonesia.com/nasional/20261221090554-12-1441234/eks-kapolda-jateng-irjen-ribut-jalani-sidang-etik-terkait-senpi-ilegal",
       "source": "CNN Indonesia",
-      "published": "2026-12-21T01:54:08+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2025/12/20/ketua-bidang-pemenangan-pemilu-eksekutif-dpp-pdip-deddy-yevri-hanteru-sitorus-1766221519534_169.png?w=360&q=90"
+      "published": "2026-12-21T02:17:14+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2024/07/27/kapolda-jawa-tengah-brigjen-pol-ribut-hari-wibowo_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "H-6 Nataru, 153.469 Kendaraan Keluar Jabodetabek",
+      "summary": "Arus lalu lintas di gerbang tol Jabodetabek meningkat menjelang libur Natal 2026. Jasa Marga mencatat 153.469 kendaraan melintas, GT Cikupa mengalami kenaikan.",
+      "url": "https://news.detik.com/berita/d-8806857/h-6-nataru-153-469-kendaraan-keluar-jabodetabek",
+      "source": "Detik",
+      "published": "2026-12-21T02:16:53+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2025/04/15/penyesuaian-tarif-tol-tangerang-merak-1744722324499_169.jpeg?w=360&q=90"
     },
     {
       "title": "Gunung Semeru erupsi tiga kali dengan tinggi letusan hingga 1,2 km",
@@ -16,14 +24,6 @@
       "source": "ANTARA",
       "published": "2026-12-21T01:35:12+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/21/Gunung-semeru.jpg"
-    },
-    {
-      "title": "Deddy PDIP Sambut Wacana Caleg Minimal S1: Implikasinya Syarat Capres",
-      "summary": "Deddy Sitorus dari PDIP menyambut usul syarat pendidikan S1 untuk caleg. Deddy menekankan perlunya keselarasan dengan syarat capres-cawapres.",
-      "url": "https://news.detik.com/berita/d-8806782/deddy-pdip-sambut-wacana-caleg-minimal-s1-implikasinya-syarat-capres",
-      "source": "Detik",
-      "published": "2026-12-21T00:30:08+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2025/03/14/ketua-dpp-pdip-deddy-sitorus-foto-anggidetikcom-1741930191704_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: TimeoutError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
