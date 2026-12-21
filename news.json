@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-21T02:30:43.037685+00:00",
+  "updated_at": "2026-12-21T02:45:34.312123+00:00",
   "national": [
+    {
+      "title": "Eks Kapolda Jateng Irjen Ribut Disidang Etik Terkait Kepemilikan Senpi Ilegal",
+      "summary": "Mabes Polri menggelar sidang Komisi Kode Etik Polri (KKEP) terhadap mantan Kapolda Jawa Tengah (Jateng) Irjen Ribut Hari Wibowo (RHW) hari ini.",
+      "url": "https://news.detik.com/berita/d-8806867/eks-kapolda-jateng-irjen-ribut-disidang-etik-terkait-kepemilikan-senpi-ilegal",
+      "source": "Detik",
+      "published": "2026-12-21T02:35:01+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/karo-penmas-divisi-humas-polri-brigjen-trunoyudo-wisnu-andiko-saat-jumpa-pers-ondangdetikcom-1797820433862_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Eks Kapolda Jateng Irjen Ribut Jalani Sidang Etik Terkait Senpi Ilegal",
       "summary": "Mabes Polri menggelar sidang KKEP terhadap Irjen Ribut Hari Wibowo terkait dugaan pelanggaran kepemilikan senjata api tanpa dokumen sah.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-21T02:17:14+00:00",
       "image": "https://akcdn.detik.net.id/visual/2024/07/27/kapolda-jawa-tengah-brigjen-pol-ribut-hari-wibowo_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "H-6 Nataru, 153.469 Kendaraan Keluar Jabodetabek",
-      "summary": "Arus lalu lintas di gerbang tol Jabodetabek meningkat menjelang libur Natal 2026. Jasa Marga mencatat 153.469 kendaraan melintas, GT Cikupa mengalami kenaikan.",
-      "url": "https://news.detik.com/berita/d-8806857/h-6-nataru-153-469-kendaraan-keluar-jabodetabek",
-      "source": "Detik",
-      "published": "2026-12-21T02:16:53+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2025/04/15/penyesuaian-tarif-tol-tangerang-merak-1744722324499_169.jpeg?w=360&q=90"
     },
     {
       "title": "Gunung Semeru erupsi tiga kali dengan tinggi letusan hingga 1,2 km",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Saudi-led coalition releases video of Houthi missile interceptions",
+      "summary": "The Saudi-led coalition released footage it says shows the interception of a missile and a drone launched by Houthis.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-21T02:25:07+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797819872.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
       "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
       "summary": "Iran-backed group’s leader claims Lebanese authorities ‘under American tutelage’ as 200,000 supporters join rally Hezbollah’s protest against the Lebanese authorities has “no limits”, the group’s chief warned while addressing a crowd of about 200,000 backers gathered in central Beirut on Sunday. The army later said shots fired at the protesters killed one person. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
       "source": "The Guardian",
       "published": "2026-12-21T02:00:16+00:00",
       "image": "https://i.guim.co.uk/img/media/59fea7c35a4903fd198354f1a000bf6440bb7221/1365_0_6827_5462/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=77a8d7a6a72e1a39cae9270425e67e25"
-    },
-    {
-      "title": "US Senate passes chip export controls amid Nvidia scandal",
-      "summary": "The bills would give Congress power over advanced chip exports and impose new rules ⁠on businesses to track their chips.",
-      "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-21T01:46:28+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-16T223020Z_1918226891_RC2UCZ9WTK05_RTRMADP_3_NVIDIA-CEO-LUTNICK-CHINA-1797813528.jpg?resize=1920%2C1440"
     },
     {
       "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
