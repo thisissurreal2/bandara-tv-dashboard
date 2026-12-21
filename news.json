@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T19:45:34.101235+00:00",
+  "updated_at": "2026-12-21T20:00:48.739748+00:00",
   "national": [
     {
       "title": "Nenek 89 Tahun di Gunungkidul Diserang Monyet Liar, Dapat Luka 9 Jahitan",
@@ -32,8 +32,16 @@
       "summary": "US lawmakers want to further crack down on Chinese access to advanced chipmaking equipment Sign up for the Breaking News US email OpenAI and Anthropic are planning to offer companies multi-million-dollar deals to access their unreleased AI models, according to an Axios report. On Monday, OpenAI announced Voyager, a new program which gives a small group of partners access to its newest model, GPT-Ada, which the company has not released to the public or subscribers. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-21T19:14:14+00:00",
+      "published": "2026-12-21T19:43:25+00:00",
       "image": "https://i.guim.co.uk/img/media/a8e7842b54526ddcd78567b6b8ac35e2ee3dcb6e/1_0_2918_2334/master/2918.jpg?width=140&quality=85&auto=format&fit=max&s=9fecb3530c86c884e19f4e944599df41"
+    },
+    {
+      "title": "Survivors return to Sudan town amid allegations of RSF water poisoning",
+      "summary": "Investigations uncover evidence of deliberate water poisoning linked to deaths in Sudan’s al-Hilaliya.",
+      "url": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-21T19:35:52+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/1-1797834238.jpg?resize=1920%2C1440"
     },
     {
       "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
@@ -42,19 +50,7 @@
       "source": "BBC",
       "published": "2026-12-21T19:12:03+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30d1/live/e256b610-fd5f-11f1-bba1-1dc7aaef0ea9.jpg"
-    },
-    {
-      "title": "Will Benjamin Netanyahu be able to make a comeback?",
-      "summary": "Israel’s former prime minister calls on supporters to demonstrate.",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-21T18:41:17+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797876282.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
