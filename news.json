@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T22:30:41.785757+00:00",
+  "updated_at": "2026-12-21T22:45:29.994265+00:00",
   "national": [
     {
       "title": "Menhan Lantik 16 Pejabat Komite Kebijakan Industri Pertahanan",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "House unanimously passes bill to tighten export controls on advanced AI chips amid Nvidia scandal – live",
-      "summary": "US lawmakers give broad support to crack down on Chinese access to advanced chipmaking equipment; China had threatened ‘resolute measures’ if legislation passed Sign up for the Breaking News US email OpenAI and Anthropic are planning to offer companies multi-million-dollar deals to access their unreleased AI models, according to an Axios report. On Monday, OpenAI announced Voyager, a new program which gives a small group of partners access to its newest model, GPT-Ada, which the company has not released to the public or subscribers. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
+      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-21T22:44:35+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbf7/live/f8e39e60-fd6f-11f1-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "title": "Inspectors had already shut two rides at Glasgow funfair where woman was badly injured",
+      "summary": "Health and Safety Executive attended Irn-Bru Carnival day before ride cart reportedly overturned on to people Safety inspectors shut down two rides at a funfair in Glasgow the day before a serious accident on a third ride left a woman with life-threatening injuries. Three people, including a nine-year-old girl, were injured in the accident on a spinning ride called the Jumpin’ Frog on Friday – the opening day of the Irn-Bru Carnival, which witnesses compared to a car crash. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/21/inspectors-shut-two-rides-at-glasgow-irn-bru-carnival",
       "source": "The Guardian",
-      "published": "2026-12-21T22:14:26+00:00",
-      "image": "https://i.guim.co.uk/img/media/a8e7842b54526ddcd78567b6b8ac35e2ee3dcb6e/1_0_2918_2334/master/2918.jpg?width=140&quality=85&auto=format&fit=max&s=9fecb3530c86c884e19f4e944599df41"
+      "published": "2026-12-21T22:27:16+00:00",
+      "image": "https://i.guim.co.uk/img/media/0c856923257762c2eee66ec55617a5509dee7120/477_0_4259_3407/master/4259.jpg?width=140&quality=85&auto=format&fit=max&s=ba8351f5ff2fd807f75b4d8764186777"
     },
     {
       "title": "Boat carrying ‘over a dozen migrants’ reaches San Diego beach",
@@ -42,14 +50,6 @@
       "source": "Al Jazeera",
       "published": "2026-12-21T22:07:32+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-clean-1797890776.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-21T21:43:20+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg"
     }
   ],
   "feed_warnings": [
