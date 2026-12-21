@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T22:00:42.712878+00:00",
+  "updated_at": "2026-12-21T22:15:34.373673+00:00",
   "national": [
     {
       "title": "Menhan Lantik 16 Pejabat Komite Kebijakan Industri Pertahanan",
@@ -32,7 +32,7 @@
       "summary": "US lawmakers give broad support to crack down on Chinese access to advanced chipmaking equipment; China had threatened ‘resolute measures’ if legislation passed Sign up for the Breaking News US email OpenAI and Anthropic are planning to offer companies multi-million-dollar deals to access their unreleased AI models, according to an Axios report. On Monday, OpenAI announced Voyager, a new program which gives a small group of partners access to its newest model, GPT-Ada, which the company has not released to the public or subscribers. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-21T21:44:21+00:00",
+      "published": "2026-12-21T21:59:10+00:00",
       "image": "https://i.guim.co.uk/img/media/a8e7842b54526ddcd78567b6b8ac35e2ee3dcb6e/1_0_2918_2334/master/2918.jpg?width=140&quality=85&auto=format&fit=max&s=9fecb3530c86c884e19f4e944599df41"
     },
     {
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30d1/live/e256b610-fd5f-11f1-bba1-1dc7aaef0ea9.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
