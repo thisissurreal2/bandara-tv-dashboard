@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T16:30:40.717892+00:00",
+  "updated_at": "2026-12-21T16:45:34.511949+00:00",
   "national": [
     {
       "title": "KPK Periksa 4 Saksi Usut Tersangka Proyek Jalur KA Jatim Simpan Duit Korupsi",
@@ -28,11 +28,19 @@
   ],
   "international": [
     {
+      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+      "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-21T16:45:04+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c420/live/d2640150-fcdc-11f1-8977-f7ac3af4bfe1.jpg"
+    },
+    {
       "title": "Joanne Young is ‘hero of our times’, judge says, as Philip Young given life sentence for drugging and raping her – latest updates",
       "summary": "Philip Young, a former Conservative councillor, was jailed for life while four other men who abused her at the couple’s Wiltshire home also sentenced Opening the case against Philip Young, Sarah Jones KC, prosecuting, told Winchester Crown court: Outwardly to his wife, his children, to her family and their friends, Philip Young presented himself as the perfect husband, father, businessman and host. No one in their circle had any notion as to the double life he was leading or the abuse, sexual violence and danger to which he was exposing his wife, least of all Joanne Young herself. Continue reading...",
       "url": "https://www.theguardian.com/uk-news/live/2026/dec/21/joanne-young-philip-young-sentencing-drug-rape-wife-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-21T16:12:23+00:00",
+      "published": "2026-12-21T16:27:16+00:00",
       "image": "https://i.guim.co.uk/img/media/a5b81dcd19155a539ac0008674064e9a8d873f07/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=c1d0fd6572eb7275cb643afee06b3d34"
     },
     {
@@ -42,14 +50,6 @@
       "source": "Al Jazeera",
       "published": "2026-12-21T16:08:26+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b294822cf84c-1797867554.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-21T15:54:41+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg"
     }
   ],
   "feed_warnings": []
