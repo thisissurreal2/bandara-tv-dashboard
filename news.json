@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-21T21:00:47.508189+00:00",
+  "updated_at": "2026-12-21T21:15:33.315200+00:00",
   "national": [
+    {
+      "title": "Menhan Lantik 16 Pejabat Komite Kebijakan Industri Pertahanan",
+      "summary": "Menteri Pertahanan Sjafrie Sjamsoeddin melantik 16 pejabat Komite Kebijakan Industri Pertahanan di lingkungan Kementerian Pertahanan RI.",
+      "url": "https://www.cnnindonesia.com/nasional/20261221222755-20-1441611/menhan-lantik-16-pejabat-komite-kebijakan-industri-pertahanan",
+      "source": "CNN Indonesia",
+      "published": "2026-12-21T21:10:17+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/01/kunjungi-yonif-tp-sjafrie-ingatkan-prajurit-tni-tak-jadi-pengkhianat-1796099483452_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Trump Beri Kesempatan Hamas Serahkan Senjata Lewat Jalur Diplomasi",
       "summary": "Dewan Perdamaian Trump optimis pelucutan senjata Hamas di Gaza lewat diplomasi. Pertemuan dengan PM Israel menegaskan komitmen untuk rencana perdamaian.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-21T20:16:35+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/presiden-as-donald-trump-1797412338437_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Bupati Mamuju Tengah Tetapkan Status Siaga Darurat Bencana 16 Hari",
-      "summary": "Bupati Mamuju Tengah menetapkan status siaga darurat bencana hidrometeorologi basah dan cuaca ekstrem selama 16 hari sebagai tindak lanjut dari prediksi BMKG.",
-      "url": "https://www.cnnindonesia.com/nasional/20261221224246-20-1441612/bupati-mamuju-tengah-tetapkan-status-siaga-darurat-bencana-16-hari",
-      "source": "CNN Indonesia",
-      "published": "2026-12-21T19:03:20+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/21/banjir-di-limapuluh-kota-1797839335677_169.jpeg?w=360&q=90"
     },
     {
       "title": "Tambah kekuatan, Paspampres kini punya Grup E dan Batalyon Zeni",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Sydney woman charged with domestic violence murder over death of one-year-old",
-      "summary": "Police allege the boy suffered head injury following incident at Seven Hills home A woman has been charged with domestic violence related murder after the death of a toddler in Sydney’s north west. Emergency services were called to a home on Bulah Way, in Seven Hills about 9.45am on Wednesday 16 December for a concern for welfare. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/22/sydney-woman-charged-with-dv-after-death-of-one-year-old-ntwnfb",
-      "source": "The Guardian",
-      "published": "2026-12-21T20:43:50+00:00",
-      "image": "https://i.guim.co.uk/img/media/8fae3335b5e3af4f9c1bfb011b6dcd2ab1126055/480_0_4796_3837/master/4796.jpg?width=140&quality=85&auto=format&fit=max&s=2465dbf4e8b0aecb5b28ad25a66c7e87"
+      "title": "Four people killed in drone attack on Iraq highway",
+      "summary": "At least four people were killed in a car explosion on a highway in Al-Batha, southern Iraq.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-21T21:05:29+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797887043.jpg?resize=1200%2C675"
     },
     {
-      "title": "Spain’s traffic authority hit by cyberattack, services disrupted",
-      "summary": "Authority says citizens' information was protected, just days after a cyberattack on Spain's rail operator.",
-      "url": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-21T20:27:31+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b295f7bd2-1797873531.jpg?resize=1920%2C1440"
+      "title": "Man who killed 10 people at Buffalo grocery store convicted of racial hate crimes",
+      "summary": "Charge carries possible death sentence as Payton Gendron, 23, already serving life prison sentence for murder The man who killed 10 people at a grocery store in Buffalo, New York in 2022 has been convicted of racial hate crimes, a charge that carries a possible death sentence. Payton Gendron, 23, is already serving a life prison sentence for murder after he plead guilty in state court to the mass shooting of 10 Black people at the Tops Friendly store. The racial hate crime charges were brought separately in federal court. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/21/payton-gendron-hate-crime-buffalo-shooting",
+      "source": "The Guardian",
+      "published": "2026-12-21T20:50:56+00:00",
+      "image": "https://i.guim.co.uk/img/media/852ffb5789933db4cc3fdd3f64f3f1968022757c/289_0_3843_3075/master/3843.jpg?width=140&quality=85&auto=format&fit=max&s=38aca96197a45890ef07cedeb32fc686"
     },
     {
       "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
