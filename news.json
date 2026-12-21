@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-12-21T23:30:43.265418+00:00",
+  "updated_at": "2026-12-21T23:45:51.673312+00:00",
   "national": [
     {
-      "title": "Ketua DPD Ungkap Dinamika di Balik Layar Pemilihan Wapres Baru",
-      "summary": "Ketua DPD RI, Sultan Baktiar Najamudin, mengungkapkan dinamika yang terjadi pada saat detik-detik pemilihan wakil presiden baru di MPR beberapa waktu lalu.",
-      "url": "https://www.cnnindonesia.com/nasional/20261221195625-32-1441572/ketua-dpd-ungkap-dinamika-di-balik-layar-pemilihan-wapres-baru",
+      "title": "Rakor Percepatan Pembangunan Papua, Mendagri Dorong Optimalisasi Anggaran",
+      "summary": "Mendagri Tito Karnavian hadiri Rakor percepatan pembangunan Papua. Fokus pada kesejahteraan OAP dan optimalisasi potensi daerah untuk meningkatkan ekonomi.",
+      "url": "https://news.detik.com/berita/d-8808428/rakor-percepatan-pembangunan-papua-mendagri-dorong-optimalisasi-anggaran",
+      "source": "Detik",
+      "published": "2026-12-21T23:40:28+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/22/rakor-percepatan-pembangunan-papua-mendagri-dorong-optimalisasi-anggaran-1797896409390_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Sidang Vonis Kasus Korupsi Kuota Haji Tambahan Yaqut Digelar Hari Ini",
+      "summary": "Pengadilan Tipikor Jakarta Pusat akan membacakan vonis terhadap empat terdakwa kasus korupsi kuota haji 2023-2024, termasuk eks Menteri Agama Yaqut Cholil.",
+      "url": "https://www.cnnindonesia.com/nasional/20261222062939-12-1441643/sidang-vonis-kasus-korupsi-kuota-haji-tambahan-yaqut-digelar-hari-ini",
       "source": "CNN Indonesia",
-      "published": "2026-12-21T23:18:52+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/11/01/ketua-dewan-perwakilan-daerah-dpd-ri-sultan-baktiar-najamudin-1793526216845_169.jpeg?w=360&q=90"
+      "published": "2026-12-21T23:40:20+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/01/yaqut-cholil-qoumas-dituntut-75-tahun-penjara-1796088661168_169.jpeg?w=360&q=90"
     },
     {
       "title": "Klasemen Liga Inggris: Arsenal kokoh di puncak, MU terpuruk",
@@ -16,23 +24,23 @@
       "source": "ANTARA",
       "published": "2026-12-21T22:45:24+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/21/Piro.jpg"
-    },
-    {
-      "title": "Teror Maling Incar Rumah Kosong di Tangsel, Polisi Kantongi Ciri-ciri Pelaku",
-      "summary": "Polisi mengantongi ciri-ciri pelaku pencurian di Ciputat. Masyarakat diminta waspada, terutama saat siang hari.",
-      "url": "https://news.detik.com/berita/d-8808413/teror-maling-incar-rumah-kosong-di-tangsel-polisi-kantongi-ciri-ciri-pelaku",
-      "source": "Detik",
-      "published": "2026-12-21T22:10:09+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/video-maling-mengincar-rumah-kosong-di-tangerang-selatan-kembali-beredar-kali-ini-aksi-percobaan-pencurian-itu-terjadi-di-wila-1797833934966_169.png?w=360&q=90"
     }
   ],
   "international": [
+    {
+      "title": "Iraq condemns drone strike amid suspicion of assassination",
+      "summary": "Kataib Hezbollah has blamed the ‘Zionist-American enemy’ for a drone strike on a vehicle in southern Iraq.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-21T23:38:01+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797896252.jpg?resize=1920%2C1080&quality=80"
+    },
     {
       "title": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – live",
       "summary": "House votes 331-0 to support measure that approves AI chip export controls as Nvidia scandal roils Trump administration; unclear if US president will sign it into law House passes export-control bill in emphatic rebuke to Trump Sign up for the Breaking News US email OpenAI and Anthropic are planning to offer companies multi-million-dollar deals to access their unreleased AI models, according to an Axios report. On Monday, OpenAI announced Voyager, a new program which gives a small group of partners access to its newest model, GPT-Ada, which the company has not released to the public or subscribers. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-21T23:09:42+00:00",
+      "published": "2026-12-21T23:20:18+00:00",
       "image": "https://i.guim.co.uk/img/media/a8e7842b54526ddcd78567b6b8ac35e2ee3dcb6e/1_0_2918_2334/master/2918.jpg?width=140&quality=85&auto=format&fit=max&s=9fecb3530c86c884e19f4e944599df41"
     },
     {
@@ -42,19 +50,7 @@
       "source": "BBC",
       "published": "2026-12-21T23:06:49+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e294/live/28ab1560-f857-11f1-8532-635291c868b6.jpg"
-    },
-    {
-      "title": "Boat carrying ‘over a dozen migrants’ reaches San Diego beach",
-      "summary": "A boat allegedly carrying “over a dozen migrants” has reached a San Diego beach, where people were seen running.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-21T22:07:32+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-clean-1797890776.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
