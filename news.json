@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-21T10:00:47.664657+00:00",
+  "updated_at": "2026-12-21T10:15:33.936360+00:00",
   "national": [
+    {
+      "title": "Banjir Bojongsoang Bandung Capai 1 Meter, Ribuan Warga Terdampak",
+      "summary": "Banjir setinggi satu meter merendam Kawasan Industri Sapan, Bojongsoang, Bandung, menghambat aktivitas pekerja. 5.600 KK terdampak.",
+      "url": "https://www.cnnindonesia.com/nasional/20261221170219-20-1441505/banjir-bojongsoang-bandung-capai-1-meter-ribuan-warga-terdampak",
+      "source": "CNN Indonesia",
+      "published": "2026-12-21T10:13:06+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2025/03/08/banjir-merendam-kawasan-bandung-selatan-1741410776935_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Tambah kekuatan, Paspampres kini punya Grup E dan Batalyon Zeni",
       "summary": "Pasukan Pengamanan Presiden (Paspampres) resmi memiliki dua satuan baru yaitu Grup E Paspampres dan Batalyon Zeni ...",
@@ -8,14 +16,6 @@
       "source": "ANTARA",
       "published": "2026-12-21T09:53:43+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/21/WhatsApp-Image-2026-12-21-at-13.55.05.jpeg"
-    },
-    {
-      "title": "Polisi Terapkan Sistem Nomor Antrean di Pelabuhan Celukan Bawang",
-      "summary": "Polres Buleleng terapkan sistem antrean di Pelabuhan Celukan Bawang untuk tertibkan penyeberangan Bali ke Jawa di masa libur nataru.",
-      "url": "https://www.cnnindonesia.com/nasional/20261221143359-20-1441426/polisi-terapkan-sistem-nomor-antrean-di-pelabuhan-celukan-bawang",
-      "source": "CNN Indonesia",
-      "published": "2026-12-21T09:52:52+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/11/asdp-siapkan-dermaga-alternatif-untuk-periode-nataru-1796950476743_169.jpeg?w=360&q=90"
     },
     {
       "title": "Pesawat Trigana Air Tergelincir di Papua Selatan, 4 Penumpang Luka",
@@ -28,28 +28,28 @@
   ],
   "international": [
     {
-      "title": "Burnham welcomes figures showing 75% rise in accommodation offers to rough sleepers by end of November – UK politics live",
-      "summary": "Government ‘confident’ they will be able to provide all rough sleepers with an offer of a route off the street by Christmas Angela Rayner , the housing secretary, was doing the broadcast round for No 10 this morning. Addressing concerns that rough sleepers need a lot more than just an offer of accommodation if they are going to be kept off the streets for good, she said the government was offering the support people needed. She told Times Radio: [With] some people, it’ll take time to get them to engage with the services and we’re making sure that support services are there for people as well who might have other challenging needs like mental health or drug and alcohol. So we’re really stepping up the support to try and make sure that as many as possible accept those offers. Across November 2026, programme-funded areas reported that 5,800 people sleeping rough received at least one offer of a route off the street, an increase of 2,494 people (75%) compared to October 2026. Since October 2026, a total of 12,992 offers were made, including 8,703 offers made across November 2026, which is double the 4,289 total offers made in October. This includes multiple offers to the same person and offers to people who may not currently be sleeping rough but are at risk of doing so. Continue reading...",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/21/burnham-labour-homelessness-angela-rayner-kemi-badenoch-conservatives-house-of-lords-latest-news-updates",
+      "title": "Escalating US threats against Cuba raise fears of surprise attack",
+      "summary": "Washington sends hundreds of troops for training amid new sanctions, echoing buildup to raid on Venezuela in January The US is beefing up its military posture and escalating its threats against Cuba, sparking fears that Donald Trump could order a surprise attack over the holiday season modelled on the raid in January to topple Venezuela’s Nicolás Maduro. The US is sending hundreds of troops including marines to Guantánamo Bay for training exercises, defence officials confirmed last week, positioning forces for what critics fear could be a key defensive mission in case of an operation to topple the island’s communist government. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
       "source": "The Guardian",
-      "published": "2026-12-21T09:48:46+00:00",
-      "image": "https://i.guim.co.uk/img/media/d9d133fb59af352e494c51bd5280aa463607ef1c/826_0_4517_3615/master/4517.jpg?width=140&quality=85&auto=format&fit=max&s=7c5737f4b140dc8427b62be03fbc4af5"
+      "published": "2026-12-21T10:00:31+00:00",
+      "image": "https://i.guim.co.uk/img/media/94495649abcc9983e09e7f6fddfa52f1e4dc391e/834_0_4640_3712/master/4640.jpg?width=140&quality=85&auto=format&fit=max&s=1166a76047656f9c95374d7304e867c8"
     },
     {
-      "title": "Ukraine says strikes on Putin's Crimean Bridge halted traffic",
+      "title": "Iranian ‘expert’ killed in a ‘targeted assassination’: What do we know?",
+      "summary": "Iranian media have called it an assassination but authorities have yet to confirm the identity of the victims.",
+      "url": "https://www.aljazeera.com/news/2026/12/21/iranian-expert-killed-in-a-targeted-assassination-what-do-we-know?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-21T09:47:43+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-19T102126Z_1653630228_RC2VAPAZJIM6_RTRMADP_3_IRAN-CRISIS-1797837535.jpg?resize=1920%2C1440"
+    },
+    {
+      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
       "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
       "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-21T09:41:29+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg"
-    },
-    {
-      "title": "Arsenal leave Man United bottom of the table for Christmas – key takeaways",
-      "summary": "Al Jazeera Sport picks five takeaways from Arsenal's 3-2 win that leaves Man United rooted to the bottom of the table.",
-      "url": "https://www.aljazeera.com/sports/2026/12/21/manchester-united-relegation-christmas-arsenal-fernandes-pochettino?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-21T09:11:46+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-20T182756Z_1596745206_UP1EMCK1FAJ5E_RTRMADP_3_SOCCER-ENGLAND-ARS-MUN-1797793244.jpg?resize=1920%2C1440"
     }
   ],
   "feed_warnings": [
