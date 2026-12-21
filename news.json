@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-21T19:00:45.921088+00:00",
+  "updated_at": "2026-12-21T19:15:32.836377+00:00",
   "national": [
+    {
+      "title": "Bupati Mamuju Tengah Tetapkan Status Siaga Darurat Bencana 16 Hari",
+      "summary": "Bupati Mamuju Tengah menetapkan status siaga darurat bencana hidrometeorologi basah dan cuaca ekstrem selama 16 hari sebagai tindak lanjut dari prediksi BMKG.",
+      "url": "https://www.cnnindonesia.com/nasional/20261221224246-20-1441612/bupati-mamuju-tengah-tetapkan-status-siaga-darurat-bencana-16-hari",
+      "source": "CNN Indonesia",
+      "published": "2026-12-21T19:03:20+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/21/banjir-di-limapuluh-kota-1797839335677_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Serangan Israel Hantam Pusat Bantuan PBB di Gaza, 3 Orang Tewas",
       "summary": "Serangan Israel menghantam pusat bantuan PBB di Gaza, menewaskan 3 orang, termasuk anak. UNRWA mengonfirmasi fasilitas tidak beroperasi saat insiden.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-21T18:14:12+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/22/israel-palestiniansgaza-1797876811046_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Pengacara Febrie Eks Jampidsus Cecar Polisi soal Asal-usul Emas 74 Kg",
-      "summary": "Pengacara Febrie Adriansyah mencecar saksi polisi perihal asal-usul emas 74 kilogram yang ditemukan di rumah Sentul. Saksi menjawab tidak tahu sumbernya.",
-      "url": "https://www.cnnindonesia.com/nasional/20261221221714-12-1441609/pengacara-febrie-eks-jampidsus-cecar-polisi-soal-asal-usul-emas-74-kg",
-      "source": "CNN Indonesia",
-      "published": "2026-12-21T18:10:06+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/10/07/sidang-dakwaan-febrie-adriansyah-1791366961095_169.jpeg?w=360&q=90"
     },
     {
       "title": "Tambah kekuatan, Paspampres kini punya Grup E dan Batalyon Zeni",
@@ -28,28 +28,28 @@
   ],
   "international": [
     {
-      "title": "Will Benjamin Netanyahu be able to make a comeback?",
-      "summary": "Israel’s former prime minister calls on supporters to demonstrate.",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-21T18:41:17+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797876282.jpg?resize=1920%2C1080&quality=80"
+      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+      "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-21T19:12:03+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30d1/live/e256b610-fd5f-11f1-bba1-1dc7aaef0ea9.jpg"
     },
     {
       "title": "China threatens ‘resolute measures’ if House passes bill to tighten export controls on advanced chips amid Nvidia scandal – live",
       "summary": "US lawmakers want to further crack down on Chinese access to advanced chipmaking equipment Sign up for the Breaking News US email OpenAI and Anthropic are planning to offer companies multi-million-dollar deals to access their unreleased AI models, according to an Axios report. On Monday, OpenAI announced Voyager, a new program which gives a small group of partners access to its newest model, GPT-Ada, which the company has not released to the public or subscribers. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-21T18:40:05+00:00",
+      "published": "2026-12-21T18:53:05+00:00",
       "image": "https://i.guim.co.uk/img/media/b16d757eec2ac5fe9dc790f1ed1e842992c9ed11/329_0_2668_2135/master/2668.jpg?width=140&quality=85&auto=format&fit=max&s=925cff7efea187e6c5c3e9248c15cf74"
     },
     {
-      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-      "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-21T17:47:35+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30d1/live/e256b610-fd5f-11f1-bba1-1dc7aaef0ea9.jpg"
+      "title": "Will Benjamin Netanyahu be able to make a comeback?",
+      "summary": "Israel’s former prime minister calls on supporters to demonstrate.",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-21T18:41:17+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797876282.jpg?resize=1920%2C1080&quality=80"
     }
   ],
   "feed_warnings": []
