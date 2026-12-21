@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T17:45:43.966639+00:00",
+  "updated_at": "2026-12-21T18:00:48.581869+00:00",
   "national": [
     {
       "title": "Koalisi Anwar Ibrahim Terus Melawan, Tolak Susunan Kabinet Terbaru Malaysia",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
+      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+      "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-21T17:47:35+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30d1/live/e256b610-fd5f-11f1-bba1-1dc7aaef0ea9.jpg"
+    },
+    {
+      "title": "‘Looksmaxxing’ influencer Clavicular pleads not guilty to rape charges for the second time",
+      "summary": "Braden Peters, who was charged with rape and giving alcohol to a minor, previously pleaded guilty back in October The “looksmaxxing” livestreamer known as Clavicular pleaded not guilty Monday to charges that he gave a 17-year-old girl alcohol and then raped her at his family’s Cape Cod home. The influencer, whose real name is Braden Eric Peters, dressed in a blue suit, faces two counts of rape and one count of giving alcohol to a person under 21. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/21/clavicular-pleads-not-guilty-charges",
+      "source": "The Guardian",
+      "published": "2026-12-21T17:43:46+00:00",
+      "image": "https://i.guim.co.uk/img/media/36060ad0fd45df9b4eda1373d6972da53334dd51/208_326_2563_2050/master/2563.jpg?width=140&quality=85&auto=format&fit=max&s=7a3b4068792b2e662fa1f58ba460d830"
+    },
+    {
       "title": "Sudan gold mine collapse kills at least 30 people",
       "summary": "The Sudanese ⁠Mineral Resources Company says deadly incident occurred after a ladder inside the shaft broke.",
       "url": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-21T17:32:06+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2025/11/2013-04-28T120000Z_1173112254_GM1E94S0Z3701_RTRMADP_3_SUDAN-1763975900.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Joanne Young tells men ‘silence isn’t an option’ when women are abused, after ex-husband given life sentence for drugging and raping her – latest updates",
-      "summary": "Philip Young, a former Conservative councillor, was jailed for life while four other men who abused her at the couple’s Wiltshire home also sentenced Opening the case against Philip Young, Sarah Jones KC, prosecuting, told Winchester Crown court: Outwardly to his wife, his children, to her family and their friends, Philip Young presented himself as the perfect husband, father, businessman and host. No one in their circle had any notion as to the double life he was leading or the abuse, sexual violence and danger to which he was exposing his wife, least of all Joanne Young herself. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/live/2026/dec/21/joanne-young-philip-young-sentencing-drug-rape-wife-latest-news-updates",
-      "source": "The Guardian",
-      "published": "2026-12-21T17:18:39+00:00",
-      "image": "https://i.guim.co.uk/img/media/9567757abc6e792da6f176a7608a6f8a67fab88f/112_0_2860_2288/master/2860.jpg?width=140&quality=85&auto=format&fit=max&s=bde854559665f5c9d485827706b87c1e"
-    },
-    {
-      "title": "Greenland's PM says plan made in case he was seized by US",
-      "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
-      "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-21T16:47:35+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/48b7/live/b1a3fee0-fd4d-11f1-846a-eb263a05727a.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
