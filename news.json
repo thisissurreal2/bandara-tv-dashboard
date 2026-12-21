@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-21T06:45:37.077643+00:00",
+  "updated_at": "2026-12-21T07:00:46.343195+00:00",
   "national": [
+    {
+      "title": "Komisi II DPR Serius Kaji Syarat Pendidikan Caleg Minimal S1",
+      "summary": "Anggota DPR Ahmad Doli Kurnia menyatakan Komisi II serius mengkaji syarat pendidikan caleg ditingkatkan menjadi S1.",
+      "url": "https://www.cnnindonesia.com/nasional/20261221133604-32-1441363/komisi-ii-dpr-serius-kaji-syarat-pendidikan-caleg-minimal-s1",
+      "source": "CNN Indonesia",
+      "published": "2026-12-21T06:54:26+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2024/08/25/dpr-setujui-rancangan-pkpu-tentang-pilkada-6_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Massa Papua Demo Lagi di Depan Kantor PBB Jakarta, Polisi Berjaga",
       "summary": "Massa mahasiswa Papua kembali demo di depan Kantor PBB Jakarta. Polisi siaga untuk menjaga keamanan dan kelancaran arus lalu lintas.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-21T06:42:31+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/polisi-siaga-di-depan-kantor-pbb-jakarta-amankan-aksi-massa-papua-1797835319845_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Kapolri Minta Jajaran Tak Ragu Tegakkan Hukum: Semangat Tajam ke Atas",
-      "summary": "Kapolri Jenderal Suyudi Ario Seto menegaskan penegakan hukum tanpa pandang bulu. Ia berkomitmen menindak polisi yang melanggar, termasuk kasus narkoba.",
-      "url": "https://www.cnnindonesia.com/nasional/20261221132255-12-1441347/kapolri-minta-jajaran-tak-ragu-tegakkan-hukum-semangat-tajam-ke-atas",
-      "source": "CNN Indonesia",
-      "published": "2026-12-21T06:41:22+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/14/kapolri-suyudi-ario-seto-menghadiri-konferensi-pers-pengungkapan-jaringan-narkoba-kartel-sinaloa-di-lapangan-bhayangkara-kebay-1797238572389_169.jpeg?w=360&q=90"
     },
     {
       "title": "Kompolnas sebut ada temuan baru dalam prarekonstruksi kematian SS",
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/7bf3f665a45fcaed5020144bede0ae67e8774f8e/126_0_3779_3024/master/3779.jpg?width=140&quality=85&auto=format&fit=max&s=a0e29c72ab2ce54c7e9ee8b8299a7c9b"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
