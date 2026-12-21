@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-21T04:00:46.272560+00:00",
+  "updated_at": "2026-12-21T04:15:32.427930+00:00",
   "national": [
+    {
+      "title": "Ribuan Pendukung Hizbullah Demo di Depan Kantor Pemerintah Lebanon",
+      "summary": "Aksi protes ini diwarnai penembakan misterius yang menewaskan sedikitnya satu orang di ibu kota Lebanon, yang terjadi setelah massa pendukung Hizbullah bubar.",
+      "url": "https://news.detik.com/internasional/d-8807031/ribuan-pendukung-hizbullah-demo-di-depan-kantor-pemerintah-lebanon",
+      "source": "Detik",
+      "published": "2026-12-21T04:10:39+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/para-pendukung-hizbullah-berunjuk-rasa-pada-minggu-2012-waktu-setempat-1797826198818_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Abu vulkanik Dukono dan Ibu ganggu 15 penerbangan Ternate",
+      "summary": "Sebanyak 15 penerbangan di Bandara Sultan Babullah Ternate, Maluku Utara, dibatalkan akibat sebaran abu vulkanik dari ...",
+      "url": "https://www.antaranews.com/berita/5930309/abu-vulkanik-dukono-dan-ibu-ganggu-15-penerbangan-ternate",
+      "source": "ANTARA",
+      "published": "2026-12-21T04:04:03+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/21/3616eac7-3ce5-4954-834b-fd6886ee4ead.jpeg"
+    },
     {
       "title": "Kapolda Metro Jaya Pimpin Olah TKP Kematian Bos Showroom di Rumah Enji",
       "summary": "Kapolda dan Dirreskrimum Polda Metro memimpin olah TKP kasus tewasnya bos showroom mobil, Steven Stefanus di rumah anak eks Kapolri BHD, Enji, di Depok.",
@@ -8,22 +24,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-21T03:54:01+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/21/kapolda-metro-jaya-komjen-dadang-hartanto-memimpin-olah-tempat-kejadian-perkara-tkp-kasus-tewasnya-bos-showroom-mobil-mewah-st-1797822618639_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Kapolda Metro Pastikan Kematian Bos Showroom Diusut Secara Profesional",
-      "summary": "Kapolda Metro Jaya memimpin prarekonstruksi kasus kematian Steven Stefanus di rumah Enji. Proses penanganan kasus dijamin profesional dan transparan.",
-      "url": "https://news.detik.com/berita/d-8806943/kapolda-metro-pastikan-kematian-bos-showroom-diusut-secara-profesional",
-      "source": "Detik",
-      "published": "2026-12-21T03:27:00+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/kapolda-metro-jaya-komjen-dadang-hartanto-memimpin-olah-tempat-kejadian-perkara-tkp-kasus-tewasnya-bos-showroom-mobil-mewah-st-1797821978974_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "KAI Daop 6 operasikan delapan KA tambahan selama libur Nataru",
-      "summary": "PT Kereta Api Indonesia (Persero) Daerah Operasi 6 Yogyakarta mengoperasikan delapan kereta api jarak jauh (KAJJ) ...",
-      "url": "https://www.antaranews.com/berita/5930267/kai-daop-6-operasikan-delapan-ka-tambahan-selama-libur-nataru",
-      "source": "ANTARA",
-      "published": "2026-12-21T03:17:32+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/21/1000290922.jpg"
     }
   ],
   "international": [
@@ -33,7 +33,15 @@
       "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
       "source": "The Guardian",
       "published": "2026-12-21T03:42:43+00:00",
-      "image": "https://i.guim.co.uk/img/media/652447a60b7c6e59a086e11d6fda8347508df53d/1440_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=b08f5da605d1142998c5f46d8c95bb86"
+      "image": "https://i.guim.co.uk/img/media/1e6e783805a84dbdca0bb37732e2f081c5caf2a8/439_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=44f6b914894b836eb50b34c686fe0ebc"
+    },
+    {
+      "title": "Iraq, Kurdish authorities reach border deal amid tensions",
+      "summary": "Iraqi, Kurdish authorities to establish a joint command to coordinate security operations along international borders.",
+      "url": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-21T03:41:30+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b289625ba-1797821989.jpg?resize=1920%2C1440"
     },
     {
       "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
@@ -42,19 +50,7 @@
       "source": "BBC",
       "published": "2026-12-21T03:20:39+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-      "title": "The giant winter waves of Nazare, Portugal are back",
-      "summary": "Surfers from all over the world are battling massive waves off Portugal’s Nazare coast that could swell to 20 metres.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/the-giant-winter-waves-of-nazare-portugal-are-back?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-21T03:19:13+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797823135.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
