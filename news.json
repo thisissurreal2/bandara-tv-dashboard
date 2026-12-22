@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-22T09:15:35.669755+00:00",
+  "updated_at": "2026-12-22T09:30:44.438585+00:00",
   "national": [
+    {
+      "title": "Tanah Wakaf yang Dikelola TNI Dikembalikan ke Masjid Baiturrahman Aceh",
+      "summary": "Mahkamah Syariah Banda Aceh menetapkan lahan Blang Padang yang awalnya dikelola TNI menjadi tanah wakaf Masjid Raya Baiturrahman.",
+      "url": "https://www.cnnindonesia.com/nasional/20261222161216-12-1441915/tanah-wakaf-yang-dikelola-tni-dikembalikan-ke-masjid-baiturrahman-aceh",
+      "source": "CNN Indonesia",
+      "published": "2026-12-22T09:30:03+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2025/03/31/jamaah-masjid-raya-baiturrahman-aceh-salat-ied-dibawah-guyuran-hujan-1743388715526_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Hakim: Yaqut Hilangkan Hak Jemaah Haji Reguler yang Nunggu Bertahun-tahun",
       "summary": "Hakim menjatuhkan vonis 6 tahun penjara kepada mantan Menteri Agama (Menag) Yaqut Cholil Qoumas dalam perkara kuota haji tambahan 2023-2024.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-22T09:08:59+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/22/mantan-menag-yaqut-kurniawandetikcom-1797930526910_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Putusan MK: Perlu UU Khusus Atur Operasi Militer Selain Perang TNI",
-      "summary": "MK meminta DPR dan pemerintah membuat UU khusus yang mengatur terkait tugas perbantuan Operasi Militer Selain Perang prajurit TNI.",
-      "url": "https://www.cnnindonesia.com/nasional/20261222155309-12-1441894/putusan-mk-perlu-uu-khusus-atur-operasi-militer-selain-perang-tni",
-      "source": "CNN Indonesia",
-      "published": "2026-12-22T09:07:19+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/22/mk-minta-pembentukan-uu-baru-untuk-atur-tugas-perbantuan-omsp-tni-1797927630321_169.jpeg?w=360&q=90"
     },
     {
       "title": "Yaqut divonis 6 tahun penjara, terbukti korupsi di kasus kuota haji",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
-      "summary": "Watchdog reprimands tax office after millions of names and addresses were accessed by a ‘threat actor’ in 2023 How long can organisations keep your data, and should you be concerned? Business live –latest updates The UK’s tax office failed to inform 8.5 million people that their data had been stolen by hackers after they exploited a “high risk” vulnerability in the system. Millions of names and addresses were accessed by a “threat actor” in 2023, when an unpatched vulnerability in a server used by HM Revenue and Customs (HMRC) was exploited. Continue reading...",
-      "url": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
-      "source": "The Guardian",
-      "published": "2026-12-22T08:35:26+00:00",
-      "image": "https://i.guim.co.uk/img/media/abc0aecfef69593fa4954ed5f235a152a81a463c/0_25_2668_2135/master/2668.jpg?width=140&quality=85&auto=format&fit=max&s=b4380a11afdf036aa292b95c152095ff"
+      "title": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
+      "summary": "Fighting intensifies around the besieged Yemeni city as UNICEF says 12.2 million children need humanitarian aid.",
+      "url": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-22T09:07:35+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2a2ae2-1797925602.jpg?resize=1920%2C1440"
     },
     {
-      "title": "The German government risks losing the public on foreign policy",
-      "summary": "The political centre has lost the language of peace to the fringes on the right and left.",
-      "url": "https://www.aljazeera.com/opinions/2026/12/22/the-german-government-risks-losing-the-public-on-foreign-policy?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-22T08:18:29+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0083d59fa48-1795195861.jpg?resize=1920%2C1440"
+      "title": "MPs call in Royal Mail bosses to address ‘national scandal’ of very late deliveries",
+      "summary": "Delays of up to five weeks to receive post reported despite company being repeatedly fined and told to improve Royal Mail bosses are being summoned before MPs to address a “national scandal” that is leaving some people waiting five weeks to receive post. Liam Byrne, the chair of the business select committee, which has called the new chief executive in for questioning on 5 January, said repeated Ofcom fines and demands for an improvement in delivery service had had little visible impact. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/22/mps-call-in-royal-mail-bosses-to-address-national-scandal-of-very-late-deliveries",
+      "source": "The Guardian",
+      "published": "2026-12-22T09:00:03+00:00",
+      "image": "https://i.guim.co.uk/img/media/e7e7ee5323c3a4209076317094cd197cf5653493/1081_124_6710_5366/master/6710.jpg?width=140&quality=85&auto=format&fit=max&s=e072cee12a5c91cc0160ec6a33d97a2d"
     },
     {
       "title": "India bans foreigners from joining anti-government protests",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f94/live/32c1c1a0-fddb-11f1-b2ba-512104b4ad08.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
