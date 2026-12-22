@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-22T04:30:43.096321+00:00",
+  "updated_at": "2026-12-22T04:45:35.492859+00:00",
   "national": [
+    {
+      "title": "Detik-detik Speedboat Tabrak Banana Boat di Bengkulu hingga Tewaskan Wisatawan",
+      "summary": "Seorang wisatawan tewas dan dua lainnya luka dalam kecelakaan banana boat di kawasan MD Land, Bengkulu. Kecelakaan terjadi karena gangguan pada speedboat.",
+      "url": "https://news.detik.com/berita/d-8808770/detik-detik-speedboat-tabrak-banana-boat-di-bengkulu-hingga-tewaskan-wisatawan",
+      "source": "Detik",
+      "published": "2026-12-22T04:42:22+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/22/kecelakaan-wahana-banana-boat-di-bengkulu-dok-instagram-polreskotabengkulu-1797910759644_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Irjen Dedy Murti Jalani Sidang Etik Kasus Makar Hari Ini",
       "summary": "Eks Staf Pribadi Listyo Sigit Prabowo, Irjen Dedy Murti dijadwalkan menjalani sidang etik Polri terkait kasus makar hari ini.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-22T04:29:42+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/16/irjen-pol-dedy-murti-haryadi-1797407477546_169.png?w=360&q=90"
-    },
-    {
-      "title": "Penampakan Duit Rp 4 M dan Mobil Disita dari Kasus Korupsi Adik Gubernur Kaltim",
-      "summary": "Kejaksaan Agung menyita Rp 4,067 miliar dan kendaraan terkait kasus korupsi pengadaan alkes di Kaltim. Begini penampakan uang dan kendaraan yang disita.",
-      "url": "https://news.detik.com/berita/d-8808711/penampakan-duit-rp-4-m-dan-mobil-disita-dari-kasus-korupsi-adik-gubernur-kaltim",
-      "source": "Detik",
-      "published": "2026-12-22T04:24:28+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/22/penampakan-uang-rp-4-m-disita-dari-kasus-korupsi-adik-gubernur-kaltim-dok-istimewa-1797913253584.jpeg?w=360&q=90"
     },
     {
       "title": "Polri gelar sidang etik terhadap tersangka makar Irjen DM",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "NSW politicians ‘routinely exaggerate’ youth crime for political gain, damning cross-party report finds",
+      "summary": "The Minns government’s tough approach isn’t working and age of criminal responsibility should be raised, inquiry finds Get our breaking news email , free app or daily news podcast There is no evidence the Minns government’s tough on youth crime approach has had any effect, an inquiry has found, while politicians “routinely exaggerate” the prevalence of youth crime for “political purposes”. The select committee on youth justice, which included Labor and Liberal MPs, handed down the report on Tuesday, countering New South Wales’ tough on crime approach and recommending the state raises the age of criminal responsibility. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/22/nsw-chris-minns-youth-crime-bail-laws-justice-reforms-inquiry-political-media-ntwnfb",
+      "source": "The Guardian",
+      "published": "2026-12-22T04:20:53+00:00",
+      "image": "https://i.guim.co.uk/img/media/1eec1f96d20ff06e4f7657520924191fd55094ad/786_0_7857_6286/master/7857.jpg?width=140&quality=85&auto=format&fit=max&s=718a31184c753fdd107572de1fd3b062"
+    },
+    {
       "title": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
       "summary": "Prime Minister Anthony Albanese vows to protect consumers and businesses, keep supply chains running.",
       "url": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-22T04:15:33+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261222__E37P4CQ__v1__HighRes__AustraliaCybercrimePolitics-1797908903.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Man who died after being tasered and shot with ‘less-lethal’ rounds was subject to ‘excessive’ force by Victoria police, coroner finds",
-      "summary": "The weapons, which police describe as less harmful than firearms, were used on Mark Jason Smith after he barricaded himself inside his home Get our breaking news email , free app or daily news podcast A man who was Tasered more than a dozen times and shot five times with “less-lethal” rounds before he died was subject to excessive force by police, a Victorian coroner has found. Mark Jason Smith’s death was one of at least three that occurred after people were shot by police with controversial weapons – said to be “less lethal” than traditional firearms – like projectiles and stun guns at their homes, Guardian Australia reported in March , sparking a series of inquests and civil cases. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/22/mark-jason-smith-coroner-inquest-finding-victoria-police-excessive-force-ntwnfb",
-      "source": "The Guardian",
-      "published": "2026-12-22T04:02:50+00:00",
-      "image": "https://i.guim.co.uk/img/media/15a5b2f8d6362a73e83f0328d113827a626c1d87/11_97_1900_1521/master/1900.jpg?width=140&quality=85&auto=format&fit=max&s=1d130ec0cca441ef31c7a92a19f94320"
     },
     {
       "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
