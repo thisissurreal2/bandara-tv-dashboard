@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T23:00:50.171300+00:00",
+  "updated_at": "2026-12-22T23:15:31.080793+00:00",
   "national": [
     {
       "title": "Trump Sambut PM Baru Israel: Tampak Seperti Orang Baik",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Cool change brings some relief as Australia’s Christmas Day weather forecast comes into focus",
-      "summary": "Temperature forecast to drop as much as 20C on Wednesday across south-east, with cool winds, storms and rain expected Get our breaking news email , free app or daily news podcast Substantial rain and a cool change overnight has helped firefighters battling grassfires in regional Victoria after heatwave temperatures and dangerous conditions sparked blazes across the south-east of Australia on Tuesday. Two days of extreme temperatures spurred by a pocket of hot air peaked on Tuesday afternoon for South Australia, Victoria and Tasmania, with capitals hitting close to 40C. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
+      "title": "Donald Trump greets Israeli prime minister Gadi Eisenkot with warm words",
+      "summary": "US president welcomes new leader to Mar-a-Lago, with private discussions likely to include ensuring Iran does not acquire nuclear weapon US politics: live updates Donald Trump has welcomed the Israeli prime minister, Gadi Eisenkot, to Mar-a-Lago for the first meeting since former leader Benjamin Netanyahu was ousted in an election defeat that could signal a shift on Israeli policy on Iran, Gaza, and violence in the West Bank. Trump has spoken positively about Eisenkot and indicated he is not ready to back Netanyahu’s protest campaign meant to weaken the new government, while looking to maintain pressure on Iran and reduce regional tensions. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
       "source": "The Guardian",
-      "published": "2026-12-22T22:52:59+00:00",
-      "image": "https://i.guim.co.uk/img/media/436f73db81401d53ad4e959171eea4c380a946fe/63_0_1890_1512/master/1890.jpg?width=140&quality=85&auto=format&fit=max&s=00040a1ed0d904add488057600daeec7"
+      "published": "2026-12-22T22:55:51+00:00",
+      "image": "https://i.guim.co.uk/img/media/1ee4456e8cf0fb025643686a7f77cd1ca89f43b9/451_4_3780_3023/master/3780.jpg?width=140&quality=85&auto=format&fit=max&s=fd51a2d67113c341ee99b19ab4cc58fc"
     },
     {
-      "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
-      "summary": "The State Department said the proposed sale would advance US foreign policy and national security goals.",
-      "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
+      "title": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
+      "summary": "Israeli Prime Minister Gadi Eisenkot has arrived to meet US President Donald Trump at his Mar-a-Lago estate.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-22T22:36:31+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2acfbc8b913-1797967804.jpg?resize=1920%2C1440"
+      "published": "2026-12-22T22:55:17+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797980106.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
