@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-22T00:30:42.187403+00:00",
+  "updated_at": "2026-12-22T00:45:49.789597+00:00",
   "national": [
+    {
+      "title": "7 Hal Terbaru di Kasus Enji saat Polisi Olah TKP Lagi",
+      "summary": "Penyelidikan kasus kematian bos showroom Steven Stefanus berlanjut. Polda Metro Jaya lakukan olah TKP dengan melibatkan pihak eksternal untuk transparansi.",
+      "url": "https://news.detik.com/berita/d-8808452/7-hal-terbaru-di-kasus-enji-saat-polisi-olah-tkp-lagi",
+      "source": "Detik",
+      "published": "2026-12-22T00:42:42+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/potret-enji-dihadirkan-dalam-olah-tkp-kasus-kematian-pengusaha-di-depok-1797833872495_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Brimob-Polwan Dikerahkan Kawal Sidang Perdana Kasus Silva di Surabaya",
       "summary": "Sidang perdana kasus pembunuhan siswi Malang, Silva Nur Intania, digelar di PN Surabaya pada har ini. Pengamanan ketat disiapkan untuk antisipasi gangguan.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-22T00:23:28+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/18/sidang-perdana-4-terdakwa-pembunuh-silva-digelar-22-desember-2026-di-surabaya-1797582453235_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Rakor Percepatan Pembangunan Papua, Mendagri Dorong Optimalisasi Anggaran",
-      "summary": "Mendagri Tito Karnavian hadiri Rakor percepatan pembangunan Papua. Fokus pada kesejahteraan OAP dan optimalisasi potensi daerah untuk meningkatkan ekonomi.",
-      "url": "https://news.detik.com/berita/d-8808428/rakor-percepatan-pembangunan-papua-mendagri-dorong-optimalisasi-anggaran",
-      "source": "Detik",
-      "published": "2026-12-21T23:40:28+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/22/rakor-percepatan-pembangunan-papua-mendagri-dorong-optimalisasi-anggaran-1797896409390_169.jpeg?w=360&q=90"
     },
     {
       "title": "Dua gol Alysson bawa 10 pemain Aston Villa bungkam Chelsea 2-0",
@@ -32,16 +32,16 @@
       "summary": "House votes 331-0 to support measure that approves AI chip export controls as Nvidia scandal roils Trump administration; unclear if US president will sign it into law House passes export-control bill in emphatic rebuke to Trump Sign up for the Breaking News US email OpenAI and Anthropic are planning to offer companies multi-million-dollar deals to access their unreleased AI models, according to an Axios report. On Monday, OpenAI announced Voyager, a new program which gives a small group of partners access to its newest model, GPT-Ada, which the company has not released to the public or subscribers. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-22T00:14:59+00:00",
+      "published": "2026-12-22T00:22:56+00:00",
       "image": "https://i.guim.co.uk/img/media/a8e7842b54526ddcd78567b6b8ac35e2ee3dcb6e/1_0_2918_2334/master/2918.jpg?width=140&quality=85&auto=format&fit=max&s=9fecb3530c86c884e19f4e944599df41"
     },
     {
-      "title": "Iran war live: IRGC claims Kuwait attack; three Iranians killed in Iraq",
-      "summary": "IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike in its south.",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
+      "title": "Sirens sound as Kuwait comes under Iranian attack",
+      "summary": "Sirens sounded across Kuwait City as the military responded to missile and drone threats.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-22T00:00:00+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261220__E3332WH__v1__HighRes__IraqIranUsConflictHezbollah-1797896944_cf80bc-1797897190.jpg?resize=1200%2C630&quality=80"
+      "published": "2026-12-22T00:20:07+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-THUMB-1797898777.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e294/live/28ab1560-f857-11f1-8532-635291c868b6.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
