@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-22T01:30:42.238824+00:00",
+  "updated_at": "2026-12-22T01:45:38.296041+00:00",
   "national": [
     {
-      "title": "21 Anggota Keluarga Silva Bakal Kawal Sidang Perdana di PN Surabaya Hari Ini",
-      "summary": "Rombongan keluarga mendiang Silva Nur Intania Putri (17) akan datang menghadiri sidang perdana di Pengadilan Negeri (PN) Surabaya hari ini.",
-      "url": "https://news.detik.com/berita/d-8808476/21-anggota-keluarga-silva-bakal-kawal-sidang-perdana-di-pn-surabaya-hari-ini",
-      "source": "Detik",
-      "published": "2026-12-22T01:21:26+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/sugiyono-paman-silva-1797850347279_169.jpeg?w=360&q=90"
+      "title": "FOTO: Hujan Deras Picu Banjir di Enam Kecamatan Pandeglang Banten",
+      "summary": "Hujan deras yang mengguyur Kabupaten Pandeglang, Banten, memicu banjir di enam kecamatan.",
+      "url": "https://www.cnnindonesia.com/nasional/20261222080332-22-1441661/foto-hujan-deras-picu-banjir-di-enam-kecamatan-pandeglang-banten",
+      "source": "CNN Indonesia",
+      "published": "2026-12-22T01:35:41+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/22/banjir-di-kabupaten-pandeglang-1797900496101_169.jpeg?w=360&q=90"
     },
     {
-      "title": "21 Keluarga dan Hotman Paris Kawal Sidang Silva Malang di PN Surabaya",
-      "summary": "Sebanyak 21 anggota kerabat mendiang siswi SMAN Malang, Silva Nur Intania Putri, kawal langsung sidang perdana kasus pembunuhan di PN Surabaya.",
-      "url": "https://www.cnnindonesia.com/nasional/20261222075541-12-1441660/21-keluarga-dan-hotman-paris-kawal-sidang-silva-malang-di-pn-surabaya",
-      "source": "CNN Indonesia",
-      "published": "2026-12-22T01:15:27+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/02/peringatan-tujuh-hari-meninggalnya-silva-nur-intania-putri-korban-perundungan-di-malang-1796170187711_169.jpeg?w=360&q=90"
+      "title": "Kompolnas Pelototi Kasus Tewasnya Bos Showroom, Jamin Polri Transparan",
+      "summary": "Kompolnas memastikan penyidikan kasus tewasnya bos showroom Steven Stefanus transparan. Kompolnas akan memelototi setiap proses penyelidikan yang berjalan.",
+      "url": "https://news.detik.com/berita/d-8808485/kompolnas-pelototi-kasus-tewasnya-bos-showroom-jamin-polri-transparan",
+      "source": "Detik",
+      "published": "2026-12-22T01:33:49+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/30/komisioner-kompolnas-mohammad-choirul-anam-devidetikcom-1796010842908_169.jpeg?w=360&q=90"
     },
     {
       "title": "Tahun menjaga swasembada",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-22T01:35:15+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg"
+    },
+    {
+      "title": "Six-storey building collapses in Konya, Turkiye",
+      "summary": "One person has been killed and six rescued alive after a six-storey apartment building collapsed in the central Turkye.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-22T01:31:01+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797902957.jpg?resize=1815%2C1080&quality=80"
+    },
+    {
       "title": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – as it happened",
       "summary": "This live blog is now closed. House passes export-control bill in emphatic rebuke to Trump Sign up for the Breaking News US email OpenAI and Anthropic are planning to offer companies multi-million-dollar deals to access their unreleased AI models, according to an Axios report. On Monday, OpenAI announced Voyager, a new program which gives a small group of partners access to its newest model, GPT-Ada, which the company has not released to the public or subscribers. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
       "source": "The Guardian",
       "published": "2026-12-22T00:59:17+00:00",
       "image": "https://i.guim.co.uk/img/media/a8e7842b54526ddcd78567b6b8ac35e2ee3dcb6e/1_0_2918_2334/master/2918.jpg?width=140&quality=85&auto=format&fit=max&s=9fecb3530c86c884e19f4e944599df41"
-    },
-    {
-      "title": "Sirens sound as Kuwait comes under Iranian attack",
-      "summary": "Sirens sounded across Kuwait City as the military responded to missile and drone threats.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-22T00:20:07+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-THUMB-1797898777.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-      "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-21T23:06:49+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e294/live/28ab1560-f857-11f1-8532-635291c868b6.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "ANTARA: URLError",
+    "ANTARA: no fresh stories",
+    "ANTARA: keeping previous story"
+  ]
 }
