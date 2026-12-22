@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-22T10:30:41.268980+00:00",
+  "updated_at": "2026-12-22T10:45:32.857618+00:00",
   "national": [
     {
-      "title": "Satgas PKH Serahkan Rp23,9 Triliun Hasil Penertiban Hutan",
-      "summary": "Satgas PKH menyerahkan Rp23,9 triliun kepada negara dari denda administratif dan penguasaan hutan. Komitmen transparansi dan manfaat nyata bagi negara.",
-      "url": "https://www.cnnindonesia.com/nasional/20261222171751-12-1441956/satgas-pkh-serahkan-rp239-triliun-hasil-penertiban-hutan",
+      "title": "Prabowo Puji Pidato Jaksa Agung: Yang Nulis Pidatomu Siapa?",
+      "summary": "Presiden Prabowo Subianto memuji pidato Jaksa Agung Burhanuddin dalam penyerahan uang hasil penertiban hutan, menilai capaian Satgas PKH sangat baik.",
+      "url": "https://www.cnnindonesia.com/nasional/20261222172904-32-1441958/prabowo-puji-pidato-jaksa-agung-yang-nulis-pidatomu-siapa",
       "source": "CNN Indonesia",
-      "published": "2026-12-22T10:29:18+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/22/prabowo-subianto-penyerahan-uang-hasil-penertiban-kawasan-hutan-oleh-satgas-pkh-1797934124423_169.jpeg?w=360&q=90"
+      "published": "2026-12-22T10:42:36+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/22/prabowo-subianto-penyerahan-uang-hasil-penertiban-kawasan-hutan-oleh-satgas-pkh-1797934124484_169.jpeg?w=360&q=90"
     },
     {
       "title": "Viral Sopir KWK Jaklingko Diduga Mesum, TJ Beri Sanksi Pecat dan Blacklist",
@@ -29,19 +29,19 @@
   "international": [
     {
       "title": "Joanne Young returns to court to see last man sentenced – latest updates",
-      "summary": "Burnham says he is committed to driving a national effort ‘to tackle predatory behaviour at its roots’ The sentencing hearing at the court is now underway. Mohammed Hassan is in the dock. We will bring you the latest updates. Joanne Young was hailed as a “hero of our times”, as her former partner was sentenced to life in prison yesterday. My colleague Jamie Grierson, who was following the hearing, has more : Continue reading...",
+      "summary": "Mohammed Hassan, 38, is the last of the defendants to be sentenced after Young’s ex-husband got life and four other men were jailed In his mitigation, Tom Godfrey read excerpts of letters written by Mohammed Hassan’s parents, who expressed shock and disappointment at their son’s offending. Hassan’s father wrote he simply “cannot express how disappointed I am to see my youngest son in this position”, saying he was raised with a foundation of “good moral values”. Continue reading...",
       "url": "https://www.theguardian.com/uk-news/live/2026/dec/22/joanne-young-philip-young-sentencing-drug-rape-wife-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-22T10:12:58+00:00",
-      "image": "https://i.guim.co.uk/img/media/3fb373c4031300093a343c73219a4b351d9be7ab/0_0_3822_3057/master/3822.jpg?width=140&quality=85&auto=format&fit=max&s=24b83b63e90c3523ff95c7a7612d648d"
+      "published": "2026-12-22T10:28:08+00:00",
+      "image": "https://i.guim.co.uk/img/media/3fb373c4031300093a343c73219a4b351d9be7ab/203_303_3343_2674/master/3343.jpg?width=140&quality=85&auto=format&fit=max&s=3687bdba9d50614de339017ef538c046"
     },
     {
-      "title": "Argentina court to announce verdict in trial over Maradona’s 2020 death",
-      "summary": "Three doctors, two nurses, and a psychologist are awaiting verdict in the trial that lasted six months.",
-      "url": "https://www.aljazeera.com/sports/2026/12/22/argentina-court-to-announce-verdict-in-trial-over-maradonas-2020-death?traffic_source=rss",
+      "title": "Is Japan’s $410bn defence overhaul aimed at countering China?",
+      "summary": "Tokyo to spend billions on defence as it announces plan amid growing military challenges in the Asia Pacific.",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/22/is-japans-410bn-defence-overhaul-aimed-at-countering-china?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-22T09:56:59+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2905c5bc7da-1797850565.jpg?resize=1920%2C1440"
+      "published": "2026-12-22T10:24:45+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b2566d107-1797613265.jpg?resize=1920%2C1440"
     },
     {
       "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
@@ -53,11 +53,8 @@
     }
   ],
   "feed_warnings": [
-    "ANTARA: URLError",
-    "ANTARA: no fresh stories",
     "Detik: URLError",
     "Detik: no fresh stories",
-    "ANTARA: keeping previous story",
     "Detik: keeping previous story"
   ]
 }
