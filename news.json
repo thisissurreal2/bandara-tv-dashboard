@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-22T01:00:49.924572+00:00",
+  "updated_at": "2026-12-22T01:15:36.483140+00:00",
   "national": [
     {
-      "title": "Sidang Kasus Silva Terbuka atau Tertutup Tergantung Hakim PN Surabaya",
-      "summary": "Kejaksaan Tinggi Jatim berupaya memfasilitasi keluarga korban dalam sidang kasus pembunuhan siswi SMA Malang, Silva Nur Intania, yang digelar di PN Surabaya.",
-      "url": "https://www.cnnindonesia.com/nasional/20261222073228-12-1441655/sidang-kasus-silva-terbuka-atau-tertutup-tergantung-hakim-pn-surabaya",
+      "title": "21 Keluarga dan Hotman Paris Kawal Sidang Silva Malang di PN Surabaya",
+      "summary": "Sebanyak 21 anggota kerabat mendiang siswi SMAN Malang, Silva Nur Intania Putri, kawal langsung sidang perdana kasus pembunuhan di PN Surabaya.",
+      "url": "https://www.cnnindonesia.com/nasional/20261222075541-12-1441660/21-keluarga-dan-hotman-paris-kawal-sidang-silva-malang-di-pn-surabaya",
       "source": "CNN Indonesia",
-      "published": "2026-12-22T00:55:32+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/18/pn-surabaya-belum-putuskan-sidang-pembunuhan-silva-digelar-terbuka-atau-tertutup-1797596994910_169.jpeg?w=360&q=90"
+      "published": "2026-12-22T01:15:27+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/02/peringatan-tujuh-hari-meninggalnya-silva-nur-intania-putri-korban-perundungan-di-malang-1796170187711_169.jpeg?w=360&q=90"
     },
     {
       "title": "Menkomdigi Ajak Orang Tua Awasi Anak dalam Penggunaan Perangkat Digital",
@@ -32,7 +32,7 @@
       "summary": "House votes 331-0 to support measure that approves AI chip export controls as Nvidia scandal roils Trump administration; unclear if US president will sign it into law House passes export-control bill in emphatic rebuke to Trump Sign up for the Breaking News US email OpenAI and Anthropic are planning to offer companies multi-million-dollar deals to access their unreleased AI models, according to an Axios report. On Monday, OpenAI announced Voyager, a new program which gives a small group of partners access to its newest model, GPT-Ada, which the company has not released to the public or subscribers. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-22T00:36:28+00:00",
+      "published": "2026-12-22T00:59:17+00:00",
       "image": "https://i.guim.co.uk/img/media/a8e7842b54526ddcd78567b6b8ac35e2ee3dcb6e/1_0_2918_2334/master/2918.jpg?width=140&quality=85&auto=format&fit=max&s=9fecb3530c86c884e19f4e944599df41"
     },
     {
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e294/live/28ab1560-f857-11f1-8532-635291c868b6.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
