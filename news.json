@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T20:00:46.915336+00:00",
+  "updated_at": "2026-12-22T20:15:34.624177+00:00",
   "national": [
     {
       "title": "Libur Nataru, Menhut Perketat Pengawasan di 57 TN dan 145 TWA",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Rape support hotlines ‘inundated’ with calls after Joanne Young case",
+      "summary": "Comments by Rape Crisis England & Wales chief come as police renew appeal for information about seventh suspect in case Rape support lines have been inundated with calls following the Joanne Young drug rape trial and other high-profile abuse cases, the chief executive of Rape Crisis England & Wales has said. Speaking as police renewed an appeal for information about a seventh, unknown suspect accused of abusing Young while she was drugged and unconscious, Ciara Bergman said it was “inevitable” that there would be many more cases of drug rape than were known about. Continue reading...",
+      "url": "https://www.theguardian.com/society/2026/dec/22/support-lines-inundated-sexual-abuse-cases",
+      "source": "The Guardian",
+      "published": "2026-12-22T19:52:54+00:00",
+      "image": "https://i.guim.co.uk/img/media/d5acf3f932dddc4a5e4547dead9502bab963c6c3/569_35_3652_2922/master/3652.jpg?width=140&quality=85&auto=format&fit=max&s=0f45a1f6965f7fa2a54aaabc67f54c98"
+    },
+    {
       "title": "Trump confirms deal to sell historic building near White House to his library foundation",
       "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
       "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
@@ -36,21 +44,17 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3cc5/live/256f4ca0-fe3c-11f1-956f-bf3173795f07.jpg"
     },
     {
-      "title": "Trump says Red Cross headquarters will be acquired by his foundation and become part of White House – live",
-      "summary": "Trump claims expansion would be ‘seamless’ but that ‘a lot of work’ would have to be done on the Red Cross building Sign up for the Breaking News US email Another incoming committee chair, Jamie Raskin , has written to Donald Trump requesting information from the White House on whether the G20 summit , which Trump hosted at his Doral resort in Florida, violated the emoluments clause of the US Constitution, Punchbowl News reports . “This month, you decided to host the Group of 20 (G20) summit at your resort, the Trump National Doral Miami (Doral), in order to pocket payments from federal agencies, foreign governments, and perhaps even state and local authorities ,” Raskin, who will chair the House judiciary panel, wrote to the president. “Each of these payments represents a clear and blatant violation of either the Foreign or Domestic Emoluments Clause of the U.S. Constitution. Taxpayers will be footing these outrageous bills to benefit your pocketbook. This boondoggle will also cost taxpayers $14 million in local security expenses . You hosted 34 foreign delegations at your golf resort—including foreign heads of states with up to 100 staff members each—all paying for lodging, purchasing food, beverages, and other services. You have made no effort to obtain the constitutionally required congressional consent for these payments from foreign governments to yourself. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-      "source": "The Guardian",
-      "published": "2026-12-22T19:44:01+00:00",
-      "image": "https://i.guim.co.uk/img/media/4e139eb9effa37b0385a5af84e3819c9b8cd0286/533_0_4610_3689/master/4610.jpg?width=140&quality=85&auto=format&fit=max&s=cd6ca1e0e98be4d2f6e6147c5bb9e5d0"
-    },
-    {
-      "title": "Israeli student says he’d rather be a Nazi than an Arab in school debate",
-      "summary": "A video from an Israeli classroom is going viral after students denied Palestinians’ humanity and rights.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-student-says-hed-rather-be-a-nazi-than-an-arab-in-school-debate?traffic_source=rss",
+      "title": "Can the war in Sudan widen into a regional conflict?",
+      "summary": "Fighting spreads across the country causing more deaths and displacement.",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/22/can-the-war-in-sudan-widen-into-a-regional-conflict?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-22T19:30:41+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/SV-ISRAELI-STUDENTS-DEBATE-PALE-1797967826.jpg?resize=1200%2C675"
+      "published": "2026-12-22T19:40:30+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2ac97d1b68-1797966205.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
