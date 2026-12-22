@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-22T05:30:46.870279+00:00",
+  "updated_at": "2026-12-22T05:45:35.992763+00:00",
   "national": [
+    {
+      "title": "4.398 Orang Meninggal karena Kecelakaan di Jawa Tengah Sepanjang 2026",
+      "summary": "Polisi mencatat 4.398 korban jiwa dari 41.184 kecelakaan terjadi di Jawa Tenagah sepanjang tahun 2026.",
+      "url": "https://www.cnnindonesia.com/nasional/20261221123449-12-1441324/4398-orang-meninggal-karena-kecelakaan-di-jawa-tengah-sepanjang-2026",
+      "source": "CNN Indonesia",
+      "published": "2026-12-22T05:39:49+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2020/01/22/593b1d3c-6dda-4c99-9401-4c6ac7393ac8_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Ibas Dorong Pemerataan Pembangunan Pacitan, Perkuat Ekonomi Pesisir",
       "summary": "Wakil Ketua MPR RI Edhie Baskoro Yudhoyono mengajak masyarakat Pacitan optimalkan potensi ekonomi daerah, dukung nelayan, petani, dan pembangunan infrastruktur.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-22T05:24:30+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/22/wakil-ketua-mpr-ri-sekaligus-ketua-fraksi-partai-demokrat-dpr-ri-edhie-baskoro-yudhoyono-1797917050097_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Tangis Ibunda Silva Saat Tak Diizinkan Masuk Ruang Sidang PN Surabaya",
-      "summary": "Empat terdakwa kasus pembunuhan berencana Silva Nur Intania Putri diadili di PN Surabaya. Sidang tertutup, ibunda korban dan kuasa hukum sempat dilarang masuk.",
-      "url": "https://www.cnnindonesia.com/nasional/20261222102803-12-1441711/tangis-ibunda-silva-saat-tak-diizinkan-masuk-ruang-sidang-pn-surabaya",
-      "source": "CNN Indonesia",
-      "published": "2026-12-22T05:15:01+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/22/hotman-protes-hakim-akhirnya-izinkan-ibu-silva-masuk-ke-ruang-sidang-1797915276735_169.jpeg?w=360&q=90"
     },
     {
       "title": "Polri gelar sidang etik terhadap tersangka makar Irjen DM",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "NASA chief urges Space Force protection amid ‘threatening assets’",
-      "summary": "Jared Isaacman calls for the US Space Force to protect moon missions amid observations of 'unsettling things' in space.",
-      "url": "https://www.aljazeera.com/news/2026/12/22/nasa-chief-urges-space-force-protection-amid-threatening-assets?traffic_source=rss",
+      "title": "Palestine Weekly: New Israeli government talks change, but attacks continue",
+      "summary": "In its first full week, Israel's new government pledged restraint. But arrests, settlement approvals, killings carry on.",
+      "url": "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-22T05:06:16+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261207__D9RU8T2__v1__HighRes__UsNasaRomanSpaceTelescope-1797914667.jpg?resize=1920%2C1440"
+      "published": "2026-12-22T05:30:27+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AA-20261217-43388961-43388955-ISRAELI_SETTLERS_ATTEMPT_TO_SET_FIRE_TO_MOSQUE_IN_WEST_BANK-1797528463.jpg?resize=1920%2C1440"
     },
     {
       "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e11e/live/72fe1520-fdb8-11f1-8746-d5eb850fe69a.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
