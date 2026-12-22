@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-22T06:45:34.358653+00:00",
+  "updated_at": "2026-12-22T07:00:56.270993+00:00",
   "national": [
     {
-      "title": "Detik-detik Speedboat Tabrak Banana Boat di Bengkulu, Satu Tewas",
-      "summary": "Wisata berujung maut terjadi setelah sebuah speedboat menabrak banana boat di kawasan wisata MD Land, Bengkulu pada Senin (21/12).",
-      "url": "https://www.cnnindonesia.com/nasional/20261222130947-24-1441779/detik-detik-speedboat-tabrak-banana-boat-di-bengkulu-satu-tewas",
+      "title": "FOTO: Apel Pasukan Operasi Lilin 2026 Amankan Natal dan Tahun Baru",
+      "summary": "Polri menggelar apel pasukan Operasi Lilin 2026 di Lapangan Monas, Jakarta melibatkan 145.841 personel gabungan untuk mengamankan perayaan Natal dan Tahun Baru.",
+      "url": "https://www.cnnindonesia.com/nasional/20261222131224-22-1441782/foto-apel-pasukan-operasi-lilin-2026-amankan-natal-dan-tahun-baru",
       "source": "CNN Indonesia",
-      "published": "2026-12-22T06:33:31+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/22/thumbnail-video-1797919946550_169.jpeg?w=360&q=90"
+      "published": "2026-12-22T06:48:27+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/22/apel-pengamanan-nataru-di-monas-1797919007905_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Maling Motor Kecebur Sumur di Jaktim: Dievakuasi Damkar, Ditangkap Polisi",
-      "summary": "Seorang pria berinisial ARR (34) tercebur sumur warga di Jaktim saat kabur setelah aksi mencuri motor dipergoki korban.",
-      "url": "https://news.detik.com/berita/d-8808946/maling-motor-kecebur-sumur-di-jaktim-dievakuasi-damkar-ditangkap-polisi",
+      "title": "Kapolda Jatim Ungkap 15.481 Personel Gabungan Dikerahkan Amankan Libur Nataru",
+      "summary": "Kapolda Jatim Irjen Dekananto Eko Purwono memimpin apel Operasi Lilin Semeru 2026.",
+      "url": "https://news.detik.com/berita/d-8808990/kapolda-jatim-ungkap-15-481-personel-gabungan-dikerahkan-amankan-libur-nataru",
       "source": "Detik",
-      "published": "2026-12-22T06:28:04+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/22/seorang-pria-berinisial-arr-34-tercebur-sumur-warga-di-jaktim-saat-kabur-setelah-aksi-mencuri-motor-dipergoki-korban-dok-damka-1797920804528_169.png?w=360&q=90"
+      "published": "2026-12-22T06:42:43+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/22/kapolda-jatim-irjen-dekananto-eko-purwono-1797917260724_169.jpeg?w=360&q=90"
     },
     {
       "title": "BPOM temukan 10 produk kedaluwarsa di ritel modern Bali jelang Nataru",
@@ -23,7 +23,7 @@
       "url": "https://www.antaranews.com/berita/5932406/bpom-temukan-10-produk-kedaluwarsa-di-ritel-modern-bali-jelang-nataru",
       "source": "ANTARA",
       "published": "2026-12-22T06:15:27+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/22/IMG_7576.jpeg"
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/22/IMG_7576_1.jpeg"
     }
   ],
   "international": [
@@ -32,7 +32,7 @@
       "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-22T06:38:41+00:00",
+      "published": "2026-12-22T06:54:51+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg"
     },
     {
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797919163.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
