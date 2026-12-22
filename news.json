@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T19:30:42.178734+00:00",
+  "updated_at": "2026-12-22T19:45:38.275615+00:00",
   "national": [
     {
       "title": "Libur Nataru, Menhut Perketat Pengawasan di 57 TN dan 145 TWA",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
+      "title": "Israeli student says he’d rather be a Nazi than an Arab in school debate",
+      "summary": "A video from an Israeli classroom is going viral after students denied Palestinians’ humanity and rights.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-student-says-hed-rather-be-a-nazi-than-an-arab-in-school-debate?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-22T19:30:41+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/SV-ISRAELI-STUDENTS-DEBATE-PALE-1797967826.jpg?resize=1200%2C675"
+    },
+    {
+      "title": "Bad Santa: ex-chief of SantaCon charity bar crawl pleads guilty to tax charge",
+      "summary": "Stefan Pildes, 51, who helmed New York City festive event had been accused of $.14m fraud but admits lesser charge A man accused of defrauding SantaCon , the annual festive bacchanalia that descends on US cities ahead of the holidays, pleaded guilty on Tuesday to filing a false tax return. Stefan Pildes, 51, entered a plea in Manhattan federal court as part of a deal with prosecutors that downgraded the charges against him, days before Christmas, from wire fraud. The Associated Press contributed reporting Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/santacon-stefan-pildes-tax-guilty-plea",
+      "source": "The Guardian",
+      "published": "2026-12-22T19:28:31+00:00",
+      "image": "https://i.guim.co.uk/img/media/ee9d16e62ce2b52e98633b38e248d3bace77cf55/0_0_2704_2164/master/2704.jpg?width=140&quality=85&auto=format&fit=max&s=233a2b0eae7be7d8bea52f0548e997b0"
+    },
+    {
       "title": "Trump confirms deal to sell historic building near White House to his library foundation",
       "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
       "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-22T18:59:35+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3cc5/live/256f4ca0-fe3c-11f1-956f-bf3173795f07.jpg"
-    },
-    {
-      "title": "Sixth man jailed for sexual abuse of British woman in Pelicot-like case",
-      "summary": "Prime Minister Andy Burnham says he will work with the victim, Joanne Young, to strengthen the UK's consent laws.",
-      "url": "https://www.aljazeera.com/news/2026/12/22/sixth-man-jailed-for-sexual-abuse-of-british-woman-in-pelicot-like-case?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-22T18:47:59+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2ab64f50ba-1797961295.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Millions of people in the US under risk of severe weather amid Christmas travel",
-      "summary": "Inclement weather expected to continue moving east from Seattle, bringing snow, thunderstorms and flash flooding Hundreds of thousands of people in and around Seattle remained without power on Tuesday, a day after heavy rain and snow brought that city to a standstill . Meanwhile, as Americans prepared to travel ahead of Christmas, that inclement weather was expected to continue moving east, bringing snow, thunderstorms and flash flooding to parts of the US. The Associated Press contributed reporting Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/22/christmas-travel-weather-storms",
-      "source": "The Guardian",
-      "published": "2026-12-22T18:43:32+00:00",
-      "image": "https://i.guim.co.uk/img/media/b802aa560d5c9b278aa1422f5ed7151efb821fdd/440_0_4390_3513/master/4390.jpg?width=140&quality=85&auto=format&fit=max&s=58b0255b7e573f70f9f30160c14761c1"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
