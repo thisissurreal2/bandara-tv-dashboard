@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T18:15:37.413282+00:00",
+  "updated_at": "2026-12-22T18:30:41.232378+00:00",
   "national": [
     {
       "title": "Komisi I DPR: Indonesia Harus Segera Punya UU Kecerdasan Buatan",
@@ -36,12 +36,12 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31c1/live/54116960-fdf8-11f1-aeca-836e7cd560a6.jpg"
     },
     {
-      "title": "Trump says Red Cross headquarters will be acquired by his foundation and become part of White House – live",
-      "summary": "Trump claims expansion would be ‘seamless’ but that ‘a lot of work’ would have to be done on the Red Cross building Sign up for the Breaking News US email Another incoming committee chair, Jamie Raskin , has written to Donald Trump requesting information from the White House on whether the G20 summit , which Trump hosted at his Doral resort in Florida, violated the emoluments clause of the US Constitution, Punchbowl News reports . “This month, you decided to host the Group of 20 (G20) summit at your resort, the Trump National Doral Miami (Doral), in order to pocket payments from federal agencies, foreign governments, and perhaps even state and local authorities ,” Raskin, who will chair the House judiciary panel, wrote to the president. “Each of these payments represents a clear and blatant violation of either the Foreign or Domestic Emoluments Clause of the U.S. Constitution. Taxpayers will be footing these outrageous bills to benefit your pocketbook. This boondoggle will also cost taxpayers $14 million in local security expenses . You hosted 34 foreign delegations at your golf resort—including foreign heads of states with up to 100 staff members each—all paying for lodging, purchasing food, beverages, and other services. You have made no effort to obtain the constitutionally required congressional consent for these payments from foreign governments to yourself. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+      "title": "Hotlines ‘inundated’ by calls after Joanne Young and other cases, says head of Rape Crisis England",
+      "summary": "Ciara Bergman says scale of drug rape is underestimated following jailing of Philip Young Rape support lines have been “inundated” with calls following the Joanne Young drug rape trial and other high-profile abuse cases, the chief executive of Rape Crisis England has said. Speaking as a sixth man was jailed on Tuesday for abusing Young while she was drugged and unconscious, the chief executive of Rape Crisis England and Wales, Ciara Bergman, said it was “inevitable” that there would be many more cases of drug rape than were known about. Continue reading...",
+      "url": "https://www.theguardian.com/society/2026/dec/22/support-lines-inundated-sexual-abuse-cases",
       "source": "The Guardian",
-      "published": "2026-12-22T17:57:57+00:00",
-      "image": "https://i.guim.co.uk/img/media/4e139eb9effa37b0385a5af84e3819c9b8cd0286/533_0_4610_3689/master/4610.jpg?width=140&quality=85&auto=format&fit=max&s=cd6ca1e0e98be4d2f6e6147c5bb9e5d0"
+      "published": "2026-12-22T18:03:23+00:00",
+      "image": "https://i.guim.co.uk/img/media/d5acf3f932dddc4a5e4547dead9502bab963c6c3/569_35_3652_2922/master/3652.jpg?width=140&quality=85&auto=format&fit=max&s=0f45a1f6965f7fa2a54aaabc67f54c98"
     },
     {
       "title": "‘I’m a Nazi’: Israeli students call Palestinian prisoners ‘animals’",
@@ -53,7 +53,7 @@
     }
   ],
   "feed_warnings": [
-    "Detik: URLError",
+    "Detik: TimeoutError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
