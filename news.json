@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-22T02:15:31.790281+00:00",
+  "updated_at": "2026-12-22T02:30:46.749283+00:00",
   "national": [
     {
-      "title": "Bupati Serang Pastikan Penanganan Maksimal Puting Beliung Pontang",
-      "summary": "Bupati Serang Ratu Rachmatuzakiyah menyalurkan bantuan saat meninjau tiga desa terdampak bencana angin puting beliung di Kecamatan Pontang.",
-      "url": "https://www.cnnindonesia.com/nasional/20261222085503-20-1441676/bupati-serang-pastikan-penanganan-maksimal-puting-beliung-pontang",
+      "title": "Kapolri-Panglima TNI Gelar Apel Pengamanan Nataru di Monas",
+      "summary": "Kapolri Jenderal Suyudi Ario Seto hadir dan memberikan instruksi langsung kepada pasukannya dalam apel gelar pasukan untuk pengamanan Natal dan Tahun Baru.",
+      "url": "https://www.cnnindonesia.com/nasional/20261222092240-20-1441682/kapolri-panglima-tni-gelar-apel-pengamanan-nataru-di-monas",
       "source": "CNN Indonesia",
-      "published": "2026-12-22T02:13:18+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/22/bupati-serang-ratu-rachmatuzakiyah-meninjau-tiga-desa-terdampak-bencana-angin-puting-beliung-di-kecamatan-pontang-pada-minggu--1797904460655_169.jpeg?w=360&q=90"
+      "published": "2026-12-22T02:28:00+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2020/11/20/apel-siaga-kesiapan-pilkada-serentak-2020-8_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Kompolnas Pelototi Kasus Tewasnya Bos Showroom, Jamin Polri Transparan",
-      "summary": "Kompolnas memastikan penyidikan kasus tewasnya bos showroom Steven Stefanus transparan. Kompolnas akan memelototi setiap proses penyelidikan yang berjalan.",
-      "url": "https://news.detik.com/berita/d-8808485/kompolnas-pelototi-kasus-tewasnya-bos-showroom-jamin-polri-transparan",
+      "title": "Andre Rosiade Salurkan Bantuan Rp 50 Juta untuk Musala di Sijunjung",
+      "summary": "Andre Rosiade menyerahkan bantuan Rp 50 juta untuk Musala Nurul Yaqin di Sijunjung. Dia juga membagikan sembako dan mendengarkan aspirasi warga.",
+      "url": "https://news.detik.com/berita/d-8808530/andre-rosiade-salurkan-bantuan-rp-50-juta-untuk-musala-di-sijunjung",
       "source": "Detik",
-      "published": "2026-12-22T01:33:49+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/30/komisioner-kompolnas-mohammad-choirul-anam-devidetikcom-1796010842908_169.jpeg?w=360&q=90"
+      "published": "2026-12-22T02:24:49+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/22/andre-rosiade-salurkan-bantuan-rp-50-juta-untuk-musala-di-sijunjung-1797906232917_169.jpeg?w=360&q=90"
     },
     {
       "title": "Pemerintah beri \"window time\" angkutan barang hari tertentu di Nataru",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Jailed Azerbaijani journalist dies in custody; prosecutors launch probe",
-      "summary": "Justice ministry lists acute cardiovascular failure as preliminary cause of death.",
-      "url": "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe?traffic_source=rss",
+      "title": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
+      "summary": "South Kivu authorities dispute the reported capture as renewed fighting sends civilians fleeing towards Burundi.",
+      "url": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-22T02:00:14+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26355695228675-1797897358.jpg?resize=1920%2C1440"
+      "published": "2026-12-22T02:17:27+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Displaced-people-coming-back-home-in-Sange-last-year-1797853371.jpg?resize=1920%2C1440"
     },
     {
       "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
