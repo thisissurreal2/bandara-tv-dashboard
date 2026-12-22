@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-22T06:30:41.198199+00:00",
+  "updated_at": "2026-12-22T06:45:34.358653+00:00",
   "national": [
+    {
+      "title": "Detik-detik Speedboat Tabrak Banana Boat di Bengkulu, Satu Tewas",
+      "summary": "Wisata berujung maut terjadi setelah sebuah speedboat menabrak banana boat di kawasan wisata MD Land, Bengkulu pada Senin (21/12).",
+      "url": "https://www.cnnindonesia.com/nasional/20261222130947-24-1441779/detik-detik-speedboat-tabrak-banana-boat-di-bengkulu-satu-tewas",
+      "source": "CNN Indonesia",
+      "published": "2026-12-22T06:33:31+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/22/thumbnail-video-1797919946550_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Maling Motor Kecebur Sumur di Jaktim: Dievakuasi Damkar, Ditangkap Polisi",
       "summary": "Seorang pria berinisial ARR (34) tercebur sumur warga di Jaktim saat kabur setelah aksi mencuri motor dipergoki korban.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-22T06:28:04+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/22/seorang-pria-berinisial-arr-34-tercebur-sumur-warga-di-jaktim-saat-kabur-setelah-aksi-mencuri-motor-dipergoki-korban-dok-damka-1797920804528_169.png?w=360&q=90"
-    },
-    {
-      "title": "Bupati Serang Yakin SD Al-Madinah Lahirkan Anak Berkarakter-Berakhlak",
-      "summary": "Bupati Serang Ratu Zakiyah meresmikan gedung baru SD Al-Madinah, menekankan pentingnya pendidikan karakter dan inklusi untuk generasi masa depan berdaya saing.",
-      "url": "https://www.cnnindonesia.com/nasional/20261222132126-20-1441790/bupati-serang-yakin-sd-al-madinah-lahirkan-anak-berkarakter-berakhlak",
-      "source": "CNN Indonesia",
-      "published": "2026-12-22T06:26:12+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/22/bupati-serang-ratu-rachmatuzakiyah-saat-meresmikan-gedung-resource-dan-pendopo-kahyangan-sd-al-madinah-di-serang-sabtu-1912202-1797920474430_169.jpeg?w=360&q=90"
     },
     {
       "title": "BPOM temukan 10 produk kedaluwarsa di ritel modern Bali jelang Nataru",
@@ -27,6 +27,14 @@
     }
   ],
   "international": [
+    {
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-22T06:38:41+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg"
+    },
     {
       "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
       "summary": "Victorian premier says her government will work through to Christmas Eve to get its legislation through, but opponents claim it allows no time for scrutiny Get our breaking news email , free app or daily news podcast As Victoria’s 61st parliament opened, the state’s new premier, Jess Wilson, vowed once again to “get straight to work”. “Victorians are trusting us to get straight to work. They voted for safer communities and to tackle crime and reduce costs this side of Christmas,” she told her party room on Monday. Continue reading...",
@@ -42,15 +50,11 @@
       "source": "Al Jazeera",
       "published": "2026-12-22T06:01:05+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797919163.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
-      "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-22T03:36:05+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3275/live/c4a998f0-fdd0-11f1-83aa-1be806eb3ef7.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
