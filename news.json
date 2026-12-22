@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-22T12:30:59.627719+00:00",
+  "updated_at": "2026-12-22T12:45:32.796414+00:00",
   "national": [
     {
-      "title": "Wali Kota Makassar Raih Penghargaan KPK atas Komitmen Antikorupsi",
-      "summary": "Wali Kota Makassar, Munafri Arifuddin, terima penghargaan dari KPK atas komitmen pencegahan korupsi Pemkot Makassar, dorong tata kelola yang bersih.",
-      "url": "https://www.cnnindonesia.com/nasional/20261222184951-25-1441991/wali-kota-makassar-raih-penghargaan-kpk-atas-komitmen-antikorupsi",
+      "title": "Mendagri Tito Teken SKB 14 Aksi Cegah Korupsi, Soroti Akar Masalah",
+      "summary": "Mendagri Tito Karnavian menekankan pentingnya pencegahan korupsi melalui perbaikan akar masalah. 14 aksi pencegahan korupsi ditetapkan untuk 2027-2028.",
+      "url": "https://www.cnnindonesia.com/nasional/20261222194002-25-1442006/mendagri-tito-teken-skb-14-aksi-cegah-korupsi-soroti-akar-masalah",
       "source": "CNN Indonesia",
-      "published": "2026-12-22T12:23:53+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/22/pemkot-makassar-1797939738592_169.jpeg?w=360&q=90"
+      "published": "2026-12-22T12:41:38+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/22/kemendagri-1797940349579_169.jpeg?w=360&q=90"
     },
     {
       "title": "Prabowo Tak Ada Perasaan Negatif ke Listyo: Kaget Dia Mau Turunin Saya",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Wiltshire police appeal for information to identify a seventh suspect who was recorded abusing Joanne Young – latest updates",
+      "summary": "PM says he’s ‘ready’ to look at bringing in law that prevents notion of third-party consent Before passing his sentence, Mr Justice Saini mentioned the difficulties faced by police and the courts in tracking down the internet history central to a case of this nature. “I commented yesterday on how Mr Young’s offending was driven by the internet and forums within it,” the judge said. I am sure the police and CPS did their best with Grindr to obtain full details of the conversations you had with Mr Young. These are incomplete. But if the problem of internet-arranged abuse of women is to be addressed, those who provide the platforms on which such abuse has been arranged need to have systems which provide full disclosure. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/live/2026/dec/22/joanne-young-philip-young-sentencing-drug-rape-wife-latest-news-updates",
+      "source": "The Guardian",
+      "published": "2026-12-22T12:27:10+00:00",
+      "image": "https://i.guim.co.uk/img/media/d9d34391109c42056ae91f71bde29b93894ac3e9/0_282_1100_880/master/1100.jpg?width=140&quality=85&auto=format&fit=max&s=5457f862a0189c448c15583c8d8be55f"
+    },
+    {
       "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
       "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
       "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
@@ -42,19 +50,11 @@
       "source": "Al Jazeera",
       "published": "2026-12-22T12:15:54+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797941744.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Trump administration ‘places profits over national interests’, says Democrat after House votes to limit AI chip exports – US politics live",
-      "summary": "‘Status quo has failed’, says New York representative Greg Meeks after unanimous passage of Export Controls Modernization Act Outgoing Colorado congresswoman Lauren Boebert resigned Monday, delivering a scripture-referencing final address, saying “I’m not done fighting, and I have absolutely no intention of becoming quiet as it is written in the scripture in Isaiah.” Boebert’s resignation, 13 days ahead of the new Congress being sworn in January, may give her a head start on lucrative private speaking fees and engagements, though she has framed her decision to leave early as principled cost savings for voters. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-      "source": "The Guardian",
-      "published": "2026-12-22T12:10:00+00:00",
-      "image": "https://i.guim.co.uk/img/media/e82db528b1ee4db92eb36775e65953f8678a2d4c/909_0_6444_5155/master/6444.jpg?width=140&quality=85&auto=format&fit=max&s=fde1571fe90da5a110ddb5e5eeee38b0"
     }
   ],
   "feed_warnings": [
-    "ANTARA: URLError",
-    "ANTARA: no fresh stories",
-    "ANTARA: keeping previous story"
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
   ]
 }
