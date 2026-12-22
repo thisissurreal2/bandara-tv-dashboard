@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T22:15:33.788768+00:00",
+  "updated_at": "2026-12-22T22:22:51.552292+00:00",
   "national": [
     {
       "title": "6 Orang Tewas Usai Rusia Serang Kota di Ukraina Selama 3 Jam",
@@ -28,32 +28,32 @@
   ],
   "international": [
     {
-      "title": "Trump set to meet Israel’s new prime minister Gadi Eisenkot at Mar-a-Lago – US politics live",
+      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-22T22:17:03+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg"
+    },
+    {
+      "title": "Trump meets with Israel’s new prime minister Gadi Eisenkot at Mar-a-Lago – US politics live",
       "summary": "Eisenkot has said that Iran will be the main topic in his sit-down with the president, slated for 5pm ET. Sign up for the Breaking News US email Another incoming committee chair, Jamie Raskin , has written to Donald Trump requesting information from the White House on whether the G20 summit , which Trump hosted at his Doral resort in Florida, violated the emoluments clause of the US Constitution, Punchbowl News reports . “This month, you decided to host the Group of 20 (G20) summit at your resort, the Trump National Doral Miami (Doral), in order to pocket payments from federal agencies, foreign governments, and perhaps even state and local authorities ,” Raskin, who will chair the House judiciary panel, wrote to the president. “Each of these payments represents a clear and blatant violation of either the Foreign or Domestic Emoluments Clause of the U.S. Constitution. Taxpayers will be footing these outrageous bills to benefit your pocketbook. This boondoggle will also cost taxpayers $14 million in local security expenses . You hosted 34 foreign delegations at your golf resort—including foreign heads of states with up to 100 staff members each—all paying for lodging, purchasing food, beverages, and other services. You have made no effort to obtain the constitutionally required congressional consent for these payments from foreign governments to yourself. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-22T21:45:39+00:00",
-      "image": "https://i.guim.co.uk/img/media/0aa0bf03ec75ab6c1ec07bfb8b1a9a17717b8534/171_0_1705_1365/master/1705.jpg?width=140&quality=85&auto=format&fit=max&s=a57bf1e7f191c96d921c0da9b96cb3ed"
+      "published": "2026-12-22T22:13:14+00:00",
+      "image": "https://i.guim.co.uk/img/media/a7ccc336ead766dcaee9abe3aa67b484bfd548d6/49_0_5330_4264/master/5330.jpg?width=140&quality=85&auto=format&fit=max&s=1003db6df6227cec89f974fe264a1d7f"
     },
     {
-      "title": "Maradona’s medical team sentenced over football legend’s death",
-      "summary": "A court in Argentina has sentenced three members of Diego Maradona’s medical team to prison over his death in 2020.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss",
+      "title": "More than 70 quarantined in Swiss border city after measles outbreak",
+      "summary": "More than 350 people across Switzerland, France and Germany traced after three cases were identified in Basel last week.",
+      "url": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-22T21:34:26+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797975257.jpg?resize=1660%2C1080&quality=80"
-    },
-    {
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-22T21:32:03+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/712f/live/882bfd80-fe27-11f1-83aa-1be806eb3ef7.jpg"
+      "published": "2026-12-22T22:06:12+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/09/ap_6aa7012f4b52f-1789329711.jpg?resize=1920%2C1440"
     }
   ],
   "feed_warnings": [
-    "Detik: URLError",
+    "Detik: TimeoutError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
