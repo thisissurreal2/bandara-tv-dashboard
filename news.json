@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T18:30:41.232378+00:00",
+  "updated_at": "2026-12-22T18:45:33.483370+00:00",
   "national": [
     {
       "title": "Komisi I DPR: Indonesia Harus Segera Punya UU Kecerdasan Buatan",
@@ -32,16 +32,16 @@
       "summary": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
       "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-22T18:10:32+00:00",
+      "published": "2026-12-22T18:41:08+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31c1/live/54116960-fdf8-11f1-aeca-836e7cd560a6.jpg"
     },
     {
-      "title": "Hotlines ‘inundated’ by calls after Joanne Young and other cases, says head of Rape Crisis England",
-      "summary": "Ciara Bergman says scale of drug rape is underestimated following jailing of Philip Young Rape support lines have been “inundated” with calls following the Joanne Young drug rape trial and other high-profile abuse cases, the chief executive of Rape Crisis England has said. Speaking as a sixth man was jailed on Tuesday for abusing Young while she was drugged and unconscious, the chief executive of Rape Crisis England and Wales, Ciara Bergman, said it was “inevitable” that there would be many more cases of drug rape than were known about. Continue reading...",
-      "url": "https://www.theguardian.com/society/2026/dec/22/support-lines-inundated-sexual-abuse-cases",
+      "title": "Red Cross executives to meet with Trump officials after learning of headquarters’ sale",
+      "summary": "Organization’s DC headquarters could be sold by the government to Trump’s library foundation American Red Cross executives plan to meet White House officials after it emerged that the organization’s Washington DC headquarters could be sold by the US federal government to Donald Trump’s library foundation. The US president claimed the “main purpose” of the deal would be to expand the White House, where he has already demolished the east wing and started constructing a vast ballroom. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
       "source": "The Guardian",
-      "published": "2026-12-22T18:03:23+00:00",
-      "image": "https://i.guim.co.uk/img/media/d5acf3f932dddc4a5e4547dead9502bab963c6c3/569_35_3652_2922/master/3652.jpg?width=140&quality=85&auto=format&fit=max&s=0f45a1f6965f7fa2a54aaabc67f54c98"
+      "published": "2026-12-22T18:28:49+00:00",
+      "image": "https://i.guim.co.uk/img/media/7faaa0c46ed6e39508ddee65bc4160ec04c3da37/535_0_6766_5414/master/6766.jpg?width=140&quality=85&auto=format&fit=max&s=62c3d14acba82d884f7165714aca761b"
     },
     {
       "title": "‘I’m a Nazi’: Israeli students call Palestinian prisoners ‘animals’",
@@ -53,7 +53,7 @@
     }
   ],
   "feed_warnings": [
-    "Detik: TimeoutError",
+    "Detik: URLError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
