@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T15:15:34.484651+00:00",
+  "updated_at": "2026-12-22T15:30:41.942405+00:00",
   "national": [
     {
       "title": "Sidang Kasus Silva Digelar Maraton, Putusan Dijadwalkan 7 Januari 2027",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Burnham says government may tighten law to prevent use of third-party consent as a defence in rape cases – UK politics live",
+      "summary": "PM pays tribute to ‘immense’ bravery of Joanne Young, and says notion that consent can be given on another’s behalf is ‘completely wrong’ Andy Burnham has said that he despises Westminster’s culture of unattributable briefings. He was speaking as he, again, condemned the briefing against Buckingham Palace from unnamed government sources quoted in a story in the Times on Saturday. The sources were critical of the king and his private secretary, Sir Clive Alderton, because of the statement released by Buckingham Palace implicitly challenging Burnham’s plan for Lords reform. I have made it very clear that the briefings are unacceptable. I despise this unattributable Westminster briefing culture. I want no part of it whatsoever, and I don’t want anyone in my government to take part in anything like that. Joanne’s bravery is just immense and I think we all pay tribute to her. But it’s not enough for somebody like me just to say that and not hear what she’s saying, and I do hear what she’s saying. She’s made a call for the consent laws to be strengthened and I’m ready, absolutely, to look at that with her and see if we can get in place a law that prevents the notion of third-party consent, which obviously is completely wrong. [Young] also talked about images circulating on social media and I think the social media companies need to step up here again and take more responsibility. More broadly, she makes the justified call for male allies to step forward and speak out more, and I guess that falls to me more than anybody else in the country. And I’m ready to do it. I said in the 10-year plan last week that in the new year I will personally lead a national drive around culture change. Continue reading...",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/22/energy-support-poorer-households-andy-burnham-labour-kemi-badenoch-conservatives-uk-politics-latest-news",
+      "source": "The Guardian",
+      "published": "2026-12-22T15:14:47+00:00",
+      "image": "https://i.guim.co.uk/img/media/4b6c84f3ee3354c1740c3dd1af174ee7c1d83462/430_0_4167_3333/master/4167.jpg?width=140&quality=85&auto=format&fit=max&s=34c2126f150b15fa7dbc9f3e8d5ced46"
+    },
+    {
       "title": "Major Xbox outage stops some gamers from logging in and playing games",
       "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
       "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-22T15:01:38+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5017/live/78493790-fe02-11f1-8035-77e944f4cbcf.jpg"
-    },
-    {
-      "title": "Burnham says government may tighten law to prevent use of third-party consent as a defence in rape cases – UK politics live",
-      "summary": "PM pays tribute to ‘immense’ bravery of Joanne Young, and says notion that consent can be given on another’s behalf is ‘completely wrong’ Andy Burnham has said that he despises Westminster’s culture of unattributable briefings. He was speaking as he, again, condemned the briefing against Buckingham Palace from unnamed government sources quoted in a story in the Times on Saturday. The sources were critical of the king and his private secretary, Sir Clive Alderton, because of the statement released by Buckingham Palace implicitly challenging Burnham’s plan for Lords reform. I have made it very clear that the briefings are unacceptable. I despise this unattributable Westminster briefing culture. I want no part of it whatsoever, and I don’t want anyone in my government to take part in anything like that. Joanne’s bravery is just immense and I think we all pay tribute to her. But it’s not enough for somebody like me just to say that and not hear what she’s saying, and I do hear what she’s saying. She’s made a call for the consent laws to be strengthened and I’m ready, absolutely, to look at that with her and see if we can get in place a law that prevents the notion of third-party consent, which obviously is completely wrong. [Young] also talked about images circulating on social media and I think the social media companies need to step up here again and take more responsibility. More broadly, she makes the justified call for male allies to step forward and speak out more, and I guess that falls to me more than anybody else in the country. And I’m ready to do it. I said in the 10-year plan last week that in the new year I will personally lead a national drive around culture change. Continue reading...",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/22/energy-support-poorer-households-andy-burnham-labour-kemi-badenoch-conservatives-uk-politics-latest-news",
-      "source": "The Guardian",
-      "published": "2026-12-22T14:58:57+00:00",
-      "image": "https://i.guim.co.uk/img/media/4b6c84f3ee3354c1740c3dd1af174ee7c1d83462/430_0_4167_3333/master/4167.jpg?width=140&quality=85&auto=format&fit=max&s=34c2126f150b15fa7dbc9f3e8d5ced46"
     },
     {
       "title": "Grieving families receive bodies of miners killed in India blast",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797951484.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
