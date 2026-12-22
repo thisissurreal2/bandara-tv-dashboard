@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-22T10:15:38.179937+00:00",
+  "updated_at": "2026-12-22T10:30:41.268980+00:00",
   "national": [
     {
-      "title": "Kantong-kantong Mayat Masih Dievakuasi dari Puing Pabrik Permen",
-      "summary": "Hampir satu bulan berlalu sejak tragedi kebakaran maut sebuah pabrik permen di Banten. Para petugas masih berjibaku mengevakuasi dengan kantong mayat.",
-      "url": "https://www.cnnindonesia.com/nasional/20261222164849-12-1441944/kantong-kantong-mayat-masih-dievakuasi-dari-puing-pabrik-permen",
+      "title": "Satgas PKH Serahkan Rp23,9 Triliun Hasil Penertiban Hutan",
+      "summary": "Satgas PKH menyerahkan Rp23,9 triliun kepada negara dari denda administratif dan penguasaan hutan. Komitmen transparansi dan manfaat nyata bagi negara.",
+      "url": "https://www.cnnindonesia.com/nasional/20261222171751-12-1441956/satgas-pkh-serahkan-rp239-triliun-hasil-penertiban-hutan",
       "source": "CNN Indonesia",
-      "published": "2026-12-22T10:10:06+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/11/25/pemindahan-jenazah-korban-kebakaran-pabrik-permen-1795571308926_169.jpeg?w=360&q=90"
+      "published": "2026-12-22T10:29:18+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/22/prabowo-subianto-penyerahan-uang-hasil-penertiban-kawasan-hutan-oleh-satgas-pkh-1797934124423_169.jpeg?w=360&q=90"
     },
     {
       "title": "Viral Sopir KWK Jaklingko Diduga Mesum, TJ Beri Sanksi Pecat dan Blacklist",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "MPs say poorest households should get up to £250 extra winter fuel bill help to offset ‘grossly unfair’ flaws in government’s scheme – UK politics live",
-      "summary": "Plans for the Household Energy Payment will see almost three quarters of a million homes that need it miss out HMRC has denied covering up a cyber attack in which hackers stole data belonging to 8.5m people, the Press Association reports. PA says: It comes after the Information Commissioner’s Office (ICO) reprimanded the agency over the incident, in which the names and addresses of those who contacted it were taken in 2023. A fix for the system issue had been available for almost six years before the incident occurred. Protecting taxpayers’ information is a top priority. We accept the ICO’s findings and recognise the seriousness of this incident we reported in 2024. Customers do not need to contact us. No customer accounts were accessed, and we’ve found no evidence of financial loss to taxpayers. Continue reading...",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/22/energy-support-poorer-households-andy-burnham-labour-kemi-badenoch-conservatives-uk-politics-latest-news",
+      "title": "Joanne Young returns to court to see last man sentenced – latest updates",
+      "summary": "Burnham says he is committed to driving a national effort ‘to tackle predatory behaviour at its roots’ The sentencing hearing at the court is now underway. Mohammed Hassan is in the dock. We will bring you the latest updates. Joanne Young was hailed as a “hero of our times”, as her former partner was sentenced to life in prison yesterday. My colleague Jamie Grierson, who was following the hearing, has more : Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/live/2026/dec/22/joanne-young-philip-young-sentencing-drug-rape-wife-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-22T09:59:00+00:00",
-      "image": "https://i.guim.co.uk/img/media/f471e262ad1c85d30eb55cd5e40d4da932a24599/164_407_4691_3753/master/4691.jpg?width=140&quality=85&auto=format&fit=max&s=a7ba8aa65eb63fc6ca314a75e8800098"
+      "published": "2026-12-22T10:12:58+00:00",
+      "image": "https://i.guim.co.uk/img/media/3fb373c4031300093a343c73219a4b351d9be7ab/0_0_3822_3057/master/3822.jpg?width=140&quality=85&auto=format&fit=max&s=24b83b63e90c3523ff95c7a7612d648d"
     },
     {
       "title": "Argentina court to announce verdict in trial over Maradona’s 2020 death",
@@ -52,5 +52,12 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/584a/live/4acc3850-fde2-11f1-b2ba-512104b4ad08.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "ANTARA: URLError",
+    "ANTARA: no fresh stories",
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "ANTARA: keeping previous story",
+    "Detik: keeping previous story"
+  ]
 }
