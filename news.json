@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-22T03:00:47.570700+00:00",
+  "updated_at": "2026-12-22T03:15:33.662393+00:00",
   "national": [
     {
-      "title": "Klarifikasi SDN Tajem soal Siswa Meninggal Diduga Korban Bullying",
-      "summary": "Dinas Pendidikan Sleman memanggil Kepala SDN Tajem Sleman terkait dugaan bullying yang dialami siswa kelas I, R sebelum meninggal.",
-      "url": "https://www.cnnindonesia.com/nasional/20261222093137-12-1441687/klarifikasi-sdn-tajem-soal-siswa-meninggal-diduga-korban-bullying",
-      "source": "CNN Indonesia",
-      "published": "2026-12-22T02:53:11+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/21/dugaan-kasus-perundungan-terhadap-siswa-kelas-1-sdn-tajem-sleman-1797845729119_169.jpeg?w=360&q=90"
+      "title": "Apel Operasi Lilin 2026, Kapolri Minta Gereja Disterilisasi dan Waspada Teror",
+      "summary": "Polri gelar apel operasi 'Lilin' 2026 di Monas, Jakarta. Kapolri Suyudi menekankan pengamanan Nataru, termasuk ibadah Natal dan pengaturan lalu lintas.",
+      "url": "https://news.detik.com/berita/d-8808587/apel-operasi-lilin-2026-kapolri-minta-gereja-disterilisasi-dan-waspada-teror",
+      "source": "Detik",
+      "published": "2026-12-22T03:13:17+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/22/kapolri-jenderal-suyudi-ario-seto-dan-panglima-tni-jenderal-agus-1797909166546_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Hadapi Era AI, Kiai Imjaz Dorong NU Perkuat SDM dan Teknologi",
-      "summary": "Kiai Imjaz dorong NU percepat transformasi organisasi melalui penguatan SDM dan teknologi. Fokus pada adaptasi dan nilai-nilai keislaman untuk masa depan.",
-      "url": "https://news.detik.com/berita/d-8808552/hadapi-era-ai-kiai-imjaz-dorong-nu-perkuat-sdm-dan-teknologi",
-      "source": "Detik",
-      "published": "2026-12-22T02:46:34+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/22/hadapi-era-ai-kiai-imjaz-dorong-nu-perkuat-sdm-dan-teknologi-1797907545801.png?w=360&q=90"
+      "title": "Aturan Libur Nataru di Bandung, Larangan Petasan hingga Parkir Liar",
+      "summary": "Pemerintah Kota Bandung siapkan pengamanan libur Natal dan Tahun Baru. Larangan petasan dan penanganan parkir liar jadi fokus utama untuk kenyamanan masyarakat.",
+      "url": "https://www.cnnindonesia.com/nasional/20261222095302-20-1441696/aturan-libur-nataru-di-bandung-larangan-petasan-hingga-parkir-liar",
+      "source": "CNN Indonesia",
+      "published": "2026-12-22T03:11:32+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2018/01/01/f028e451-a40c-4314-8978-6d6ef11738d8_169.jpg?w=360&q=90"
     },
     {
       "title": "Hari Ibu, Amran kenang didikan kejujuran dari Sang Ibu",
@@ -23,13 +23,13 @@
       "url": "https://www.antaranews.com/berita/5932085/hari-ibu-amran-kenang-didikan-kejujuran-dari-sang-ibu",
       "source": "ANTARA",
       "published": "2026-12-22T02:24:34+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/22/IMG_5965.jpeg"
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/22/amran-ibu_1.jpg"
     }
   ],
   "international": [
     {
       "title": "Sydney Swans players foreshadow defamation action against sexual assault accusers and their lawyers",
-      "summary": "Isaac Heeney and Chad Warner engage leading defamation lawyer Sue Chrysanthou over the matter Get our breaking news email , free app or daily news podcast Sydney Swans players Isaac Heeney and Chad Warner have foreshadowed defamation action against two women who accused them of sexual assault and their lawyers in the latest chapter of the Pullman hotel scandal. The AFL club confirmed on Monday that Heeney and Warner had issued concern notices following an alleged sexual assault of adult entertainers at the East Melbourne hotel on 17 August. Continue reading...",
+      "summary": "Isaac Heeney and Chad Warner engage leading defamation lawyer Sue Chrysanthou over the matter Get our breaking news email , free app or daily news podcast Sydney Swans players Isaac Heeney and Chad Warner have foreshadowed defamation action against two women who accused them of sexual assault and their lawyers in the latest chapter of the Pullman hotel scandal. The AFL club confirmed on Monday that Heeney and Warner had issued concern notices after an alleged sexual assault of adult entertainers at the East Melbourne hotel on 17 August. Continue reading...",
       "url": "https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb",
       "source": "The Guardian",
       "published": "2026-12-22T02:35:45+00:00",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
