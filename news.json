@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-22T12:00:45.501152+00:00",
+  "updated_at": "2026-12-22T12:15:35.426068+00:00",
   "national": [
+    {
+      "title": "Eks Kapolres Malang AKBP Rulian Didemosi 7 Tahun Buntut Lalai Bertugas",
+      "summary": "Mantan Kapolres Malang, AKBP Rulian Syauri, dijatuhi sanksi demosi selama tujuh tahun akibat pelanggaran hukum dan tidak optimal dalam menjalankan tugas.",
+      "url": "https://www.cnnindonesia.com/nasional/20261222184709-12-1441992/eks-kapolres-malang-akbp-rulian-didemosi-7-tahun-buntut-lalai-bertugas",
+      "source": "CNN Indonesia",
+      "published": "2026-12-22T12:13:36+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/22/sidang-kkep-dm-dan-r-1797940041354_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Neng Eem Sebut Indonesia Emas Sulit Terwujud jika Perempuan Masih Tertinggal",
       "summary": "Ketua Fraksi PKB MPR RI, Neng Eem, menekankan pentingnya pemberdayaan perempuan untuk mencapai Indonesia Emas 2045.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-22T11:54:15+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/22/neng-eem-1797940426695_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Irjen Dedy Murti Resmi Dipecat Terkait Kasus Makar",
-      "summary": "Komisi Kode Etik Profesi Polri memecat eks staf Listyo Sigit Prabowo, Irjen Dedy Murti, terkait kasus makar.",
-      "url": "https://www.cnnindonesia.com/nasional/20261222182343-12-1441985/irjen-dedy-murti-resmi-dipecat-terkait-kasus-makar",
-      "source": "CNN Indonesia",
-      "published": "2026-12-22T11:47:13+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/16/irjen-pol-dedy-murti-haryadi-1797407477393_169.png?w=360&q=90"
     },
     {
       "title": "Satgas PKH serahkan uang Rp23,97 triliun hasil penertiban ke negara",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Gold poised for worst year since 2013 and first annual fall in four years",
+      "summary": "Often regarded as safe haven against inflation and political turmoil, the metal is down 16% since 1 January Gold is poised to suffer its worst year since 2013 after a bruising 12 months for the precious metal. Often billed as a safe haven against inflation and political turmoil, gold is instead down by almost 17% since 1 January, in a year dominated by conflict in the Middle East and geopolitical instability. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
+      "source": "The Guardian",
+      "published": "2026-12-22T12:00:04+00:00",
+      "image": "https://i.guim.co.uk/img/media/f259cd0f244591ff4f49fb2bca067eb047878b8c/818_20_3481_2787/master/3481.jpg?width=140&quality=85&auto=format&fit=max&s=1694bff667b0ae279a65a77274df7bda"
+    },
+    {
       "title": "China decries US disruption of its Latin America ties after visas revoked",
       "summary": "US imposed visa restrictions on nine individuals across Latin America, alleging ties to Chinese influence campaigns.",
       "url": "https://www.aljazeera.com/news/2026/12/22/china-decries-us-disruption-of-its-latin-america-ties-after-visas-revoked?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-22T11:45:55+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26349831766153-1797939554.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Mohammed Hassan jailed for eight years after sexually assaulting Joanne Young – latest updates",
-      "summary": "The judge says he considers this an ‘exceptional case which requires a sentence above the top of the sentencing range’ Before passing his sentence, Mr Justice Saini mentioned the difficulties faced by police and the courts in tracking down the internet history central to a case of this nature. “I commented yesterday on how Mr Young’s offending was driven by the internet and forums within it,” the judge said. I am sure the police and CPS did their best with Grindr to obtain full details of the conversations you had with Mr Young. These are incomplete. But if the problem of internet-arranged abuse of women is to be addressed, those who provide the platforms on which such abuse has been arranged need to have systems which provide full disclosure. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/live/2026/dec/22/joanne-young-philip-young-sentencing-drug-rape-wife-latest-news-updates",
-      "source": "The Guardian",
-      "published": "2026-12-22T11:43:16+00:00",
-      "image": "https://i.guim.co.uk/img/media/d9d34391109c42056ae91f71bde29b93894ac3e9/0_282_1100_880/master/1100.jpg?width=140&quality=85&auto=format&fit=max&s=5457f862a0189c448c15583c8d8be55f"
     },
     {
       "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
