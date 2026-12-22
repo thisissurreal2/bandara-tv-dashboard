@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-22T03:15:33.662393+00:00",
+  "updated_at": "2026-12-22T03:30:40.659881+00:00",
   "national": [
+    {
+      "title": "4 Tersangka Kasus Silva Malang Dihadirkan Langsung ke Sidang Perdana",
+      "summary": "Persidangan perdana empat tersangka pembunuhan Silva di PN Surabaya dimulai. Pengawalan ketat dilakukan, keluarga korban hadir menunggu di ruang sidang.",
+      "url": "https://www.cnnindonesia.com/nasional/20261222101010-12-1441703/4-tersangka-kasus-silva-malang-dihadirkan-langsung-ke-sidang-perdana",
+      "source": "CNN Indonesia",
+      "published": "2026-12-22T03:29:08+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/18/sidang-perdana-4-terdakwa-pembunuh-silva-digelar-22-desember-2026-di-surabaya-1797582453235_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Apel Operasi Lilin 2026, Kapolri Minta Gereja Disterilisasi dan Waspada Teror",
       "summary": "Polri gelar apel operasi 'Lilin' 2026 di Monas, Jakarta. Kapolri Suyudi menekankan pengamanan Nataru, termasuk ibadah Natal dan pengaturan lalu lintas.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-22T03:13:17+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/22/kapolri-jenderal-suyudi-ario-seto-dan-panglima-tni-jenderal-agus-1797909166546_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Aturan Libur Nataru di Bandung, Larangan Petasan hingga Parkir Liar",
-      "summary": "Pemerintah Kota Bandung siapkan pengamanan libur Natal dan Tahun Baru. Larangan petasan dan penanganan parkir liar jadi fokus utama untuk kenyamanan masyarakat.",
-      "url": "https://www.cnnindonesia.com/nasional/20261222095302-20-1441696/aturan-libur-nataru-di-bandung-larangan-petasan-hingga-parkir-liar",
-      "source": "CNN Indonesia",
-      "published": "2026-12-22T03:11:32+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2018/01/01/f028e451-a40c-4314-8978-6d6ef11738d8_169.jpg?w=360&q=90"
     },
     {
       "title": "Hari Ibu, Amran kenang didikan kejujuran dari Sang Ibu",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
