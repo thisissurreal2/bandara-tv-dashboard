@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-22T01:15:36.483140+00:00",
+  "updated_at": "2026-12-22T01:30:42.238824+00:00",
   "national": [
+    {
+      "title": "21 Anggota Keluarga Silva Bakal Kawal Sidang Perdana di PN Surabaya Hari Ini",
+      "summary": "Rombongan keluarga mendiang Silva Nur Intania Putri (17) akan datang menghadiri sidang perdana di Pengadilan Negeri (PN) Surabaya hari ini.",
+      "url": "https://news.detik.com/berita/d-8808476/21-anggota-keluarga-silva-bakal-kawal-sidang-perdana-di-pn-surabaya-hari-ini",
+      "source": "Detik",
+      "published": "2026-12-22T01:21:26+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/sugiyono-paman-silva-1797850347279_169.jpeg?w=360&q=90"
+    },
     {
       "title": "21 Keluarga dan Hotman Paris Kawal Sidang Silva Malang di PN Surabaya",
       "summary": "Sebanyak 21 anggota kerabat mendiang siswi SMAN Malang, Silva Nur Intania Putri, kawal langsung sidang perdana kasus pembunuhan di PN Surabaya.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-22T01:15:27+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/02/peringatan-tujuh-hari-meninggalnya-silva-nur-intania-putri-korban-perundungan-di-malang-1796170187711_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Menkomdigi Ajak Orang Tua Awasi Anak dalam Penggunaan Perangkat Digital",
-      "summary": "Kementerian Komunikasi memperkuat pengawasan digital selama Nataru 2026-2027. Menteri Meutya Hafid mengajak orang tua aktif melindungi anak dari risiko online.",
-      "url": "https://news.detik.com/berita/d-8808467/menkomdigi-ajak-orang-tua-awasi-anak-dalam-penggunaan-perangkat-digital",
-      "source": "Detik",
-      "published": "2026-12-22T00:53:14+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/22/kementerian-komunikasi-dan-digital-komdigi-1797900488709_169.jpeg?w=360&q=90"
     },
     {
       "title": "Tahun menjaga swasembada",
@@ -28,8 +28,8 @@
   ],
   "international": [
     {
-      "title": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – live",
-      "summary": "House votes 331-0 to support measure that approves AI chip export controls as Nvidia scandal roils Trump administration; unclear if US president will sign it into law House passes export-control bill in emphatic rebuke to Trump Sign up for the Breaking News US email OpenAI and Anthropic are planning to offer companies multi-million-dollar deals to access their unreleased AI models, according to an Axios report. On Monday, OpenAI announced Voyager, a new program which gives a small group of partners access to its newest model, GPT-Ada, which the company has not released to the public or subscribers. Continue reading...",
+      "title": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – as it happened",
+      "summary": "This live blog is now closed. House passes export-control bill in emphatic rebuke to Trump Sign up for the Breaking News US email OpenAI and Anthropic are planning to offer companies multi-million-dollar deals to access their unreleased AI models, according to an Axios report. On Monday, OpenAI announced Voyager, a new program which gives a small group of partners access to its newest model, GPT-Ada, which the company has not released to the public or subscribers. Continue reading...",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
       "source": "The Guardian",
       "published": "2026-12-22T00:59:17+00:00",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e294/live/28ab1560-f857-11f1-8532-635291c868b6.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
