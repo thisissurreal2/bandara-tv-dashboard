@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-22T20:15:34.624177+00:00",
+  "updated_at": "2026-12-22T20:30:39.377275+00:00",
   "national": [
+    {
+      "title": "Bos PT YAT Keberatan dengan Dakwaan Jaksa soal Motor Listrik MBG",
+      "summary": "Komisaris Utama PT YAT, Andri Mulyono, keberatan dengan dakwaan jaksa yang tidak konsisten menyoal pengadaan motor listrik untuk program MBG di BGN.",
+      "url": "https://www.cnnindonesia.com/nasional/20261222233715-12-1442069/bos-pt-yat-keberatan-dengan-dakwaan-jaksa-soal-motor-listrik-mbg",
+      "source": "CNN Indonesia",
+      "published": "2026-12-22T20:15:15+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/06/12/kejagung-tahan-komisaris-vendor-motor-listrik-mbg-1781269951259_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Libur Nataru, Menhut Perketat Pengawasan di 57 TN dan 145 TWA",
       "summary": "Menteri Kehutanan Raja Antoni memimpin persiapan pengelolaan wisata alam untuk Nataru 2026-2027, fokus pada keselamatan dan kenyamanan pengunjung.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-22T19:16:05+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/23/menteri-kehutanan-menhut-raja-antoni-mengumpulkan-seluruh-jajaran-kementerian-kehutanan-1797966868625_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Komisi I DPR: Indonesia Harus Segera Punya UU Kecerdasan Buatan",
-      "summary": "Anggota Komisi I DPR berharap RUU Kecerdasan Buatan bisa segera dibahas dan disahkan. RUU ini hanya masuk Prolegnas jangka menengah sampai 2029.",
-      "url": "https://www.cnnindonesia.com/nasional/20261222215633-32-1442061/komisi-i-dpr-indonesia-harus-segera-punya-uu-kecerdasan-buatan",
-      "source": "CNN Indonesia",
-      "published": "2026-12-22T18:10:34+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/11/14/ilustrasi-ai-1794651561876_169.jpeg?w=360&q=90"
     },
     {
       "title": "Satgas PKH serahkan uang Rp23,97 triliun hasil penertiban ke negara",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Rape support hotlines ‘inundated’ with calls after Joanne Young case",
-      "summary": "Comments by Rape Crisis England & Wales chief come as police renew appeal for information about seventh suspect in case Rape support lines have been inundated with calls following the Joanne Young drug rape trial and other high-profile abuse cases, the chief executive of Rape Crisis England & Wales has said. Speaking as police renewed an appeal for information about a seventh, unknown suspect accused of abusing Young while she was drugged and unconscious, Ciara Bergman said it was “inevitable” that there would be many more cases of drug rape than were known about. Continue reading...",
-      "url": "https://www.theguardian.com/society/2026/dec/22/support-lines-inundated-sexual-abuse-cases",
+      "title": "Trump confirms cut-price deal to sell American Red Cross HQ for his library",
+      "summary": "Humanitarian body seeks meeting over agreement for government to sell site to post-presidential foundation Donald Trump has confirmed his administration had agreed to sell the American Red Cross headquarters in Washington DC to the foundation he set up to build a post-presidential library. The US president claimed the “main purpose” of the $25m deal – at a fraction of the site’s address value – would be to expand the White House, where he has already demolished the east wing and started constructing a vast ballroom. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
       "source": "The Guardian",
-      "published": "2026-12-22T19:52:54+00:00",
-      "image": "https://i.guim.co.uk/img/media/d5acf3f932dddc4a5e4547dead9502bab963c6c3/569_35_3652_2922/master/3652.jpg?width=140&quality=85&auto=format&fit=max&s=0f45a1f6965f7fa2a54aaabc67f54c98"
+      "published": "2026-12-22T20:09:51+00:00",
+      "image": "https://i.guim.co.uk/img/media/7faaa0c46ed6e39508ddee65bc4160ec04c3da37/535_0_6766_5414/master/6766.jpg?width=140&quality=85&auto=format&fit=max&s=62c3d14acba82d884f7165714aca761b"
+    },
+    {
+      "title": "Live: Israel’s Eisenkot to meet Trump, marking first foreign trip as PM",
+      "summary": "Eisenkot will meet Trump at his Florida home, bypassing the White House and Washington in first visit to the US.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-22T20:01:27+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Design-ohne-Titel-1797966467.png?resize=1920%2C1365"
     },
     {
       "title": "Trump confirms deal to sell historic building near White House to his library foundation",
@@ -41,15 +49,7 @@
       "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-22T19:51:49+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3cc5/live/256f4ca0-fe3c-11f1-956f-bf3173795f07.jpg"
-    },
-    {
-      "title": "Can the war in Sudan widen into a regional conflict?",
-      "summary": "Fighting spreads across the country causing more deaths and displacement.",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/22/can-the-war-in-sudan-widen-into-a-regional-conflict?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-22T19:40:30+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2ac97d1b68-1797966205.jpg?resize=1920%2C1440"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1efe/live/892d88d0-fe44-11f1-a1c3-f32b9e31c188.jpg"
     }
   ],
   "feed_warnings": [
