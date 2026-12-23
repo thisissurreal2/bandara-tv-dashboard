@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-23T20:31:00.405178+00:00",
+  "updated_at": "2026-12-23T20:45:34.473666+00:00",
   "national": [
+    {
+      "title": "996 Personel TNI-Polri Disiagakan Amankan Nataru di Papua Barat Daya",
+      "summary": "Ratusan personel Polri dan TNI disiagakan untuk mengamankan perayaan Natal dan Tahun Baru di Papua Barat Daya.",
+      "url": "https://www.cnnindonesia.com/nasional/20261223225336-20-1442507/996-personel-tni-polri-disiagakan-amankan-nataru-di-papua-barat-daya",
+      "source": "CNN Indonesia",
+      "published": "2026-12-23T20:30:36+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/05/pengamanan-sidang-tudingan-ijasah-palsu-jokowi-1793849126183_169.jpeg?w=360&q=90"
+    },
     {
       "title": "5 Orang Tewas Akibat Serangan Israel di Gaza",
       "summary": "Serangan Israel di Gaza menewaskan lima orang. Kementerian Kesehatan mengutuk serangan terhadap tenaga medis.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-23T19:50:12+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/22/serangan-israel-di-gaza-tewaskan-tujuh-orang-setelah-eisenkot-bertemu-dengan-board-of-peace-untuk-bahas-penghentian-perang-1797936706240_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Bakom Bantah Narasi Jadikan Kementerian sebagai Buzzer Pemerintah",
-      "summary": "Bakom membantah narasi yang menyebut kementerian dijadikan buzzer pemerintah. Deputi Bidang Kemitraan dan Hubungan Media menegaskan hal itu menjadi tugas Bakom.",
-      "url": "https://www.cnnindonesia.com/nasional/20261223221208-20-1442503/bakom-bantah-narasi-jadikan-kementerian-sebagai-buzzer-pemerintah",
-      "source": "CNN Indonesia",
-      "published": "2026-12-23T19:30:09+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2019/08/25/d00a8e6f-d611-46cf-b731-00652913d802_169.jpeg?w=360&q=90"
     },
     {
       "title": "Mensos targetkan program rekening gratis mulai pada triwulan II 2027",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
