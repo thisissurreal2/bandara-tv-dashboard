@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T02:30:59.774777+00:00",
+  "updated_at": "2026-12-23T02:45:35.700841+00:00",
   "national": [
     {
       "title": "Kemenbud Dorong Kerja Sama Pelestarian Wayang dengan Yale University",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
