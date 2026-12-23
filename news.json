@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-23T16:43:33.293987+00:00",
+  "updated_at": "2026-12-23T16:45:55.861659+00:00",
   "national": [
     {
-      "title": "Kompolnas Pastikan Pengusutan Kasus Steven di Polda Metro Tak Ada Intervensi",
-      "summary": "Kompolnas ikut mengawal kasus kematian Steven Stefanus di rumah Enji. Kompolnas memastikan pengusutan perkara di Polda Metro Jaya berjalan transparan.",
-      "url": "https://news.detik.com/berita/d-8811597/kompolnas-pastikan-pengusutan-kasus-steven-di-polda-metro-tak-ada-intervensi",
+      "title": "996 Personel Gabungan Amankan Nataru di Papua Barat Daya",
+      "summary": "Sebanyak 996 personel gabungan dikerahkan untuk amankan Natal 2026 dan Tahun Baru 2027 di Papua Barat Daya.",
+      "url": "https://news.detik.com/berita/d-8811599/996-personel-gabungan-amankan-nataru-di-papua-barat-daya",
       "source": "Detik",
-      "published": "2026-12-23T16:23:27+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/rumah-enji-1797806413908_169.jpeg?w=360&q=90"
+      "published": "2026-12-23T16:38:42+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/23/kapolda-papua-barat-daya-brigjen-hengki-haryadi-1798043862031_169.jpeg?w=360&q=90"
     },
     {
       "title": "Polisi Tegaskan Steven Akhiri Hidup dengan Tembakkan Pistol ke Pelipis",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "People in Lebanon adapt to protests and road closures",
+      "summary": "People in Lebanon are affected by road closures as pro-Hezbollah protests enter their fourth week.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-23T16:38:11+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798043814.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
       "title": "Is Burnham ‘wasting political capital’ on Lords reform? Has the Farage bubble burst? Andrew Sparrow answers your questions – UK politics live",
       "summary": "Guardian readers have their chance to ask about Westminster Chris Philp , the shadow home secretary, has been tweeting this morning about migrants. He has not said anything about the government’s plans to reorganise police forces in England and Wales (see 9.22am ). But Neil O’Brien , the shadow minister for policy renewal and development, has commented. He posted this on social media . We’ve set out plans to fund 10,000 more police and 50,000 more prison places. Burnham offers only more distracting chaos - this will be just like Labour’s botched reorganisation of the NHS “We will replace the mismatched set of confused and overlapping services of the present and make sure health, policing, fire, resilience, housing and transport services map on to consistent boundaries” So said Andy Burnham in his Ten Year Plan less than a week ago. Burnham’s government is destroying policing across England and Wales. His abolition of local police forces will destroy local community policing and remove police officers from the towns and communities they serve. Under Labour the number of police officers have fallen and his reduction in police forces only reinforces Labour’s soft on crime agenda. We understand that Reform Senedd member Joshua Kim has fired most of his staff and replaced them with ChatGPT. He seemingly plans for the AI to respond to constituents’ concerns and manage his research for Senedd debates and committees. Continue reading...",
       "url": "https://www.theguardian.com/politics/live/2026/dec/23/labour-police-cuts-burnham-reform-uk-northern-ireland-latest-news-update",
       "source": "The Guardian",
       "published": "2026-12-23T16:28:19+00:00",
       "image": "https://i.guim.co.uk/img/media/cc392f89a985a53e380c523185da7b8fd446246a/902_151_4499_3599/master/4499.jpg?width=140&quality=85&auto=format&fit=max&s=e908341e613ce90fe67a03c9e69bdb54"
-    },
-    {
-      "title": "Spain withdraws from Eurovision over Gaza for second consecutive year",
-      "summary": "The country is the third to boycott next year's competition after Ireland and the Netherlands.",
-      "url": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-23T16:12:58+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/05/getty_6a08c7c42c-1778960324.jpg?resize=1920%2C1440"
     },
     {
       "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9895/live/db09fee0-fee4-11f1-9964-5fae67907ab3.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
