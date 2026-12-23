@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T22:45:48.416191+00:00",
+  "updated_at": "2026-12-23T23:00:47.570253+00:00",
   "national": [
     {
       "title": "9 Fakta Steven Bos Showroom Tewas Bunuh Diri di Rumah Enji",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Chile shuts down major copper mine amid environmental contamination crisis",
+      "summary": "Anglo American executives face legal scrutiny over the country's 'greatest environmental tragedy'.",
+      "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-23T22:32:54+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2c29b6d1b3-1798056374.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "Ohio governor calls for sweeping changes to child protection services",
       "summary": "Move follows review of case of family of 16 siblings rescued from apparent extended captivity under squalid conditions Governor Mike DeWine recommended sweeping changes to Ohio’s child protective system on Wednesday after a review found that three counties fielded more than a dozen child welfare complaints about a family of 16 siblings rescued from apparent extended captivity under squalid conditions. The report issued by the department of children and youth was extensively redacted to shield personal information on individual children, but DeWine said it found that state screening, assessment and case management guidelines for suspected child abuse cases were not followed. Continue reading...",
       "url": "https://www.theguardian.com/us-news/2026/dec/23/ohio-governor-child-protection-services-reform",
@@ -42,15 +50,11 @@
       "source": "BBC",
       "published": "2026-12-23T22:16:20+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f175/live/d9634b90-ff17-11f1-aebd-79a7a320d3e1.jpg"
-    },
-    {
-      "title": "Why are Democrats calling out Trump’s $25m Red Cross building deal?",
-      "summary": "The Trump administration agreed to sell the American Red Cross’s historic headquarters to a private foundation.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-23T21:54:24+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798062730.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
