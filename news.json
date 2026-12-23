@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T09:14:33.879928+00:00",
+  "updated_at": "2026-12-23T09:15:41.613551+00:00",
   "national": [
     {
       "title": "829.908 Kendaraan Tinggalkan Jakarta Jelang Libur Natal 2026",
@@ -10,12 +10,12 @@
       "image": "https://akcdn.detik.net.id/visual/2026/03/25/puncak-arus-balik-mudik-di-tol-cikampek-1774407512283_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Koalisi Pecah, Anwar Ibrahim Masih Punya Dukungan Mayoritas Parlemen Malaysia",
-      "summary": "Koalisi pendukung Perdana Menteri Malaysia Anwar Ibrahim pecah. Meski demikian, Anwar menyatakan dirinya masih punya dukungan mayoritas di Parlemen Malaysia.",
-      "url": "https://news.detik.com/internasional/d-8811011/koalisi-pecah-anwar-ibrahim-masih-punya-dukungan-mayoritas-parlemen-malaysia",
+      "title": "Pengusaha Hotel Keluhkan Prediksi 10 Juta Turis: Malah Tak Jadi ke Jogja",
+      "summary": "PHRI DIY menyebut okupansi hotel menjelang libur Natal dan Tahun Baru 2027 belum menunjukkan peningkatan signifikan.",
+      "url": "https://news.detik.com/berita/d-8811023/pengusaha-hotel-keluhkan-prediksi-10-juta-turis-malah-tak-jadi-ke-jogja",
       "source": "Detik",
-      "published": "2026-12-23T09:07:02+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/20/anwar-ibrahim-1797750288363_169.jpeg?w=360&q=90"
+      "published": "2026-12-23T09:11:20+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/20/suasana-kemacetan-di-sekitar-malioboro-jogja-minggu-20122026-pukul-1715-wib-1797764433154_169.jpeg?w=360&q=90"
     },
     {
       "title": "KCIC siagakan 954 petugas pastikan layanan Whoosh lancar selama Nataru",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bba/live/9d419830-fe70-11f1-b712-a9927e494361.jpg"
     }
   ],
-  "feed_warnings": [
-    "ANTARA: URLError",
-    "ANTARA: no fresh stories",
-    "ANTARA: keeping previous story"
-  ]
+  "feed_warnings": []
 }
