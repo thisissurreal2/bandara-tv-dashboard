@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T14:00:46.338974+00:00",
+  "updated_at": "2026-12-23T14:15:35.949017+00:00",
   "national": [
     {
       "title": "Pemkot Depok Lebarkan Jalan Raya Muchtar, Urai Kemacetan Sawangan",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
+      "title": "French students from Jewish schools ‘volunteered at Israeli bases’",
+      "summary": "France has launched an inquiry after reports say Jewish students helped Israeli soldiers on active duty.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/french-students-from-jewish-schools-volunteered-at-israeli-bases?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-23T13:47:47+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20260719__C2KZ74L__v1__HighRes__PalestinianIsraelConflict-1-1798033497.jpg?resize=1920%2C1440"
+    },
+    {
+      "title": "Cole Palmer’s home burgled during Chelsea’s defeat by Aston Villa",
+      "summary": "Surrey police say jewellery and a watch were reported stolen in break-in at property in Cobham on Monday evening The Surrey home of England footballer Cole Palmer was broken into during a Chelsea match, with jewellery and a watch reported stolen. Surrey police said the burglary took place in Cobham at about 8.30pm on Monday. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/23/cole-palmer-home-burgled-chelsea-defeat-aston-villa",
+      "source": "The Guardian",
+      "published": "2026-12-23T13:45:47+00:00",
+      "image": "https://i.guim.co.uk/img/media/769e017f2503d53e6167b38d73c6c739d8fabacb/347_0_2944_2357/master/2944.jpg?width=140&quality=85&auto=format&fit=max&s=e2e5e570f63c88bb698b4908606f7fa0"
+    },
+    {
       "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
       "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
       "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-23T13:37:26+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ad/live/0e0c1990-fed1-11f1-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "title": "US military kills two people in strike on alleged drug boat in Caribbean",
-      "summary": "Latest attack brings number of people killed in boat strikes to at least 259 since Trump administration began targeting ‘narco-terrorists’ in 2025 The US military said it killed two people in a strike Tuesday on a small boat in the Caribbean Sea, continuing the Trump administration’s campaign against alleged drug traffickers in Latin America. The latest attack brings the number of people who have been killed in such boat strikes to at least 259 since the administration began targeting those it calls “narco-terrorists” in September 2025. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
-      "source": "The Guardian",
-      "published": "2026-12-23T13:35:13+00:00",
-      "image": "https://i.guim.co.uk/img/media/9505c3bfe7b51cd08f87bf89dfa53ff03eba4388/444_0_2123_1700/master/2123.jpg?width=140&quality=85&auto=format&fit=max&s=31323120b142784a54191501ae11f828"
-    },
-    {
-      "title": "Hezbollah supporters cripple traffic in Beirut with roadblock protests",
-      "summary": "Beirut is gripped by mounting unrest, with roadblocks, burning tires and escalating political tensions",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-23T13:27:48+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Sequence-99.00_02_23_04.Still001-1798032458.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
