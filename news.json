@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-23T12:15:50.235496+00:00",
+  "updated_at": "2026-12-23T12:30:44.913826+00:00",
   "national": [
+    {
+      "title": "Lelah Hidup Miskin, Tiga Warga Batam Ajukan Suntik Mati Ke Pengadilan",
+      "summary": "Tiga warga Kota Batam mengajukan permohonan euthanasia atau suntik mati ke pengadilan. Perkaranya sedang bergulir.",
+      "url": "https://www.cnnindonesia.com/nasional/20261223191223-12-1442469/lelah-hidup-miskin-tiga-warga-batam-ajukan-suntik-mati-ke-pengadilan",
+      "source": "CNN Indonesia",
+      "published": "2026-12-23T12:26:56+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/23/tiga-warga-ajukan-suntik-mati-ke-pn-batam-1798026928119_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Polda Riau Ungkap 25 Kasus Jelang Nataru, 37 Tersangka Dijerat",
       "summary": "Polda Riau mengungkap 25 kasus yang meresahkan masyarakat jelang Natal dan Tahun Baru tahun 2027. Sebanyak 37 tersangka ditangkap.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-23T12:13:00+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/23/polda-riau-mengungkap-25-kasus-yang-meresahkan-masyarakat-jelang-natal-dan-tahun-baru-tahun-2027-sebanyak-37-tersangka-ditangk-1798027772618_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Pendakian Gunung Argopuro Kembali Dibuka 26 Desember",
-      "summary": "Pendakian Gunung Argopuro kembali dibuka pada 26 Desember mendatang. Kawasan ini sebelumnya ditutup karena kebakaran hutan dan lahan.",
-      "url": "https://www.cnnindonesia.com/nasional/20261223174441-20-1442432/pendakian-gunung-argopuro-kembali-dibuka-26-desember",
-      "source": "CNN Indonesia",
-      "published": "2026-12-23T12:06:34+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2019/08/18/b14538a3-afd1-43da-91e9-490053913360_169.jpeg?w=360&q=90"
     },
     {
       "title": "Mensos targetkan program rekening gratis mulai pada triwulan II 2027",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Outcry as Mexican vampire author charged with inciting real-life murder",
+      "summary": "President questions arrest of Sergio Jesús Rodríguez over allegations one of his books inspired a reader to kill Mexican prosecutors have arrested and charged a horror author after alleging that a vampire novel he published more than a decade ago inspired a young man to murder a woman last year. Authorities in the western state of Jalisco arrested 59-year-old Sergio Jesús Rodríguez last Friday in the city of Guadalajara. On Monday, prosecutors formally charged him with “glorifying or inciting a crime”, known in Mexican law as apología del delito . Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/23/vampire-horror-author-charged-inciting-murder-sergio-jesus-rodriguez-mexico",
+      "source": "The Guardian",
+      "published": "2026-12-23T12:13:29+00:00",
+      "image": "https://i.guim.co.uk/img/media/79c16018cf5b54468d011c9f2c9dd5a043559b6a/1510_0_5301_4245/master/5301.jpg?width=140&quality=85&auto=format&fit=max&s=8442b0684816dd74b8ea14a82a35ae31"
+    },
+    {
       "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
       "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
       "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-23T12:13:13+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b594/live/ced442c0-febc-11f1-b629-6b90790b66f4.jpg"
-    },
-    {
-      "title": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
-      "summary": "Having backed Israel’s former PM in election, Trump talked of him in past tense while hosting ‘other guy’ at Mar-a-Lago Donald Trump’s first meeting as president with an Israeli prime minister other than Benjamin Netanyahu has the potential to define the final two years of his presidency. The great loser from the two hours Gadi Eisenkot spent at Mar-a-Lago on Tuesday was potentially Netanyahu, and the destructive legacy of a foreign policy in search of security that has left wars in Lebanon, Gaza, Syria and beyond. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
-      "source": "The Guardian",
-      "published": "2026-12-23T11:55:29+00:00",
-      "image": "https://i.guim.co.uk/img/media/fed1b8509ba0fb5ccdaf8d5a2391fe3ddaf2fb10/264_179_1046_837/master/1046.jpg?width=140&quality=85&auto=format&fit=max&s=aa25a4843286ece9bf036339409046d7"
     },
     {
       "title": "Why sale of the US Red Cross building to Trump foundation prompted backlash",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2a8b751916-1797950325.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
