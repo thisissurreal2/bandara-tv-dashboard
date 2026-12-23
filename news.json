@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T18:15:34.045525+00:00",
+  "updated_at": "2026-12-23T18:30:42.393656+00:00",
   "national": [
     {
       "title": "Terungkap Asal-usul Pistol Enji Dipakai Steven Bos Showroom Bunuh Diri",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Woman arrested after two alleged bleach attacks on New York subway",
-      "summary": "Davina Baldwin, 24, allegedly threw powder at pregnant reality TV star and another woman in attacks hours apart A 24-year-old woman has been arrested in New York City after allegedly throwing bleach powder in the face of a heavily pregnant reality TV star, and then later attacking another woman at a Harlem subway station. The incident comes amid mounting concerns about violence on New York’s subway system. Last month, Jacky Liang , a Chinese chef, was assaulted by three minors and later died in hospital. That incident set off a public safety and political reckoning over criminal justice, with many New York subway users saying they feel unsafe. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/new-york-subway-bleach-attacks-arrest",
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-23T18:21:04+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "title": "More than 100 MPs earn total of £8m from second jobs and freelance work",
+      "summary": "Campaigners push for curbs on outside income as senior Tories shown to be among big earners More than 100 MPs brought in a total of £8m of earnings from second jobs and freelance work this year, with some of Kemi Badenoch’s senior team making money from lobbying, financial services and AI firms. More than two years after Labour was elected on a manifesto promising to ban MPs from taking paid advisory and consultancy roles, dozens of them are working for multiple different companies alongside their parliamentary duties. Continue reading...",
+      "url": "https://www.theguardian.com/politics/2026/dec/23/mps-second-jobs-freelance-work-earnings-8m",
       "source": "The Guardian",
-      "published": "2026-12-23T17:43:48+00:00",
-      "image": "https://i.guim.co.uk/img/media/e2dfc914d3983ba8045f338b12b39a66e7277cbe/14_0_3412_2731/master/3412.jpg?width=140&quality=85&auto=format&fit=max&s=9cc907910deab9a1b5bda5564077bc70"
+      "published": "2026-12-23T18:00:38+00:00",
+      "image": "https://i.guim.co.uk/img/media/e179a035af1a19722e674235f9f3f4a037652f76/324_0_3228_2582/master/3228.jpg?width=140&quality=85&auto=format&fit=max&s=514ef4f3b9edd3302a159a588f12fa21"
     },
     {
       "title": "Argentina approves tax breaks to attract AI data centre investment",
@@ -42,15 +50,11 @@
       "source": "Al Jazeera",
       "published": "2026-12-23T17:36:55+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2bed57c680-1798040919.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-      "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
-      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-23T16:56:28+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3344/live/25e24000-febb-11f1-b629-6b90790b66f4.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
