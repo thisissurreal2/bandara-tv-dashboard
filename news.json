@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-12-23T01:30:44.114589+00:00",
+  "updated_at": "2026-12-23T01:45:35.897361+00:00",
   "national": [
     {
-      "title": "Sebanyak 4.922 Sekolah Terdampak Bencana Sumatera Kembali Beraktivitas",
-      "summary": "Ketua Satgas PRR Tito Karnavian apresiasi pemulihan 4.922 sekolah di Aceh dan Sumatera. Fokus pada pembangunan kembali dan dukungan pendidikan pascabencana.",
-      "url": "https://news.detik.com/berita/d-8810204/sebanyak-4-922-sekolah-terdampak-bencana-sumatera-kembali-beraktivitas",
+      "title": "Hotman Ancam Lapor Jampidum, Jaksa: Korban Lain Jadi Saksi Kasus Silva",
+      "summary": "Kejati Jawa Timur menyatakan akan menghadirkan korban penganiayaan lain dari terdakwa CAN (16) dan kawan-kawan, sebagai saksi kasus Silva.",
+      "url": "https://www.cnnindonesia.com/nasional/20261223082729-12-1442101/jaksa-kasus-silva-buka-suara-soal-hotman-ancam-lapor-ke-jampidum",
+      "source": "CNN Indonesia",
+      "published": "2026-12-23T01:35:08+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/22/alasan-pn-surabaya-sempat-larang-ibu-korban-silva-masuk-ruang-sidang-1797934637231_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Fadli Zon Bahas Penelitian Koleksi Nusantara Bersama The MET",
+      "summary": "Menteri Kebudayaan Fadli Zon kunjungi The MET untuk memperkuat kerja sama internasional dalam pelindungan warisan budaya dan koleksi Nusantara.",
+      "url": "https://news.detik.com/berita/d-8810225/fadli-zon-bahas-penelitian-koleksi-nusantara-bersama-the-met",
       "source": "Detik",
-      "published": "2026-12-23T01:11:05+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/23/sebanyak-4922-sekolah-terdampak-bencana-sumatera-kembali-beraktivitas-1797988230413_169.jpeg?w=360&q=90"
+      "published": "2026-12-23T01:30:20+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/23/kemenbud-1797989383721_169.jpeg?w=360&q=90"
     },
     {
       "title": "Kemenhub perkuat mitigasi abu vulkanik demi keselamatan saat Nataru",
@@ -16,14 +24,6 @@
       "source": "ANTARA",
       "published": "2026-12-23T01:07:00+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/23/IMG_5489.jpeg"
-    },
-    {
-      "title": "Daftar Lengkap 7 Petinggi Polisi Dipecat Buntut Kasus Makar ke Prabowo",
-      "summary": "Tujuh perwira tinggi Polri termasuk eks Kapolri Listyo Sigit dipecat akibat dugaan makar terhadap Presiden Prabowo.",
-      "url": "https://www.cnnindonesia.com/nasional/20261223074927-12-1442092/daftar-lengkap-7-petinggi-polisi-dipecat-buntut-kasus-makar-ke-prabowo",
-      "source": "CNN Indonesia",
-      "published": "2026-12-23T01:04:12+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/11/03/ahrie-sonta-1793700508343_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
@@ -52,9 +52,5 @@
       "image": "https://i.guim.co.uk/img/media/23fb69ac7e33c4dd8af8748fad0eace0b5e8df71/500_0_2500_2001/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=32b364dabb0205921e499917be01be1b"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
