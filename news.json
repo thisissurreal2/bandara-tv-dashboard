@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T09:30:41.448282+00:00",
+  "updated_at": "2026-12-23T09:45:32.899378+00:00",
   "national": [
     {
       "title": "829.908 Kendaraan Tinggalkan Jakarta Jelang Libur Natal 2026",
@@ -29,11 +29,19 @@
   "international": [
     {
       "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-      "summary": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
+      "summary": "Those killed include a mother and two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
       "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-23T09:23:59+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a55/live/d66d9860-fead-11f1-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "title": "Labour defends police cuts plan, amid reports number of forces will be halved – UK politics live",
+      "summary": "Forces may be reduced from 43 to 20 under compromise option agreed by Downing Street, the Home Office and police leaders Good morning. The government is planning a major reorganisation of police forces in England and Wales. But there seems to have been an internal row about the outcome. Today the Times has a story suggesting that dispute has been resolved. There will be three elements to the new system. Right at the top, the government wants to set up a National Police Service, to deal with the most serious threats (like organised crime and terrorism) and to offer national leadership. And, at the bottom, as Shabana Mahmood explained in a speech last month , she wants policing to be based around 200 new “local police commands” (LPCs). The prime minister has settled on a plan, which marks the most radical reorganisation of policing in a generation, to redraw the existing map of 43 constabularies into “a minimum of 20” when a long-awaited package of reforms is published in the new year. Despite its radicalism it was the compromise option presented to ministers in a Home Office review this year and considerably less drastic than proposals initially favoured by Shabana Mahmood, the home secretary, and Sir Mark Rowley, the Metropolitan Police commissioner . Our reforms will ensure the right policing happens at the right level, with around 200 dedicated local police commands focused on tackling crime in local communities. Fewer, more resilient forces will mean every area receives expert specialist policing, while the National Police Service will deal with the most serious, complex and international criminals … Continue reading...",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/23/labour-police-cuts-burnham-reform-uk-northern-ireland-latest-news-update",
+      "source": "The Guardian",
+      "published": "2026-12-23T09:22:36+00:00",
+      "image": "https://i.guim.co.uk/img/media/fb3a48200c9bfdc28c8f86d0a99739405bf387af/23_0_4556_3647/master/4556.jpg?width=140&quality=85&auto=format&fit=max&s=8436d7e5fd4b6a339254425dc675d006"
     },
     {
       "title": "Jake Paul pledges to test ‘titanium jaw’ as barbs fly before Doumbe clash",
@@ -42,15 +50,11 @@
       "source": "Al Jazeera",
       "published": "2026-12-23T09:11:30+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2b614ccaed-1798005068.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Plan to close a women’s prison in England shelved as recalls surge",
-      "summary": "Projections show number of female prisoners exceeding capacity next year, sources say A Labour ambition to close one of the 12 female prisons in England has stalled amid a large increase in the number of women offending, and the “astonishing” number being recalled to jail. Catherine McKinnell, the prisons minister, told the Guardian she was not aware of any proposal to close a women’s jail. Continue reading...",
-      "url": "https://www.theguardian.com/society/2026/dec/23/plan-to-close-a-womens-prison-in-england-shelved-as-recalls-surge",
-      "source": "The Guardian",
-      "published": "2026-12-23T09:00:30+00:00",
-      "image": "https://i.guim.co.uk/img/media/d026eba9c8960f069d2ed7a497c7c581b09ce6b5/233_294_1383_1106/master/1383.jpg?width=140&quality=85&auto=format&fit=max&s=7abd613fa28de615a5ae30c736e6c2d9"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
