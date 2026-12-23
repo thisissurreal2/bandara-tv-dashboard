@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T23:45:34.569049+00:00",
+  "updated_at": "2026-12-23T00:00:48.081016+00:00",
   "national": [
     {
       "title": "Merapi Erupsi Lagi, Muntahkan Awan Panas Selasa Malam",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Judge sides with Amazon, Uber and Instacart over New York City law about deactivating drivers",
+      "summary": "Ruling says law requiring companies to have just cause for firings would interfere with constitutionality of contracts A federal judge has blocked a New York City law requiring app-based ⁠delivery services to have ⁠just cause to deactivate ​drivers, siding with Amazon, Uber Technologies and Instacart in a joint lawsuit. The US district judge Valerie Caproni in Manhattan said in an order issued on Monday that the ⁠law, which also requires advance notice before drivers are deactivated in some cases, would interfere with the companies’ existing contracts with drivers in violation of the US constitution. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/new-york-city-amazon-uber-instacart-drivers",
+      "source": "The Guardian",
+      "published": "2026-12-22T23:42:52+00:00",
+      "image": "https://i.guim.co.uk/img/media/7c9b6ca6b278c221073efc4a9913038f304bbe4c/875_0_5160_4128/master/5160.jpg?width=140&quality=85&auto=format&fit=max&s=ce2f2fe2ddddff5944fba672f5bb20c9"
+    },
+    {
       "title": "Trump confirms deal to sell historic building near White House to his library foundation",
       "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
       "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-22T23:41:27+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg"
-    },
-    {
-      "title": "Trump meets with Israel’s new prime minister Gadi Eisenkot at Mar-a-Lago – US politics live",
-      "summary": "Eisenkot has said that Iran will be the main topic in his sit-down with the president, slated for 5pm ET. Sign up for the Breaking News US email Another incoming committee chair, Jamie Raskin , has written to Donald Trump requesting information from the White House on whether the G20 summit , which Trump hosted at his Doral resort in Florida, violated the emoluments clause of the US Constitution, Punchbowl News reports . “This month, you decided to host the Group of 20 (G20) summit at your resort, the Trump National Doral Miami (Doral), in order to pocket payments from federal agencies, foreign governments, and perhaps even state and local authorities ,” Raskin, who will chair the House judiciary panel, wrote to the president. “Each of these payments represents a clear and blatant violation of either the Foreign or Domestic Emoluments Clause of the U.S. Constitution. Taxpayers will be footing these outrageous bills to benefit your pocketbook. This boondoggle will also cost taxpayers $14 million in local security expenses . You hosted 34 foreign delegations at your golf resort—including foreign heads of states with up to 100 staff members each—all paying for lodging, purchasing food, beverages, and other services. You have made no effort to obtain the constitutionally required congressional consent for these payments from foreign governments to yourself. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-      "source": "The Guardian",
-      "published": "2026-12-22T23:25:30+00:00",
-      "image": "https://i.guim.co.uk/img/media/a7ccc336ead766dcaee9abe3aa67b484bfd548d6/49_0_5330_4264/master/5330.jpg?width=140&quality=85&auto=format&fit=max&s=1003db6df6227cec89f974fe264a1d7f"
     },
     {
       "title": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797980106.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
