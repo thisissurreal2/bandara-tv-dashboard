@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-23T19:45:35.651553+00:00",
+  "updated_at": "2026-12-23T20:00:42.892632+00:00",
   "national": [
+    {
+      "title": "5 Orang Tewas Akibat Serangan Israel di Gaza",
+      "summary": "Serangan Israel di Gaza menewaskan lima orang. Kementerian Kesehatan mengutuk serangan terhadap tenaga medis.",
+      "url": "https://news.detik.com/internasional/d-8811628/5-orang-tewas-akibat-serangan-israel-di-gaza",
+      "source": "Detik",
+      "published": "2026-12-23T19:50:12+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/22/serangan-israel-di-gaza-tewaskan-tujuh-orang-setelah-eisenkot-bertemu-dengan-board-of-peace-untuk-bahas-penghentian-perang-1797936706240_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Bakom Bantah Narasi Jadikan Kementerian sebagai Buzzer Pemerintah",
       "summary": "Bakom membantah narasi yang menyebut kementerian dijadikan buzzer pemerintah. Deputi Bidang Kemitraan dan Hubungan Media menegaskan hal itu menjadi tugas Bakom.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-23T19:30:09+00:00",
       "image": "https://akcdn.detik.net.id/visual/2019/08/25/d00a8e6f-d611-46cf-b731-00652913d802_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Timeline Kematian Steven: Beli Senpi hingga Tembak Diri di Rumah Enji",
-      "summary": "Polisi mengungkap kasus tewasnya Steven Stefanus, menyimpulkan bahwa ia bunuh diri setelah membeli senjata. Ini timeline kematian Steven.",
-      "url": "https://news.detik.com/berita/d-8811626/timeline-kematian-steven-beli-senpi-hingga-tembak-diri-di-rumah-enji",
-      "source": "Detik",
-      "published": "2026-12-23T18:54:27+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/20/polisi-melakukan-olah-tkp-lanjutan-terkait-tewasnya-bos-showroom-steven-stefanus-26-di-rumah-enji-baskoro-38-di-perumahan-peso-1797768979729_169.jpeg?w=360&q=90"
     },
     {
       "title": "Mensos targetkan program rekening gratis mulai pada triwulan II 2027",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "US confirms death of Mahmood Habibi after more than four years missing",
-      "summary": "Washington says it is working to bring Habibi’s remains home after confirming his death earlier this week.",
-      "url": "https://www.aljazeera.com/news/2026/12/23/us-confirms-death-of-mahmood-habibi-after-more-than-four-years-missing?traffic_source=rss",
+      "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+      "summary": "A security official tells Al Jazeera Iraq is unable to export oil as drone attacks escalate near the port of Basra.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-23T19:40:49+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2c138bf2fd-1798050700.jpg?resize=1200%2C675"
+      "published": "2026-12-23T19:50:40+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2c0ecf-1798049487.jpg?resize=1920%2C1440"
     },
     {
-      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-      "summary": "At issue is the distinction between Starlink, a commercial internet service, and Starshield, a military service SpaceX said on Wednesday it imposed speed ⁠limits on its Starlink ⁠satellite internet service in Ukraine ​in October over suspected unauthorized drone use, a move Ukrainian officials have said disrupted military operations against Russia. Elon Musk’s space company said it took action after learning that satellite connections supplied under ⁠a US Air Force contract for Ukraine were being used for drone warfare, an activity it said was not authorized under the agreement. Continue reading...",
-      "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+      "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
+      "summary": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups A US federal ⁠judge has temporarily blocked the Trump administration from ⁠making more than 4,400 ⁠Somali immigrants who were ​admitted as refugees subject to deportation. In an order issued on Wednesday, US district Judge Myong Joun in Boston halted the move until 8 January while he considers a legal challenge. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
       "source": "The Guardian",
-      "published": "2026-12-23T19:28:27+00:00",
-      "image": "https://i.guim.co.uk/img/media/80709232d9f5dcffe5fe66d5f0f775aef8eea084/768_547_4474_3578/master/4474.jpg?width=140&quality=85&auto=format&fit=max&s=da2a8f1359095a5a0299fc629d28350b"
+      "published": "2026-12-23T19:33:50+00:00",
+      "image": "https://i.guim.co.uk/img/media/1c8d8e8a167f874b2bfc0b461e5ff9d4e62268f5/750_743_3572_2857/master/3572.jpg?width=140&quality=85&auto=format&fit=max&s=44921c6b589a8d55907b6db0daa68679"
     },
     {
       "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
