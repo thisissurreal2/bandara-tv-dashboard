@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:45:32.068167+00:00",
+  "updated_at": "2026-12-23T22:01:01.575481+00:00",
   "national": [
     {
-      "title": "3 Kapal Tanker Diserang Drone di Lepas Pantai Irak",
-      "summary": "Tiga kapal tanker minyak diserang drone di perairan Irak dekat Basra. Insiden ini menandai eskalasi serangan di tengah ketegangan AS-Iran.",
-      "url": "https://news.detik.com/internasional/d-8811629/3-kapal-tanker-diserang-drone-di-lepas-pantai-irak",
+      "title": "Rusia Serang Kantor Palang Merah di Ukraina hingga Terbakar",
+      "summary": "Sebuah drone Rusia menyerang kantor ICRC di Kyiv, melukai satu orang. ICRC mengecam serangan ini sebagai pelanggaran hukum humaniter internasional.",
+      "url": "https://news.detik.com/internasional/d-8811632/rusia-serang-kantor-palang-merah-di-ukraina-hingga-terbakar",
       "source": "Detik",
-      "published": "2026-12-23T20:45:13+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/08/12/as-klaim-kuasai-hormuz-iran-tetap-tutup-jalur-minyak-dunia-1786529267659_169.jpeg?w=360&q=90"
+      "published": "2026-12-23T21:35:25+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/24/ukraine-crisisattack-kyiv-icrc-1798061680228_169.jpeg?w=360&q=90"
     },
     {
       "title": "996 Personel TNI-Polri Disiagakan Amankan Nataru di Papua Barat Daya",
@@ -28,15 +28,15 @@
   ],
   "international": [
     {
-      "title": "Borrowing to eat: How Yemeni families are surviving on credit",
-      "summary": "Grocery shop owners in Yemen grapple with unpaid debts, forcing tough choices between helping others and staying afloat.",
-      "url": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit?traffic_source=rss",
+      "title": "South Korean students protest ousting of Supreme Court chief justice",
+      "summary": "Thousands of South Korean students protest the government's push to oust the Supreme Court chief justice.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-23T21:34:45+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Ahmed-Omer-a-grocer-in-Al-Mukalla-Yemen-records-credit-purchases.-He-fears-mounting-unpaid-debts-could-force-him-to-close-his-shop.-Saeed-Al-BatatiAl-Jazeera1-1798054356.jpeg?resize=1920%2C1440"
+      "published": "2026-12-23T21:43:40+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798062176.jpg?resize=1920%2C1080&quality=80"
     },
     {
-      "title": "Democratic senators call on Eisenkot to lift ban on hospital treatment for ill Palestinians",
+      "title": "Democratic senators call on Eisenkot to lift ban on medical evacuation for ill Palestinians",
       "summary": "Letter by over 20 Democrats is delivered day after Israel’s new prime minister met with Trump More than 20 Democratic senators are calling on Israel’s new prime minister, Gadi Eisenkot, to lift a ban that keeps critically ill Palestinians in Gaza from receiving treatment at hospitals in East Jerusalem and the occupied West Bank. Their letter, led by Senator Peter Welch and seen exclusively by the Guardian, confronts Eisenkot less than two weeks into the job with a ban inherited from Benjamin Netanyahu, and presses him to break with it publicly. It had been delivered a day after Eisenkot met Donald Trump, who signaled support for a return to war. Continue reading...",
       "url": "https://www.theguardian.com/us-news/2026/dec/23/democrats-eisenkot-letter",
       "source": "The Guardian",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
