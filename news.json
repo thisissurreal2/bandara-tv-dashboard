@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:15:32.962531+00:00",
+  "updated_at": "2026-12-23T19:30:42.834564+00:00",
   "national": [
     {
       "title": "Timeline Kematian Steven: Beli Senpi hingga Tembak Diri di Rumah Enji",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Labour MP and ex-army veteran says thieves stole all his medals during Dorset burglary",
-      "summary": "Al Carns, who served with Royal Marines commandos, urges thieves to return military memorabilia from decades in service Al Carns said thieves stole all the military medals and commemorative watches from his 24 years in the armed forces during a burglary at his partner’s house in Dorset. The Labour MP, a veteran who served with the Royal Marines commandos and the Special Boat Service (SBS), posted images of the medals on social media and called on the thieves to return the items. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/23/al-carns-thieves-steal-military-medals-burglary-dorset",
+      "title": "Winter storm brings tornadoes, blizzard warnings and wind alerts across US",
+      "summary": "Storm spanning more than 1,000 miles expected to gather strength just as people are traveling for the holidays National weather forecasters predict that a winter storm spanning more than 1,000 miles across the US will gather strength Wednesday – just as millions of Americans set off on holiday treks to festive locations. The storm system has already produced tornadoes in the south, killing at least one person in Texas, where 26,106 homes and business were without power as of 12pm, according to PowerOutage.us. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/us-winter-storms-christmas",
       "source": "The Guardian",
-      "published": "2026-12-23T18:49:46+00:00",
-      "image": "https://i.guim.co.uk/img/media/fabad740b465768cfbe11c0c6f31620356c832fb/553_0_4878_3903/master/4878.jpg?width=140&quality=85&auto=format&fit=max&s=8c9efe36f635cd5b0c9a71771c10c590"
+      "published": "2026-12-23T19:13:29+00:00",
+      "image": "https://i.guim.co.uk/img/media/706a64d9aa715e55ca04db563224312b2b134474/927_0_4641_3712/master/4641.jpg?width=140&quality=85&auto=format&fit=max&s=501e7beb2cb3b5f3fd6c920f2e1d9282"
+    },
+    {
+      "title": "The ‘Arab Hunt’: Palestinians targeted amid pro-Netanyahu protests",
+      "summary": "Palestinian citizens of Israel face racist attacks, threats and intimidation by pro-Netanyahu protesters.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-23T19:10:14+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/clean-Thumbnail-1-1798052970.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
@@ -42,14 +50,6 @@
       "source": "BBC",
       "published": "2026-12-23T18:43:15+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "title": "IBU ban on Russian athletes remains in place after CAS ruling",
-      "summary": "Russian biathlon federation fails in Court of Arbitration for Sport challenge over ban during war on Ukraine.",
-      "url": "https://www.aljazeera.com/sports/2026/12/23/ibu-ban-on-russian-athletes-remains-in-place-after-cas-ruling?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-23T18:39:31+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26340461645899-1798050017.jpg?resize=1920%2C1440"
     }
   ],
   "feed_warnings": []
