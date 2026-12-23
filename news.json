@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-12-23T07:45:34.315769+00:00",
+  "updated_at": "2026-12-23T08:00:42.924280+00:00",
   "national": [
     {
-      "title": "Pesan Natal KWI dan PGI: Terang itu Bercahaya di Dalam Kegelapan",
-      "summary": "KWI dan PGI mengeluarkan pesan Natal 2026 bertajuk \"Terang itu Bercahaya di dalam Kegelapan\", menyerukan solidaritas di tengah kegelapan dunia dan Indonesia.",
-      "url": "https://www.cnnindonesia.com/nasional/20261223142851-20-1442303/pesan-natal-kwi-dan-pgi-terang-itu-bercahaya-di-dalam-kegelapan",
+      "title": "Gus Ipul Apresiasi Ribuan Relawan yang Bantu Akses Perlinsos Digital",
+      "summary": "Kemeriahan GOR Paku Bumi Magelang saat penampilan anak-anak Sekolah Rakyat. Menteri Sosial Gus Ipul apresiasi relawan Perlinsos Digital yang bantu masyarakat.",
+      "url": "https://news.detik.com/berita/d-8810866/gus-ipul-apresiasi-ribuan-relawan-yang-bantu-akses-perlinsos-digital",
+      "source": "Detik",
+      "published": "2026-12-23T07:53:49+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/23/kemensos-1798012409969.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Jangan Terlewat, Tiket Gratis Masuk Ragunan 4 Hari Selama Nataru",
+      "summary": "Taman Margasatwa Ragunan menawarkan tiket masuk gratis selama libur Natal 2026 dan Tahun Baru 2027. Pengunjung tetap bayar parkir dan wahana.",
+      "url": "https://www.cnnindonesia.com/nasional/20261223141737-20-1442299/jangan-terlewat-tiket-gratis-masuk-ragunan-4-hari-selama-nataru",
       "source": "CNN Indonesia",
-      "published": "2026-12-23T07:42:14+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2019/12/25/cb18f012-62fe-498b-a2a9-09716d25c6f9_169.jpeg?w=360&q=90"
+      "published": "2026-12-23T07:47:05+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/03/22/libur-lebaran-di-ragunan-1774171610624_169.jpeg?w=360&q=90"
     },
     {
       "title": "Presiden: Indonesia akan bangkit meski banyak yang menghalangi",
@@ -16,20 +24,12 @@
       "source": "ANTARA",
       "published": "2026-12-23T07:26:32+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/23/presiden-prabowo-hadiri-akad-massal-71.000-kpr-rumah-subsidi-di-2935577.jpg"
-    },
-    {
-      "title": "Prabowo Izinkan Menteri Libur Akhir Tahun 2 Hari, Asal Bisa Dihubungi",
-      "summary": "Presiden Prabowo Subianto izinkan menterinya libur akhir tahun dua hari, asalkan tetap dapat dihubungi. Tawa hadir saat pernyataan tersebut di Malang.",
-      "url": "https://news.detik.com/berita/d-8810775/prabowo-izinkan-menteri-libur-akhir-tahun-2-hari-asal-bisa-dihubungi",
-      "source": "Detik",
-      "published": "2026-12-23T07:13:08+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/23/prabowo-subianto-1798009968713_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
     {
       "title": "Qatar’s hedge against Hormuz, and the opportunity beyond it",
-      "summary": "Buying American LNG can help Qatar diversify supplies, but long-term economic resilience requires investing beyond gas.",
+      "summary": "Buying US LNG can help Qatar diversify supplies, but long-term economic resilience requires investing beyond gas.",
       "url": "https://www.aljazeera.com/opinions/2026/12/23/qatars-hedge-against-hormuz-and-the-opportunity-beyond-it?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-23T07:23:19+00:00",
@@ -52,9 +52,5 @@
       "image": "https://i.guim.co.uk/img/media/8dc98aee7e27a0241666791449d219bf6e773c26/214_170_6409_5126/master/6409.jpg?width=140&quality=85&auto=format&fit=max&s=427d69901f6303ccb8c3bb4f422dd03f"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
