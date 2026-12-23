@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T23:15:44.138417+00:00",
+  "updated_at": "2026-12-23T23:30:40.735507+00:00",
   "national": [
     {
       "title": "Polisi Sebut Bos Showroom Steven Positif Narkoba Etomidate",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Baby Jesus painted in a keffiyeh on Bethlehem separation wall",
+      "summary": "American artist Maggie Eileen painted a mural of baby Jesus in a Palestinian keffiyeh on Bethlehem's separation wall.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-23T23:08:24+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798067279.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
       "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
       "summary": "Japan has its version of Christmas - with lights, cake and, often, a date",
       "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
@@ -42,15 +50,11 @@
       "source": "The Guardian",
       "published": "2026-12-23T22:48:12+00:00",
       "image": "https://i.guim.co.uk/img/media/a8a236d16770ae84d84e246472e0d2ecd41b00ab/245_0_2985_2389/master/2985.jpg?width=140&quality=85&auto=format&fit=max&s=569565439743f13de6867ea977f16ef5"
-    },
-    {
-      "title": "Chile shuts down major copper mine amid environmental contamination crisis",
-      "summary": "Anglo American executives face legal scrutiny over the country's 'greatest environmental tragedy'.",
-      "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-23T22:32:54+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2c29b6d1b3-1798056374.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
