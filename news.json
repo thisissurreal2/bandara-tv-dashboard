@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-23T02:00:59.540116+00:00",
+  "updated_at": "2026-12-23T02:15:34.747461+00:00",
   "national": [
+    {
+      "title": "Siapa 23 Pemilik LHKPN yang Disebut KPK Terindikasi Korupsi?",
+      "summary": "KPK temukan 23 indikasi korupsi dari LHKPN 2026. Klarifikasi diperlukan KPK untuk penyelenggara negara dengan harta tidak wajar.",
+      "url": "https://www.cnnindonesia.com/nasional/20261223081418-12-1442104/siapa-23-pemilik-lhkpn-yang-disebut-kpk-terindikasi-korupsi",
+      "source": "CNN Indonesia",
+      "published": "2026-12-23T02:04:23+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2024/03/05/ilustrasi-gedung-kpk-8_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Kemenbud Salurkan Bantuan Alat Kesenian untuk 108 Komunitas di Bogor",
       "summary": "Kementerian Kebudayaan salurkan bantuan sarana kesenian untuk 108 komunitas di Bogor. Dukungan ini dorong keterlibatan generasi muda dalam berkesenian.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-23T01:56:39+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/23/kemenbud-salurkan-bantuan-alat-kesenian-untuk-108-komunitas-di-bogor-1797990975373.png?w=360&q=90"
-    },
-    {
-      "title": "Hotman Ancam Lapor Jampidum, Jaksa: Korban Lain Jadi Saksi Kasus Silva",
-      "summary": "Kejati Jawa Timur menyatakan akan menghadirkan korban penganiayaan lain dari terdakwa CAN (16) dan kawan-kawan, sebagai saksi kasus Silva.",
-      "url": "https://www.cnnindonesia.com/nasional/20261223082729-12-1442101/jaksa-kasus-silva-buka-suara-soal-hotman-ancam-lapor-ke-jampidum",
-      "source": "CNN Indonesia",
-      "published": "2026-12-23T01:35:08+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/22/alasan-pn-surabaya-sempat-larang-ibu-korban-silva-masuk-ruang-sidang-1797934637231_169.jpeg?w=360&q=90"
     },
     {
       "title": "Kemenhub perkuat mitigasi abu vulkanik demi keselamatan saat Nataru",
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/23fb69ac7e33c4dd8af8748fad0eace0b5e8df71/500_0_2500_2001/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=32b364dabb0205921e499917be01be1b"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
