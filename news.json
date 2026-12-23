@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T18:30:42.393656+00:00",
+  "updated_at": "2026-12-23T18:45:33.114585+00:00",
   "national": [
     {
       "title": "Terungkap Asal-usul Pistol Enji Dipakai Steven Bos Showroom Bunuh Diri",
@@ -32,8 +32,16 @@
       "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
       "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-23T18:21:04+00:00",
+      "published": "2026-12-23T18:43:15+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "title": "IBU ban on Russian athletes remains in place after CAS ruling",
+      "summary": "Russian biathlon federation fails in Court of Arbitration for Sport challenge over ban during war on Ukraine.",
+      "url": "https://www.aljazeera.com/sports/2026/12/23/ibu-ban-on-russian-athletes-remains-in-place-after-cas-ruling?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-23T18:39:31+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26340461645899-1798050017.jpg?resize=1920%2C1440"
     },
     {
       "title": "More than 100 MPs earn total of £8m from second jobs and freelance work",
@@ -42,14 +50,6 @@
       "source": "The Guardian",
       "published": "2026-12-23T18:00:38+00:00",
       "image": "https://i.guim.co.uk/img/media/e179a035af1a19722e674235f9f3f4a037652f76/324_0_3228_2582/master/3228.jpg?width=140&quality=85&auto=format&fit=max&s=514ef4f3b9edd3302a159a588f12fa21"
-    },
-    {
-      "title": "Argentina approves tax breaks to attract AI data centre investment",
-      "summary": "Milei seeks to boost the economy ahead of next year's elections, but critics warn of risks to water and energy supplies.",
-      "url": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-23T17:36:55+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2bed57c680-1798040919.jpg?resize=1920%2C1440"
     }
   ],
   "feed_warnings": [
