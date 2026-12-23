@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T04:15:34.447143+00:00",
+  "updated_at": "2026-12-23T04:30:42.715186+00:00",
   "national": [
     {
       "title": "Tembok Jalur Penyelamat Purworejo Ambrol: 2 Tertimpa, 1 Masih Hilang",
@@ -32,7 +32,7 @@
       "summary": "Corporate regulator Asic apologises for disruption to business as blood donor medical records at research institute exposed Get our breaking news email , free app or daily news podcast Australia’s corporate regulator is one of several government bodies that will shut down online services over the Christmas break as the country reels from an onslaught of cyber-attacks in December. It follows the first known incident this year in which people’s bank details were accessed in a government agency hack, at State Trustees Victoria . Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
       "source": "The Guardian",
-      "published": "2026-12-23T03:48:04+00:00",
+      "published": "2026-12-23T04:05:09+00:00",
       "image": "https://i.guim.co.uk/img/media/badd43f51554d6b02ded5aaba2db2817b75dd1d2/766_0_7660_6129/master/7660.jpg?width=140&quality=85&auto=format&fit=max&s=d62338462b070fb538816b4eeafe2bf8"
     },
     {
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
