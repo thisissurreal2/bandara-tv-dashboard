@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-23T18:45:33.114585+00:00",
+  "updated_at": "2026-12-23T19:01:10.116103+00:00",
   "national": [
     {
-      "title": "Terungkap Asal-usul Pistol Enji Dipakai Steven Bos Showroom Bunuh Diri",
-      "summary": "Polisi mengungkap asal-usul senjata api Glock 26, milik Enji yang dipakai Steven untuk mengakhiri hidupnya.",
-      "url": "https://news.detik.com/berita/d-8811616/terungkap-asal-usul-pistol-enji-dipakai-steven-bos-showroom-bunuh-diri",
+      "title": "Timeline Kematian Steven: Beli Senpi hingga Tembak Diri di Rumah Enji",
+      "summary": "Polisi mengungkap kasus tewasnya Steven Stefanus, menyimpulkan bahwa ia bunuh diri setelah membeli senjata. Ini timeline kematian Steven.",
+      "url": "https://news.detik.com/berita/d-8811626/timeline-kematian-steven-beli-senpi-hingga-tembak-diri-di-rumah-enji",
       "source": "Detik",
-      "published": "2026-12-23T17:57:08+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/23/polda-metro-jaya-menyita-sejumlah-barang-bukti-terkait-kasus-tewasnya-bos-showroom-mobil-steven-stefanus-26-di-rumah-henry-bas-1798016602832_169.jpeg?w=360&q=90"
+      "published": "2026-12-23T18:54:27+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/20/polisi-melakukan-olah-tkp-lanjutan-terkait-tewasnya-bos-showroom-steven-stefanus-26-di-rumah-enji-baskoro-38-di-perumahan-peso-1797768979729_169.jpeg?w=360&q=90"
     },
     {
       "title": "Polisi Tegaskan Steven Akhiri Hidup dengan Tembakkan Pistol ke Pelipis",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "World’s richest man Elon Musk increases his wealth by $203bn in 2026",
+      "summary": "The SpaceX CEO's net worth now stands at about $930bn as global wealth inequality continues to rise.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/worlds-richest-man-elon-musk-increases-his-wealth-by-203bn-in-2026?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-23T18:55:34+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2c104e731b-1798049870.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
       "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
       "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
@@ -36,25 +44,13 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg"
     },
     {
-      "title": "IBU ban on Russian athletes remains in place after CAS ruling",
-      "summary": "Russian biathlon federation fails in Court of Arbitration for Sport challenge over ban during war on Ukraine.",
-      "url": "https://www.aljazeera.com/sports/2026/12/23/ibu-ban-on-russian-athletes-remains-in-place-after-cas-ruling?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-23T18:39:31+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26340461645899-1798050017.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "More than 100 MPs earn total of £8m from second jobs and freelance work",
-      "summary": "Campaigners push for curbs on outside income as senior Tories shown to be among big earners More than 100 MPs brought in a total of £8m of earnings from second jobs and freelance work this year, with some of Kemi Badenoch’s senior team making money from lobbying, financial services and AI firms. More than two years after Labour was elected on a manifesto promising to ban MPs from taking paid advisory and consultancy roles, dozens of them are working for multiple different companies alongside their parliamentary duties. Continue reading...",
-      "url": "https://www.theguardian.com/politics/2026/dec/23/mps-second-jobs-freelance-work-earnings-8m",
+      "title": "Six people arrested in Panama over deaths of two American women",
+      "summary": "Lyn Bishop and Desiree Wells were found shot dead on 14 November in suspected ‘femicide’ on Bishop’s cacao farm Six people were arrested in Panama in connection to the deaths of two American women who were found fatally shot in one of the women’s residence. Lyn Bishop and her friend, Desiree Wells, were found dead on 14 November at Bishop’s cacao farm. Both women had been shot in the head, authorities said. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama",
       "source": "The Guardian",
-      "published": "2026-12-23T18:00:38+00:00",
-      "image": "https://i.guim.co.uk/img/media/e179a035af1a19722e674235f9f3f4a037652f76/324_0_3228_2582/master/3228.jpg?width=140&quality=85&auto=format&fit=max&s=514ef4f3b9edd3302a159a588f12fa21"
+      "published": "2026-12-23T18:40:47+00:00",
+      "image": "https://i.guim.co.uk/img/media/38e76ea3f3602842143e366675fb7a32a80a54b2/0_0_1000_800/master/1000.jpg?width=140&quality=85&auto=format&fit=max&s=65405b9ce0969aba0000979226da2ae7"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
