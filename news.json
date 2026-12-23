@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-23T21:00:51.570809+00:00",
+  "updated_at": "2026-12-23T21:15:37.589906+00:00",
   "national": [
+    {
+      "title": "3 Kapal Tanker Diserang Drone di Lepas Pantai Irak",
+      "summary": "Tiga kapal tanker minyak diserang drone di perairan Irak dekat Basra. Insiden ini menandai eskalasi serangan di tengah ketegangan AS-Iran.",
+      "url": "https://news.detik.com/internasional/d-8811629/3-kapal-tanker-diserang-drone-di-lepas-pantai-irak",
+      "source": "Detik",
+      "published": "2026-12-23T20:45:13+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/08/12/as-klaim-kuasai-hormuz-iran-tetap-tutup-jalur-minyak-dunia-1786529267659_169.jpeg?w=360&q=90"
+    },
     {
       "title": "996 Personel TNI-Polri Disiagakan Amankan Nataru di Papua Barat Daya",
       "summary": "Ratusan personel Polri dan TNI disiagakan untuk mengamankan perayaan Natal dan Tahun Baru di Papua Barat Daya.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-23T20:30:36+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/11/05/pengamanan-sidang-tudingan-ijasah-palsu-jokowi-1793849126183_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "5 Orang Tewas Akibat Serangan Israel di Gaza",
-      "summary": "Serangan Israel di Gaza menewaskan lima orang. Kementerian Kesehatan mengutuk serangan terhadap tenaga medis.",
-      "url": "https://news.detik.com/internasional/d-8811628/5-orang-tewas-akibat-serangan-israel-di-gaza",
-      "source": "Detik",
-      "published": "2026-12-23T19:50:12+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/22/serangan-israel-di-gaza-tewaskan-tujuh-orang-setelah-eisenkot-bertemu-dengan-board-of-peace-untuk-bahas-penghentian-perang-1797936706240_169.jpeg?w=360&q=90"
     },
     {
       "title": "Mensos targetkan program rekening gratis mulai pada triwulan II 2027",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "ICE fires immigration agent who fatally shot Colombian man in Maine",
+      "summary": "David Brouillette, who shot dead Johan Sebastián Durán Guerrero in July, dismissed for improperly using database The Department of Homeland Security has fired the Immigration and Customs Enforcement officer who fatally shot a Colombian man in Maine in July. On 13 July David Brouillette shot and killed 25-year-old Johan Sebastián Durán Guerrero while Durán Guerrero was in his car near his home in the coastal city of Biddeford. Durán Guerrero was not the intended target of an ICE action that day and also did not have a final order of removal, officials in Maine later said. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/ice-fires-agent-fatally-shot-colombian-maine",
+      "source": "The Guardian",
+      "published": "2026-12-23T20:56:41+00:00",
+      "image": "https://i.guim.co.uk/img/media/e71011b0c5ccedf36e2c1efb37f232ca75148588/482_0_3362_2691/master/3362.jpg?width=140&quality=85&auto=format&fit=max&s=0942172af9dc0eea67e89e07a66a5f81"
+    },
+    {
       "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
       "summary": "Russia launched a series of ballistic missiles into Ukraine ahead of the 48-hour Christmas ceasefire",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-23T20:45:07+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-clean-1798058663.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Top UAE official offloads 49% stake in Trump family’s World Liberty Financial",
-      "summary": "Weeks before Democrats take Congress, entity backed by UAE national security adviser gifts stake to charitable trust A top United Arab Emirates (UAE) official has offloaded a large stake in the Trump family’s World Liberty Financial cryptocurrency venture, weeks before Democrats take control of the US Congress. An entity backed by Sheikh Tahnoon bin Zayed al-Nahyan , the UAE national security adviser sometimes known as “spy sheikh”, donated its 49% stake in World Liberty Financial to a new charitable trust overseen by a former Democratic US senator, the Wall Street Journal first reported . Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/23/uae-cryptocurrency-trump-world-liberty-financial",
-      "source": "The Guardian",
-      "published": "2026-12-23T20:11:59+00:00",
-      "image": "https://i.guim.co.uk/img/media/1bc7356187383a3037dfbe8488afc82fc88e632a/157_0_1720_1376/master/1720.jpg?width=140&quality=85&auto=format&fit=max&s=29035afb0ef92567634566e8c0cb5c0c"
     },
     {
       "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
