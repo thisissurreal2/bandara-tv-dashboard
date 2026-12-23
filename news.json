@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-23T07:15:32.173474+00:00",
+  "updated_at": "2026-12-23T07:30:47.888341+00:00",
   "national": [
+    {
+      "title": "Hotman Tak Gentar Hadapi 13 Pengacara Terdakwa Pembunuhan Silva",
+      "summary": "Terdakwa berinisial CAN (16) dalam kasus perundungan maut siswi SMAN 7 Malang didampingi 13 kuasa hukum saat menjalani persidangan di PN Surabaya.",
+      "url": "https://www.cnnindonesia.com/nasional/20261223140820-12-1442272/terdakwa-pembunuhan-silva-malang-inisial-can-dikawal-13-pengacara",
+      "source": "CNN Indonesia",
+      "published": "2026-12-23T07:28:00+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/23/terdakwa-pembunuhan-silva-malang-bawa-13-pengacara-1798010125926_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Prabowo Izinkan Menteri Libur Akhir Tahun 2 Hari, Asal Bisa Dihubungi",
       "summary": "Presiden Prabowo Subianto izinkan menterinya libur akhir tahun dua hari, asalkan tetap dapat dihubungi. Tawa hadir saat pernyataan tersebut di Malang.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-23T07:13:08+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/23/prabowo-subianto-1798009968713_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Kapan Angkutan Barang Boleh Jalan pada Libur Nataru? Ini Jadwalnya",
-      "summary": "Pemerintah relaksasi pembatasan angkutan barang selama Nataru 2026/2027. Berikut jadwal pembatasan dan penyesuaian operasional angkutan barang.",
-      "url": "https://www.cnnindonesia.com/nasional/20261223133146-20-1442269/kapan-angkutan-barang-boleh-jalan-pada-libur-nataru-ini-jadwalnya",
-      "source": "CNN Indonesia",
-      "published": "2026-12-23T07:11:49+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/19/posko-pusat-pantau-angkutan-natal-dan-tahun-baru-20262027-1797667370725_169.jpeg?w=360&q=90"
     },
     {
       "title": "Pelindo Tanjungpinang tambah fasilitas pelayanan jelang Nataru",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
-      "title": "US military kills two people in strike on alleged drug boat in Caribbean",
-      "summary": "Rights groups say US's continued campaign of striking alleged drug trafficking boats amounts to extrajudicial killing.",
-      "url": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-23T06:49:52+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/screengrab-1798005352.png?resize=1920%2C1440"
-    },
-    {
-      "title": "After the heatwave came the storms: Sydney battered by damaging winds and heavy rain",
-      "summary": "Rainfall helps calm bushfires in Victoria, South Australia and Tasmania as temperatures drop by up to 20C Get our breaking news email , free app or daily news podcast Sydney has been lashed with severe thunderstorms and damaging winds less than a day after heatwave temperatures were recorded across south-eastern Australia. The New South Wales State Emergency Service responded to 437 requests for help between midday and 5.30pm on Wednesday, with about 300 requests coming from Sydney. Almost all jobs related to storm damage, including fallen trees. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
-      "source": "The Guardian",
-      "published": "2026-12-23T06:42:29+00:00",
-      "image": "https://i.guim.co.uk/img/media/202458c80ace9ec923a4c3281ae4d5b9069c3196/8_0_1070_856/master/1070.jpg?width=140&quality=85&auto=format&fit=max&s=fbf89a6a6d776353ea3ea33af0664248"
-    },
-    {
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "title": "Russian air strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+      "summary": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-23T06:15:28+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg"
+      "published": "2026-12-23T07:21:26+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1220/live/1dc0c180-fe70-11f1-b712-a9927e494361.jpg"
+    },
+    {
+      "title": "Afghan Taliban says 12 killed in Pakistani air strike",
+      "summary": "Pakistan has launched repeated attacks on Afghanistan, alleging that armed groups operate from the country.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-23T07:05:53+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/02/AFP__20260227__996M9W9__v1__HighRes__AfghanistanPakistanConflict-1772188583.jpg?resize=1920%2C1440"
+    },
+    {
+      "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
+      "summary": "Attacks came the night before Moscow and Kyiv were due to begin the first of three holiday ceasefires Russian strikes on two Ukrainian cities have killed at least seven people, authorities said Tuesday, the night before ​the first of a series of ‌holiday ceasefires was due ‌to go into effect. A three-hour Russian bombardment on the south-eastern city of Zaporizhzhia – under increasingly ferocious attack in recent weeks – killed at least six people and injured nine, including a child, Kyiv said. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+      "source": "The Guardian",
+      "published": "2026-12-23T07:03:59+00:00",
+      "image": "https://i.guim.co.uk/img/media/8dc98aee7e27a0241666791449d219bf6e773c26/214_170_6409_5126/master/6409.jpg?width=140&quality=85&auto=format&fit=max&s=427d69901f6303ccb8c3bb4f422dd03f"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
