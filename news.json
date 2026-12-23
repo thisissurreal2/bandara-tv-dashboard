@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-23T02:45:35.700841+00:00",
+  "updated_at": "2026-12-23T02:51:11.194846+00:00",
   "national": [
     {
-      "title": "Kemenbud Dorong Kerja Sama Pelestarian Wayang dengan Yale University",
-      "summary": "Menbud Fadli Zon kunjungi Yale University untuk tinjau koleksi wayang terbesar dunia. Ia jalin kerja sama penelitian dan pelestarian budaya Indonesia.",
-      "url": "https://news.detik.com/berita/d-8810270/kemenbud-dorong-kerja-sama-pelestarian-wayang-dengan-yale-university",
+      "title": "MK Perketat Proyek Strategis Nasional, Libatkan DPR dan Lindungi Hak Warga",
+      "summary": "Mahkamah Konstitusi (MK) mengoreksi ketentuan Proyek Strategis Nasional (PSN) dalam Undang-Undang Cipta Kerja.",
+      "url": "https://news.detik.com/berita/d-8810289/mk-perketat-proyek-strategis-nasional-libatkan-dpr-dan-lindungi-hak-warga",
       "source": "Detik",
-      "published": "2026-12-23T02:25:58+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/23/kemenbud-dorong-kerja-sama-pelestarian-wayang-dengan-yale-university-1797992727515.jpeg?w=360&q=90"
+      "published": "2026-12-23T02:40:50+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2024/03/25/gedung-mahkamah-konstitusi-mk-anggi-muliawatidetikcom-7_169.jpeg?w=360&q=90"
     },
     {
       "title": "Siapa 23 Pemilik LHKPN yang Disebut KPK Terindikasi Korupsi?",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
