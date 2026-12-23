@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T01:15:36.991560+00:00",
+  "updated_at": "2026-12-23T01:30:44.114589+00:00",
   "national": [
     {
       "title": "Sebanyak 4.922 Sekolah Terdampak Bencana Sumatera Kembali Beraktivitas",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
+      "summary": "The August 4, 2020, blast killed more than 220 people, wounded thousands and shattered swathes of the Lebanese capital.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-23T01:08:42+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b2b04573f-1797981271.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "Trump confirms deal to sell historic property near White House to his library foundation",
       "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
       "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
@@ -36,21 +44,17 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg"
     },
     {
-      "title": "Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – US politics live",
-      "summary": "The president took questions from reporters at Mar-a-Lago seated next to Israel’s newly elected leader Sign up for the Breaking News US email Another incoming committee chair, Jamie Raskin , has written to Donald Trump requesting information from the White House on whether the G20 summit , which Trump hosted at his Doral resort in Florida, violated the emoluments clause of the US Constitution, Punchbowl News reports . “This month, you decided to host the Group of 20 (G20) summit at your resort, the Trump National Doral Miami (Doral), in order to pocket payments from federal agencies, foreign governments, and perhaps even state and local authorities ,” Raskin, who will chair the House judiciary panel, wrote to the president. “Each of these payments represents a clear and blatant violation of either the Foreign or Domestic Emoluments Clause of the U.S. Constitution. Taxpayers will be footing these outrageous bills to benefit your pocketbook. This boondoggle will also cost taxpayers $14 million in local security expenses . You hosted 34 foreign delegations at your golf resort—including foreign heads of states with up to 100 staff members each—all paying for lodging, purchasing food, beverages, and other services. You have made no effort to obtain the constitutionally required congressional consent for these payments from foreign governments to yourself. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+      "title": "Former Oakland mayor Sheng Thao found guilty of bribery",
+      "summary": "Ex-mayor was on trial for alleged pay-to-play scheme involving prominent East Bay family and political mailers The former Oakland mayor Sheng Thao has been convicted on several bribery charges for a quid pro quo deal with a prominent East Bay family that began during her 2022 campaign for office. The verdict came after 12 days of jury deliberation. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/former-oakland-mayor-sheng-thao-bribery-verdict",
       "source": "The Guardian",
-      "published": "2026-12-23T00:59:26+00:00",
-      "image": "https://i.guim.co.uk/img/media/992a32285a1a0687ac1ea3d35fa8092a7e6d73e9/271_0_4335_3468/master/4335.jpg?width=140&quality=85&auto=format&fit=max&s=f2b44c9e21f5acc4682d2bf6ae93304a"
-    },
-    {
-      "title": "SpaceX completes historic double-catch of orbital rocket",
-      "summary": "SpaceX has successfully pulled off an historic double-catch of its Starship spacecraft.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-23T00:47:26+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797986597.jpg?resize=1920%2C1067&quality=80"
+      "published": "2026-12-23T01:07:54+00:00",
+      "image": "https://i.guim.co.uk/img/media/23fb69ac7e33c4dd8af8748fad0eace0b5e8df71/500_0_2500_2001/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=32b364dabb0205921e499917be01be1b"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
