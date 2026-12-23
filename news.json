@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-23T11:45:33.537276+00:00",
+  "updated_at": "2026-12-23T12:00:51.723811+00:00",
   "national": [
     {
-      "title": "Cuaca Ekstrem, Kapal di Muara Angke Terpaksa Bersandar di Dermaga",
-      "summary": "Ombak tinggi dan angin kencang memaksa seluruh kapal bersandar di Pelabuhan Perikanan Muara Angke pada Rabu (23/12) pagi.",
-      "url": "https://www.cnnindonesia.com/nasional/20261223174837-24-1442434/cuaca-ekstrem-kapal-di-muara-angke-terpaksa-bersandar-di-dermaga",
-      "source": "CNN Indonesia",
-      "published": "2026-12-23T11:41:14+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/23/thumbnail-video-1798023039548_169.jpeg?w=360&q=90"
+      "title": "Polri Bongkar 5 Sindikat Judol Internasional, 152 Rekening-29 Situs Diblokir",
+      "summary": "Bareskrim Polri ungkap lima kasus judi online internasional, menangkap 82 tersangka. Upaya ini melindungi masyarakat dari penyalahgunaan data pribadi.",
+      "url": "https://news.detik.com/berita/d-8811334/polri-bongkar-5-sindikat-judol-internasional-152-rekening-29-situs-diblokir",
+      "source": "Detik",
+      "published": "2026-12-23T11:56:04+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/22/bareskrim-polri-mengungkap-enam-kasus-judi-online-judol-dan-pinjaman-online-pinjol-dalam-kurun-waktu-tiga-bulan-rizkydetikcom-1797931852908_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Le Minerale Raih Pengakuan atas Keberhasilan Pengelolaan Sampah dari KLH",
-      "summary": "Le Minerale raih penghargaan dari pemerintah atas upaya pengurangan sampah. Inisiatif ini mendukung ekonomi sirkular dan pengelolaan sampah berkelanjutan.",
-      "url": "https://news.detik.com/berita/d-8811295/le-minerale-raih-pengakuan-atas-keberhasilan-pengelolaan-sampah-dari-klh",
-      "source": "Detik",
-      "published": "2026-12-23T11:23:06+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/23/le-minerale-raih-pengakuan-atas-keberhasilan-pengelolaan-sampah-dari-klh-1798024751662.jpeg?w=360&q=90"
+      "title": "Tito Hadiri Peresmian Akad Massal 71.000 Rumah Subsidi oleh Prabowo",
+      "summary": "Mendagri Tito Karnavian hadir dalam peresmian 71.000 unit KPR subsidi senilai Rp1 triliun oleh Presiden Prabowo, mendukung program 3 Juta Rumah untuk MBR.",
+      "url": "https://www.cnnindonesia.com/nasional/20261223183542-20-1442462/tito-hadiri-peresmian-akad-massal-71000-rumah-subsidi-oleh-prabowo",
+      "source": "CNN Indonesia",
+      "published": "2026-12-23T11:46:42+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/23/menteri-dalam-negeri-mendagri-muhammad-tito-karnavian-menghadiri-peresmian-akad-massal-71000-unit-kredit-pemilikan-rumah-kpr-r-1798025707910_169.jpeg?w=360&q=90"
     },
     {
       "title": "Mensos targetkan program rekening gratis mulai pada triwulan II 2027",
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-22T143509Z_1661543675_RC2TCPAYZLZJ_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-1798019815.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
