@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-24T09:15:39.455906+00:00",
+  "updated_at": "2026-12-24T09:30:54.966739+00:00",
   "national": [
+    {
+      "title": "Polres Jaktim Razia di Pasar Obor, 8 Orang Ditangkap Terkait Narkoba",
+      "summary": "Polres Metro Jakarta Timur menggelar razia narkotika di Pasar Obor, amankan delapan orang dan barang bukti. Kapolres berkomitmen memberantas peredaran narkoba.",
+      "url": "https://news.detik.com/berita/d-8812362/polres-jaktim-razia-di-pasar-obor-8-orang-ditangkap-terkait-narkoba",
+      "source": "Detik",
+      "published": "2026-12-24T09:19:31+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/24/kapolres-metro-jakarta-timur-kombes-pol-hendri-umar-saat-merazia-pasar-obor-terkait-kasus-narkotika-1798103933097_169.jpeg?w=360&q=90"
+    },
     {
       "title": "FOTO: Puncak Arus Mudik Nataru di Tol Jakarta Cikampek",
       "summary": "Korlantas memberlakukan rekayasa lalin contraflow satu lajur dari KM 47 hingga KM 65 Tol Jakarta-Cikampek untuk mengurai kepadatan kendaraan pada H-1 Natal 2026",
@@ -16,24 +24,16 @@
       "source": "ANTARA",
       "published": "2026-12-24T08:27:52+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/24/712945.jpg"
-    },
-    {
-      "title": "Ketika Presiden Prabowo Menggugat Undang-Undang: Saatnya Membongkar Regulasi yang Tidak Berpihak kepada Rakyat",
-      "summary": "Menelusuri jejak kepentingan ekonomi dalam pembentukan undang-undang, mengembalikan kedaulatan negara, dan menegakkan amanat Pasal 33 UUD 1945.",
-      "url": "https://news.detik.com/kolom/d-8812250/ketika-presiden-prabowo-menggugat-undang-undang-saatnya-membongkar-regulasi-yang-tidak-berpihak-kepada-rakyat",
-      "source": "Detik",
-      "published": "2026-12-24T08:23:59+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/24/bambang-soesatyo-1798100558549_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
     {
-      "title": "Race-fixers give greyhounds cocaine or tight jackets, documentary claims",
-      "summary": "MPs call for Gambling Commission inquiry after undercover footage obtained by animal rights charity Greyhounds have been given cocaine to make them run faster, or put in undersized jackets and forced to run on treadmills before races to slow them down as part of race-fixing, a new documentary claims. MPs have called for a Gambling Commission inquiry after undercover footage obtained by Animal Aid, an animal rights charity which campaigns against animal abuse, appeared to show a dog handler at Towcester racecourse describing the conditions the dogs are forced to race under. Continue reading...",
-      "url": "https://www.theguardian.com/news/2026/dec/24/race-fixers-give-greyhounds-cocaine-or-tight-jackets-documentary-claims",
+      "title": "Zelenskyy calls for two-week Christmas ceasfire between Ukraine and Russia",
+      "summary": "President proposes extension of 48-hour truces and says ‘it would be even better not to return to war’ The Ukrainian president, Volodymyr Zelenskyy, has called for the Christmas truce to be extended to a full two weeks, as a fragile deal to pause hostilities with Russia for 48 hours appeared to be holding. “We proposed that it remain uninterrupted at least from Christmas through these two weeks until Christmas according to the old calendar, which is celebrated in January. And it would be even better not to return to war after these ceasefires,” Zelenskyy said on social media on Thursday. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
       "source": "The Guardian",
-      "published": "2026-12-24T09:00:02+00:00",
-      "image": "https://i.guim.co.uk/img/media/e5b59c140764cdff9b1a87d5141bcec8cc2435be/396_35_3641_2913/master/3641.jpg?width=140&quality=85&auto=format&fit=max&s=8cc95a9b5ca545df8359e29a35a6dadf"
+      "published": "2026-12-24T09:18:34+00:00",
+      "image": "https://i.guim.co.uk/img/media/afba0e0df84953fd0bf9971fabd7a07e84b98f46/205_0_4641_3712/master/4641.jpg?width=140&quality=85&auto=format&fit=max&s=845d25b252622c10bf7e7eb0c184fdc1"
     },
     {
       "title": "Death toll from Nepal flood disaster rises to 4,568",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
