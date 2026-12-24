@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-24T10:30:38.613702+00:00",
+  "updated_at": "2026-12-24T10:45:55.646055+00:00",
   "national": [
     {
-      "title": "Henry Baskoro Hendarso (HBH) alias Enji Baskoro sempat menonton langsu",
+      "title": "3 Warga Batam Dikabarkan Ajukan Suntik Mati, Kemensos Turun Tangan",
+      "summary": "Menteri Sosial Gus Ipul prihatin atas permohonan suntik mati tiga warga Batam. Tim Kemensos diturunkan untuk memastikan kondisi dan kebutuhan mereka.",
+      "url": "https://news.detik.com/berita/d-8812486/3-warga-batam-dikabarkan-ajukan-suntik-mati-kemensos-turun-tangan",
+      "source": "Detik",
+      "published": "2026-12-24T10:40:24+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/24/kemensos-1798108762476_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Enji Baskoro Sempat Tonton Siaran Preskon Kasus Tewas Bos Showroom",
       "summary": "Henry Baskoro Hendarso (HBH) alias Enji Baskoro sempat menonton langsung konferensi pers pengungkapan kasus kematian bos showroom Steven Stefanus alias SS (26).",
-      "url": "https://www.cnnindonesia.com/nasional/20261224165301-12-1442708/henry-baskoro-hendarso-hbh-alias-enji-baskoro-sempat-menonton-langsu",
+      "url": "https://www.cnnindonesia.com/nasional/20261224165301-12-1442708/enji-baskoro-sempat-tonton-siaran-preskon-kasus-tewas-bos-showroom",
       "source": "CNN Indonesia",
       "published": "2026-12-24T10:20:09+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/21/tersangka-enji-dihadirkan-dalam-kasus-kematian-ss-1797829236272_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Gereja Katedral Jakarta Penuh Hiasan Natal, Ada Pohon Dihiasi Boneka",
-      "summary": "Gereja Katedral Jakarta dihias meriah menjelang Natal dengan pohon Natal berornamen boneka. Misa malam Natal dan hari Natal siap digelar.",
-      "url": "https://news.detik.com/berita/d-8812422/gereja-katedral-jakarta-penuh-hiasan-natal-ada-pohon-dihiasi-boneka",
-      "source": "Detik",
-      "published": "2026-12-24T10:00:23+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/24/pohon-natal-yang-dihiasi-boneka-dan-mainan-di-gereja-katedral-jakarta-1798106345487_169.jpeg?w=360&q=90"
     },
     {
       "title": "Pemprov DKI Jakarta gratiskan tiket masuk 12 museum saat musim libur Natal dan tahun baru",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "It should be easier for women to have more babies, says minister – UK politics live",
-      "summary": "Bridget Phillipson calls boosting fertility rate ‘national imperative’ as cost of living prevents people from having larger families Anti-drone zones have come into force over more than 150 British defence sites, the Press Association reports. PA says: The restricted airspace has been introduced over places such as RAF Brize Norton in Oxfordshire, Army Headquarters in Hampshire and the Lincolnshire home of the Red Arrows at RAF Waddington. The new rules mean that flying an unmanned aircraft over these sites will usually be a criminal offence. Huge kudos to @bphillipsonMP for being the first significant left-wing figure to break cover and sound the alarm on falling birth rates. Cross-party acknowledgement that a shortage of children is a serious threat to our country - rather than a preoccupation of social conservatives - is a necessary first step in tackling this issue. Continue reading...",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/24/bridget-phillipson-says-it-should-be-easier-for-women-to-have-more-babies-uk-politics-live",
+      "title": "Ukraine-Russia Christmas ceasefire takes effect as Kyiv calls for extended truce – Europe live",
+      "summary": "Zelenskyy says 48-hour cessation should be extended to two weeks and ‘it would be even better not to return to war’ Zelenskyy calls for two-week Christmas ceasefire The Ukrainian president, Volodymyr Zelenskyy, has called for a series of Christmas ceasefires with Russia to be extended to a full two weeks despite claims from Moscow that Kyiv broke the first 48-hour truce by launching hundreds of drone and artillery attacks. The first of the three US-brokered ceasefires came into effect at 11.01pm Kyiv time on Wednesday and will run until the end of 25 December. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-24T10:14:17+00:00",
-      "image": "https://i.guim.co.uk/img/media/6d9e065c241429f80a05e88b8d273965cc8a4bef/404_0_4301_3443/master/4301.jpg?width=140&quality=85&auto=format&fit=max&s=edd970dcee9a1ca394dc94f9ec708a44"
+      "published": "2026-12-24T10:28:20+00:00",
+      "image": "https://i.guim.co.uk/img/media/2f166bf071a7bd94bb2fc640c740102b50a4ecbf/437_0_6663_5333/master/6663.jpg?width=140&quality=85&auto=format&fit=max&s=1fc220941ad19f7b4ea9248060d9517a"
     },
     {
       "title": "Holiday travellers face delays as storms sweep across US",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
