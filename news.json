@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-24T21:00:49.881979+00:00",
+  "updated_at": "2026-12-24T21:14:29.699068+00:00",
   "national": [
+    {
+      "title": "Pria di Sorong Ditikam hingga Picu Kericuhan, Polisi Pastikan Situasi Kondusif",
+      "summary": "Seorang pria di Sorong tewas ditikam pencuri, memicu kericuhan massa. Kapolda jamin keamanan menjelang Nataru, situasi kini kondusif.",
+      "url": "https://news.detik.com/berita/d-8812984/pria-di-sorong-ditikam-hingga-picu-kericuhan-polisi-pastikan-situasi-kondusif",
+      "source": "Detik",
+      "published": "2026-12-24T20:58:44+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/kapolda-papua-barat-daya-brigjen-hengki-haryadi-memberikan-santunan-kepada-keluarga-5-polisi-terdampak-kerusuhan-di-sorong-pad-1797864399418_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Alissa Wahid Besuk Mahasiswa Tersangka Demo 10 November di Polda DIY",
       "summary": "Alissa Wahid dan sejumlah aktivis mengunjungi mahasiswa tersangka kericuhan demo 10 November yang masih ditahan di Polda DIY karena jadi tersangka.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-24T20:00:12+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/24/alissa-wahid-1798104244566_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Gubernur dan Kapolda Banten Sambangi Gereja, Pastikan Ibadah Natal Kondusif",
-      "summary": "Gubernur Banten dan Kapolda memantau perayaan Natal di Tangerang. Mereka memastikan ibadah berjalan aman dan mengajak masyarakat menjaga toleransi.",
-      "url": "https://news.detik.com/berita/d-8812979/gubernur-dan-kapolda-banten-sambangi-gereja-pastikan-ibadah-natal-kondusif",
-      "source": "Detik",
-      "published": "2026-12-24T19:29:43+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/25/gubernur-banten-dan-kapolda-memantau-perayaan-natal-di-tangerang-dokistimewa-1798140549343_169.jpeg?w=360&q=90"
     },
     {
       "title": "Basarnas siagakan 5 ribu personel antisipasi cuaca ekstrem Nataru",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a51/live/dfe32f30-ff3a-11f1-83aa-1be806eb3ef7.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
