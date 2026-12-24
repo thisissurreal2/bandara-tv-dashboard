@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-24T03:45:33.863026+00:00",
+  "updated_at": "2026-12-24T04:00:47.861076+00:00",
   "national": [
+    {
+      "title": "Asap di Kabin Pesawat Pelita Air Surabaya-Jakarta Berasal dari Baterai Lithium",
+      "summary": "Pelita Air mengungkap penyebab asap di kabin rute Surabaya-Jakarta berasal dari baterai lithium. Semua penumpang selamat dan investigasi masih berlangsung.",
+      "url": "https://news.detik.com/berita/d-8811860/asap-di-kabin-pesawat-pelita-air-surabaya-jakarta-berasal-dari-baterai-lithium",
+      "source": "Detik",
+      "published": "2026-12-24T03:48:40+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/24/muncul-api-di-pesawat-pelita-air-surabaya-jakarta-1798077678342_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Penampakan Asap di Kabin Pelita Air saat Lepas Landas",
       "summary": "Pelita Air tujuan Surabaya-Jakarta mendadak berasap di dalam kabin pesawat saat baru lepas landas pada Kamis (24/12).",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-24T03:25:00+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/24/thumbnail-video-1798080826819_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Produk Unggulan UMKM Sulsel Meriahkan Expo Kreatif Andalan di Jakarta",
-      "summary": "Expo Kreatif Andalan Sulawesi Selatan hadir di Jakarta, 24-27 Desember 2026. Temukan produk UMKM unggulan, kerajinan, fesyen, dan kuliner lokal.",
-      "url": "https://news.detik.com/berita/d-8811835/produk-unggulan-umkm-sulsel-meriahkan-expo-kreatif-andalan-di-jakarta",
-      "source": "Detik",
-      "published": "2026-12-24T03:23:23+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/24/produk-unggulan-umkm-sulsel-meriahkan-expo-kreatif-andalan-di-jakarta-1798082519334_169.jpeg?w=360&q=90"
     },
     {
       "title": "Catherine Pollard, perempuan pertama yang kini siap memimpin PBB",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Finland shoots down flying object, probes suspected airspace violation",
+      "summary": "Authorities launch probe into suspected territorial violation after shooting down a possible drone or missile.",
+      "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-24T03:46:57+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2c55d2314e-1798067666.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "Peru landslide death toll jumps as rescue efforts continue",
       "summary": "Heavy rains linked to El Niño caused a landslide that destroyed homes, wiped out kilometres of a highway and buried vehicles under mud and rock.",
       "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-24T03:38:18+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e401/live/e9c19830-ff3e-11f1-80f6-8de9d6d309d6.jpg"
-    },
-    {
-      "title": "Bolivia floods destroy homes as El Nino brings heavy rains",
-      "summary": "Residents in Bolivia's La Joya community are searching through mud and debris after a river overflowed.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-bolivia-floods-el-nino-la-joya?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-24T03:25:47+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798082621.jpg?resize=1623%2C1080&quality=80"
     },
     {
       "title": "Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says",
@@ -52,9 +52,5 @@
       "image": "https://i.guim.co.uk/img/media/f7dc7d9310ae1e8759de2d42ccda5097c43a7a22/376_0_3945_3156/master/3945.jpg?width=140&quality=85&auto=format&fit=max&s=ff5272e82085e24b6fdf49ddc094a4e0"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
