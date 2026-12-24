@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T08:41:47.951627+00:00",
+  "updated_at": "2026-12-24T08:45:34.301272+00:00",
   "national": [
     {
       "title": "Kapolda Metro Ungkap 59 Personel Dipecat Sepanjang 2026",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "South Korean students protest against chief justice’s impeachment",
-      "summary": "The South Korean president's popularity ratings have fallen in the wake of the impeachment.",
-      "url": "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss",
+      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+      "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-24T08:44:03+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg"
+    },
+    {
+      "title": "Church vandalised ahead of Christmas in Syria",
+      "summary": "Church vandalised ahead of Christmas in Syria",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-24T08:07:24+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2cc63c-1798096444.jpg?resize=1920%2C1440"
+      "published": "2026-12-24T08:22:59+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798100568.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "‘A weight has lifted,’ says British table football champion back home after detention by ICE",
@@ -42,14 +50,6 @@
       "source": "The Guardian",
       "published": "2026-12-24T08:00:57+00:00",
       "image": "https://i.guim.co.uk/img/media/9f83bf70f92f334b954e5f996f123d3cb277491e/0_0_1206_965/master/1206.jpg?width=140&quality=85&auto=format&fit=max&s=4b17404ab6a314e76a77341d43f722c4"
-    },
-    {
-      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-      "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
-      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-24T07:48:00+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg"
     }
   ],
   "feed_warnings": [
