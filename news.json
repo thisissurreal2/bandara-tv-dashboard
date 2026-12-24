@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-24T08:45:34.301272+00:00",
+  "updated_at": "2026-12-24T09:00:43.788897+00:00",
   "national": [
     {
-      "title": "Kapolda Metro Ungkap 59 Personel Dipecat Sepanjang 2026",
-      "summary": "Kapolda Metro Jaya Komjen Dadang Hartanto menyebu 59 orang anggota disanksi Pemberhentian Tidak Dengan Hormat (PTDH) sepanjang 2026.",
-      "url": "https://www.cnnindonesia.com/nasional/20261224152605-12-1442686/kapolda-metro-ungkap-59-personel-dipecat-sepanjang-2026",
+      "title": "FOTO: Puncak Arus Mudik Nataru di Tol Jakarta Cikampek",
+      "summary": "Korlantas memberlakukan rekayasa lalin contraflow satu lajur dari KM 47 hingga KM 65 Tol Jakarta-Cikampek untuk mengurai kepadatan kendaraan pada H-1 Natal 2026",
+      "url": "https://www.cnnindonesia.com/nasional/20261224145220-22-1442665/foto-puncak-arus-mudik-nataru-di-tol-jakarta-cikampek",
       "source": "CNN Indonesia",
-      "published": "2026-12-24T08:36:48+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/11/18/kapolda-metro-minta-jajarannya-cepat-respons-aduan-dan-laporan-warga-1794991018645_169.jpeg?w=360&q=90"
+      "published": "2026-12-24T08:50:01+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/24/korlantas-berlakukan-contraflow-di-tol-jakarta-cikampek-1798098046792_169.jpeg?w=360&q=90"
     },
     {
       "title": "Wamen PU pastikan kesiapan jalan nasional dukung perjalanan Nataru",
@@ -36,12 +36,12 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg"
     },
     {
-      "title": "Church vandalised ahead of Christmas in Syria",
-      "summary": "Church vandalised ahead of Christmas in Syria",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria?traffic_source=rss",
+      "title": "What’s an FP-7, Ukraine’s first indigenously produced ballistic missile?",
+      "summary": "President Zelenskyy lauds Ukraine's FP-7 missile success as a pivotal advancement in the nation's defence capabilities.",
+      "url": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-24T08:22:59+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798100568.jpg?resize=1920%2C1080&quality=80"
+      "published": "2026-12-24T08:25:13+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/ap_6ad4fdf1658e0-1792343537.jpg?resize=1920%2C1440"
     },
     {
       "title": "‘A weight has lifted,’ says British table football champion back home after detention by ICE",
@@ -53,7 +53,7 @@
     }
   ],
   "feed_warnings": [
-    "Detik: URLError",
+    "Detik: TimeoutError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
