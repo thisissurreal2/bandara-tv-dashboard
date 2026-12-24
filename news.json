@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-24T22:45:31.226185+00:00",
+  "updated_at": "2026-12-24T23:00:59.864790+00:00",
   "national": [
     {
-      "title": "Pria di Sorong Ditikam hingga Picu Kericuhan, Polisi Pastikan Situasi Kondusif",
-      "summary": "Seorang pria di Sorong tewas ditikam pencuri, memicu kericuhan massa. Kapolda jamin keamanan menjelang Nataru, situasi kini kondusif.",
-      "url": "https://news.detik.com/berita/d-8812984/pria-di-sorong-ditikam-hingga-picu-kericuhan-polisi-pastikan-situasi-kondusif",
+      "title": "Kemenhaj Bicara Mafia Pengejar Rente Umrah Usai WNI Jadi Calo Hajar Aswad",
+      "summary": "Video WNI menawarkan jasa calo mencium Hajar Aswad di Masjidil Haram viral. Kini, pelaku telah ditangkap otoritas Saudi",
+      "url": "https://news.detik.com/berita/d-8812991/kemenhaj-bicara-mafia-pengejar-rente-umrah-usai-wni-jadi-calo-hajar-aswad",
       "source": "Detik",
-      "published": "2026-12-24T20:58:44+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/kapolda-papua-barat-daya-brigjen-hengki-haryadi-memberikan-santunan-kepada-keluarga-5-polisi-terdampak-kerusuhan-di-sorong-pad-1797864399418_169.jpeg?w=360&q=90"
+      "published": "2026-12-24T22:50:48+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/10/15/ribuan-jemaah-umrah-padati-masjidil-haram-di-kota-suci-mekkah-1792038781434_169.jpeg?w=360&q=90"
     },
     {
       "title": "Alissa Wahid Besuk Mahasiswa Tersangka Demo 10 November di Polda DIY",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
+      "summary": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-24T22:55:49+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/506d/live/bad93d80-ffec-11f1-b462-6bbda1ac84cb.jpg"
+    },
+    {
       "title": "Christmas storm brings snow and rain and threatens US holiday travelers",
       "summary": "Tens of thousands of flights delayed amid heavy rain in north-east and blizzard-like conditions in midwest Holiday travelers in the central and eastern US saw their plans snarled by a stormy Christmas Eve that delayed thousands of flights nationwide and caused hazardous road conditions. In the north-east, heavy rain starting overnight on Thursday could cause flooding from New York to Maine during one of the busiest travel seasons of the year. Continue reading...",
       "url": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us",
@@ -42,19 +50,7 @@
       "source": "Al Jazeera",
       "published": "2026-12-24T22:08:21+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2d3a6becc1-1798126187.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-      "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-24T21:22:33+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
