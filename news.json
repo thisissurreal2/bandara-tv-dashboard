@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T20:45:33.006218+00:00",
+  "updated_at": "2026-12-24T21:00:49.881979+00:00",
   "national": [
     {
       "title": "Alissa Wahid Besuk Mahasiswa Tersangka Demo 10 November di Polda DIY",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
-      "summary": "Massive cross-country winter storm has hammered US power grid, grounding flights and snarling holiday travel nationwide.",
-      "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
+      "title": "Pedestrian, 18, dies after being hit by marked police car in south London",
+      "summary": "Man declared dead at scene of collision in Hayes Lane, Bromley An 18-year-old man has died after being hit by a police car in south London, with the police watchdog launching an investigation into the collision. The Metropolitan police said that at around 6pm on 23 December, two marked police vehicles were responding to an emergency call when one of the vehicles was involved in a collision with a pedestrian on Hayes Lane in Bromley. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/24/pedestrian-18-dies-after-being-hit-by-marked-police-car-in-south-london",
+      "source": "The Guardian",
+      "published": "2026-12-24T20:47:19+00:00",
+      "image": "https://i.guim.co.uk/img/media/3e47c0983d66f5e5a1cb6196ad0e2de0480efded/583_0_4640_3712/master/4640.jpg?width=140&quality=85&auto=format&fit=max&s=e1107c0a5d2bfa9465d5a2f36b6f6a46"
+    },
+    {
+      "title": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
+      "summary": "Palestinians mark a muted Christmas Eve under occupation.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-24T20:24:59+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2d6cfa99fa-1798139130.jpg?resize=1920%2C1440"
+      "published": "2026-12-24T20:30:39+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798144218.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Why talk of US military action against Cuba is growing",
@@ -42,14 +50,6 @@
       "source": "BBC",
       "published": "2026-12-24T19:30:36+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a51/live/dfe32f30-ff3a-11f1-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "title": "Man arrested over fatal stabbing of 17-year-old boy in south-east London",
-      "summary": "Nineteen-year-old held on suspicion of murder after Archie Cruxton found with stab wounds following car crash A 19-year-old man has been arrested on suspicion of murder after a 17-year-old boy was found with stab wounds following a car crash in south-east London. The Metropolitan police said the man was arrested on Thursday and remained in custody. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/24/man-arrested-in-connection-with-fatal-stabbing-17-year-old-boy-in-south-east-london",
-      "source": "The Guardian",
-      "published": "2026-12-24T18:55:36+00:00",
-      "image": "https://i.guim.co.uk/img/media/05bdb36b95db08fdd3881ae59d140c4e45da4e97/0_513_1079_861/master/1079.jpg?width=140&quality=85&auto=format&fit=max&s=d23252e70ea2d06b219a73340ae4e95a"
     }
   ],
   "feed_warnings": [
