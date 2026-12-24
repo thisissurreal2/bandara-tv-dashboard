@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-24T05:30:38.328022+00:00",
+  "updated_at": "2026-12-24T05:45:29.531667+00:00",
   "national": [
+    {
+      "title": "Polresta Sleman Terbitkan Laporan Tipe A Usut Kematian Siswa SD Tajem",
+      "summary": "Polisi pertimbangkan ekshumasi untuk autopsi jenazah R, siswa SD di Sleman, yang diduga korban bullying.",
+      "url": "https://www.cnnindonesia.com/nasional/20261222135245-12-1441829/polresta-sleman-terbitkan-laporan-tipe-a-usut-kematian-siswa-sd-tajem",
+      "source": "CNN Indonesia",
+      "published": "2026-12-24T05:35:11+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2020/04/21/7c0e582e-a703-43cb-a572-13055f046d5f_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Senangnya Para ARMY Naik MRT Seharga Rp 1, Manfaatkan Keliling Jakarta",
       "summary": "MRT Jakarta terapkan tarif Rp 1 saat libur Natal, menarik banyak penumpang. Warga antusias gunakan MRT untuk berlibur dan berkeliling Jakarta.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-24T05:20:20+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/24/stasiun-mrt-blok-m-kamis-24122026-pukul-1030-wib-1798089321160_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Contraflow Tol Jakarta Cikampek Diperpanjang Jadi KM 47-KM 65",
-      "summary": "Rekayasa lalu lintas contraflow diperpanjang, diberlakukan di KM 47-65 Tol Jakarta-Cikampek untuk mengatasi kepadatan arus mudik Natal 2026.",
-      "url": "https://www.cnnindonesia.com/nasional/20261224121021-20-1442614/contraflow-tol-jakarta-cikampek-diperpanjang-jadi-km-47-km-65",
-      "source": "CNN Indonesia",
-      "published": "2026-12-24T05:19:48+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/03/25/puncak-arus-balik-mudik-di-tol-cikampek-1774407512283_169.jpeg?w=360&q=90"
     },
     {
       "title": "Penumpang berangkat dari Gambir capai 18.325 orang pada H-1 Natal",
@@ -27,6 +27,14 @@
     }
   ],
   "international": [
+    {
+      "title": "Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
+      "summary": "Student movement that won October's election names Soskic its prime minister designate.",
+      "url": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-24T05:21:14+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2c928f-1798083215.jpg?resize=1920%2C1440"
+    },
     {
       "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
       "summary": "At issue is the distinction between Starlink, a commercial internet service, and Starshield, a military service SpaceX said it imposed speed ⁠limits on Ukraine’s access to Starlink ⁠satellite internet in October over suspected unauthorised drone use. The restrictions had sparked a dispute involving the Ukrainian president, ‌Volodymyr Zelenskyy, the White ‌House and Elon Musk over who ordered the slowdown . Continue reading...",
@@ -42,15 +50,11 @@
       "source": "BBC",
       "published": "2026-12-24T04:50:47+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg"
-    },
-    {
-      "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
-      "summary": "Houthis claim attacks on three energy sites in Saudi Arabia after strikes hit Sanaa and as fighting rages in Taiz.",
-      "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-24T04:36:40+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2ca50b9bfeb-1798087947.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
