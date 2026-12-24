@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-12-24T03:00:44.442774+00:00",
+  "updated_at": "2026-12-24T03:15:36.434753+00:00",
   "national": [
     {
-      "title": "Sahroni Puji Kapolri Sikat Judol: Harus Segalak Berantas Narkoba",
-      "summary": "Sahroni mengapresiasi langkah Kapolri memberantas judi online dalam tiga bulan terakhir. Dia mendorong Suyudi dan jajaran lebih keras memberantas judol.",
-      "url": "https://news.detik.com/berita/d-8811773/sahroni-puji-kapolri-sikat-judol-harus-segalak-berantas-narkoba",
+      "title": "Kilas Juni : Gejolak Ekonomi Indonesia, Vonis Nadiem Makarim hingga Pembukaan Piala Dunia",
+      "summary": "Juni 2026 diwarnai tekanan rupiah, vonis Nadiem Makarim, perjanjian damai Iran - AS hingga bergulirnya Piala Dunia.",
+      "url": "https://news.detik.com/foto-news/d-8810522/kilas-juni-gejolak-ekonomi-indonesia-vonis-nadiem-makarim-hingga-pembukaan-piala-dunia",
       "source": "Detik",
-      "published": "2026-12-24T02:31:26+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/09/07/wakil-ketua-komisi-iii-dpr-ri-ahmad-sahroni-1788781432184_169.jpeg?w=360&q=90"
+      "published": "2026-12-24T03:03:56+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/06/12/soccer-worldcup-mex-zaf-1781224113497.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Catherine Pollard, perempuan pertama yang kini siap memimpin PBB",
+      "summary": "Setelah puluhan tahun bekerja di balik layar untuk memastikan Perserikatan Bangsa-Bangsa (PBB) tetap beroperasi melalui ...",
+      "url": "https://www.antaranews.com/berita/5935583/catherine-pollard-perempuan-pertama-yang-kini-siap-memimpin-pbb",
+      "source": "ANTARA",
+      "published": "2026-12-24T02:58:10+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/24/thumbs_b_e2dedd31a616ddff51cf2428c138d19a.jpg"
     },
     {
       "title": "'Tugas' Tambahan Damkar Indramayu: Ambil Rapor dan Jadi Wali Siswa",
@@ -16,14 +24,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-24T02:20:40+00:00",
       "image": "https://akcdn.detik.net.id/visual/2019/02/26/3b7e5a0e-92a2-4e72-a353-ab8a285adc47_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Pencairan dan akad KPR FLPP diperpanjang hingga 31 Desember 2026",
-      "summary": "Badan Pengelola Tabungan Perumahan Rakyat (BP Tapera) menyatakan bahwa pada tahun 2026 pencairan dan akad Kredit ...",
-      "url": "https://www.antaranews.com/berita/5935517/pencairan-dan-akad-kpr-flpp-diperpanjang-hingga-31-desember-2026",
-      "source": "ANTARA",
-      "published": "2026-12-24T01:13:21+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/24/IMG_20261224_073040.jpg"
     }
   ],
   "international": [
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2669/live/f125ef90-ff39-11f1-8e7e-f1e5bb030fb5.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
