@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-24T08:30:43.120917+00:00",
+  "updated_at": "2026-12-24T08:41:47.951627+00:00",
   "national": [
+    {
+      "title": "Kapolda Metro Ungkap 59 Personel Dipecat Sepanjang 2026",
+      "summary": "Kapolda Metro Jaya Komjen Dadang Hartanto menyebu 59 orang anggota disanksi Pemberhentian Tidak Dengan Hormat (PTDH) sepanjang 2026.",
+      "url": "https://www.cnnindonesia.com/nasional/20261224152605-12-1442686/kapolda-metro-ungkap-59-personel-dipecat-sepanjang-2026",
+      "source": "CNN Indonesia",
+      "published": "2026-12-24T08:36:48+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/18/kapolda-metro-minta-jajarannya-cepat-respons-aduan-dan-laporan-warga-1794991018645_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Wamen PU pastikan kesiapan jalan nasional dukung perjalanan Nataru",
+      "summary": "Wakil Menteri Pekerjaan Umum (Wamen PU) Diana Kusumastuti memastikan kesiapan jalan nasional mendukung ...",
+      "url": "https://www.antaranews.com/berita/5936006/wamen-pu-pastikan-kesiapan-jalan-nasional-dukung-perjalanan-nataru",
+      "source": "ANTARA",
+      "published": "2026-12-24T08:27:52+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/24/712945.jpg"
+    },
     {
       "title": "Ketika Presiden Prabowo Menggugat Undang-Undang: Saatnya Membongkar Regulasi yang Tidak Berpihak kepada Rakyat",
       "summary": "Menelusuri jejak kepentingan ekonomi dalam pembentukan undang-undang, mengembalikan kedaulatan negara, dan menegakkan amanat Pasal 33 UUD 1945.",
@@ -8,22 +24,6 @@
       "source": "Detik",
       "published": "2026-12-24T08:23:59+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/24/bambang-soesatyo-1798100558549_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Polda Metro Tangani 15.424 Penipuan dan 10.307 Pencurian Selama 2026",
-      "summary": "Kapolda Metro Jaya, Komjen Dadang Hartanto, menyebut total 104.911 perkara pidana ditangani institusinya selama 2026, naik sekitar 30 persen dari 2025.",
-      "url": "https://www.cnnindonesia.com/nasional/20261224114403-12-1442601/polda-metro-tangani-15424-penipuan-10307-pencurian-selama-2026",
-      "source": "CNN Indonesia",
-      "published": "2026-12-24T08:20:39+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2018/05/02/baae8619-e0b2-41ef-a156-d189acdfe06f_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Polda Metro Jaya catat penurunan korban jiwa laka lantas pada 2026",
-      "summary": "Polda Metro Jaya mencatat jumlah korban meninggal dunia turun 7 persen dari 812 orang menjadi 755 orang pada 2026 ...",
-      "url": "https://www.antaranews.com/berita/5935964/polda-metro-jaya-catat-penurunan-korban-jiwa-laka-lantas-pada-2026",
-      "source": "ANTARA",
-      "published": "2026-12-24T08:07:01+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/24/118613.jpg"
     }
   ],
   "international": [
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
