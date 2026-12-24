@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-24T12:15:34.039193+00:00",
+  "updated_at": "2026-12-24T12:30:42.043845+00:00",
   "national": [
+    {
+      "title": "Jelang Nataru, Jambi Direndam Banjir",
+      "summary": "Ribuan warga terdampak usai ratusan rumah terendam banjir di Provinsi Jambi usai hujan dengan intensitas tinggi turun pada Sabtu-Minggu, 19-20 Desember, lalu.",
+      "url": "https://www.cnnindonesia.com/nasional/20261224094807-24-1442567/jelang-nataru-jambi-direndam-banjir",
+      "source": "CNN Indonesia",
+      "published": "2026-12-24T12:26:20+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/24/thumbnail-video-1798080827016_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Jamin Natal Aman dan Nyaman, Gegana Sterilisasi Gereja di Kota Serang",
       "summary": "Polresta Serang Kota bersama Brimob Polda Banten melakukan sterilisasi gereja menjelang Natal 2026 untuk memastikan keamanan umat Kristiani saat beribadah.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-24T11:54:17+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/24/tim-gegana-brimob-polda-banten-melakukan-sterilisasi-gereja-di-kota-serang-1798113209632_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Kunjungi 2 Gereja, Pramono Harap Natal Berjalan Aman dan Nyaman",
-      "summary": "Gubernur DKI Jakarta Pramono Anung berharap perayaan Natal aman dan nyaman. Ia mengunjungi gereja dan mendukung penggunaan transportasi publik gratis.",
-      "url": "https://www.cnnindonesia.com/nasional/20261224175419-20-1442738/kunjungi-2-gereja-pramono-harap-natal-berjalan-aman-dan-nyaman",
-      "source": "CNN Indonesia",
-      "published": "2026-12-24T11:44:55+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/24/pramono-harap-natal-berjalan-aman-dan-nyaman-1798104915935_169.jpeg?w=360&q=90"
     },
     {
       "title": "BMKG hadirkan layanan informasi cuaca di Tol Cipali bantu pengendara",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-      "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
-      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "title": "Ukrainians relieved as 48-hour Christmas ceasefire begins",
+      "summary": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
+      "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-24T12:14:10+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e048/live/33998740-ff8c-11f1-9dfe-497ae87e6995.jpg"
+      "published": "2026-12-24T12:22:55+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61ba/live/6bb91390-ff94-11f1-857b-116d6e26972c.jpg"
     },
     {
-      "title": "Nigel Farage to be given tax-payer funded armed security",
-      "summary": "Move is first time Reform UK leader will have armed protection and comes after he repeatedly said he faces serious threats Nigel Farage will be protected by taxpayer-funded armed security after he repeatedly said that he faces serious threats. The new provision will be the first time that the Reform UK leader will receive armed protection. Continue reading...",
-      "url": "https://www.theguardian.com/politics/2026/dec/24/nigel-farage-tax-payer-funded-armed-security",
+      "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+      "summary": "One miner died but others were helped out by military divers after river flooded goldmine and exit was blocked One miner died and 26 others have been rescued from a goldmine in Bolivia after spending nearly two days trapped underground because of flash floods linked to the El Niño weather phenomenon. The workers had been trapped since early on Tuesday at the San Lorenzo de Luriacani mine in Sorata, 92 miles (150km) north of the country’s administrative capital, La Paz. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
       "source": "The Guardian",
-      "published": "2026-12-24T12:02:41+00:00",
-      "image": "https://i.guim.co.uk/img/media/afe059a509e5fc42d170c96aead46d04daac06eb/643_0_6942_5553/master/6942.jpg?width=140&quality=85&auto=format&fit=max&s=8a92091c522ccd093c45c64ec0b96a1e"
+      "published": "2026-12-24T12:13:31+00:00",
+      "image": "https://i.guim.co.uk/img/media/dc4e671bdeb5f5711cc9716eef924b246f3f435a/684_0_4159_3327/master/4159.jpg?width=140&quality=85&auto=format&fit=max&s=3cd8bd02086da99a809e1977ff9e7640"
     },
     {
       "title": "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance",
