@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-24T01:59:05.667485+00:00",
+  "updated_at": "2026-12-24T02:00:48.410396+00:00",
   "national": [
     {
-      "title": "Wamensos Pastikan Penanganan & Perbaikan Tembok SRT 1 Wonosobo yang Jebol",
-      "summary": "Wamensos Agus Jabo Priyono kunjungi keluarga terdampak banjir di Wonosobo. Ia bahas perbaikan infrastruktur dan ajak sinergi antara sekolah dan masyarakat.",
-      "url": "https://news.detik.com/berita/d-8811715/wamensos-pastikan-penanganan-perbaikan-tembok-srt-1-wonosobo-yang-jebol",
+      "title": "Aparat Gabungan Cek Kelaikan Bus ke Puncak Bogor di Tol Jagorawi",
+      "summary": "Aparat gabungan melakukan pengecekan bus di Tol Jagorawi menjelang libur Natal. Rekayasa lalu lintas one way ke Puncak disiapkan.",
+      "url": "https://news.detik.com/berita/d-8811725/aparat-gabungan-cek-kelaikan-bus-ke-puncak-bogor-di-tol-jagorawi",
       "source": "Detik",
-      "published": "2026-12-24T01:37:39+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/24/wamensos-pastikan-penanganan-dampak-tembok-jebol-sekolah-rakyat-wonosobo-1798075970529_169.jpeg?w=360&q=90"
+      "published": "2026-12-24T01:48:21+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/24/petugas-cek-kelaikan-bus-di-tol-jagorawi-1798076866872_169.jpeg?w=360&q=90"
     },
     {
       "title": "Libur Nataru 2026, Tol MBZ Arah Cikampek Macet Sejak Kamis Pagi",
@@ -52,9 +52,5 @@
       "image": "https://i.guim.co.uk/img/media/bcd69a1bc660d9fa2a48621608fea02f8fa05207/333_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=0bd6ac1cb262d19449ea4bcec0eb2376"
     }
   ],
-  "feed_warnings": [
-    "Detik: TimeoutError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
