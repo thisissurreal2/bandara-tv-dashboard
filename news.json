@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-24T04:00:47.861076+00:00",
+  "updated_at": "2026-12-24T04:15:34.722199+00:00",
   "national": [
+    {
+      "title": "Bupati Blora Apresiasi ASN atas Capaian ZIS yang Melampaui Target 2026",
+      "summary": "Bupati Blora Arief Rohman apresiasi pengumpulan ZIS yang mencapai Rp15 miliar, Program Baznas bantu masyarakat, termasuk anak yatim piatu, terus ditingkatkan.",
+      "url": "https://www.cnnindonesia.com/nasional/20261224095417-25-1442571/bupati-blora-apresiasi-asn-atas-capaian-zis-yang-melampaui-target-2026",
+      "source": "CNN Indonesia",
+      "published": "2026-12-24T04:01:12+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/24/pemkab-blora-1798080635681_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Asap di Kabin Pesawat Pelita Air Surabaya-Jakarta Berasal dari Baterai Lithium",
       "summary": "Pelita Air mengungkap penyebab asap di kabin rute Surabaya-Jakarta berasal dari baterai lithium. Semua penumpang selamat dan investigasi masih berlangsung.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-24T03:48:40+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/24/muncul-api-di-pesawat-pelita-air-surabaya-jakarta-1798077678342_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Penampakan Asap di Kabin Pelita Air saat Lepas Landas",
-      "summary": "Pelita Air tujuan Surabaya-Jakarta mendadak berasap di dalam kabin pesawat saat baru lepas landas pada Kamis (24/12).",
-      "url": "https://www.cnnindonesia.com/nasional/20261224094808-24-1442568/penampakan-asap-di-kabin-pelita-air-saat-lepas-landas",
-      "source": "CNN Indonesia",
-      "published": "2026-12-24T03:25:00+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/24/thumbnail-video-1798080826819_169.jpeg?w=360&q=90"
     },
     {
       "title": "Catherine Pollard, perempuan pertama yang kini siap memimpin PBB",
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/f7dc7d9310ae1e8759de2d42ccda5097c43a7a22/376_0_3945_3156/master/3945.jpg?width=140&quality=85&auto=format&fit=max&s=ff5272e82085e24b6fdf49ddc094a4e0"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
