@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T03:30:55.370294+00:00",
+  "updated_at": "2026-12-24T03:45:33.863026+00:00",
   "national": [
     {
       "title": "Penampakan Asap di Kabin Pelita Air saat Lepas Landas",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Can West Africa stay economically united after the Sahel split?",
-      "summary": "Trade and transport links still bind the Sahel states to their former ECOWAS partners.",
-      "url": "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss",
+      "title": "Peru landslide death toll jumps as rescue efforts continue",
+      "summary": "Heavy rains linked to El Niño caused a landslide that destroyed homes, wiped out kilometres of a highway and buried vehicles under mud and rock.",
+      "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-24T03:38:18+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e401/live/e9c19830-ff3e-11f1-80f6-8de9d6d309d6.jpg"
+    },
+    {
+      "title": "Bolivia floods destroy homes as El Nino brings heavy rains",
+      "summary": "Residents in Bolivia's La Joya community are searching through mud and debris after a river overflowed.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-bolivia-floods-el-nino-la-joya?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-24T02:33:44+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2025/12/AP25357451476873-1766555210.jpg?resize=1200%2C675"
+      "published": "2026-12-24T03:25:47+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798082621.jpg?resize=1623%2C1080&quality=80"
     },
     {
       "title": "Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says",
@@ -42,15 +50,11 @@
       "source": "The Guardian",
       "published": "2026-12-24T02:00:38+00:00",
       "image": "https://i.guim.co.uk/img/media/f7dc7d9310ae1e8759de2d42ccda5097c43a7a22/376_0_3945_3156/master/3945.jpg?width=140&quality=85&auto=format&fit=max&s=ff5272e82085e24b6fdf49ddc094a4e0"
-    },
-    {
-      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-      "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
-      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-24T01:46:12+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2669/live/f125ef90-ff39-11f1-8e7e-f1e5bb030fb5.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
