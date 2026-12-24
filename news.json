@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-24T02:00:48.410396+00:00",
+  "updated_at": "2026-12-24T02:15:37.755471+00:00",
   "national": [
+    {
+      "title": "BP Batam Respons 3 Warga Ajukan Suntik Mati ke Pengadilan",
+      "summary": "BP Batam merespons permohonan euthanasia tiga warga kampung Aceh. Mereka mengajukan permohonan akibat masalah ekonomi dan ancaman penggusuran.",
+      "url": "https://www.cnnindonesia.com/nasional/20261224074838-12-1442541/bp-batam-respons-3-warga-ajukan-suntik-mati-ke-pengadilan",
+      "source": "CNN Indonesia",
+      "published": "2026-12-24T02:00:12+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/24/bp-batam-buka-suara-1798073802133_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Aparat Gabungan Cek Kelaikan Bus ke Puncak Bogor di Tol Jagorawi",
       "summary": "Aparat gabungan melakukan pengecekan bus di Tol Jagorawi menjelang libur Natal. Rekayasa lalu lintas one way ke Puncak disiapkan.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-24T01:48:21+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/24/petugas-cek-kelaikan-bus-di-tol-jagorawi-1798076866872_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Libur Nataru 2026, Tol MBZ Arah Cikampek Macet Sejak Kamis Pagi",
-      "summary": "Kemacetan panjang terjadi di Tol MBZ arah Cikampek pada Kamis pagi, akibat penanganan kecelakaan. Laporan menyebutkan kendaraan tidak bergerak sejak 06.17 WIB.",
-      "url": "https://www.cnnindonesia.com/nasional/20261224082501-20-1442544/libur-nataru-2026-tol-mbz-arah-cikampek-macet-sejak-kamis-pagi",
-      "source": "CNN Indonesia",
-      "published": "2026-12-24T01:28:35+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2023/04/20/suasana-kemacetan-parah-di-jalan-layang-mbz-arah-cikampek_169.jpeg?w=360&q=90"
     },
     {
       "title": "Pencairan dan akad KPR FLPP diperpanjang hingga 31 Desember 2026",
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/bcd69a1bc660d9fa2a48621608fea02f8fa05207/333_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=0bd6ac1cb262d19449ea4bcec0eb2376"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
