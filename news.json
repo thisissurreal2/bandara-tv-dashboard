@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-24T20:00:47.428579+00:00",
+  "updated_at": "2026-12-24T20:15:53.108206+00:00",
   "national": [
+    {
+      "title": "Alissa Wahid Besuk Mahasiswa Tersangka Demo 10 November di Polda DIY",
+      "summary": "Alissa Wahid dan sejumlah aktivis mengunjungi mahasiswa tersangka kericuhan demo 10 November yang masih ditahan di Polda DIY karena jadi tersangka.",
+      "url": "https://www.cnnindonesia.com/nasional/20261224210635-20-1442768/alissa-wahid-besuk-mahasiswa-tersangka-demo-10-november-di-polda-diy",
+      "source": "CNN Indonesia",
+      "published": "2026-12-24T20:00:12+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/24/alissa-wahid-1798104244566_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Gubernur dan Kapolda Banten Sambangi Gereja, Pastikan Ibadah Natal Kondusif",
       "summary": "Gubernur Banten dan Kapolda memantau perayaan Natal di Tangerang. Mereka memastikan ibadah berjalan aman dan mengajak masyarakat menjaga toleransi.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-24T19:29:43+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/25/gubernur-banten-dan-kapolda-memantau-perayaan-natal-di-tangerang-dokistimewa-1798140549343_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "FOTO: Akses Darat Kawasan Wisata Mandeh Sumbar Putus Diterjang Longsor",
-      "summary": "Longsor di kawasan wisata Mandeh Sumatera Barat, membuat akses darat ke kawasan itu terputus.",
-      "url": "https://www.cnnindonesia.com/nasional/20261224175148-22-1442729/foto-akses-darat-kawasan-wisata-mandeh-sumbar-putus-diterjang-longsor",
-      "source": "CNN Indonesia",
-      "published": "2026-12-24T19:00:23+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/24/akses-darat-kawasan-wisata-mandeh-sumbar-putus-total-1798109502674_169.jpeg?w=360&q=90"
     },
     {
       "title": "Basarnas siagakan 5 ribu personel antisipasi cuaca ekstrem Nataru",
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/05bdb36b95db08fdd3881ae59d140c4e45da4e97/0_513_1079_861/master/1079.jpg?width=140&quality=85&auto=format&fit=max&s=d23252e70ea2d06b219a73340ae4e95a"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: TimeoutError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
