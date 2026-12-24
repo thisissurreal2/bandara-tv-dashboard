@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-24T07:15:35.922213+00:00",
+  "updated_at": "2026-12-24T07:30:38.948108+00:00",
   "national": [
+    {
+      "title": "KPK Ungkap LHKPN 27 Pejabat Negara Terindikasi Korupsi",
+      "summary": "KPK menemukan indikasi korupsi dari 27 LHKPN, termasuk lonjakan harta tak wajar Rp37 miliar. Penyelidikan sedang berlangsung untuk klarifikasi lebih lanjut.",
+      "url": "https://www.cnnindonesia.com/nasional/20261224132016-12-1442634/kpk-ungkap-lhkpn-27-pejabat-negara-terindikasi-korupsi",
+      "source": "CNN Indonesia",
+      "published": "2026-12-24T07:20:39+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2025/11/20/penyerahan-800-miliar-aset-rampasan-1763626710019_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Anggota DPR Dukung Polri Berantas Sindikat Judol: Resahkan Masyarakat",
       "summary": "Kapoksi NasDem Rudianto Lallo apresiasi Polri atas keberhasilan memberantas judol. Dia mendorong penguatan siber untuk menindak sindikat judi lebih efektif.",
@@ -10,20 +18,12 @@
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/24/kapoksi-nasdem-komisi-iii-dpr-ri-rudianto-lallo-1798096114715_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Gubernur Kaltim Rudy Mas'ud Minta Diperiksa Kejagung 6 Januari",
-      "summary": "Gubernur Kaltim Rudy Mas'ud meminta penjadwalan ulang pemeriksaan terkait dugaan korupsi alat kesehatan, mengacu pada edaran Kemendagri selama Nataru.",
-      "url": "https://www.cnnindonesia.com/nasional/20261224140146-12-1442645/gubernur-kaltim-rudy-masud-minta-diperiksa-kejagung-6-januari",
-      "source": "CNN Indonesia",
-      "published": "2026-12-24T07:06:00+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/04/23/thumbnail-video-1776930017019_169.jpeg?w=360&q=90"
-    },
-    {
       "title": "KAI Daop 1 catat okupansi KA jarak jauh capai 74,3 persen",
       "summary": "PT Kereta Api Indonesia (Persero) Daerah Operasi 1 Jakarta mencatat okupansi kereta api jarak jauh mencapai 74,3 persen ...",
       "url": "https://www.antaranews.com/berita/5935790/kai-daop-1-catat-okupansi-ka-jarak-jauh-capai-743-persen",
       "source": "ANTARA",
       "published": "2026-12-24T06:07:31+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/24/1000695320.jpg"
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/24/14455.jpg"
     }
   ],
   "international": [
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798095305.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
