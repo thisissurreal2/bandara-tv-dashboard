@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-24T06:00:47.974761+00:00",
+  "updated_at": "2026-12-24T06:15:36.539299+00:00",
   "national": [
     {
-      "title": "Polresta Sleman Terbitkan Laporan Tipe A Usut Kematian Siswa SD Tajem",
-      "summary": "Polisi pertimbangkan ekshumasi untuk autopsi jenazah R, siswa SD di Sleman, yang diduga korban bullying.",
-      "url": "https://www.cnnindonesia.com/nasional/20261222135245-12-1441829/polresta-sleman-terbitkan-laporan-tipe-a-usut-kematian-siswa-sd-tajem",
-      "source": "CNN Indonesia",
-      "published": "2026-12-24T05:35:11+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2020/04/21/7c0e582e-a703-43cb-a572-13055f046d5f_169.jpeg?w=360&q=90"
+      "title": "Peredaran Materai hingga Uang Palsu Jadi Kasus Menonjol Polda Metro di 2026",
+      "summary": "Polda Metro Jaya mengungkap sejumlah kasus menonjol sepanjang 2026. Kasus itu di antaranya peredaran materai palsu dan peredaran uang palsu.",
+      "url": "https://news.detik.com/berita/d-8812023/peredaran-materai-hingga-uang-palsu-jadi-kasus-menonjol-polda-metro-di-2026",
+      "source": "Detik",
+      "published": "2026-12-24T06:07:39+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/24/rilis-akhir-tahun-2026-polda-metro-jaya-1798086992129_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Senangnya Para ARMY Naik MRT Seharga Rp 1, Manfaatkan Keliling Jakarta",
-      "summary": "MRT Jakarta terapkan tarif Rp 1 saat libur Natal, menarik banyak penumpang. Warga antusias gunakan MRT untuk berlibur dan berkeliling Jakarta.",
-      "url": "https://news.detik.com/berita/d-8811970/senangnya-para-army-naik-mrt-seharga-rp-1-manfaatkan-keliling-jakarta",
-      "source": "Detik",
-      "published": "2026-12-24T05:20:20+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/24/stasiun-mrt-blok-m-kamis-24122026-pukul-1030-wib-1798089321160_169.jpeg?w=360&q=90"
+      "title": "Jasa Marga Ungkap Penyebab Macet Parah Tol MBZ Kamis Pagi",
+      "summary": "PT Jasamarga Jalanlayang Cikampek (JCC) melaporkan terjadi insiden kecelakaan di KM 15 A arah Cikampek Ruas Jalan Tol Layang MBZ pada Kamis (24/12) pagi.",
+      "url": "https://www.cnnindonesia.com/nasional/20261224124041-20-1442621/jasa-marga-ungkap-penyebab-macet-parah-tol-mbz-kamis-pagi",
+      "source": "CNN Indonesia",
+      "published": "2026-12-24T06:05:14+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2018/09/28/ba5e99b8-5d8e-49d5-bb76-aa2dd0f276f0_169.jpeg?w=360&q=90"
     },
     {
       "title": "Penumpang berangkat dari Gambir capai 18.325 orang pada H-1 Natal",
@@ -44,7 +44,7 @@
       "image": "https://i.guim.co.uk/img/media/c68b930c8b040f3ef2c008e594040707d6a444c9/0_0_3096_2477/master/3096.jpg?width=140&quality=85&auto=format&fit=max&s=4a0bbd1a2f8f0106aed4c1447ab02de5"
     },
     {
-      "title": "Two-day Christmas ceasefire between Ukraine and Russia appears to hold",
+      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
       "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
       "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
@@ -53,8 +53,8 @@
     }
   ],
   "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
+    "The Guardian: URLError",
+    "The Guardian: no fresh stories",
+    "The Guardian: keeping previous story"
   ]
 }
