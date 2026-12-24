@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T18:45:36.188496+00:00",
+  "updated_at": "2026-12-24T19:00:49.332883+00:00",
   "national": [
     {
       "title": "Cegah Macet saat Libur Nataru, Pramono Minta Warga Pakai Transportasi Umum",
@@ -37,7 +37,7 @@
     },
     {
       "title": "Several UK festive swims cancelled over new water safety guidelines",
-      "summary": "Events in Carmarthenshire, Newquay and Cumbria reference changes to RNLI guidance on organised events Several festive swims have been cancelled because of new water safety guidelines following fatalities at similar events last year. Events in Carmarthenshire, Newquay and Cumbria have all referenced “recent changes” to the RNLI guidance on organised events as a reason for their cancellation. Continue reading...",
+      "summary": "Events in Carmarthenshire, Newquay and Cumbria reference changes to RNLI guidance on organised events Several festive swims have been cancelled because of new water safety guidelines following fatalities at similar events last year. Swims in Carmarthenshire, Cornwall and Cumbria have all referenced “recent changes” to RNLI guidance on organised events as a reason for their cancellation. Continue reading...",
       "url": "https://www.theguardian.com/uk-news/2026/dec/24/several-uk-festive-swims-cancelled-over-new-water-safety-guidelines",
       "source": "The Guardian",
       "published": "2026-12-24T18:29:53+00:00",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/490b/live/4418b9a0-ffc4-11f1-83aa-1be806eb3ef7.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
