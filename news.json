@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-24T16:30:37.822248+00:00",
+  "updated_at": "2026-12-24T16:45:41.748621+00:00",
   "national": [
     {
-      "title": "Tim Gegana Polda Metro Sterilisasi Gereja di Jaktim Pastikan Malam Natal Aman",
-      "summary": "Subden I Jibom Brimob Polda Metro Jaya melakukan sterilisasi Gereja Santa Anna untuk memastikan keamanan umat Kristiani saat perayaan Natal 2026.",
-      "url": "https://news.detik.com/berita/d-8812909/tim-gegana-polda-metro-sterilisasi-gereja-di-jaktim-pastikan-malam-natal-aman",
+      "title": "Jelang Natal, Kapolda Riau dan Pangdam XIX/Tuanku Tambusai Cek Pospam",
+      "summary": "Kapolda Riau dan Pangdam XIX melakukan pengecekan pos pengamanan untuk memastikan pelayanan Natal 2026 dan Tahun Baru 2027 berjalan aman di Pekanbaru.",
+      "url": "https://news.detik.com/melindungi-tuah-marwah/d-8812927/jelang-natal-kapolda-riau-dan-pangdam-xix-tuanku-tambusai-cek-pospam",
       "source": "Detik",
-      "published": "2026-12-24T16:09:09+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/24/ilustrasi-personel-brimob-polda-metro-jaya-melakukan-sterilisasi-jelang-misa-natal-2026-dokistimewa-1798128502853_169.jpeg?w=360&q=90"
+      "published": "2026-12-24T16:41:37+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/24/polda-riau-bersama-kodam-xixtuanku-tambusai-melakukan-pengecekan-di-pospam-hingga-gereja-1798130458978_169.jpeg?w=360&q=90"
     },
     {
-      "title": "KPK Fasilitasi 9 Tahanan Rayakan Natal di Rutan",
-      "summary": "KPK memfasilitasi sembilan dari 57 tahanan untuk merayakan ibadah Natal 2026 di Rumah Tahanan Negara (Rutan) Gedung Merah Putih KPK, Jakarta pada Jumat (25/12).",
-      "url": "https://www.cnnindonesia.com/nasional/20261224182955-12-1442745/kpk-fasilitasi-9-tahanan-rayakan-natal-di-rutan",
+      "title": "Menko Polkam, Panglima TNI-Kapolri Pastikan Natal Berjalan Lancar",
+      "summary": "Dudung Abdurachman bersama Panglima TNI dan Kapolri mengunjungi Gereja Immanuel untuk memastikan ibadah Natal berlangsung aman dan nyaman.",
+      "url": "https://www.cnnindonesia.com/nasional/20261224222313-20-1442776/menko-polkam-panglima-tni-kapolri-pastikan-natal-berjalan-lancar",
       "source": "CNN Indonesia",
-      "published": "2026-12-24T16:00:37+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/23/serasa-di-eropa-salju-turun-di-bundaran-hi-bikin-perayaan-natal-makin-meriah-1797999100785_169.jpeg?w=360&q=90"
+      "published": "2026-12-24T16:30:17+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/24/pramono-harap-natal-berjalan-aman-dan-nyaman-1798104916016_169.jpeg?w=360&q=90"
     },
     {
       "title": "Basarnas siagakan 5 ribu personel antisipasi cuaca ekstrem Nataru",
@@ -27,6 +27,14 @@
     }
   ],
   "international": [
+    {
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-24T16:40:54+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg"
+    },
     {
       "title": "Two Indian crew missing after tankers struck off Oman coast",
       "summary": "Iran's military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday.",
@@ -42,19 +50,7 @@
       "source": "The Guardian",
       "published": "2026-12-24T16:00:27+00:00",
       "image": "https://i.guim.co.uk/img/media/f3912ba332cbc4ec96521b99066da7a4eb85e4da/159_0_1390_1112/master/1390.jpg?width=140&quality=85&auto=format&fit=max&s=7bd35f08ec4e4959bb862dfefe29bcc9"
-    },
-    {
-      "title": "Why talk of US military action against Cuba is growing",
-      "summary": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
-      "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-24T15:55:15+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a51/live/dfe32f30-ff3a-11f1-83aa-1be806eb3ef7.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
