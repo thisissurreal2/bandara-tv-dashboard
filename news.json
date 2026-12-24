@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T16:45:41.748621+00:00",
+  "updated_at": "2026-12-24T17:00:45.419150+00:00",
   "national": [
     {
       "title": "Jelang Natal, Kapolda Riau dan Pangdam XIX/Tuanku Tambusai Cek Pospam",
@@ -36,12 +36,12 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg"
     },
     {
-      "title": "Two Indian crew missing after tankers struck off Oman coast",
-      "summary": "Iran's military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday.",
-      "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+      "title": "26 miners rescued from flooded gold mine in northern Bolivia",
+      "summary": "26 miners were rescued in northern Bolivia after being trapped since Monday night in a flooded gold mine.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-24T16:04:11+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2d3066-1798123622.jpg?resize=1200%2C675"
+      "published": "2026-12-24T16:36:17+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798130169.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Reform includes children’s commissioner and Shelter on ‘anti-party’ blocklist",
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/f3912ba332cbc4ec96521b99066da7a4eb85e4da/159_0_1390_1112/master/1390.jpg?width=140&quality=85&auto=format&fit=max&s=7bd35f08ec4e4959bb862dfefe29bcc9"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
