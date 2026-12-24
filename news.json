@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T21:30:50.577237+00:00",
+  "updated_at": "2026-12-24T21:45:30.884866+00:00",
   "national": [
     {
       "title": "Pria di Sorong Ditikam hingga Picu Kericuhan, Polisi Pastikan Situasi Kondusif",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
+      "title": "The UN’s blue helmets: Who risks their lives to keep the peace?",
+      "summary": "The top ten contributors to UN peacekeeping missions are all countries from the Global South.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-24T21:29:16+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798147746.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-24T21:22:33+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg"
+    },
+    {
       "title": "Pedestrian, 18, dies after being hit by marked police car in south London",
       "summary": "Man declared dead at scene of collision in Hayes Lane, Bromley An 18-year-old man has died after being hit by a police car in south London, with the police watchdog launching an investigation into the collision. The Metropolitan police said that at around 6pm on 23 December, two marked police vehicles were responding to an emergency call when one of the vehicles was involved in a collision with a pedestrian on Hayes Lane in Bromley. Continue reading...",
       "url": "https://www.theguardian.com/uk-news/2026/dec/24/pedestrian-18-dies-after-being-hit-by-marked-police-car-in-south-london",
       "source": "The Guardian",
       "published": "2026-12-24T20:47:19+00:00",
       "image": "https://i.guim.co.uk/img/media/3e47c0983d66f5e5a1cb6196ad0e2de0480efded/583_0_4640_3712/master/4640.jpg?width=140&quality=85&auto=format&fit=max&s=e1107c0a5d2bfa9465d5a2f36b6f6a46"
-    },
-    {
-      "title": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
-      "summary": "Palestinians mark a muted Christmas Eve under occupation.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-24T20:30:39+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798144218.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Why talk of US military action against Cuba is growing",
-      "summary": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
-      "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-24T19:30:36+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a51/live/dfe32f30-ff3a-11f1-83aa-1be806eb3ef7.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
