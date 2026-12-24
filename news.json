@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T16:15:49.237796+00:00",
+  "updated_at": "2026-12-24T16:30:37.822248+00:00",
   "national": [
     {
       "title": "Tim Gegana Polda Metro Sterilisasi Gereja di Jaktim Pastikan Malam Natal Aman",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a51/live/dfe32f30-ff3a-11f1-83aa-1be806eb3ef7.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
