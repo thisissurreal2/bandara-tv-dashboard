@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T23:00:59.864790+00:00",
+  "updated_at": "2026-12-24T23:15:34.847688+00:00",
   "national": [
     {
       "title": "Kemenhaj Bicara Mafia Pengejar Rente Umrah Usai WNI Jadi Calo Hajar Aswad",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
-      "summary": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
-      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-24T22:55:49+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/506d/live/bad93d80-ffec-11f1-b462-6bbda1ac84cb.jpg"
+      "published": "2026-12-24T23:14:29+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg"
     },
     {
-      "title": "Christmas storm brings snow and rain and threatens US holiday travelers",
-      "summary": "Tens of thousands of flights delayed amid heavy rain in north-east and blizzard-like conditions in midwest Holiday travelers in the central and eastern US saw their plans snarled by a stormy Christmas Eve that delayed thousands of flights nationwide and caused hazardous road conditions. In the north-east, heavy rain starting overnight on Thursday could cause flooding from New York to Maine during one of the busiest travel seasons of the year. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us",
+      "title": "Hegseth reportedly approves Pentagon support for ICE deportation flights",
+      "summary": "Internal memo said military brass had approved 800 flight mission hours for support for next year Pete Hegseth , the US defense secretary, has approved Pentagon support of US Immigration and Customs Enforcement ( ICE ) deportation flights from the US next year, according to reports on Thursday. An internal Pentagon memo issued on Monday, obtained by the Hill and the Associated Press, said military brass had approved 800 flight mission hours for aviation transportation support in a controversial departmental crossover. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights",
       "source": "The Guardian",
-      "published": "2026-12-24T22:30:27+00:00",
-      "image": "https://i.guim.co.uk/img/media/6764b66f71ac1c270628e35077c376bbb072319c/388_0_3878_3103/master/3878.jpg?width=140&quality=85&auto=format&fit=max&s=59b04497af7f08d6d87af4c3b08eb5ae"
+      "published": "2026-12-24T22:56:45+00:00",
+      "image": "https://i.guim.co.uk/img/media/3b65f122c5e856a40b84727f1cae8d4063c5dac6/520_0_3659_2929/master/3659.jpg?width=140&quality=85&auto=format&fit=max&s=c259a6612ab68292451041e4e5fa42b9"
     },
     {
       "title": "What’s behind the record $1 trillion US holiday shopping spree?",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2d3a6becc1-1798126187.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
