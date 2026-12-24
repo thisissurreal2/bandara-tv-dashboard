@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T14:45:46.312736+00:00",
+  "updated_at": "2026-12-24T15:00:47.443799+00:00",
   "national": [
     {
       "title": "Stamaops Polri-Kapolres Bogor Cek Pos Gadog, Pastikan Pelayanan Nataru Lancar",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
+      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+      "summary": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-24T14:53:43+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3401/live/a9730cb0-ff97-11f1-9dfe-497ae87e6995.jpg"
+    },
+    {
+      "title": "Man City, Arsenal footballers top list of most matches and minutes in 2026",
+      "summary": "2026 football wrapped: Players with the most minutes, matches sees Rayan Cherki and Gabri top the rankings.",
+      "url": "https://www.aljazeera.com/sports/2026/12/24/man-city-arsenal-footballers-top-list-of-most-matches-and-minutes-in-2026?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-24T14:47:19+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b2d142a31-1798116394.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "Christmas storm brings snow and rain and threatens US holiday travelers",
       "summary": "Thousands of flights delayed amid heavy rain in north-east and blizzard-like conditions in midwest Holiday travelers in the central and eastern US woke up to a stormy Christmas Eve a day after flight delays piled up nationwide. In the north-east, heavy rain starting overnight on Thursday could cause flooding from New York to Maine during one of the busiest travel seasons of the year. Continue reading...",
       "url": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us",
       "source": "The Guardian",
       "published": "2026-12-24T14:32:05+00:00",
       "image": "https://i.guim.co.uk/img/media/6764b66f71ac1c270628e35077c376bbb072319c/388_0_3878_3103/master/3878.jpg?width=140&quality=85&auto=format&fit=max&s=59b04497af7f08d6d87af4c3b08eb5ae"
-    },
-    {
-      "title": "US and China agree to extend trade truce by six months",
-      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-24T14:25:11+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg"
-    },
-    {
-      "title": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
-      "summary": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/ebola-hard-to-contain-due-to-drc-fighting-says-africa-cdc?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-24T14:19:26+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/16x9-clean-1798121920.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
