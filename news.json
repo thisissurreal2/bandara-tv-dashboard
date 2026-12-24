@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T18:00:55.838947+00:00",
+  "updated_at": "2026-12-24T18:15:32.369520+00:00",
   "national": [
     {
       "title": "Cegah Macet saat Libur Nataru, Pramono Minta Warga Pakai Transportasi Umum",
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/22f75d03f9cfd2af88427e087ce9ab6ea39bb973/293_0_2915_2333/master/2915.jpg?width=140&quality=85&auto=format&fit=max&s=3f3c35de18567bf6594b57ceb89490ad"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
