@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T13:45:31.366432+00:00",
+  "updated_at": "2026-12-24T14:00:46.638454+00:00",
   "national": [
     {
       "title": "Khidmatnya Misa Malam Natal di Gereja Katedral",
@@ -18,22 +18,30 @@
       "image": "https://akcdn.detik.net.id/visual/2026/12/15/momen-prabowo-pidato-di-ktt-g20-miami-as-1797316191382_169.jpeg?w=360&q=90"
     },
     {
-      "title": "BMKG hadirkan layanan informasi cuaca di Tol Cipali bantu pengendara",
-      "summary": "Badan Meteorologi, Klimatologi dan Geofisika (BMKG) menghadirkan posko layanan informasi cuaca di Rest Area KM 166 ...",
-      "url": "https://www.antaranews.com/berita/5936237/bmkg-hadirkan-layanan-informasi-cuaca-di-tol-cipali-bantu-pengendara",
+      "title": "Menko PMK: Penguatan koordinasi urai kepadatan Ketapang-Gilimanuk",
+      "summary": "Menteri Koordinator Bidang Pembangunan Manusia dan Kebudayaan (Menko PMK) Sugiono mengatakan penguatan koordinasi dan ...",
+      "url": "https://www.antaranews.com/berita/5936456/menko-pmk-penguatan-koordinasi-urai-kepadatan-ketapang-gilimanuk",
       "source": "ANTARA",
-      "published": "2026-12-24T10:44:14+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/24/1001726610.jpg"
+      "published": "2026-12-24T13:34:31+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/24/IMG_5646.jpeg"
     }
   ],
   "international": [
     {
-      "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – Europe live",
-      "summary": "Ukrainian leader says there have been no missile attacks but accuses Moscow of artillery shelling and munitions dropped from drones Zelenskyy calls for two-week Christmas ceasefire Ukraine received the bodies of 251 slain soldiers in an exchange with Russia, according to the Ukrainian security service (SBU), while Moscow reported it brought home 22 military personnel killed in the war . Writing on Telegram, the SBU said “251 bodies of the fallen defenders of Ukraine were returned”. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+      "title": "Trump signs sweeping farm bill into law as Snap cuts delayed",
+      "summary": "President hails legislation that aims to shore up federal safety net for farmers and low-income families Donald Trump has signed a five-year farm bill that aims to expand the use of corn-derived ethanol in gasoline and shore up the federal safety net for farmers and low-income families by delaying changes to food-assistance payments. He celebrated the new law during an event on the lawn of his Mar-a-Lago estate in front of some farmers, as well as members of his cabinet and other Republican officials. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-farm-bill",
       "source": "The Guardian",
-      "published": "2026-12-24T13:34:11+00:00",
-      "image": "https://i.guim.co.uk/img/media/2f166bf071a7bd94bb2fc640c740102b50a4ecbf/437_0_6663_5333/master/6663.jpg?width=140&quality=85&auto=format&fit=max&s=1fc220941ad19f7b4ea9248060d9517a"
+      "published": "2026-12-24T13:49:53+00:00",
+      "image": "https://i.guim.co.uk/img/media/2c56e9ac6e12a818572d4d1f49e558efae4efac8/346_0_3459_2767/master/3459.jpg?width=140&quality=85&auto=format&fit=max&s=204761f4314c7fe096010e35a3cb183b"
+    },
+    {
+      "title": "Hundreds of Palestinians gather in Bethlehem for Christmas Eve celebrations",
+      "summary": "Scouts march in city centre before arrival of Cardinal Pierbattista Pizzaballa, who is due to lead Midnight Mass.",
+      "url": "https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-24T13:35:54+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2d102fb1551-1798115375.jpg?resize=1200%2C675"
     },
     {
       "title": "Ukraine and European allies call for 48-hour truce to extend into January",
@@ -42,15 +50,11 @@
       "source": "BBC",
       "published": "2026-12-24T13:27:00+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "title": "Why a Baltimore imam carried a rifle during Friday prayer sermon",
-      "summary": "The imam who went viral for holding a rifle as he delivered a sermon in Baltimore speak to Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/why-a-baltimore-imam-carried-a-rifle-during-friday-prayer-sermon?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-24T13:24:29+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798118662.jpg?resize=1681%2C1080&quality=80"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
