@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-24T09:45:35.523662+00:00",
+  "updated_at": "2026-12-24T10:00:56.939630+00:00",
   "national": [
     {
-      "title": "Pelita Air Pastikan 162 Penumpang Selamat Dari Insiden Asap di Pesawat",
-      "summary": "Pesawat Pelita Air rute Surabaya-Jakarta kembali ke Bandara Juanda setelah terdeteksi asap dan indikasi api di kabin.",
-      "url": "https://www.cnnindonesia.com/nasional/20261224161200-20-1442700/pelita-air-pastikan-162-penumpang-selamat-dari-insiden-asap-di-pesawat",
+      "title": "Kesaksian Penumpang Pelita Air: Asap Padam, Api Muncul di Kabin",
+      "summary": "Seorang penumpang pesawat Pelita Air IP213 rute Surabaya-Jakarta memberikan kesaksian terkait munculnya asap dan api di dalam kabin pada Kamis (24/12) pagi.",
+      "url": "https://www.cnnindonesia.com/nasional/20261224163918-20-1442703/kesaksian-penumpang-pelita-air-asap-padam-api-muncul-di-kabin",
       "source": "CNN Indonesia",
-      "published": "2026-12-24T09:43:43+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/22/penerbangan-pelita-air-jakarta-batam-laris-saat-nataru-1797894745949_169.jpeg?w=360&q=90"
+      "published": "2026-12-24T10:00:28+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/24/kesaksian-penumpang-pelita-air-1798105665838_169.jpeg?w=360&q=90"
     },
     {
       "title": "Polres Jaktim Razia di Pasar Obor, 8 Orang Ditangkap Terkait Narkoba",
@@ -29,10 +29,10 @@
   "international": [
     {
       "title": "It should be easier for women to have more babies, says minister – UK politics live",
-      "summary": "Bridget Phillipson calls boosting fertility rate ‘national imperative’ as cost of living prevents people from having larger families The Labour MP and veteran Al Carns has said he hopes a £50,000 reward will mean that “justice will descend” on thieves who stole 11 medals awarded to him during his military career, Ben Quinn reports. Good morning. Christmas is a season for miracles, and this morning Britain woke up to one, on the front page of the Daily Mail: a Labour cabinet minister has said something that the Mail seems to approve of. [The declining birth rate] is having an economic effect, and it will continue to do so because we are an ageing population, and because the birth rate is at an historic low, that is having a distorting effect. It is bad for society, and it will make it harder in the long run to plan and design public services. It’s a national imperative, and the historic low birth rate is a real worry, and I do want women to have choices about family size. It’s not about me telling people what to do, but it’s about making it easier for people to make the choice that works for them. And at the minute, the choice is just too hard. Continue reading...",
+      "summary": "Bridget Phillipson calls boosting fertility rate ‘national imperative’ as cost of living prevents people from having larger families Andy Burnham has reiterated his promise to offer every rough sleeper in England a route off the streets in a Christmas message, delivered from a homelessness charity in east London, Kiran Stacey reports. The Labour MP and veteran Al Carns has said he hopes a £50,000 reward will mean that “justice will descend” on thieves who stole 11 medals awarded to him during his military career, Ben Quinn reports. Continue reading...",
       "url": "https://www.theguardian.com/politics/live/2026/dec/24/bridget-phillipson-says-it-should-be-easier-for-women-to-have-more-babies-uk-politics-live",
       "source": "The Guardian",
-      "published": "2026-12-24T09:31:04+00:00",
+      "published": "2026-12-24T09:41:12+00:00",
       "image": "https://i.guim.co.uk/img/media/6d9e065c241429f80a05e88b8d273965cc8a4bef/404_0_4301_3443/master/4301.jpg?width=140&quality=85&auto=format&fit=max&s=edd970dcee9a1ca394dc94f9ec708a44"
     },
     {
@@ -53,7 +53,7 @@
     }
   ],
   "feed_warnings": [
-    "Detik: URLError",
+    "Detik: TimeoutError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
