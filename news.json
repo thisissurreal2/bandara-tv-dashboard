@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-24T01:15:34.706027+00:00",
+  "updated_at": "2026-12-24T01:30:38.588751+00:00",
   "national": [
+    {
+      "title": "Libur Nataru 2026, Tol MBZ Arah Cikampek Macet Sejak Kamis Pagi",
+      "summary": "Kemacetan panjang terjadi di Tol MBZ arah Cikampek pada Kamis pagi, akibat penanganan kecelakaan. Laporan menyebutkan kendaraan tidak bergerak sejak 06.17 WIB.",
+      "url": "https://www.cnnindonesia.com/nasional/20261224082501-20-1442544/libur-nataru-2026-tol-mbz-arah-cikampek-macet-sejak-kamis-pagi",
+      "source": "CNN Indonesia",
+      "published": "2026-12-24T01:28:35+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2023/04/20/suasana-kemacetan-parah-di-jalan-layang-mbz-arah-cikampek_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Tanggul Bocor, Ancaman Rob Bayangi Permukiman Penjaringan",
       "summary": "Banjir rob masih menghantui warga Jalan Marlina, Penjaringan, meski kawasan pesisir tersebut telah dilindungi Tanggul Pengaman Laut.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-24T01:00:19+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/23/tanggul-bocor-ancaman-rob-bayangi-permukiman-penjaringan-1798017622675_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Pemkot Batam Ungkap Latar Belakang 3 Warga Ajukan Suntik Mati",
-      "summary": "Walikota Batam Amsakar Achmad mengunjungi warga yang mengajukan permohonan euthanasia. Mereka menghadapi masalah ekonomi dan sengketa lahan.",
-      "url": "https://www.cnnindonesia.com/nasional/20261224071924-12-1442537/pemkot-batam-ungkap-latar-belakang-3-warga-ajukan-suntik-mati",
-      "source": "CNN Indonesia",
-      "published": "2026-12-24T00:50:00+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/24/walkot-batam-kunjungi-rumah-3-warga-1798072085373_169.jpeg?w=360&q=90"
     },
     {
       "title": "Tesso Nilo dan babak baru penertiban kawasan hutan",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Venezuelan man shot by ICE in Texas released from federal custody",
-      "summary": "Shooting of Wilber Rafael Garcés Pérez during September traffic stop became flashpoint in US immigration debate Federal authorities have released a Venezuelan man who was shot by an ICE agent during a September traffic stop in north Austin, Texas. “Wilber Rafael Garces Perez has finally been released and is free in time for Christmas,” his lawyer Kate Lincoln-Goldfinch wrote Wednesday on social media. “He is looking forward to being home and spending the holidays with his loved ones.” Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/venezuelan-man-shot-by-ice-in-texas-released",
+      "title": "Victoria’s Coalition is ditching the ban on gas appliances. But that won’t fix the state’s looming energy problem",
+      "summary": "The Wilson government says it will allow more gas exploration but experts say it won’t address the shortage and household bills will be higher The newly elected Victorian government has wasted little time in following through on its promise to cancel bans on installing gas-fired appliances in homes. The Wilson Coalition government this week confirmed it would instead require that every new home has the ability to be gas-connected. It said this was “backing gas and delivering energy choice” as part of a plan to lower costs. The state’s new planning minister, Richard Riordan, said it was “great news for households”. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/24/victoria-coalition-ditch-gas-appliance-ban-politics-analysis",
       "source": "The Guardian",
-      "published": "2026-12-24T00:56:48+00:00",
-      "image": "https://i.guim.co.uk/img/media/556cc16532f39b2227bc6730e4df8d0bb95299a4/0_0_716_573/master/716.jpg?width=140&quality=85&auto=format&fit=max&s=a4d81f8decd7c277ad63bf59bdeb922e"
+      "published": "2026-12-24T01:07:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/bcd69a1bc660d9fa2a48621608fea02f8fa05207/333_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=0bd6ac1cb262d19449ea4bcec0eb2376"
     },
     {
       "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
