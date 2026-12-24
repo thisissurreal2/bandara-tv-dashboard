@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T09:00:43.788897+00:00",
+  "updated_at": "2026-12-24T09:15:39.455906+00:00",
   "national": [
     {
       "title": "FOTO: Puncak Arus Mudik Nataru di Tol Jakarta Cikampek",
@@ -28,32 +28,32 @@
   ],
   "international": [
     {
+      "title": "Race-fixers give greyhounds cocaine or tight jackets, documentary claims",
+      "summary": "MPs call for Gambling Commission inquiry after undercover footage obtained by animal rights charity Greyhounds have been given cocaine to make them run faster, or put in undersized jackets and forced to run on treadmills before races to slow them down as part of race-fixing, a new documentary claims. MPs have called for a Gambling Commission inquiry after undercover footage obtained by Animal Aid, an animal rights charity which campaigns against animal abuse, appeared to show a dog handler at Towcester racecourse describing the conditions the dogs are forced to race under. Continue reading...",
+      "url": "https://www.theguardian.com/news/2026/dec/24/race-fixers-give-greyhounds-cocaine-or-tight-jackets-documentary-claims",
+      "source": "The Guardian",
+      "published": "2026-12-24T09:00:02+00:00",
+      "image": "https://i.guim.co.uk/img/media/e5b59c140764cdff9b1a87d5141bcec8cc2435be/396_35_3641_2913/master/3641.jpg?width=140&quality=85&auto=format&fit=max&s=8cc95a9b5ca545df8359e29a35a6dadf"
+    },
+    {
+      "title": "Death toll from Nepal flood disaster rises to 4,568",
+      "summary": "At least 541 people, including 38 ⁠foreigners, are among those who have been declared ​dead after August floods.",
+      "url": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-24T08:57:40+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/08/AFP__20260831__C6WT7J4__v1__HighRes__NepalDisasterFlood-1788191507.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
       "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
       "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-24T08:44:03+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg"
-    },
-    {
-      "title": "What’s an FP-7, Ukraine’s first indigenously produced ballistic missile?",
-      "summary": "President Zelenskyy lauds Ukraine's FP-7 missile success as a pivotal advancement in the nation's defence capabilities.",
-      "url": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-24T08:25:13+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/ap_6ad4fdf1658e0-1792343537.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "‘A weight has lifted,’ says British table football champion back home after detention by ICE",
-      "summary": "Callum Oakes, from Darlington, describes ‘relief’ after 20-day detention but now faces 10-year ban from US A British table football champion who was detained in the US for 20 days under Donald Trump’s immigration crackdown said “a weight has lifted” after he was deported to the UK. Callum Oakes, from Darlington in County Durham, was held by six enforcement officers at Louis Armstrong New Orleans international airport on 2 December. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/24/callum-oakes-interview-ice-deportation",
-      "source": "The Guardian",
-      "published": "2026-12-24T08:00:57+00:00",
-      "image": "https://i.guim.co.uk/img/media/9f83bf70f92f334b954e5f996f123d3cb277491e/0_0_1206_965/master/1206.jpg?width=140&quality=85&auto=format&fit=max&s=4b17404ab6a314e76a77341d43f722c4"
     }
   ],
   "feed_warnings": [
-    "Detik: TimeoutError",
+    "Detik: URLError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
