@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-24T07:30:38.948108+00:00",
+  "updated_at": "2026-12-24T07:45:37.161644+00:00",
   "national": [
     {
-      "title": "KPK Ungkap LHKPN 27 Pejabat Negara Terindikasi Korupsi",
-      "summary": "KPK menemukan indikasi korupsi dari 27 LHKPN, termasuk lonjakan harta tak wajar Rp37 miliar. Penyelidikan sedang berlangsung untuk klarifikasi lebih lanjut.",
-      "url": "https://www.cnnindonesia.com/nasional/20261224132016-12-1442634/kpk-ungkap-lhkpn-27-pejabat-negara-terindikasi-korupsi",
-      "source": "CNN Indonesia",
-      "published": "2026-12-24T07:20:39+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2025/11/20/penyerahan-800-miliar-aset-rampasan-1763626710019_169.jpeg?w=360&q=90"
+      "title": "14 Tokoh Pelestari Raih Anugerah Kebudayaan Indonesia 2026",
+      "summary": "Kemenbud memberikan Anugerah Kebudayaan Indonesia 2026 kepada 14 pelestari budaya. Penghargaan ini menghargai dedikasi dalam menjaga warisan budaya Indonesia.",
+      "url": "https://news.detik.com/berita/d-8812068/14-tokoh-pelestari-raih-anugerah-kebudayaan-indonesia-2026",
+      "source": "Detik",
+      "published": "2026-12-24T07:40:31+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/24/anugerah-kebudayaan-indonesia-aki-tahun-2026-1798093341041.jpeg?w=360&q=90"
     },
     {
-      "title": "Anggota DPR Dukung Polri Berantas Sindikat Judol: Resahkan Masyarakat",
-      "summary": "Kapoksi NasDem Rudianto Lallo apresiasi Polri atas keberhasilan memberantas judol. Dia mendorong penguatan siber untuk menindak sindikat judi lebih efektif.",
-      "url": "https://news.detik.com/berita/d-8812112/anggota-dpr-dukung-polri-berantas-sindikat-judol-resahkan-masyarakat",
-      "source": "Detik",
-      "published": "2026-12-24T07:09:20+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/24/kapoksi-nasdem-komisi-iii-dpr-ri-rudianto-lallo-1798096114715_169.jpeg?w=360&q=90"
+      "title": "Kasus Narkoba di Polda Metro Naik, Obat Berbahaya-Etomidate Melesat",
+      "summary": "Polda Metro Jaya mencatat kenaikan kasus narkotika di sepanjang 2026 meningkat hingga 8.028 perkara.",
+      "url": "https://www.cnnindonesia.com/nasional/20261224142558-12-1442652/kasus-narkoba-di-polda-metro-naik-obat-berbahaya-etomidate-melesat",
+      "source": "CNN Indonesia",
+      "published": "2026-12-24T07:31:37+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2018/05/02/baae8619-e0b2-41ef-a156-d189acdfe06f_169.jpeg?w=360&q=90"
     },
     {
       "title": "KAI Daop 1 catat okupansi KA jarak jauh capai 74,3 persen",
@@ -27,6 +27,14 @@
     }
   ],
   "international": [
+    {
+      "title": "Malaysia king orders ministers who resigned to stay on amid political row",
+      "summary": "The Barisian Nasional faction's exit is PM Anwar’s greatest test of power since he took office in 2022.",
+      "url": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-24T07:13:41+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-10-10T025421Z_1148469582_RC220OAFH483_RTRMADP_3_MALAYSIA-EGYPT-1798096127.jpg?resize=1920%2C1440"
+    },
     {
       "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
       "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
@@ -42,19 +50,7 @@
       "source": "The Guardian",
       "published": "2026-12-24T06:59:34+00:00",
       "image": "https://i.guim.co.uk/img/media/84b1e006068f3acbc0370e2b93ee8cd58b5b446e/769_0_3513_2814/master/3513.jpg?width=140&quality=85&auto=format&fit=max&s=6baad8248b4a88b0d4077d5db0cc07f4"
-    },
-    {
-      "title": "Chilean police clash with protestors over copper mine spill",
-      "summary": "Chilean police used water cannons against protesters demonstrating outside Anglo American’s offices in Santiago.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/chilean-police-clash-with-protestors-over-copper-mine-spill?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-24T06:55:16+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798095305.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
