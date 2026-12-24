@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-24T23:15:34.847688+00:00",
+  "updated_at": "2026-12-24T23:30:49.301362+00:00",
   "national": [
     {
-      "title": "Kemenhaj Bicara Mafia Pengejar Rente Umrah Usai WNI Jadi Calo Hajar Aswad",
-      "summary": "Video WNI menawarkan jasa calo mencium Hajar Aswad di Masjidil Haram viral. Kini, pelaku telah ditangkap otoritas Saudi",
-      "url": "https://news.detik.com/berita/d-8812991/kemenhaj-bicara-mafia-pengejar-rente-umrah-usai-wni-jadi-calo-hajar-aswad",
+      "title": "Mensesneg Ajak Warga Tebar Kasih dan Peduli Sesama di Momen Natal",
+      "summary": "Mensesneg Prasetyo Hadi mengajak masyarakat merayakan Natal dengan kasih dan kepedulian. Dia menekankan pentingnya membantu sesama yang kesulitan.",
+      "url": "https://news.detik.com/berita/d-8812995/mensesneg-ajak-warga-tebar-kasih-dan-peduli-sesama-di-momen-natal",
       "source": "Detik",
-      "published": "2026-12-24T22:50:48+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/10/15/ribuan-jemaah-umrah-padati-masjidil-haram-di-kota-suci-mekkah-1792038781434_169.jpeg?w=360&q=90"
+      "published": "2026-12-24T23:25:08+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/10/mensesneg-prasetyo-hadi-1794308189374_169.jpeg?w=360&q=90"
     },
     {
       "title": "Alissa Wahid Besuk Mahasiswa Tersangka Demo 10 November di Polda DIY",
@@ -23,12 +23,12 @@
       "url": "https://www.antaranews.com/berita/5936720/arus-kendaraan-menuju-arah-cirebon-di-tol-cipali-meningkat-435-persen",
       "source": "ANTARA",
       "published": "2026-12-24T19:53:42+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/24/IMG-20261224-WA0049.jpg"
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/25/Tol-Cipali-140715-DA-1.jpg"
     }
   ],
   "international": [
     {
-      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
       "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
       "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
@@ -44,7 +44,7 @@
       "image": "https://i.guim.co.uk/img/media/3b65f122c5e856a40b84727f1cae8d4063c5dac6/520_0_3659_2929/master/3659.jpg?width=140&quality=85&auto=format&fit=max&s=c259a6612ab68292451041e4e5fa42b9"
     },
     {
-      "title": "What’s behind the record $1 trillion US holiday shopping spree?",
+      "title": "What’s behind the $1 trillion US holiday shopping spree?",
       "summary": "US spending surges 5 percent this holiday season despite persistent concerns about affordability and inflation.",
       "url": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
       "source": "Al Jazeera",
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2d3a6becc1-1798126187.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
