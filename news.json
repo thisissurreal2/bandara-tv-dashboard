@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T18:30:40.406608+00:00",
+  "updated_at": "2026-12-24T18:45:36.188496+00:00",
   "national": [
     {
       "title": "Cegah Macet saat Libur Nataru, Pramono Minta Warga Pakai Transportasi Umum",
@@ -28,33 +28,29 @@
   ],
   "international": [
     {
-      "title": "Planned strike by Tube workers on New Year’s Eve called off",
-      "summary": "Union says it has secured ‘sufficient concessions’ from TfL amid dispute over a former worker’s dismissal A planned strike by London Underground workers on New Year’s Eve has been suspended. Members of the Transport Salaried Staffs’ Association (TSSA) union were due to walk out on the Piccadilly line control room from midday on 31 December, in a dispute over the dismissal of a former colleague. Owing to shared infrastructure, the Piccadilly line and parts of the District line would have been affected. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/24/planned-strike-tube-workers-new-years-eve-called-off",
-      "source": "The Guardian",
-      "published": "2026-12-24T18:16:54+00:00",
-      "image": "https://i.guim.co.uk/img/media/0245bf8a6aa1da3051c0d4c32e22a1f759f474e1/383_0_1836_1469/master/1836.jpg?width=140&quality=85&auto=format&fit=max&s=ca9c15b22d8198eb055ec295980d38d3"
-    },
-    {
-      "title": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
-      "summary": "Sudan’s army says drones have attacked from Ethiopian territory, stoking fears of a wider regional conflict.",
-      "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
+      "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
+      "summary": "Prime Minister Nawaf Salam calls for stricter action against violent protesters after Christmas tree torched.",
+      "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-24T18:01:52+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-10-29T173713Z_1539961249_RC2KCOAHPS92_RTRMADP_3_RUSSIA-AFRICA-SUMMIT-1798129632.jpg?resize=1920%2C1440"
+      "published": "2026-12-24T18:38:02+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2d5a8a1ead-1798134410.jpg?resize=1920%2C1440"
     },
     {
-      "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
-      "summary": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
-      "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
+      "title": "Several UK festive swims cancelled over new water safety guidelines",
+      "summary": "Events in Carmarthenshire, Newquay and Cumbria reference changes to RNLI guidance on organised events Several festive swims have been cancelled because of new water safety guidelines following fatalities at similar events last year. Events in Carmarthenshire, Newquay and Cumbria have all referenced “recent changes” to the RNLI guidance on organised events as a reason for their cancellation. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/24/several-uk-festive-swims-cancelled-over-new-water-safety-guidelines",
+      "source": "The Guardian",
+      "published": "2026-12-24T18:29:53+00:00",
+      "image": "https://i.guim.co.uk/img/media/2f85c038ce6027caf02c456d83e3df2ede3d2aed/501_0_4483_3587/master/4483.jpg?width=140&quality=85&auto=format&fit=max&s=6d0a2c301c245bf8280a16626dd1dc03"
+    },
+    {
+      "title": "Where's Santa? Follow his sleigh with US military's annual tracker",
+      "summary": "The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-24T17:33:06+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/141a/live/de226390-ffc2-11f1-b462-6bbda1ac84cb.jpg"
+      "published": "2026-12-24T18:08:52+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/490b/live/4418b9a0-ffc4-11f1-83aa-1be806eb3ef7.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
