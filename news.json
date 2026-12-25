@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-12-25T06:15:37.390779+00:00",
+  "updated_at": "2026-12-25T06:30:40.744046+00:00",
   "national": [
     {
-      "title": "Kakorlantas: Lalin Libur Natal Kondusif, One Way Lokasi Wisata Situasional",
-      "summary": "Kakorlantas Polri Irjen Aries Syahbudin mengungkapkan kondisi lalu lintas (lalin) di hari libur Natal berlangsung kondusif.",
-      "url": "https://news.detik.com/berita/d-8813314/kakorlantas-lalin-libur-natal-kondusif-one-way-lokasi-wisata-situasional",
-      "source": "Detik",
-      "published": "2026-12-25T05:47:24+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/25/kakorlantas-polri-irjen-aries-syahbudin-1798177606128_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "FOTO: Suasana Khidmat Misa Malam Natal di Jakarta",
-      "summary": "Umat Kristiani mengikuti misa malam Natal di sejumlah gereja Jakarta. Perayaan berlangsung khidmat, diwarnai doa dan nyala lilin.",
-      "url": "https://www.cnnindonesia.com/nasional/20261225102407-22-1442835/foto-suasana-khidmat-misa-malam-natal-di-jakarta",
+      "title": "Sidoarjo Sepekan Dikepung Banjir, Khofifah Kebut Normalisasi dan Bozem",
+      "summary": "Pemprov Jatim bersama BBWS Brantas percepat penanganan banjir di Sidoarjo dengan pengerukan sungai dan rencana pembangunan bozem di Semampir.",
+      "url": "https://www.cnnindonesia.com/nasional/20261225113738-20-1442868/sidoarjo-sepekan-dikepung-banjir-khofifah-kebut-normalisasi-dan-bozem",
       "source": "CNN Indonesia",
-      "published": "2026-12-25T05:30:18+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/25/misa-malam-natal-di-gereja-katedral-1798167356290_169.jpeg?w=360&q=90"
+      "published": "2026-12-25T06:25:38+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/25/sidoarjo-dikepung-banjir-khofifah-kebut-normalisasi-dan-bozem-1798173641571_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Katedral Jakarta beri perhatian khusus untuk anak-anak pada Natal 2026",
-      "summary": "Gereja Katedral Jakarta memberikan perhatian khusus kepada anak-anak dalam perayaan Natal 2026 melalui penyelenggaraan ...",
-      "url": "https://www.antaranews.com/berita/5936834/katedral-jakarta-beri-perhatian-khusus-untuk-anak-anak-pada-natal-2026",
+      "title": "KAI Jakarta: 292 ribu tiket KA diskon terjual",
+      "summary": "PT Kereta Api Indonesia (Persero) Daerah Operasi (Daop) 1 Jakarta mencatat sebanyak 292.071 tiket khusus Program ...",
+      "url": "https://www.antaranews.com/berita/5936978/kai-jakarta-292-ribu-tiket-ka-diskon-terjual",
       "source": "ANTARA",
-      "published": "2026-12-25T03:04:06+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/25/442464_2.jpg"
+      "published": "2026-12-25T06:20:50+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/25/IMG_4438_1.jpeg"
+    },
+    {
+      "title": "Kakorlantas Imbau Warga Siapkan Saldo Uang Elektronik demi Cegah Antrean Tol",
+      "summary": "Kakorlantas Polri Irjen Aries Syahbudin mengungkap sejumlah persoalan yang memicu antrean kendaraan di tol selama masa libur Natal.",
+      "url": "https://news.detik.com/berita/d-8813328/kakorlantas-imbau-warga-siapkan-saldo-uang-elektronik-demi-cegah-antrean-tol",
+      "source": "Detik",
+      "published": "2026-12-25T06:05:52+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/25/kakorlantas-polri-irjen-aries-syahbudin-1798177605919_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-24T224143Z_1804876241_UP1EMCO1R1H8L_RTRMADP_3_BOXING-HEAVYWEIGHT-PAUL-DOUMBE-1798176994.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
