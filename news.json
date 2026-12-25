@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T17:45:33.551553+00:00",
+  "updated_at": "2026-12-25T18:00:50.682034+00:00",
   "national": [
     {
       "title": "Marinir TNI AL Tak Lagi Pakai PDL Malvinas Mulai Januari 2027",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b2e797fc0e7-1798207871.jpg?resize=1200%2C675"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
