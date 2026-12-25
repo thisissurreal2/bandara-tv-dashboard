@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-25T02:00:50.887676+00:00",
+  "updated_at": "2026-12-25T02:15:35.427017+00:00",
   "national": [
+    {
+      "title": "Rumah Warga di Jakut Kebakaran, 8 Orang Alami Luka Bakar",
+      "summary": "Kebakaran rumah di Gading Lavender, Jakarta Utara, melukai delapan orang, termasuk dua anak. Kerugian diperkirakan mencapai Rp920 juta.",
+      "url": "https://news.detik.com/berita/d-8813079/rumah-warga-di-jakut-kebakaran-8-orang-alami-luka-bakar",
+      "source": "Detik",
+      "published": "2026-12-25T02:04:01+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2022/11/08/ilustrasi-api_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Ketua Komnas HAM Klarifikasi Video Viral Soal Jangan Bunuh Begal",
       "summary": "Ketua Komnas HAM Anis Hidayah klarifikasi video tentang begal. Ia menegaskan begal adalah kejahatan dan korban berhak mendapatkan perlindungan hukum.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-25T02:00:00+00:00",
       "image": "https://akcdn.detik.net.id/visual/2024/09/06/koordinator-subkomisi-pemajuan-ham-komnas-ham-anis-hidayah_169.png?w=360&q=90"
-    },
-    {
-      "title": "Kaleidoskop 2026: Karhutla Bikin Jutaan Hektare Lahan Hangus Hingga Langit Menguning",
-      "summary": "Kebakaran hutan dan lahan (karhutla) menjadi salah satu bencana besar sepanjang 2026.",
-      "url": "https://news.detik.com/berita/d-8813055/kaleidoskop-2026-karhutla-bikin-jutaan-hektare-lahan-hangus-hingga-langit-menguning",
-      "source": "Detik",
-      "published": "2026-12-25T01:37:17+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/25/penanganan-karhutla-di-kalimantan-foto-dok-kementerian-kehutanan-1798162272074_169.jpeg?w=360&q=90"
     },
     {
       "title": "KPK dan Polres Madiun Kota tangkap penipu empat ASN Pemkot Madiun",
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798161520.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
