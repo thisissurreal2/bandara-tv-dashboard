@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-25T20:30:43.916333+00:00",
+  "updated_at": "2026-12-25T20:45:35.759162+00:00",
   "national": [
+    {
+      "title": "Bea Cukai Korsel Diretas, Data Pribadi 860 Ribu Orang Terekspos",
+      "summary": "Bea Cukai Korea Selatan mengalami serangan hacker yang mengekspos data pribadi 860.000 orang. Investigasi dan langkah keamanan darurat sedang dilakukan.",
+      "url": "https://news.detik.com/internasional/d-8814068/bea-cukai-korsel-diretas-data-pribadi-860-ribu-orang-terekspos",
+      "source": "Detik",
+      "published": "2026-12-25T20:25:42+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2015/06/13/ecc8e95e-2f51-420f-bb9c-c2caf76c3ebd_169.jpg?w=360&q=90"
+    },
     {
       "title": "Imigrasi Tangkap Pria Korsel Buron Kasus Penipuan Kripto di Senayan",
       "summary": "Ditjen Imigrasi menangkap pria asal Korea Selatan (Korsel) berinisial LCJ yang merupakan buronan internasional terkait kasus dugaan penipuan kripto.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-25T20:00:09+00:00",
       "image": "https://akcdn.detik.net.id/visual/2023/05/30/ilustrasi-penangkapan-3_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Pandan View di Sumbar Longsor, 25 Kendaraan Tertimbun",
-      "summary": "Longsor di Pandan View, Sumbar, mengakibatkan 25 kendaraan tertimbun. Pengunjung dievakuasi, jalan menuju Kota Padang tertutup material longsor.",
-      "url": "https://news.detik.com/berita/d-8814064/pandan-view-di-sumbar-longsor-25-kendaraan-tertimbun",
-      "source": "Detik",
-      "published": "2026-12-25T19:35:35+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2018/11/30/760a639c-39db-42c4-9617-4f36eae17a9d_169.jpeg?w=360&q=90"
     },
     {
       "title": "Santa Claus terbang meriahkan Hari Natal di depan Istana Merdeka",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca2c/live/a98329b0-0091-11f2-ab96-45b32b02d0a2.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
