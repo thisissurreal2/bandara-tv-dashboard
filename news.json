@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T19:45:34.879232+00:00",
+  "updated_at": "2026-12-25T20:01:02.126716+00:00",
   "national": [
     {
       "title": "Pandan View di Sumbar Longsor, 25 Kendaraan Tertimbun",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
+      "summary": "CCTV captures security officials taking part in the closure of Al Jazeera’s Islamabad bureau.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-25T19:45:43+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798227785.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
       "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
       "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
       "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
@@ -42,14 +50,6 @@
       "source": "The Guardian",
       "published": "2026-12-25T19:15:56+00:00",
       "image": "https://i.guim.co.uk/img/media/f4c6abe204a85016df59a803d74bfc353e054666/707_476_3464_2771/master/3464.jpg?width=140&quality=85&auto=format&fit=max&s=f598de05952a10d18edf0630baf20d9d"
-    },
-    {
-      "title": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
-      "summary": "US president touted his administration’s record on crime and deportations while downplaying Republicans’ midterm losses.",
-      "url": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-25T19:12:43+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2ebaf0-1798224624.jpg?resize=1920%2C1440"
     }
   ],
   "feed_warnings": []
