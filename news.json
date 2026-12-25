@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T11:15:32.790466+00:00",
+  "updated_at": "2026-12-25T11:30:43.965424+00:00",
   "national": [
     {
       "title": "Boneka Mirip Orang Nyangkut di Billboard Bogor Diturunkan, Polisi: Meresahkan",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
+      "summary": "Police say 51 Russians, including three this month, associated with $13bn Rooppur nuclear project have died since 2017.",
+      "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-25T11:17:31+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_6483-1798193449.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "Queen Camilla to miss Christmas Day church service as she recovers from flu",
       "summary": "King Charles expected to lead other members ​of the royal family at traditional service in Sandringham The queen will miss this year’s Christmas Day church service with the royal family at Sandringham as she recovers from the flu, Buckingham Palace has said. Camilla was “greatly disappointed” to be missing out on the service “but hopes to join the family for some elements of the private celebrations later in the day”, the palace added. Continue reading...",
       "url": "https://www.theguardian.com/uk-news/2026/dec/25/queen-camilla-miss-christmas-day-church-service-recovers-flu",
       "source": "The Guardian",
       "published": "2026-12-25T10:51:45+00:00",
       "image": "https://i.guim.co.uk/img/media/bca6d9604e6ce021f2c63d0636df7e33a7cf7dc7/492_0_4920_3936/master/4920.jpg?width=140&quality=85&auto=format&fit=max&s=3d9b2f7203ea5c1f658ad659efcb6f87"
-    },
-    {
-      "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
-      "summary": "Tensions mount as authorities reinforce border security over possible return of ousted PM from India.",
-      "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-25T10:48:41+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Photo-1.1-1798182319.jpg?resize=1920%2C1440"
     },
     {
       "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
