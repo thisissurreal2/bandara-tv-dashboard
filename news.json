@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-25T11:30:43.965424+00:00",
+  "updated_at": "2026-12-25T11:45:35.239229+00:00",
   "national": [
     {
-      "title": "Boneka Mirip Orang Nyangkut di Billboard Bogor Diturunkan, Polisi: Meresahkan",
-      "summary": "Sosok menyerupai pilot paralayang tersangkut di salah satu billboard di Bogor menghebohkan warga hingga dilaporkan ke polisi dan Damkar.",
-      "url": "https://news.detik.com/berita/d-8813768/boneka-mirip-orang-nyangkut-di-billboard-bogor-diturunkan-polisi-meresahkan",
+      "title": "Seskab Teddy Kenalkan 'Si Bagol' Ikon Baru Ragunan, Cerita Kenangan Masa Kecil",
+      "summary": "Seskab Teddy Indra Wijaya kunjungi Taman Margasatwa Ragunan. Kenalkan Si Bagol sebagai ikon baru untuk pengunjung.",
+      "url": "https://news.detik.com/berita/d-8813789/seskab-teddy-kenalkan-si-bagol-ikon-baru-ragunan-cerita-kenangan-masa-kecil",
       "source": "Detik",
-      "published": "2026-12-25T11:03:01+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/25/boneka-mirip-pilot-paralayang-nyangkut-di-billboard-di-bogor-diturunkan-dok-istimewa-1798196514253_43.jpeg?w=360&q=90"
+      "published": "2026-12-25T11:31:04+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/25/seskab-1798198201780_169.jpeg?w=360&q=90"
     },
     {
       "title": "Pemilik Pohon Ganja di Kota Baru Parahyangan Mengaku Buat Kesehatan",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
