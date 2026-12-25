@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-12-25T01:15:35.933320+00:00",
+  "updated_at": "2026-12-25T01:26:36.262571+00:00",
   "national": [
     {
-      "title": "Puan Ucapkan Selamat Natal dan Tahun Baru, Ajak Perkuat Kepedulian Bangsa",
-      "summary": "Ketua DPR Puan Maharani ucapkan selamat Natal 2026 dan Tahun Baru 2027. Ia ajak masyarakat tingkatkan kepedulian dan harapan untuk masa depan yang lebih baik.",
-      "url": "https://news.detik.com/berita/d-8813020/puan-ucapkan-selamat-natal-dan-tahun-baru-ajak-perkuat-kepedulian-bangsa",
+      "title": "Natal, Lahirnya Pembawa Terang",
+      "summary": "Selamat Natal bagi Anda yang merayakan. Selamat menjadi terang di tengah kegelapan sembari mensyukuri munculnya cahaya-cahaya kebaikan di sekitar kita.",
+      "url": "https://news.detik.com/kolom/d-8813045/natal-lahirnya-pembawa-terang",
       "source": "Detik",
-      "published": "2026-12-25T00:40:32+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/08/17/hut-ke-81-ri-puan-tekankan-soal-tegaknya-keadilan-dan-persatuan-bangsa-1786952445924_43.jpeg?w=360&q=90"
+      "published": "2026-12-25T01:14:25+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/17/ilustrasi-natal-1797502150504_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "KPK dan Polres Madiun Kota tangkap penipu empat ASN Pemkot Madiun",
+      "summary": "Komisi Pemberantasan Korupsi (KPK) mengungkapkan hasil kerja sama dengan Polres Madiun Kota yang menangkap seorang ...",
+      "url": "https://www.antaranews.com/berita/5936762/kpk-dan-polres-madiun-kota-tangkap-penipu-empat-asn-pemkot-madiun",
+      "source": "ANTARA",
+      "published": "2026-12-25T01:03:35+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/03/577689A6-74D7-4C76-B833-5C1676716E64.jpg"
     },
     {
       "title": "KPK Gadungan Ditangkap di Madiun, 4 ASN Jadi Korban",
@@ -16,17 +24,17 @@
       "source": "CNN Indonesia",
       "published": "2026-12-25T00:10:33+00:00",
       "image": "https://akcdn.detik.net.id/visual/2020/02/17/be4b69e1-b754-48ab-a590-1a0a6d30d53a_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Raphinha: Samai rekor 50 gol Lionel Messi bukan sesuatu yang mustahil",
-      "summary": "Penyerang sayap Barcelona Raphinha menilai peluang untuk menyamai rekor 50 gol Lionel Messi dalam satu musim Liga ...",
-      "url": "https://www.antaranews.com/berita/5936741/raphinha-samai-rekor-50-gol-lionel-messi-bukan-sesuatu-yang-mustahil",
-      "source": "ANTARA",
-      "published": "2026-12-24T23:05:55+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/09/20/Barcelona-Menang-Atas-Sevilla-200926-jg-3.jpg"
     }
   ],
   "international": [
+    {
+      "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+      "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-25T01:21:15+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg"
+    },
     {
       "title": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
       "summary": "Unseasonal conditions dampen festivities in Australia’s south-east but WA is hot and dry with potential for extreme fire danger Get our breaking news email , free app or daily news podcast Australians have woken to heavy rain, damaging winds and unseasonably chilly conditions on Christmas Day, amid warnings to stay away from some New South Wales beaches due to dangerous conditions. While many on the east coast have shivered through a wet – if not white – Christmas morning, in Western Australia the day is likely to bring very hot and dry conditions, leading to extreme fire danger in parts of the state. Continue reading...",
@@ -42,19 +50,7 @@
       "source": "Al Jazeera",
       "published": "2026-12-25T00:36:09+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798158915.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Australian mainland set for first white Christmas in 20 years",
-      "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
-      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-24T23:45:25+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa32/live/d2333ba0-ffc1-11f1-857b-116d6e26972c.png"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
