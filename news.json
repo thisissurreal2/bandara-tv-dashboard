@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T22:00:47.029652+00:00",
+  "updated_at": "2026-12-25T22:15:31.963262+00:00",
   "national": [
     {
       "title": "Bea Cukai Korsel Diretas, Data Pribadi 860 Ribu Orang Terekspos",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
+      "summary": "First of three truces over holiday period largely holds but Moscow rejects calls for extension A truce between Russia and Ukraine ended on Friday evening without reports of major strikes, although both sides accused each other of violating the ceasefire. Russia rejected Ukrainian and European calls for the truce to be extended. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+      "source": "The Guardian",
+      "published": "2026-12-25T21:54:32+00:00",
+      "image": "https://i.guim.co.uk/img/media/85c261800d41cbc392c2a449ba348b02f0f92672/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=a88420fa7ebf86e66964e4354dc03739"
+    },
+    {
       "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
       "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
       "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
@@ -42,19 +50,7 @@
       "source": "Al Jazeera",
       "published": "2026-12-25T20:56:10+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798232157.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "New York governor extends moratorium on datacenters until end of 2027",
-      "summary": "Kathy Hochul hails ‘nation’s strongest safeguards’ against datacenters but critics say pause does not go far enough New York governor Kathy Hochul has extended the state’s moratorium on the development of new large datacenters to the end of 2027. In July, Hochul issued an executive order banning certain datacenters for a year. In addition to extending that timeline, the new bill adds a provision requiring that datacenters utilize 70% renewable energy by 2040. It also limits tax incentives and requires mandatory benefits for host communities of any developments after the ban is lifted. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
-      "source": "The Guardian",
-      "published": "2026-12-25T20:12:36+00:00",
-      "image": "https://i.guim.co.uk/img/media/d075f6ec4ac32fe63ebd63d523fe26de5dda1b7e/294_0_6307_5045/master/6307.jpg?width=140&quality=85&auto=format&fit=max&s=bbcc68dc6f0840435816649a07b9c88b"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
