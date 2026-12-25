@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T23:30:38.230572+00:00",
+  "updated_at": "2026-12-25T23:45:30.801557+00:00",
   "national": [
     {
       "title": "Teganya Pria di Lampung Bunuh Pelajar Saat Tagih Rp 75 Ribu",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "AI Disaster Deadlines",
+      "summary": "Four powerful people put a date on an AI disaster, all within two weeks.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-25T23:31:32+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798241469.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
       "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
       "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
@@ -42,14 +50,6 @@
       "source": "The Guardian",
       "published": "2026-12-25T22:54:57+00:00",
       "image": "https://i.guim.co.uk/img/media/26eda609d8ab78542c224729eec2679aac512315/110_0_1000_800/master/1000.jpg?width=140&quality=85&auto=format&fit=max&s=0330622dcee848ace042035bd27aa029"
-    },
-    {
-      "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
-      "summary": "Iran's spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.",
-      "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-25T22:13:39+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2e6f1e4f3b0-1798205214.jpg?resize=1920%2C1440"
     }
   ],
   "feed_warnings": [
