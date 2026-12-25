@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T06:00:45.216712+00:00",
+  "updated_at": "2026-12-25T06:15:37.390779+00:00",
   "national": [
     {
       "title": "Kakorlantas: Lalin Libur Natal Kondusif, One Way Lokasi Wisata Situasional",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Most Britons uncomfortable over use of smart glasses, poll finds",
+      "summary": "Exclusive: Only a third of people at ease with tech-enabled spectacles being used by neighbours or in local shops If you’re unwrapping a pair of smart glasses this Christmas, prepare for some awkward encounters. The tech-enabled, camera-fitted spectacles that can record and analyse what the wearer sees are becoming a lightning rod for public antipathy towards AI, with the majority of the British public saying they make them feel uncomfortable. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
+      "source": "The Guardian",
+      "published": "2026-12-25T06:00:45+00:00",
+      "image": "https://i.guim.co.uk/img/media/6596f8c998d1d771cee69b8fd1c6892ed7e9873a/330_0_4998_4000/master/4998.jpg?width=140&quality=85&auto=format&fit=max&s=f120e9a232279d5ac2b4dad707be4960"
+    },
+    {
       "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
       "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
       "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
@@ -36,21 +44,17 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg"
     },
     {
-      "title": "A Ukrainian soldier prays for peace on Christmas",
-      "summary": "A 37-year-old Ukrainian soldier with the callsign \"Loki\" says his greatest Christmas wish is for the war to end.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss",
+      "title": "Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai",
+      "summary": "YouTuber-turned-boxer Paul was knocked out by Doumbe in another brutal defeat on his return to the ring after a year.",
+      "url": "https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-25T05:47:58+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798177671.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Even on Christmas Day, the wheels of justice turn as people make their bid for freedom in online courtrooms",
-      "summary": "NSW bail court among the few Australian institutions operating as judges, lawyers and prisoners gather online from around the state Get our breaking news email , free app or daily news podcast While millions of Australians gather around the table with their families for Christmas lunch, others are stuck in police station cells, waiting on judges in cyberspace to decide their fates. The New South Wales bail division courts are some of the only institutions in Australia that continue operating on Christmas day. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-wheels-of-justice-in-cyberspace-as-prisoners-make-bid-for-freedom-ntwnfb",
-      "source": "The Guardian",
-      "published": "2026-12-25T05:24:13+00:00",
-      "image": "https://i.guim.co.uk/img/media/de6401ede9c4b837424b52caea231b1503235cb4/337_0_3373_2699/master/3373.jpg?width=140&quality=85&auto=format&fit=max&s=1b17102ec8c401e3ee625dd79b96ea0f"
+      "published": "2026-12-25T05:55:39+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-24T224143Z_1804876241_UP1EMCO1R1H8L_RTRMADP_3_BOXING-HEAVYWEIGHT-PAUL-DOUMBE-1798176994.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
