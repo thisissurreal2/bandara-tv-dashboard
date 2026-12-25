@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T22:45:30.499050+00:00",
+  "updated_at": "2026-12-25T23:00:50.189688+00:00",
   "national": [
     {
       "title": "Rumah Korban Kebakaran di Badui Dibangun Sesuai Aturan Adat",
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/85c261800d41cbc392c2a449ba348b02f0f92672/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=a88420fa7ebf86e66964e4354dc03739"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: TimeoutError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
