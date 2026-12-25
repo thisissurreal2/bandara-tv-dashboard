@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-25T14:15:34.042649+00:00",
+  "updated_at": "2026-12-25T14:30:41.408168+00:00",
   "national": [
+    {
+      "title": "Ngakunya Bisa Urus Perkara Ternyata Cuma KPK Gadungan",
+      "summary": "Seorang pria di Madiun mengaku petugas KPK dan menipu ASN. Kini, ia ditangkap KPK dengan barang bukti uang puluhan juta. Waspada terhadap penipuan!",
+      "url": "https://news.detik.com/berita/d-8813939/ngakunya-bisa-urus-perkara-ternyata-cuma-kpk-gadungan",
+      "source": "Detik",
+      "published": "2026-12-25T14:17:04+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/25/petugas-kpk-gadungan-is-pakai-baju-hijau-saat-ditangkap-dok-istimewa-1798184637992_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Menhan Salat Jumat dan Hadiri Natal di Papua, Singgung Toleransi",
       "summary": "Menhan Sjafrie Sjamsoeddin menghadiri perayaan Natal bersama keluarga besar TNI, Polri, pemda, dan warga Papua Barat di Kodam XVIII/Kasuari, Manokwari.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-25T14:05:51+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/11/19/menteri-pertahanan-republik-indonesia-menhan-ri-sjafrie-sjamsoeddin-tiba-di-dpr-1795072764227_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Serba-serbi Perayaan Natal di Berbagai Belahan Dunia",
-      "summary": "Umat Kristen di seluruh dunia merayakan hari raya Natal dengan berbagai macam cara. Ada yang menggelar parade hingga memakai kostum santa.",
-      "url": "https://news.detik.com/internasional/d-8813905/serba-serbi-perayaan-natal-di-berbagai-belahan-dunia",
-      "source": "Detik",
-      "published": "2026-12-25T13:38:23+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/misa-natal-di-gaza-palestina-1797826514470_169.jpeg?w=360&q=90"
     },
     {
       "title": "85.800 wisatawan padati Ancol pada libur Natal, 7.800 kunjungi Sea World",
@@ -27,6 +27,14 @@
     }
   ],
   "international": [
+    {
+      "title": "Where is Santa: How a wrong phone call started a Christmas tradition",
+      "summary": "A wrong phone call in 1955 sparked NORAD’s Christmas tradition of tracking Santa that continues to this day.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-25T14:15:09+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-THUMB-SANTA-2512-1798208060.png?resize=1920%2C1080&quality=80"
+    },
     {
       "title": "China warns of global economic chaos over US chip law",
       "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
@@ -42,19 +50,7 @@
       "source": "The Guardian",
       "published": "2026-12-25T14:00:56+00:00",
       "image": "https://i.guim.co.uk/img/media/fe5d6ddc24e1db48fb4fdcc677b6fed82bbcd27b/456_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=3fe1aa9b9f3e052e9a125570651c436d"
-    },
-    {
-      "title": "Russia says ceasefire holding as both sides report thousands of violations",
-      "summary": "Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.",
-      "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-25T13:23:27+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-25T081850Z_325935569_RC2HEPANLCWM_RTRMADP_3_CHRISTMAS-SEASON-UKRAINE-1798200602.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
