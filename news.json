@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T21:45:31.073948+00:00",
+  "updated_at": "2026-12-25T22:00:47.029652+00:00",
   "national": [
     {
       "title": "Bea Cukai Korsel Diretas, Data Pribadi 860 Ribu Orang Terekspos",
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/d075f6ec4ac32fe63ebd63d523fe26de5dda1b7e/294_0_6307_5045/master/6307.jpg?width=140&quality=85&auto=format&fit=max&s=bbcc68dc6f0840435816649a07b9c88b"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
