@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T18:15:29.455492+00:00",
+  "updated_at": "2026-12-25T18:30:45.602709+00:00",
   "national": [
     {
       "title": "Marinir TNI AL Tak Lagi Pakai PDL Malvinas Mulai Januari 2027",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
+      "title": "100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target",
+      "summary": "Exclusive: Guardian investigation finds 91% of NHS trusts fail to reach benchmark for starting treatment, in results that experts call ‘unacceptable’ Almost every hospital trust in England is failing to meet the key NHS waiting time target for cancer treatment, and more than 100,000 patients were denied timely treatment in the last year, the Guardian can reveal. The NHS target is for at least 85% of patients to wait no more than 62 days from referral to starting treatment. Beginning care rapidly is crucial, as every four-week delay reduces patient survival by an average of 10%. Continue reading...",
+      "url": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target",
+      "source": "The Guardian",
+      "published": "2026-12-25T18:06:22+00:00",
+      "image": "https://i.guim.co.uk/img/media/9eaed33458e254d4656979072b391b5200e7e758/242_148_2915_2333/master/2915.jpg?width=140&quality=85&auto=format&fit=max&s=ad1876e1165331154bc853326c325183"
+    },
+    {
+      "title": "Stampede at Nigeria Christmas charity event kills 19",
+      "summary": "Amnesty Nigeria calls for investigation into deadly charity stampede amid growing poverty and food insecurity.",
+      "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-25T17:57:12+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2e98987a1c7-1798215832.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
       "summary": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
       "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-25T17:30:13+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png"
-    },
-    {
-      "title": "Hegseth names man who reportedly shared homophobic and racist posts to religious affairs role",
-      "summary": "Pentagon chief accused of abuse of power as evangelical Christian Ryan Higgins appointed as director of new office Pete Hegseth, the secretary of defense, has named an evangelical Christian activist with a reported history of making homophobic and racist comments to head the Pentagon’s newly created office overseeing religious policy and “spiritual readiness” for US service members. In statement, the Pentagon named Ryan Higgins, a senior adviser to Hegseth, to oversee the office of religious affairs. According to the release, Higgins has advised the military’s “faith, spiritual resiliency, and initiatives designed to forge an unbreakable warrior ethos since the start of the administration” and “fortify warfighter readiness”. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs",
-      "source": "The Guardian",
-      "published": "2026-12-25T16:49:53+00:00",
-      "image": "https://i.guim.co.uk/img/media/6e9eeeb7c202585e537bdc84847a1f1f65d911b6/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=20c51203cea087fa05c66b603623bf74"
-    },
-    {
-      "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
-      "summary": "Authorities investigate large data breach affecting names, birth dates, and passport details of travellers.",
-      "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-25T16:09:27+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b2e797fc0e7-1798207871.jpg?resize=1200%2C675"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
