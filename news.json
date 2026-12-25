@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-25T12:30:39.488434+00:00",
+  "updated_at": "2026-12-25T12:45:30.643902+00:00",
   "national": [
+    {
+      "title": "Akses Penghubung 6 Kampung di Pandeglang Lumpuh Imbas Jembatan Ambruk",
+      "summary": "Jembatan gantung di Desa Sukarame terputus akibat pohon tumbang, menghambat aktivitas warga. Perbaikan dijadwalkan untuk tahun 2027.",
+      "url": "https://news.detik.com/berita/d-8813852/akses-penghubung-6-kampung-di-pandeglang-lumpuh-imbas-jembatan-ambruk",
+      "source": "Detik",
+      "published": "2026-12-25T12:38:07+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/25/jembatan-gantung-penghubung-enam-kampung-di-pandeglang-terputus-1798201551091_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Kemenkes Catat 103 Suspek MERS di 2026, Tak Ada Kasus Terkonfirmasi",
       "summary": "Kementerian Kesehatan mencatat sebanyak 103 kasus suspek virus Middle East Respiratory Syndrome (MERS-CoV) di Indonesia sepanjang 2026.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-25T12:20:00+00:00",
       "image": "https://akcdn.detik.net.id/visual/2020/09/19/ilustrasi-gedung-kementerian-kesehatan-6_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Pemilik 29 Pot Ganja di Kompleks Elite Bandung Ditangkap Polisi",
-      "summary": "Pria tersebut diduga sebagai pemilik 29 pot tanaman ganja.",
-      "url": "https://news.detik.com/berita/d-8813810/pemilik-29-pot-ganja-di-kompleks-elite-bandung-ditangkap-polisi",
-      "source": "Detik",
-      "published": "2026-12-25T11:55:19+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/25/tersangka-utama-pembudidaya-ganja-di-perumahan-elit-kbb-1798182101141_169.jpeg?w=360&q=90"
     },
     {
       "title": "Menag kunjungi Keuskupan Agung Semarang saat perayaan Natal",
@@ -52,9 +52,5 @@
       "image": "https://i.guim.co.uk/img/media/5e42ef7bc7fcba9deca76eb2c219e1fc16c5cf98/448_0_6409_5128/master/6409.jpg?width=140&quality=85&auto=format&fit=max&s=4cc05247dc29f59a846c40e55e74e419"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
