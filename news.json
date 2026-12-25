@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-25T22:15:31.963262+00:00",
+  "updated_at": "2026-12-25T22:30:54.878625+00:00",
   "national": [
+    {
+      "title": "Rumah Korban Kebakaran di Badui Dibangun Sesuai Aturan Adat",
+      "summary": "Sebanyak 21 rumah warga Badui yang hangus terbakar di Kampung Cipaler, Lebak, kini dibangun kembali dengan semangat gotong royong.",
+      "url": "https://www.cnnindonesia.com/nasional/20261225150210-20-1442918/rumah-korban-kebakaran-di-badui-dibangun-sesuai-aturan-adat",
+      "source": "CNN Indonesia",
+      "published": "2026-12-25T22:20:10+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/20/kebakaran-puluhan-rumah-warga-badui-luar-1795180973151_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Bea Cukai Korsel Diretas, Data Pribadi 860 Ribu Orang Terekspos",
       "summary": "Bea Cukai Korea Selatan mengalami serangan hacker yang mengekspos data pribadi 860.000 orang. Investigasi dan langkah keamanan darurat sedang dilakukan.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-25T20:25:42+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2015/06/13/ecc8e95e-2f51-420f-bb9c-c2caf76c3ebd_169.jpg?w=360&q=90"
-    },
-    {
-      "title": "Imigrasi Tangkap Pria Korsel Buron Kasus Penipuan Kripto di Senayan",
-      "summary": "Ditjen Imigrasi menangkap pria asal Korea Selatan (Korsel) berinisial LCJ yang merupakan buronan internasional terkait kasus dugaan penipuan kripto.",
-      "url": "https://www.cnnindonesia.com/nasional/20261225203954-12-1443003/imigrasi-tangkap-pria-korsel-buron-kasus-penipuan-kripto-di-senayan",
-      "source": "CNN Indonesia",
-      "published": "2026-12-25T20:00:09+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2023/05/30/ilustrasi-penangkapan-3_169.jpeg?w=360&q=90"
     },
     {
       "title": "Santa Claus terbang meriahkan Hari Natal di depan Istana Merdeka",
@@ -28,28 +28,28 @@
   ],
   "international": [
     {
+      "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+      "summary": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-25T22:23:34+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg"
+    },
+    {
+      "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+      "summary": "Iran's spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.",
+      "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-25T22:13:39+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2e6f1e4f3b0-1798205214.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
       "summary": "First of three truces over holiday period largely holds but Moscow rejects calls for extension A truce between Russia and Ukraine ended on Friday evening without reports of major strikes, although both sides accused each other of violating the ceasefire. Russia rejected Ukrainian and European calls for the truce to be extended. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
       "source": "The Guardian",
       "published": "2026-12-25T21:54:32+00:00",
       "image": "https://i.guim.co.uk/img/media/85c261800d41cbc392c2a449ba348b02f0f92672/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=a88420fa7ebf86e66964e4354dc03739"
-    },
-    {
-      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-      "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-25T21:15:05+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png"
-    },
-    {
-      "title": "UK homeless remain on streets despite PM’s festive pledge",
-      "summary": "People sleeping rough remain in the UK despite Andy Burnham’s pledge to offer a route off the streets by Christmas Day.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-25T20:56:10+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798232157.jpg?resize=1920%2C1080&quality=80"
     }
   ],
   "feed_warnings": []
