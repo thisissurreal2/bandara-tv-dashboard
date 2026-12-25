@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-25T07:00:45.193027+00:00",
+  "updated_at": "2026-12-25T07:15:32.068173+00:00",
   "national": [
+    {
+      "title": "Polri Prediksi Puncak Arus Balik Natal Terjadi Minggu 27 Desember",
+      "summary": "Korlantas Polri memprediksi puncak arus balik Natal 2026 pada 27 Desember, sebab 28 sampai 31 Desember tercatat sebagai hari kerja.",
+      "url": "https://www.cnnindonesia.com/nasional/20261225135741-20-1442898/polri-prediksi-puncak-arus-balik-natal-terjadi-minggu-27-desember",
+      "source": "CNN Indonesia",
+      "published": "2026-12-25T07:02:59+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/25/penerapan-contraflow-menuju-jalur-puncak-bogor-1798177876233_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Momen Natal Diharapkan Hidupkan Nilai-nilai Pancasila",
       "summary": "Wakil Ketua MPR Lestari Moerdijat menekankan pentingnya nilai Pancasila dalam perayaan Natal 2026, mendorong keadilan sosial dan persatuan.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-25T06:57:14+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/25/lestari-moerdijat-1798181799973_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Libur Natal, Warga Ramai-ramai Naik MRT Berbekal Tarif Rp1",
-      "summary": "Masyarakat Jakarta memanfaatkan tarif khusus Rp1 untuk transportasi publik saat libur Natal. MRT ramai dikunjungi, termasuk penggemar BTS di Blok M.",
-      "url": "https://www.cnnindonesia.com/nasional/20261225134258-20-1442894/libur-natal-warga-ramai-ramai-naik-mrt-berbekal-tarif-rp1",
-      "source": "CNN Indonesia",
-      "published": "2026-12-25T06:55:18+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/25/warga-nikmati-mrt-jakarta-1798181284100_169.jpeg?w=360&q=90"
     },
     {
       "title": "KAI Jakarta: 292 ribu tiket KA diskon terjual",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
-      "summary": "Nvidia chips have found their way into Iran despite a US ban on semiconductor sales to Tehran, the NY Times reports.",
-      "url": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss",
+      "title": "Peru landslide death toll climbs to 64 as rescue operations continue",
+      "summary": "The landslide is the second in as many weeks to strike the country, following heavy rains linked to El Nino phenomenon.",
+      "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-25T06:47:54+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/epa_6b0c3f66a804-1795964774.jpg?resize=1920%2C1440"
+      "published": "2026-12-25T06:55:02+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2e0b82-1798179714.jpg?resize=1920%2C1440"
     },
     {
       "title": "Most Britons uncomfortable over use of smart glasses, poll finds",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
