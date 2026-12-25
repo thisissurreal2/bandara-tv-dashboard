@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-25T13:30:40.686069+00:00",
+  "updated_at": "2026-12-25T13:45:35.571406+00:00",
   "national": [
     {
-      "title": "Hampir 150 Ribu Kendaraan Masuk Jakarta, Diduga Dipicu Konser BTS",
-      "summary": "Tiga hari konser BTS di GBK pada 26, 27, 29 Desember 2026 diduga turut memicu masuknya 149.822 kendaraan ke Jakarta pada momen mudik nataru.",
-      "url": "https://www.cnnindonesia.com/nasional/20261225201057-20-1443000/hampir-150-ribu-kendaraan-masuk-jakarta-diduga-dipicu-konser-bts",
+      "title": "Kecelakaan Beruntun 4 Mobil di Tol MBZ Arah Cikampek",
+      "summary": "Kecelakaan beruntun melibatkan empat mobil terjadi di Tol MBZ arah Cikampek pada Jumat siang. Tak ada korban jiwa, namun sempat menyebabkan kemacetan.",
+      "url": "https://www.cnnindonesia.com/nasional/20261225202957-20-1443001/kecelakaan-beruntun-4-mobil-di-tol-mbz-arah-cikampek",
       "source": "CNN Indonesia",
-      "published": "2026-12-25T13:28:33+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/21/antusiasme-army-tukar-tiket-jelang-konser-bts-di-gbk-1797848222364_169.jpeg?w=360&q=90"
+      "published": "2026-12-25T13:38:45+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2018/09/28/fb0c2676-9f0a-4c3f-ac4b-0489f57e34a1_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Es Slurry dan Tantangan Mengubah Kebiasaan Nelayan Batam",
-      "summary": "Pasar Induk Belakang Padang di Batam jadi pusat penjualan ikan segar. Fasilitas es slurry baru bantu nelayan menjaga kualitas ikan untuk pasar lokal dan ekspor.",
-      "url": "https://news.detik.com/berita/d-8813881/es-slurry-dan-tantangan-mengubah-kebiasaan-nelayan-batam",
+      "title": "Serba-serbi Perayaan Natal di Berbagai Belahan Dunia",
+      "summary": "Umat Kristen di seluruh dunia merayakan hari raya Natal dengan berbagai macam cara. Ada yang menggelar parade hingga memakai kostum santa.",
+      "url": "https://news.detik.com/internasional/d-8813905/serba-serbi-perayaan-natal-di-berbagai-belahan-dunia",
       "source": "Detik",
-      "published": "2026-12-25T13:06:57+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/25/knmp-sekanak-raya-1798203836377_169.jpeg?w=360&q=90"
+      "published": "2026-12-25T13:38:23+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/misa-natal-di-gaza-palestina-1797826514470_169.jpeg?w=360&q=90"
     },
     {
       "title": "Menag kunjungi Keuskupan Agung Semarang saat perayaan Natal",
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2e6bdc75a7-1798204380.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
