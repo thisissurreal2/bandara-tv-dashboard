@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T15:37:44.719177+00:00",
+  "updated_at": "2026-12-25T15:45:31.609148+00:00",
   "national": [
     {
       "title": "Usut Kematian Siswa, Gus Ipul Nonaktifkan 13 Tendik Sekolah Rakyat",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
