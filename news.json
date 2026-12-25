@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T10:15:40.349156+00:00",
+  "updated_at": "2026-12-25T10:30:44.018629+00:00",
   "national": [
     {
       "title": "Kemhan Lepas 25 Nakes TNI ke Floating Hospital UEA untuk Misi di Gaza",
@@ -23,7 +23,7 @@
       "url": "https://www.antaranews.com/berita/5937236/tmii-tambah-fasilitas-transportasi-bagi-pengunjung-selama-libur-nataru",
       "source": "ANTARA",
       "published": "2026-12-25T09:55:08+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/25/IMG_7456.jpeg"
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/25/IMG_7456.jpg"
     }
   ],
   "international": [
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/2f85c038ce6027caf02c456d83e3df2ede3d2aed/501_0_4483_3587/master/4483.jpg?width=140&quality=85&auto=format&fit=max&s=6d0a2c301c245bf8280a16626dd1dc03"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
