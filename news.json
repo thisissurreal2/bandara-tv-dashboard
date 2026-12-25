@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-12-25T07:45:30.994144+00:00",
+  "updated_at": "2026-12-25T08:00:51.471151+00:00",
   "national": [
     {
-      "title": "FOTO: Kendaraan Menyemut di Jalur Puncak Bogor Saat Libur Natal",
-      "summary": "Kendaraan memadati jalur wisata Puncak di kawasan Gadog, Kabupaten Bogor, Jawa Barat, saat libur perayaan Natal, Jumat (25/12).",
-      "url": "https://www.cnnindonesia.com/nasional/20261225125127-22-1442878/foto-kendaraan-menyemut-di-jalur-puncak-bogor-saat-libur-natal",
+      "title": "Krisis Politik, Raja Malaysia Minta Menteri Bertahan di Kabinet Anwar Ibrahim",
+      "summary": "Raja Malaysia, Sultan Ibrahim Sultan Iskandar, memerintahkan seluruh menteri dan wakil menteri untuk tetap berada di dalam pemerintahan federal.",
+      "url": "https://news.detik.com/internasional/d-8813491/krisis-politik-raja-malaysia-minta-menteri-bertahan-di-kabinet-anwar-ibrahim",
+      "source": "Detik",
+      "published": "2026-12-25T08:00:04+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/07/raja-malaysia-sultan-ibrahim-sultan-iskandar-1794045307422_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Yusril hingga Wawali Batam Minta Polisi Selidik Permohonan Suntik Mati",
+      "summary": "PN Batam membenarkan permohonan euthanasia oleh tiga warga, meski polisi membantah. Wakil Walikota Batam menyesalkan dugaan manipulasi oleh pengacara.",
+      "url": "https://www.cnnindonesia.com/nasional/20261225124223-12-1442877/yusril-hingga-wawali-batam-minta-polisi-selidik-permohonan-suntik-mati",
       "source": "CNN Indonesia",
-      "published": "2026-12-25T07:30:20+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/25/kepadatan-jalur-puncak-bogor-saat-libur-natal-1798177876615_169.jpeg?w=360&q=90"
+      "published": "2026-12-25T07:50:12+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/25/li-claudia-chandra-1798178446095_169.jpeg?w=360&q=90"
     },
     {
       "title": "Polda Banten terapkan \"one way\" urai kepadatan wisata Nataru",
@@ -16,24 +24,16 @@
       "source": "ANTARA",
       "published": "2026-12-25T07:22:42+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/25/1000656734.jpg"
-    },
-    {
-      "title": "Momen Natal Diharapkan Hidupkan Nilai-nilai Pancasila",
-      "summary": "Wakil Ketua MPR Lestari Moerdijat menekankan pentingnya nilai Pancasila dalam perayaan Natal 2026, mendorong keadilan sosial dan persatuan.",
-      "url": "https://news.detik.com/berita/d-8813396/momen-natal-diharapkan-hidupkan-nilai-nilai-pancasila",
-      "source": "Detik",
-      "published": "2026-12-25T06:57:14+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/25/lestari-moerdijat-1798181799973_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
     {
-      "title": "Richarlison leaves Tottenham to join Trabzonspor, links up with Salah",
-      "summary": "Richarlison, who had six months remaining on his Tottenham contract, was the club's top scorer last season.",
-      "url": "https://www.aljazeera.com/sports/2026/12/25/richarlison-trabzonspor-turkiye-mo-salah-tottenham-hotspur-transfer?traffic_source=rss",
+      "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
+      "summary": "Russia launches major air attacks on Ukraine before planned Christmas ceasefire, targeting Kyiv and other cities.",
+      "url": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-25T07:11:28+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2288573881-1798180706_cd9642-1798181203.jpg?resize=1200%2C630&quality=80"
+      "published": "2026-12-25T07:26:31+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-24T194514Z_1803686259_RC2GEPAJN6B0_RTRMADP_3_UKRAINE-CRISIS-CEASEFIRE-1798176605.jpg?resize=1920%2C1440"
     },
     {
       "title": "Most Britons uncomfortable over use of smart glasses, poll finds",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
