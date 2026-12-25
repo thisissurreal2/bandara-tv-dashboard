@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-25T19:30:43.818675+00:00",
+  "updated_at": "2026-12-25T19:45:34.879232+00:00",
   "national": [
+    {
+      "title": "Pandan View di Sumbar Longsor, 25 Kendaraan Tertimbun",
+      "summary": "Longsor di Pandan View, Sumbar, mengakibatkan 25 kendaraan tertimbun. Pengunjung dievakuasi, jalan menuju Kota Padang tertutup material longsor.",
+      "url": "https://news.detik.com/berita/d-8814064/pandan-view-di-sumbar-longsor-25-kendaraan-tertimbun",
+      "source": "Detik",
+      "published": "2026-12-25T19:35:35+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2018/11/30/760a639c-39db-42c4-9617-4f36eae17a9d_169.jpeg?w=360&q=90"
+    },
     {
       "title": "FOTO: Pelukan Lintas Iman Hangatkan Natal di Dusun Thekelan",
       "summary": "Hangat Natal di Dusun Thekelan dirayakan oleh berbagai umat beragama.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-25T19:00:25+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/25/pelukan-lintas-iman-hangatkan-natal-di-dusun-thekelan-1798179084207_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Wamen Ekraf Cek ARMY BOMB Raksasa, Yakin Efek Domino Ekonomi Konser BTS",
-      "summary": "Replika ARMY BOMB setinggi delapan meter resmi dibuka di Plaza SCBD, Jakarta. Instalasi ini merayakan konser BTS dan mendukung kreativitas lokal.",
-      "url": "https://news.detik.com/berita/d-8814035/wamen-ekraf-cek-army-bomb-raksasa-yakin-efek-domino-ekonomi-konser-bts",
-      "source": "Detik",
-      "published": "2026-12-25T16:47:27+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/25/wakil-menteri-ekonomi-kreatif-ekraf-irene-umar-saat-menghadiri-peresmian-replika-army-bomb-raksasa-di-plaza-scbd-1798217204322_169.jpeg?w=360&q=90"
     },
     {
       "title": "Santa Claus terbang meriahkan Hari Natal di depan Istana Merdeka",
@@ -44,17 +44,13 @@
       "image": "https://i.guim.co.uk/img/media/f4c6abe204a85016df59a803d74bfc353e054666/707_476_3464_2771/master/3464.jpg?width=140&quality=85&auto=format&fit=max&s=f598de05952a10d18edf0630baf20d9d"
     },
     {
-      "title": "Israeli strikes leave widespread destruction across Gaza",
-      "summary": "Israeli strikes leave widespread destruction across Gaza",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
+      "title": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
+      "summary": "US president touted his administration’s record on crime and deportations while downplaying Republicans’ midterm losses.",
+      "url": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-25T19:15:44+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798226069.jpg?resize=1200%2C675"
+      "published": "2026-12-25T19:12:43+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2ebaf0-1798224624.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
