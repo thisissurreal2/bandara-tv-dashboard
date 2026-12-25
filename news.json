@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T14:30:41.408168+00:00",
+  "updated_at": "2026-12-25T14:45:36.321417+00:00",
   "national": [
     {
       "title": "Ngakunya Bisa Urus Perkara Ternyata Cuma KPK Gadungan",
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/fe5d6ddc24e1db48fb4fdcc677b6fed82bbcd27b/456_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=3fe1aa9b9f3e052e9a125570651c436d"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
