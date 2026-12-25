@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-25T13:45:35.571406+00:00",
+  "updated_at": "2026-12-25T14:00:44.792262+00:00",
   "national": [
     {
-      "title": "Kecelakaan Beruntun 4 Mobil di Tol MBZ Arah Cikampek",
-      "summary": "Kecelakaan beruntun melibatkan empat mobil terjadi di Tol MBZ arah Cikampek pada Jumat siang. Tak ada korban jiwa, namun sempat menyebabkan kemacetan.",
-      "url": "https://www.cnnindonesia.com/nasional/20261225202957-20-1443001/kecelakaan-beruntun-4-mobil-di-tol-mbz-arah-cikampek",
+      "title": "Duduk Perkara S-400 Disebut Akan Dikirim Turki ke RI, Dibantah Kemhan",
+      "summary": "Turki disebut akan kirim sistem rudal S-400 ke Indonesia dalam waktu dekat, namun Kementerian Pertahanan RI membantahnya. Apa penjelasan Kemenhan RI?",
+      "url": "https://www.cnnindonesia.com/nasional/20261225192229-20-1442989/duduk-perkara-s-400-disebut-akan-dikirim-turki-ke-ri-dibantah-kemhan",
       "source": "CNN Indonesia",
-      "published": "2026-12-25T13:38:45+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2018/09/28/fb0c2676-9f0a-4c3f-ac4b-0489f57e34a1_169.jpeg?w=360&q=90"
+      "published": "2026-12-25T13:55:14+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2015/11/26/b5839d43-9a5c-4068-82f3-639a6870d728_169.jpg?w=360&q=90"
     },
     {
       "title": "Serba-serbi Perayaan Natal di Berbagai Belahan Dunia",
@@ -18,15 +18,23 @@
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/misa-natal-di-gaza-palestina-1797826514470_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Menag kunjungi Keuskupan Agung Semarang saat perayaan Natal",
-      "summary": "Menteri Agama Nasaruddin Umar mengunjungi Keuskupan Agung Semarang (KAS) untuk bersilaturahmi di sela agenda ...",
-      "url": "https://www.antaranews.com/berita/5937275/menag-kunjungi-keuskupan-agung-semarang-saat-perayaan-natal",
+      "title": "85.800 wisatawan padati Ancol pada libur Natal, 7.800 kunjungi Sea World",
+      "summary": "Pengunjung melihat aneka ikan saat mengisi libur Natal di Sea World, Taman Impian Jaya Ancol, Jakarta, Jumat ...",
+      "url": "https://www.antaranews.com/foto/5937386/85800-wisatawan-padati-ancol-pada-libur-natal-7800-kunjungi-sea-world",
       "source": "ANTARA",
-      "published": "2026-12-25T10:36:44+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/25/1002489459_1.jpg"
+      "published": "2026-12-25T12:18:55+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/25/Liburan-Natal-Di-Sea-World-Ancol-251226-IES-9.jpg"
     }
   ],
   "international": [
+    {
+      "title": "Russia says ceasefire holding as both sides report thousands of violations",
+      "summary": "Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.",
+      "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-25T13:23:27+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-25T081850Z_325935569_RC2HEPANLCWM_RTRMADP_3_CHRISTMAS-SEASON-UKRAINE-1798200602.jpg?resize=1920%2C1440"
+    },
     {
       "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
       "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
@@ -42,15 +50,11 @@
       "source": "The Guardian",
       "published": "2026-12-25T13:00:54+00:00",
       "image": "https://i.guim.co.uk/img/media/120a68b95d3f61fa73f03dd08b36bdb25847df89/189_0_4329_3463/master/4329.jpg?width=140&quality=85&auto=format&fit=max&s=3377f06f607010b6d67e5983fe86256f"
-    },
-    {
-      "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
-      "summary": "Winter storms threaten holiday celebrations as heavy rain, snow and winds cause flight disruptions and flood roads.",
-      "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-25T12:38:55+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2e6bdc75a7-1798204380.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
