@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-25T02:30:41.606025+00:00",
+  "updated_at": "2026-12-25T02:45:44.570169+00:00",
   "national": [
     {
-      "title": "Rumah Warga di Jakut Kebakaran, 8 Orang Alami Luka Bakar",
-      "summary": "Kebakaran rumah di Gading Lavender, Jakarta Utara, melukai delapan orang, termasuk dua anak. Kerugian diperkirakan mencapai Rp920 juta.",
-      "url": "https://news.detik.com/berita/d-8813079/rumah-warga-di-jakut-kebakaran-8-orang-alami-luka-bakar",
+      "title": "KKP Lanjutkan Program Prioritas Nasional di 2027, Kebut KNMP hingga K-SIGN",
+      "summary": "Kementerian Kelautan dan Perikanan melanjutkan Program Kerja Prioritas Nasional 2027 untuk ketahanan pangan, dari Kampung Nelayan hingga budidaya ikan.",
+      "url": "https://news.detik.com/berita/d-8813112/kkp-lanjutkan-program-prioritas-nasional-di-2027-kebut-knmp-hingga-k-sign",
       "source": "Detik",
-      "published": "2026-12-25T02:04:01+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2022/11/08/ilustrasi-api_169.jpeg?w=360&q=90"
+      "published": "2026-12-25T02:41:39+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/25/kkp-1798166483252_169.jpeg?w=360&q=90"
     },
     {
       "title": "Ketua Komnas HAM Klarifikasi Video Viral Soal Jangan Bunuh Begal",
@@ -28,11 +28,19 @@
   ],
   "international": [
     {
+      "title": "‘You’ve arrested Santa,’ man dressed up as Santa Claus says after arrest",
+      "summary": "A man dressed up as Santa Claus found himself on the naughty list after allegedly driving under the influence.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-santaclausarrested?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-25T02:30:55+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798165817.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
       "title": "Two men found dead after bodies of three children located in search for missing boat off Tasmania",
       "summary": "The men, aged 62 and 57, were among a group of five which set out from Bicheno to check cray pots on 23 December Get our breaking news email , free app or daily news podcast Authorities have found the bodies of two men who had been missing after a boating disaster off Tasmania’s east coast, following an extensive search. Five people in total, including three children whose bodies were found by emergency services workers on Christmas Eve, are now confirmed dead after their boat failed to return to the town of Bicheno, about two-and-a-half hours north of Hobart. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/25/brothers-dead-bodies-of-three-children-located-search-missing-boat-bicheno-tasmania-ntwnfb",
       "source": "The Guardian",
-      "published": "2026-12-25T01:41:05+00:00",
+      "published": "2026-12-25T02:23:50+00:00",
       "image": "https://i.guim.co.uk/img/media/8d1f1c52b767c3ffaa8b8408e5411320fc9f2f2e/0_511_1536_1229/master/1536.jpg?width=140&quality=85&auto=format&fit=max&s=4a3d96a10e62cc6b240dbda80aee5589"
     },
     {
@@ -42,19 +50,7 @@
       "source": "BBC",
       "published": "2026-12-25T01:21:15+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg"
-    },
-    {
-      "title": "Gaza’s Christians mark fourth Christmas amid genocide",
-      "summary": "Palestinian Christians gathered for Christmas Eve Mass, praying for peace as the four year long genocide continues.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-25T01:19:07+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798161520.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
