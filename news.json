@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-25T04:30:39.445026+00:00",
+  "updated_at": "2026-12-25T04:45:34.296042+00:00",
   "national": [
     {
-      "title": "Konser BTS, Transjakarta Perpanjang Jam Operasi dan Ada Shuttle Gratis",
-      "summary": "Transjakarta perpanjang jam operasional dan sediakan shuttle bus gratis selama konser BTS di GBK. Rute tertentu beroperasi hingga pukul 02.00 WIB.",
-      "url": "https://www.cnnindonesia.com/nasional/20261225111430-20-1442856/konser-bts-transjakarta-perpanjang-jam-operasi-dan-ada-shuttle-gratis",
-      "source": "CNN Indonesia",
-      "published": "2026-12-25T04:25:31+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2025/09/07/halte-bundaran-senayan-transjakarta-kembali-beroperasi-1757222818655_169.jpeg?w=360&q=90"
+      "title": "Libur Natal, 31 Ribu Kendaraan Wisatawan Lintasi Jalur Puncak Sejak Pagi",
+      "summary": "Polisi mengatakan ada sekitar 31 ribu kendaraan yang melintas di Jalur Puncak, Bogor, hari ini.",
+      "url": "https://news.detik.com/berita/d-8813224/libur-natal-31-ribu-kendaraan-wisatawan-lintasi-jalur-puncak-sejak-pagi",
+      "source": "Detik",
+      "published": "2026-12-25T04:36:43+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/25/jalur-menuju-puncak-bogor-jawa-barat-sholihindetikcom-1798173362532_169.jpeg?w=360&q=90"
     },
     {
-      "title": "WNI Calo Hajar Aswad di Masjidil Haram Kena Blacklist",
-      "summary": "Warga Negara Indonesia (WNI) yang menawarkan praktik percaloan jasa mencium Hajar Aswad di Masjidil Haram, Makkah, Arab Saudi, ditangkap.",
-      "url": "https://news.detik.com/berita/d-8813190/wni-calo-hajar-aswad-di-masjidil-haram-kena-blacklist",
-      "source": "Detik",
-      "published": "2026-12-25T04:09:57+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/03/suasana-di-masjidil-haram-makkah-arab-saudi-haris-fadhildetikcom-1796284566424_169.jpeg?w=360&q=90"
+      "title": "Volume Kendaraan Meningkat, Polisi Terapkan One Way Arah Puncak",
+      "summary": "Kepolisian menerapkan sistem one way menuju Puncak, Jawa Barat, akibat lonjakan wisatawan saat libur Natal. Pengemudi diimbau mematuhi aturan lalu lintas.",
+      "url": "https://www.cnnindonesia.com/nasional/20261225113026-20-1442866/volume-kendaraan-meningkat-polisi-terapkan-one-way-arah-puncak",
+      "source": "CNN Indonesia",
+      "published": "2026-12-25T04:34:58+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2025/05/12/kepadatan-kendaraan-libur-waisak-di-puncak-bogor-1747026505104_169.jpeg?w=360&q=90"
     },
     {
       "title": "Katedral Jakarta beri perhatian khusus untuk anak-anak pada Natal 2026",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
-      "summary": "Cuba denounces Trinidad's decision to downgrade ties, calling it 'total submission' to US policy.",
-      "url": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount?traffic_source=rss",
+      "title": "Christmas Eve flooding hits California’s Bay Area",
+      "summary": "Exceptionally high tides flooded streets across California’s Bay Area on Christmas Eve, prompting coastal flood warnings",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-eve-flooding-hits-californias-bay-area?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-25T04:16:29+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2de50d-1798169869.jpg?resize=1920%2C1440"
+      "published": "2026-12-25T04:23:51+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798172618.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
