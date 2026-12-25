@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-25T23:00:50.189688+00:00",
+  "updated_at": "2026-12-25T23:15:32.026153+00:00",
   "national": [
+    {
+      "title": "Teganya Pria di Lampung Bunuh Pelajar Saat Tagih Rp 75 Ribu",
+      "summary": "Seorang pelajar SMK di Lampung Selatan tewas dianiaya rentenir saat menagih utang. Pelaku ditangkap setelah melarikan diri pasca penganiayaan.",
+      "url": "https://news.detik.com/berita/d-8814084/teganya-pria-di-lampung-bunuh-pelajar-saat-tagih-rp-75-ribu",
+      "source": "Detik",
+      "published": "2026-12-25T22:48:06+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/25/rumah-duka-dan-lokasi-kejadian-pembunuhan-pelajar-di-lampung-selatan-1798199267491_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Rumah Korban Kebakaran di Badui Dibangun Sesuai Aturan Adat",
       "summary": "Sebanyak 21 rumah warga Badui yang hangus terbakar di Kampung Cipaler, Lebak, kini dibangun kembali dengan semangat gotong royong.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-25T22:20:10+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/11/20/kebakaran-puluhan-rumah-warga-badui-luar-1795180973151_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Bea Cukai Korsel Diretas, Data Pribadi 860 Ribu Orang Terekspos",
-      "summary": "Bea Cukai Korea Selatan mengalami serangan hacker yang mengekspos data pribadi 860.000 orang. Investigasi dan langkah keamanan darurat sedang dilakukan.",
-      "url": "https://news.detik.com/internasional/d-8814068/bea-cukai-korsel-diretas-data-pribadi-860-ribu-orang-terekspos",
-      "source": "Detik",
-      "published": "2026-12-25T20:25:42+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2015/06/13/ecc8e95e-2f51-420f-bb9c-c2caf76c3ebd_169.jpg?w=360&q=90"
     },
     {
       "title": "Santa Claus terbang meriahkan Hari Natal di depan Istana Merdeka",
@@ -27,6 +27,14 @@
     }
   ],
   "international": [
+    {
+      "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+      "summary": "Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursion Nato has said it will continue ⁠to ​strengthen its eastern defences after Finland reported that an airspace violation ⁠two days ago was likely ​to ‌have been ‌a Russian cruise missile. “While ‌Finland’s air force safely and successfully intercepted the threat, this is yet another dangerous incident resulting from Russia’s ‌war on Ukraine,” Mark Rutte, the military alliance’s secretary general, said on Friday. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+      "source": "The Guardian",
+      "published": "2026-12-25T22:54:57+00:00",
+      "image": "https://i.guim.co.uk/img/media/26eda609d8ab78542c224729eec2679aac512315/110_0_1000_800/master/1000.jpg?width=140&quality=85&auto=format&fit=max&s=0330622dcee848ace042035bd27aa029"
+    },
     {
       "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
       "summary": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
@@ -42,19 +50,7 @@
       "source": "Al Jazeera",
       "published": "2026-12-25T22:13:39+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2e6f1e4f3b0-1798205214.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
-      "summary": "First of three truces over holiday period largely holds but Moscow rejects calls for extension A truce between Russia and Ukraine ended on Friday evening without reports of major strikes, although both sides accused each other of violating the ceasefire. Russia rejected Ukrainian and European calls for the truce to be extended. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
-      "source": "The Guardian",
-      "published": "2026-12-25T21:54:32+00:00",
-      "image": "https://i.guim.co.uk/img/media/85c261800d41cbc392c2a449ba348b02f0f92672/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=a88420fa7ebf86e66964e4354dc03739"
     }
   ],
-  "feed_warnings": [
-    "Detik: TimeoutError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
