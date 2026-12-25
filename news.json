@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T02:15:35.427017+00:00",
+  "updated_at": "2026-12-25T02:30:41.606025+00:00",
   "national": [
     {
       "title": "Rumah Warga di Jakut Kebakaran, 8 Orang Alami Luka Bakar",
@@ -18,12 +18,12 @@
       "image": "https://akcdn.detik.net.id/visual/2024/09/06/koordinator-subkomisi-pemajuan-ham-komnas-ham-anis-hidayah_169.png?w=360&q=90"
     },
     {
-      "title": "KPK dan Polres Madiun Kota tangkap penipu empat ASN Pemkot Madiun",
-      "summary": "Komisi Pemberantasan Korupsi (KPK) mengungkapkan hasil kerja sama dengan Polres Madiun Kota yang menangkap seorang ...",
-      "url": "https://www.antaranews.com/berita/5936762/kpk-dan-polres-madiun-kota-tangkap-penipu-empat-asn-pemkot-madiun",
+      "title": "Umat Katolik abadikan momen Natal di dekorasi Katedral Jakarta",
+      "summary": "Umat Katolik ramai mengabadikan momen Natal 2026 di dekorasi Gereja Katedral Jakarta yang dipenuhi dengan mainan ...",
+      "url": "https://www.antaranews.com/berita/5936789/umat-katolik-abadikan-momen-natal-di-dekorasi-katedral-jakarta",
       "source": "ANTARA",
-      "published": "2026-12-25T01:03:35+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/25/577689A6-74D7-4C76-B833-5C1676716E64.jpg"
+      "published": "2026-12-25T01:28:30+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/25/442323.jpg"
     }
   ],
   "international": [
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798161520.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
