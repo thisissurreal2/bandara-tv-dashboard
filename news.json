@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T20:15:36.983258+00:00",
+  "updated_at": "2026-12-25T20:30:43.916333+00:00",
   "national": [
     {
       "title": "Imigrasi Tangkap Pria Korsel Buron Kasus Penipuan Kripto di Senayan",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
-      "summary": "CCTV captures security officials taking part in the closure of Al Jazeera’s Islamabad bureau.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+      "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+      "summary": "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-25T19:45:43+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798227785.jpg?resize=1920%2C1080&quality=80"
+      "published": "2026-12-25T20:18:38+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798229693.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
+      "title": "New York governor extends moratorium on datacenters until end of 2027",
+      "summary": "Kathy Hochul hails ‘nation’s strongest safeguards’ against datacenters but critics say pause does not go far enough New York governor Kathy Hochul has extended the state’s moratorium on the development of new large datacenters to the end of 2027. In July, Hochul issued an executive order banning certain datacenters for a year. In addition to extending that timeline, the new bill adds a provision requiring that datacenters utilize 70% renewable energy by 2040. It also limits tax incentives and requires mandatory benefits for host communities of any developments after the ban is lifted. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
+      "source": "The Guardian",
+      "published": "2026-12-25T20:12:36+00:00",
+      "image": "https://i.guim.co.uk/img/media/d075f6ec4ac32fe63ebd63d523fe26de5dda1b7e/294_0_6307_5045/master/6307.jpg?width=140&quality=85&auto=format&fit=max&s=bbcc68dc6f0840435816649a07b9c88b"
     },
     {
       "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
@@ -42,15 +50,11 @@
       "source": "BBC",
       "published": "2026-12-25T19:26:38+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca2c/live/a98329b0-0091-11f2-ab96-45b32b02d0a2.jpg"
-    },
-    {
-      "title": "‘Kept in the dark’: family of woman shot dead by Oregon police demand answers",
-      "summary": "Relatives say police have not been forthcoming about why unnamed officer shot and killed Katie Timmerman, 26 The family of a 26-year-old woman who was shot and killed by Oregon police while traveling for Christmas are demanding answers from law enforcement officials, who they claim have provided few details in the week since the shooting took place. Katherine Timmerman, who went by Katie, was killed by a police officer on 15 December following a “confrontation” in the parking lot of Reid’s Country Store in Burns, Oregon, according to a police statement released shortly after the shooting. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/25/oregon-police-shooting",
-      "source": "The Guardian",
-      "published": "2026-12-25T19:15:56+00:00",
-      "image": "https://i.guim.co.uk/img/media/f4c6abe204a85016df59a803d74bfc353e054666/707_476_3464_2771/master/3464.jpg?width=140&quality=85&auto=format&fit=max&s=f598de05952a10d18edf0630baf20d9d"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
