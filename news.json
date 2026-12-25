@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T21:00:47.707557+00:00",
+  "updated_at": "2026-12-25T21:15:33.973526+00:00",
   "national": [
     {
       "title": "Bea Cukai Korsel Diretas, Data Pribadi 860 Ribu Orang Terekspos",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
-      "summary": "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+      "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-25T21:15:05+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png"
+    },
+    {
+      "title": "UK homeless remain on streets despite PM’s festive pledge",
+      "summary": "People sleeping rough remain in the UK despite Andy Burnham’s pledge to offer a route off the streets by Christmas Day.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-25T20:18:38+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798229693.jpg?resize=1920%2C1080&quality=80"
+      "published": "2026-12-25T20:56:10+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798232157.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "New York governor extends moratorium on datacenters until end of 2027",
@@ -42,15 +50,11 @@
       "source": "The Guardian",
       "published": "2026-12-25T20:12:36+00:00",
       "image": "https://i.guim.co.uk/img/media/d075f6ec4ac32fe63ebd63d523fe26de5dda1b7e/294_0_6307_5045/master/6307.jpg?width=140&quality=85&auto=format&fit=max&s=bbcc68dc6f0840435816649a07b9c88b"
-    },
-    {
-      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-      "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-25T19:26:38+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca2c/live/a98329b0-0091-11f2-ab96-45b32b02d0a2.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
