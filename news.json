@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-25T12:45:30.643902+00:00",
+  "updated_at": "2026-12-25T13:00:47.781097+00:00",
   "national": [
+    {
+      "title": "Deret Napi Sukamiskin Remisi Natal: Mario Dandy, Rafael Alun, Plate",
+      "summary": "Sebanyak 47 narapidana di Lapas Sukamiskin menerima remisi khusus Natal 2026, termasuk Noel Ebenezer, Johnny G Plate, dan Mario Dandy serta ayahnya.",
+      "url": "https://www.cnnindonesia.com/nasional/20261225181155-12-1442983/deret-napi-sukamiskin-remisi-natal-mario-dandy-rafael-alun-plate",
+      "source": "CNN Indonesia",
+      "published": "2026-12-25T12:50:13+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2023/11/06/sidang-lanjutan-kasus-tppu-rafael-alun_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Akses Penghubung 6 Kampung di Pandeglang Lumpuh Imbas Jembatan Ambruk",
       "summary": "Jembatan gantung di Desa Sukarame terputus akibat pohon tumbang, menghambat aktivitas warga. Perbaikan dijadwalkan untuk tahun 2027.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-25T12:38:07+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/25/jembatan-gantung-penghubung-enam-kampung-di-pandeglang-terputus-1798201551091_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Kemenkes Catat 103 Suspek MERS di 2026, Tak Ada Kasus Terkonfirmasi",
-      "summary": "Kementerian Kesehatan mencatat sebanyak 103 kasus suspek virus Middle East Respiratory Syndrome (MERS-CoV) di Indonesia sepanjang 2026.",
-      "url": "https://www.cnnindonesia.com/nasional/20261225175402-20-1442964/kemenkes-catat-103-suspek-mers-di-2026-tak-ada-kasus-terkonfirmasi",
-      "source": "CNN Indonesia",
-      "published": "2026-12-25T12:20:00+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2020/09/19/ilustrasi-gedung-kementerian-kesehatan-6_169.jpeg?w=360&q=90"
     },
     {
       "title": "Menag kunjungi Keuskupan Agung Semarang saat perayaan Natal",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "‘Somali refugees can seek other relief options against deportation,’ says U",
-      "summary": "US immigration lawyer Afia Yunus told Al Jazeera that Somali refugees can still pursue other forms of legal relief.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u?traffic_source=rss",
+      "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
+      "summary": "Winter storms threaten holiday celebrations as heavy rain, snow and winds cause flight disruptions and flood roads.",
+      "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-25T12:20:19+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-clean-1798201182.jpg?resize=1200%2C675"
+      "published": "2026-12-25T12:38:55+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261223__E3AX93A__v1__MidRes__776610148-1798097816.jpg?resize=1200%2C630"
     },
     {
       "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/5e42ef7bc7fcba9deca76eb2c219e1fc16c5cf98/448_0_6409_5128/master/6409.jpg?width=140&quality=85&auto=format&fit=max&s=4cc05247dc29f59a846c40e55e74e419"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
