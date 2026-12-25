@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-25T17:30:38.110588+00:00",
+  "updated_at": "2026-12-25T17:45:33.551553+00:00",
   "national": [
+    {
+      "title": "Marinir TNI AL Tak Lagi Pakai PDL Malvinas Mulai Januari 2027",
+      "summary": "Korps Marinir TNI Angkatan Laut (TNI AL) tidak lagi menggunakan pakaian dinas lapangan (PDL) motif Malvinas mulai 1 Januari 2027 mendatang.",
+      "url": "https://www.cnnindonesia.com/nasional/20261225203419-12-1443002/marinir-tni-al-tak-lagi-pakai-pdl-malvinas-mulai-januari-2027",
+      "source": "CNN Indonesia",
+      "published": "2026-12-25T17:30:36+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/09/10/tni-al-lakukan-pencarian-kapal-hilang-di-selat-sunda-1789042748714_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Wamen Ekraf Cek ARMY BOMB Raksasa, Yakin Efek Domino Ekonomi Konser BTS",
       "summary": "Replika ARMY BOMB setinggi delapan meter resmi dibuka di Plaza SCBD, Jakarta. Instalasi ini merayakan konser BTS dan mendukung kreativitas lokal.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-25T16:47:27+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/25/wakil-menteri-ekonomi-kreatif-ekraf-irene-umar-saat-menghadiri-peresmian-replika-army-bomb-raksasa-di-plaza-scbd-1798217204322_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Polres Terapkan One Way Menuju Anyer-Cinangka Selama Libur Nataru",
-      "summary": "Libur Natal 2026, arus kendaraan menuju Anyer-Carita meningkat. Jalur wisata terpantau lancar, namun antrean di Pelabuhan Ciwandan terjadi.",
-      "url": "https://www.cnnindonesia.com/nasional/20261225165410-20-1442946/polres-terapkan-one-way-menuju-anyer-cinangka-selama-libur-nataru",
-      "source": "CNN Indonesia",
-      "published": "2026-12-25T16:00:01+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/22/mercusuar-cikoneng-1797932878565_169.jpeg?w=360&q=90"
     },
     {
       "title": "Santa Claus terbang meriahkan Hari Natal di depan Istana Merdeka",
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b2e797fc0e7-1798207871.jpg?resize=1200%2C675"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
