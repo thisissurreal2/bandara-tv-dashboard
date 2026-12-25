@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-25T13:15:31.219693+00:00",
+  "updated_at": "2026-12-25T13:30:40.686069+00:00",
   "national": [
+    {
+      "title": "Hampir 150 Ribu Kendaraan Masuk Jakarta, Diduga Dipicu Konser BTS",
+      "summary": "Tiga hari konser BTS di GBK pada 26, 27, 29 Desember 2026 diduga turut memicu masuknya 149.822 kendaraan ke Jakarta pada momen mudik nataru.",
+      "url": "https://www.cnnindonesia.com/nasional/20261225201057-20-1443000/hampir-150-ribu-kendaraan-masuk-jakarta-diduga-dipicu-konser-bts",
+      "source": "CNN Indonesia",
+      "published": "2026-12-25T13:28:33+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/21/antusiasme-army-tukar-tiket-jelang-konser-bts-di-gbk-1797848222364_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Es Slurry dan Tantangan Mengubah Kebiasaan Nelayan Batam",
       "summary": "Pasar Induk Belakang Padang di Batam jadi pusat penjualan ikan segar. Fasilitas es slurry baru bantu nelayan menjaga kualitas ikan untuk pasar lokal dan ekspor.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-25T13:06:57+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/25/knmp-sekanak-raya-1798203836377_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Polda Metro Kerahkan 2.756 Personel Amankan Konser BTS di GBK",
-      "summary": "Polda Metro Jaya mengerahkan 2.756 personel untuk mengamankan jalannya konser BTS World Tour 'ARIRANG' yang digelar di Stadion Utama Gelora Bung Karno (GBK).",
-      "url": "https://www.cnnindonesia.com/nasional/20261225191908-12-1442988/polda-metro-kerahkan-2756-personel-amankan-konser-bts-di-gbk",
-      "source": "CNN Indonesia",
-      "published": "2026-12-25T13:04:03+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2018/05/02/baae8619-e0b2-41ef-a156-d189acdfe06f_169.jpeg?w=360&q=90"
     },
     {
       "title": "Menag kunjungi Keuskupan Agung Semarang saat perayaan Natal",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2e6bdc75a7-1798204380.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
