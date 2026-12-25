@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-25T05:45:33.055783+00:00",
+  "updated_at": "2026-12-25T06:00:45.216712+00:00",
   "national": [
+    {
+      "title": "Kakorlantas: Lalin Libur Natal Kondusif, One Way Lokasi Wisata Situasional",
+      "summary": "Kakorlantas Polri Irjen Aries Syahbudin mengungkapkan kondisi lalu lintas (lalin) di hari libur Natal berlangsung kondusif.",
+      "url": "https://news.detik.com/berita/d-8813314/kakorlantas-lalin-libur-natal-kondusif-one-way-lokasi-wisata-situasional",
+      "source": "Detik",
+      "published": "2026-12-25T05:47:24+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/25/kakorlantas-polri-irjen-aries-syahbudin-1798177606128_169.jpeg?w=360&q=90"
+    },
     {
       "title": "FOTO: Suasana Khidmat Misa Malam Natal di Jakarta",
       "summary": "Umat Kristiani mengikuti misa malam Natal di sejumlah gereja Jakarta. Perayaan berlangsung khidmat, diwarnai doa dan nyala lilin.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-25T05:30:18+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/25/misa-malam-natal-di-gereja-katedral-1798167356290_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Trump Sapa Warga di Malam Natal, Kaget Anak 8 Tahun Tak Tahu Melania",
-      "summary": "Presiden Trump merayakan Natal di Palm Beach, Florida. Sempat kaget ada anak 8 tahun tak tahu Melania.",
-      "url": "https://news.detik.com/internasional/d-8813237/trump-sapa-warga-di-malam-natal-kaget-anak-8-tahun-tak-tahu-melania",
-      "source": "Detik",
-      "published": "2026-12-25T04:57:31+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/25/trump-1798174443040_169.jpeg?w=360&q=90"
     },
     {
       "title": "Katedral Jakarta beri perhatian khusus untuk anak-anak pada Natal 2026",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Khartoum’s Christians look to church for hope after years of Sudan war",
-      "summary": "Scattered congregations make it hard for Christians returning to Sudan's capital to worship together again.",
-      "url": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
+      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-25T05:56:40+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg"
+    },
+    {
+      "title": "A Ukrainian soldier prays for peace on Christmas",
+      "summary": "A 37-year-old Ukrainian soldier with the callsign \"Loki\" says his greatest Christmas wish is for the war to end.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-25T05:28:55+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2025/12/ap_694d8e8bc7bc3-1766690443.jpg?resize=1920%2C1440"
+      "published": "2026-12-25T05:47:58+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798177671.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Even on Christmas Day, the wheels of justice turn as people make their bid for freedom in online courtrooms",
@@ -42,19 +50,7 @@
       "source": "The Guardian",
       "published": "2026-12-25T05:24:13+00:00",
       "image": "https://i.guim.co.uk/img/media/de6401ede9c4b837424b52caea231b1503235cb4/337_0_3373_2699/master/3373.jpg?width=140&quality=85&auto=format&fit=max&s=1b17102ec8c401e3ee625dd79b96ea0f"
-    },
-    {
-      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-      "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
-      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-25T03:16:22+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
