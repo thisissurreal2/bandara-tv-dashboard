@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T11:15:32.334069+00:00",
+  "updated_at": "2026-12-26T11:30:43.057658+00:00",
   "national": [
     {
       "title": "Kopdes di Lamongan Dibobol Maling, 139 Karung Beras Hilang",
@@ -18,22 +18,22 @@
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/26/lalu-lintas-di-puncak-bogor-normal-dua-arah-sabtu-26122026-sore-1798282597040_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Diserbu ribuan wisatawan, begini daya tarik Cokro River Tubing Klaten saat libur akhir tahun",
-      "summary": "Pengunjung bersiap menyusuri sungai di wahana Cokro River Tubing di Tulung, Klaten, Jawa Tengah, Sabtu (26/12/2026). ...",
-      "url": "https://www.antaranews.com/foto/5938118/diserbu-ribuan-wisatawan-begini-daya-tarik-cokro-river-tubing-klaten-saat-libur-akhir-tahun",
+      "title": "Sejumlah ARMY manfaatkan transportasi umum untuk nonton konser BTS",
+      "summary": "Sejumlah penggemar (fandom) grup musik BTS atau dikenal sebagai ARMY menyampaikan mereka lebih memilih memanfaatkan ...",
+      "url": "https://www.antaranews.com/berita/5938136/sejumlah-army-manfaatkan-transportasi-umum-untuk-nonton-konser-bts",
       "source": "ANTARA",
-      "published": "2026-12-26T10:08:45+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/26/Wisata-Susur-Sungai-Cokro-rRver-Tubing-Di-Klaten-261226-ajn-4.jpg"
+      "published": "2026-12-26T10:32:32+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/26/IMG_4618_1.jpeg"
     }
   ],
   "international": [
     {
-      "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
-      "summary": "Supporters hope secretary of state can help topple Cuban government but intervention would present risks for presidential ambitions Outside Versailles, the Miami restaurant where Cuban exiles have long gathered to denounce Havana’s communist government, an unusual protest unfolded. Demonstrators directed their grievances not at Havana, but at Washington, protesting against the Trump administration’s immigration restrictions on Cuban nationals. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
+      "title": "Water infrastructure upgrade delays holding up 67,000 new homes in England, survey finds",
+      "summary": "Home Builders Federation says 90% of members experienced problems with water connections over past three years Delays to water infrastructure upgrades are holding up 67,000 new homes, a survey of homebuilders has found. The Home Builders Federation (HBF) said 90% of its members had experienced problems with water connections over the past three years. Continue reading...",
+      "url": "https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds",
       "source": "The Guardian",
-      "published": "2026-12-26T11:00:21+00:00",
-      "image": "https://i.guim.co.uk/img/media/7f49fd5ca4b3b5ddc612d13f9f65c65f3cffac73/325_0_3251_2600/master/3251.jpg?width=140&quality=85&auto=format&fit=max&s=8169d89dbedace477b1490b120dd979b"
+      "published": "2026-12-26T11:15:38+00:00",
+      "image": "https://i.guim.co.uk/img/media/1048578551343dfe2f01d20476f2e4169c594b43/0_0_3344_2677/master/3344.jpg?width=140&quality=85&auto=format&fit=max&s=6a26c6f68f8b3ab4974ceab1d4dfed36"
     },
     {
       "title": "‘The fish almost disappeared’: At the Aral Sea’s edge, a fight for survival",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
