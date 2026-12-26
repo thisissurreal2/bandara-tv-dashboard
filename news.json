@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T12:45:34.134940+00:00",
+  "updated_at": "2026-12-26T13:00:47.615987+00:00",
   "national": [
     {
       "title": "Polda Metro Tunjukkan Catatan Steven di Ponsel ke Keluarga",
@@ -23,17 +23,17 @@
       "url": "https://www.antaranews.com/berita/5938232/polda-metro-jaya-siagakan-1550-personel-amankan-libur-akhir-tahun",
       "source": "ANTARA",
       "published": "2026-12-26T12:25:35+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/26/120663.jpg"
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/26/120663_1.jpg"
     }
   ],
   "international": [
     {
-      "title": "As the US threatens Cuba, what are the possible scenarios?",
-      "summary": "Analysts say the possibility of US military action against the communist-led country in the near future is 'very real'.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss",
+      "title": "Iraq tightens security as Kataib Hezbollah warns people to avoid US embassy",
+      "summary": "Interior minister orders security units to deploy after the Iran-backed group warns residents to stay away from area.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-26T12:17:42+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2fa3b2-1798284210.jpg?resize=1200%2C675"
+      "published": "2026-12-26T12:38:46+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2a3c5015892-1797930064.jpg?resize=1920%2C1440"
     },
     {
       "title": "At least 14 elderly people killed in retirement home fire in Brazil",
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/b59acf677fc0f7e02a1449c4653401aaf3b9d18f/688_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=52e4c83fd22e4c4d2f7c216a7e1c1855"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
