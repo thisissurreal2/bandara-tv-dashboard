@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T17:30:52.980647+00:00",
+  "updated_at": "2026-12-26T17:45:30.200387+00:00",
   "national": [
     {
       "title": "Pengacara Ungkap Rumah Enji Baskoro Digeledah Terkait Narkoba",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
+      "title": "Democrats ramp up pressure on DoJ to release additional Epstein documents",
+      "summary": "Robert Garcia accuses Trump administration of ‘clear intent to double down on its illegal White House cover-up’ Prominent Democratic lawmakers are ramping up pressure on the justice department to release additional documents related to sex offender Jeffrey Epstein , with California congressman Robert Garcia accusing the Trump administration of signaling “a clear intent to double down on its illegal White House cover-up”. Garcia, who will serve as head of the powerful House Oversight Committee after 3 January, when Democrats will take control of Congress, has sent a new letter , accusing the administration of failing to comply with the newly-passed Epstein Files Transparency Act II intended to force the release of further investigative files related to the late, disgraced financier. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents",
+      "source": "The Guardian",
+      "published": "2026-12-26T17:24:42+00:00",
+      "image": "https://i.guim.co.uk/img/media/3443ceb43a905725bdcb505c9896b8253144582c/295_0_6459_5170/master/6459.jpg?width=140&quality=85&auto=format&fit=max&s=590f1025e2d4bef4640bd8f6ac7f79ce"
+    },
+    {
+      "title": "Peruvians fight on Christmas Day to settle disputes",
+      "summary": "Members of Peru’s Chumbivilcas community celebrated Takanakuy on Christmas Day with voluntary fights to settle disputes.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-26T17:24:30+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798305854.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
       "title": "Why are tensions high between the US and Cuba right now?",
       "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
       "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-26T17:10:46+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
-    },
-    {
-      "title": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
-      "summary": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-26T17:05:04+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/indonesia-landlside-horizontal-thumb-1798304668.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Flood warnings announced after one of UK’s warmest Christmas Days on record",
-      "summary": "Met Office says cold front will ‘sweep south-eastwards’ on Boxing Day bringing heavy rain and blustery conditions Several flood warnings are in place after one of the mildest Christmases on record gave way to heavy rain and blustery conditions on Boxing Day. Four flood warnings were in place on Saturday in areas including New Brighton in Merseyside, the Mersey Estuary in Warrington and South Hayling and South Eastoke seafront in Hampshire, according to the Environment Agency. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record",
-      "source": "The Guardian",
-      "published": "2026-12-26T16:50:08+00:00",
-      "image": "https://i.guim.co.uk/img/media/7ce0ad1f7c1b420d52934b222d270114b2c0bc5c/260_0_2595_2076/master/2595.jpg?width=140&quality=85&auto=format&fit=max&s=01d3ea1eae47df0f8621c3788569bbef"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
