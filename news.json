@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T05:30:52.582895+00:00",
+  "updated_at": "2026-12-26T05:45:32.894875+00:00",
   "national": [
     {
       "title": "Kim Jong Un Resmikan Resor Ski di Perbatasan China, Dijajal Langsung Putrinya",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, says mayor",
-      "summary": "At least 11 people reportedly injured and power and water cut off in attacks after first of three planned holiday truces between Russia and Ukraine The Ukrainian capital was attacked by missiles after a 48-hour Christmas ceasefire ended, the mayor said on Saturday, urging Kyiv’s residents to ⁠stay in shelters. The first ⁠of three ​planned holiday pauses in Russia-Ukraine fighting ended at 11.01pm local time on Friday, just over an hour ⁠before Vitali Klitschko reported the attack. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+      "title": "At least 14 die in retirement home fire in Brazil",
+      "summary": "Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government official said. The Santa Catarina military fire department said it responded to the Christmas Day fire in the municipality of Porto Belo at 7.24pm local time (2224 GMT), adding the fire was now under control. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
       "source": "The Guardian",
-      "published": "2026-12-26T05:10:34+00:00",
-      "image": "https://i.guim.co.uk/img/media/9c78eedaac6a6fb14c9eec84c8a6a6d4807141f1/0_0_3751_3001/master/3751.jpg?width=140&quality=85&auto=format&fit=max&s=67285a722fe2078324ba3ac12af48c65"
+      "published": "2026-12-26T05:27:33+00:00",
+      "image": "https://i.guim.co.uk/img/media/3a8c312cd9eddf8bfc19b4533d56b2cc730753f8/43_0_1125_900/master/1125.jpg?width=140&quality=85&auto=format&fit=max&s=c2aef69d71e8a86607236bea3c900884"
     },
     {
-      "title": "Al Jazeera Exclusive: Palestinian woman speaks out over Israeli army abuse",
-      "summary": "Siham Tantash recounts how Israeli soldiers assaulted her during a raid on her home before posing for a selfie.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-exclusive-palestinian-woman-speaks-out-over-israeli-army-abuse?traffic_source=rss",
+      "title": "US warship spotted near Cuba as military tensions escalate",
+      "summary": "US Navy warship Hershel \"Woody\" Williams was spotted off the Cuban coast as tensions rise amid fears of a US strike.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-26T05:01:44+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798261251.jpg?resize=1920%2C1080&quality=80"
+      "published": "2026-12-26T05:16:38+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798262159.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
