@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-26T21:45:32.714547+00:00",
+  "updated_at": "2026-12-26T22:00:44.767554+00:00",
   "national": [
     {
-      "title": "Lansia di Polman Diterkam Buaya hingga Jari Putus",
-      "summary": "Seorang pria berusia 63 tahun di Polewali Mandar diterkam buaya saat memindahkan perahu, mengakibatkan jari putus dan luka di paha.",
-      "url": "https://news.detik.com/berita/d-8815101/lansia-di-polman-diterkam-buaya-hingga-jari-putus",
+      "title": "Aksi Putri Kim Jong Un Berski di Resor Ayahnya",
+      "summary": "Putri Kim Jong Un, Kim Ju Ae, mencuri perhatian saat menjajal resor ski baru di Samjiyon. Resor ski itu berada di dekat perbatasan Korea Utara dengan China.",
+      "url": "https://news.detik.com/internasional/d-8815114/aksi-putri-kim-jong-un-berski-di-resor-ayahnya",
       "source": "Detik",
-      "published": "2026-12-26T20:52:37+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2024/08/28/buaya_169.jpeg?w=360&q=90"
+      "published": "2026-12-26T21:52:15+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/26/northkorea-politics-1798262898997_169.jpeg?w=360&q=90"
     },
     {
       "title": "Pria Ancam Bunuh Diri Sambil Bawa Bayi di Makassar",
@@ -52,9 +52,5 @@
       "image": "https://i.guim.co.uk/img/media/3443ceb43a905725bdcb505c9896b8253144582c/295_0_6459_5170/master/6459.jpg?width=140&quality=85&auto=format&fit=max&s=590f1025e2d4bef4640bd8f6ac7f79ce"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
