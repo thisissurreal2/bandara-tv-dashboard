@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-26T14:45:33.508391+00:00",
+  "updated_at": "2026-12-26T15:00:55.259482+00:00",
   "national": [
+    {
+      "title": "Tak Lagi Gratis, Naik Mikrotrans Bayar Rp 2 Ribu Mulai 2027",
+      "summary": "Pemprov Jakarta menetapkan tarif Mikrotrans Rp 2.000. Tarif integrasi Transjabodetabek Rp 10.000 mulai 2027, memudahkan perjalanan antarmoda.",
+      "url": "https://news.detik.com/berita/d-8814986/tak-lagi-gratis-naik-mikrotrans-bayar-rp-2-ribu-mulai-2027",
+      "source": "Detik",
+      "published": "2026-12-26T14:52:54+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/09/22/ketua-dprd-dki-jakarta-minta-mikrotrans-diperbanyak-untuk-tingkatkan-integrasi-antarmod-1790063186017_169.jpeg?w=360&q=90"
+    },
     {
       "title": "SBY Ingatkan Raih Kekuasaan Harus Sah, Halal, Tak Mengakali Konstitusi",
       "summary": "SBY mengingatkan pentingnya mendapatkan kekuasaan secara sah dan benar. Kekuasaan harus digunakan untuk kepentingan rakyat dan keadilan.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-26T14:25:41+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/26/susilo-bambang-yudhoyono-1798290484728_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Ada Konser BTS di GBK, KAI Tambah 13 Perjalanan KRL hingga Dini Hari",
-      "summary": "BTS menggelar konser di Jakarta. KAI Commuter tambah 13 perjalanan KRL untuk mendukung mobilitas penonton",
-      "url": "https://news.detik.com/berita/d-8814915/ada-konser-bts-di-gbk-kai-tambah-13-perjalanan-krl-hingga-dini-hari",
-      "source": "Detik",
-      "published": "2026-12-26T13:52:35+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/01/gapeka-2026-berlaku-frekuensi-dan-kapasitas-krl-bertambah-1796113223700_169.jpeg?w=360&q=90"
     },
     {
       "title": "Polda Metro Jaya siagakan 1.550 personel amankan libur akhir tahun",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Police investigate nine new allegations against rapist and murderer Simon Levy",
-      "summary": "Allegations of sexual assaults and indecent exposure said to have taken place on London’s rail and bus networks Police are investigating nine new claims against the sexual predator and murderer Simon Levy which are alleged to have taken place on London’s public transport. Levy, 41, was given a rare whole-life tariff in August after being convicted of killing grandmother Carmenza Valencia-Trujillo , 53, in March 2025 and Sheryl Wilkins, 39, who had four children, in August 2025. He joined a group of less than 100 people serving whole-life tariffs in England and Wales. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/26/police-investigate-nine-new-allegations-against-rapist-and-murderer-simon-levy",
+      "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+      "summary": "One killed and at least 12 reported injured as hostilities resume after first of three holiday truces between Russia and Ukraine Russian strikes on Kyiv killed one person and injured at least a dozen more shortly after a 48-hour Christmas ceasefire ended with Moscow ignoring calls to extend a Christmas truce that had led to a lull in fighting. The first ⁠of three ​planned holiday pauses in fighting between Russia and Ukraine ended at 11.01pm local time on Friday, just over an hour ⁠before the mayor of Kyiv reported the strikes. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
       "source": "The Guardian",
-      "published": "2026-12-26T14:03:37+00:00",
-      "image": "https://i.guim.co.uk/img/media/fe72c233e1301d61ae4d1ee0143c5b0f61c68371/0_111_595_476/master/595.jpg?width=140&quality=85&auto=format&fit=max&s=aca783cb8cb29e20ea04a5f0531b5574"
+      "published": "2026-12-26T14:39:23+00:00",
+      "image": "https://i.guim.co.uk/img/media/9c78eedaac6a6fb14c9eec84c8a6a6d4807141f1/0_0_3751_3001/master/3751.jpg?width=140&quality=85&auto=format&fit=max&s=67285a722fe2078324ba3ac12af48c65"
+    },
+    {
+      "title": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
+      "summary": "North Korea’s Kim Jong Un unveiled a new ski resort near the Chinese border.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-26T14:30:37+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798295408.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
@@ -42,19 +50,7 @@
       "source": "BBC",
       "published": "2026-12-26T13:50:26+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg"
-    },
-    {
-      "title": "South African fitness influencer Sbahle Mpisane found stabbed to death",
-      "summary": "South African fitness influencer Sbahle Mpisane, known as ‘FitnessBunnie’ on social media, was found stabbed to death.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-26T13:42:22+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-1798292506.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
