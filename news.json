@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-26T08:45:31.836039+00:00",
+  "updated_at": "2026-12-26T09:00:43.826650+00:00",
   "national": [
+    {
+      "title": "Detik-detik Longsor di Wisata Pandan View Mandeh Sumbar",
+      "summary": "Longsor terjadi di kawasan wisata Pandan View, Mandeh, Kecamatan Koto XI Tarusan, Kabupaten Pesisir Selatan, Sumatera Barat, Jumat (25/12).",
+      "url": "https://www.cnnindonesia.com/nasional/20261226154526-24-1443138/detik-detik-longsor-di-wisata-pandan-view-mandeh-sumbar",
+      "source": "CNN Indonesia",
+      "published": "2026-12-26T08:55:57+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/26/thumbnail-video-1798274899698_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Legislator PKS Apresiasi Kerja Polri Sikat Judol: Ancam Masa Depan Rakyat",
       "summary": "Anggota Komisi III DPR RI, Adang Daradjatun, mengapresiasi langkah cepat dan tegas Bareskrim Polri dalam membongkar jaringan judol dalam tiga bulan terakhir.",
@@ -16,14 +24,6 @@
       "source": "ANTARA",
       "published": "2026-12-26T08:17:30+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/26/153843.jpg"
-    },
-    {
-      "title": "Istana Bantah Kabar Prabowo Pidato Buka Konser BTS",
-      "summary": "Mensesneg Prasetyo Hadi membantah hoaks tentang Presiden Prabowo membuka konser BTS. Ia menegaskan fokus pada keamanan dan kenyamanan penonton.",
-      "url": "https://www.cnnindonesia.com/nasional/20261226143214-20-1443113/istana-bantah-kabar-prabowo-pidato-buka-konser-bts",
-      "source": "CNN Indonesia",
-      "published": "2026-12-26T08:05:06+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/23/prabowo-subianto-meninjau-pelaksanaan-akad-kredit-massal-perumahan-rakyat-di-malang-1798008478665_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2f6eeedcff-1798270702.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
