@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T19:15:32.158583+00:00",
+  "updated_at": "2026-12-26T19:30:46.411191+00:00",
   "national": [
     {
       "title": "Pendaki Perempuan Tersambar Petir di Gunung Ponteo'a Sulteng",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Can the US block China’s access to AI chips?",
+      "summary": "Trump says he will sign a bill tightening export controls.",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-26T19:04:00+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798310873.jpg?resize=1619%2C1080&quality=80"
+    },
+    {
       "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
       "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
       "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-26T19:03:59+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eac0/live/bf189e20-015b-11f2-bc13-2bdd798e3731.jpg"
-    },
-    {
-      "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
-      "summary": "Zelenskyy warns that Moscow is stockpiling missiles for a new 'massive' strike before the end of the year.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-26T18:44:12+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2ffd0b38a1-1798307083.jpg?resize=1920%2C1440"
     },
     {
       "title": "Democrats ramp up pressure on DoJ to release additional Epstein documents",
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/3443ceb43a905725bdcb505c9896b8253144582c/295_0_6459_5170/master/6459.jpg?width=140&quality=85&auto=format&fit=max&s=590f1025e2d4bef4640bd8f6ac7f79ce"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
