@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-26T20:45:34.919692+00:00",
+  "updated_at": "2026-12-26T21:00:56.524297+00:00",
   "national": [
     {
-      "title": "Pria yang Rusak Masjid di Lamongan Diamankan",
-      "summary": "Seorang pria berinisial S (27) merusak kaca jendela masjid di Lamongan. Polisi mengamankan pelaku untuk penanganan medis akibat gangguan kejiwaan.",
-      "url": "https://news.detik.com/berita/d-8815088/pria-yang-rusak-masjid-di-lamongan-diamankan",
+      "title": "Lansia di Polman Diterkam Buaya hingga Jari Putus",
+      "summary": "Seorang pria berusia 63 tahun di Polewali Mandar diterkam buaya saat memindahkan perahu, mengakibatkan jari putus dan luka di paha.",
+      "url": "https://news.detik.com/berita/d-8815101/lansia-di-polman-diterkam-buaya-hingga-jari-putus",
       "source": "Detik",
-      "published": "2026-12-26T19:13:05+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/26/kaca-masjid-pecah-di-sarirejo-lamongan-1798274867128_169.jpeg?w=360&q=90"
+      "published": "2026-12-26T20:52:37+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2024/08/28/buaya_169.jpeg?w=360&q=90"
     },
     {
       "title": "Pria Ancam Bunuh Diri Sambil Bawa Bayi di Makassar",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
+      "summary": "Mexican government has stepped up drug enforcement operations as Trump administration pushes for militarised approach.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-26T20:47:28+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2011/06/2011610462514734_20.jpeg?resize=1200%2C675"
+    },
+    {
       "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
       "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
       "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-26T20:45:16+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg"
-    },
-    {
-      "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
-      "summary": "Voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and flooding across Latin America.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-26T19:31:34+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b300be14c02-1798310881.jpg?resize=1920%2C1440"
     },
     {
       "title": "Democrats ramp up pressure on DoJ to release additional Epstein documents",
@@ -52,9 +52,5 @@
       "image": "https://i.guim.co.uk/img/media/3443ceb43a905725bdcb505c9896b8253144582c/295_0_6459_5170/master/6459.jpg?width=140&quality=85&auto=format&fit=max&s=590f1025e2d4bef4640bd8f6ac7f79ce"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
