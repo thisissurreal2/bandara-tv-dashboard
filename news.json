@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-26T04:15:37.891500+00:00",
+  "updated_at": "2026-12-26T04:30:47.055442+00:00",
   "national": [
+    {
+      "title": "Hizbullah Serang Pangkalan Militer AS di Kuwait",
+      "summary": "Milisi Kataib Hezbollah menyerang pangkalan AS di Kuwait sebagai balasan atas agresi AS. Kementerian Kuwait mendesak Irak hentikan serangan dari wilayahnya.",
+      "url": "https://news.detik.com/internasional/d-8814289/hizbullah-serang-pangkalan-militer-as-di-kuwait",
+      "source": "Detik",
+      "published": "2026-12-26T04:24:49+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/07/13/kuwait-iran-us-israel-war-1783886873762_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Antam catat penghematan Rp966,7 juta dari inovasi efisiensi energi",
       "summary": "PT ANTAM (Persero) Tbk (Antam) mencatat penghematan biaya Rp966,7 juta dari pengembangan inovasi efisiensi energi, ...",
       "url": "https://www.antaranews.com/berita/5937791/antam-catat-penghematan-rp9667-juta-dari-inovasi-efisiensi-energi",
       "source": "ANTARA",
       "published": "2026-12-26T03:49:12+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/02/IMG_8817.jpg"
-    },
-    {
-      "title": "Viral Wanita Tukar Tiket Konser BTS Pakai Identitas Orang Lain, Pelaku Diciduk",
-      "summary": "Polsek Tanah Abang amankan pelaku penipuan tiket konser BTS yang menggunakan identitas palsu. Kerugian korban diperkirakan mencapai Rp 43 juta.",
-      "url": "https://news.detik.com/berita/d-8814225/viral-wanita-tukar-tiket-konser-bts-pakai-identitas-orang-lain-pelaku-diciduk",
-      "source": "Detik",
-      "published": "2026-12-26T03:16:19+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2025/06/06/tangan-wanita-terborgol-1749199441747_169.png?w=360&q=90"
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/26/IMG_8817.jpg"
     },
     {
       "title": "Rincian Remisi yang Didapat Mario Dandy Hingga Rafael Alun saat Natal",
@@ -36,25 +36,21 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg"
     },
     {
+      "title": "More wild weather on way for Australia’s south-east as Queensland braces for cyclone",
+      "summary": "Forecast comes as Sydney breaks record for coldest Christmas Day in more than 60 years and NSW SES attends 1,700 emergency callouts Get our breaking news email , free app or daily news podcast Millions of Australians are bracing for more severe weather this weekend, with meteorologists warning a tropical low in far north Queensland is likely to become the first cyclone of the summer season. A cyclone watch is in place from Cape Melville to Port Douglas, including Cooktown and Wujal Wujal, the Bureau of Meteorology says. The developing tropical low is expected to make landfall on Sunday or Monday. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone",
+      "source": "The Guardian",
+      "published": "2026-12-26T04:12:09+00:00",
+      "image": "https://i.guim.co.uk/img/media/5b77542ee61951d14115073721c719e4a894d9b2/251_0_3781_3024/master/3781.jpg?width=140&quality=85&auto=format&fit=max&s=29232319983391840a3075055914cefa"
+    },
+    {
       "title": "MahamaCares: After US aid cuts, Ghana looks within",
       "summary": "President Mahama is urging African countries to take greater responsibility for healthcare funding.",
       "url": "https://www.aljazeera.com/news/2026/12/26/mahamacares-after-us-aid-cuts-ghana-looks-within?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-26T03:54:11+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_2050-1798116182.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Iran designates Australian Navy as terrorist organisation in political retaliation",
-      "summary": "Move is in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism The Iranian government has declared the Royal Australian Navy a terrorist organisation in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism. In a statement on Friday, Iran’s foreign minister said the move from Australia violated “the fundamental principles of international law and constitutes a continuation of its anti-Iranian approach”. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
-      "source": "The Guardian",
-      "published": "2026-12-26T02:14:08+00:00",
-      "image": "https://i.guim.co.uk/img/media/049ead7a0d7e01c956d29a0cdff9aee6282467d6/301_0_7212_5773/master/7212.jpg?width=140&quality=85&auto=format&fit=max&s=b81bb85f153c2d4ce585000d5c432a02"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
