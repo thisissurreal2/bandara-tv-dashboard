@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T18:15:48.708224+00:00",
+  "updated_at": "2026-12-26T18:30:45.219031+00:00",
   "national": [
     {
       "title": "Pengacara: Enji Akui Konsumsi Narkoba Sepekan Sebelum Steven Tewas",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-26T18:27:47+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg"
+    },
+    {
       "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
       "summary": "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.",
       "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
@@ -42,15 +50,11 @@
       "source": "The Guardian",
       "published": "2026-12-26T17:24:42+00:00",
       "image": "https://i.guim.co.uk/img/media/3443ceb43a905725bdcb505c9896b8253144582c/295_0_6459_5170/master/6459.jpg?width=140&quality=85&auto=format&fit=max&s=590f1025e2d4bef4640bd8f6ac7f79ce"
-    },
-    {
-      "title": "Why are tensions high between the US and Cuba right now?",
-      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-26T17:10:46+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
