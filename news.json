@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-26T16:45:30.825086+00:00",
+  "updated_at": "2026-12-26T17:00:47.907552+00:00",
   "national": [
+    {
+      "title": "Kapolda Metro Beri Bantuan ke Driver Ojol Penyandang Disabilitas di Depok",
+      "summary": "Polda Metro Jaya kunjungi Yunita, pengemudi ojol penyandang disabilitas hamil, untuk pemeriksaan kesehatan dan penyerahan bantuan",
+      "url": "https://news.detik.com/berita/d-8815034/kapolda-metro-beri-bantuan-ke-driver-ojol-penyandang-disabilitas-di-depok",
+      "source": "Detik",
+      "published": "2026-12-26T16:15:48+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/26/polda-metro-jaya-mengunjungi-yunita-seorang-pengemudi-ojol-penyandang-disabilitas-yang-tengah-hamil-dok-istimewa-1798301669943_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Pria Ancam Bunuh Diri Sambil Bawa Bayi di Makassar",
       "summary": "Seorang pria di Makassar mengancam bunuh diri dengan bayi di atap rumah. Polisi berhasil melakukan negosiasi dan menyelamatkan mereka berdua.",
@@ -16,32 +24,24 @@
       "source": "ANTARA",
       "published": "2026-12-26T15:32:44+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/25/dekorasi-jelang-konser-bts-di-jakarta-2937170.jpg"
-    },
-    {
-      "title": "Wamensos Titipkan Masa Depan Siswa Sekolah Rakyat ke Pendidik",
-      "summary": "Wamensos Agus Jabo Priyono titip masa depan siswa Sekolah Rakyat kepada pendidik. Ia mendorong pendampingan dan pembekalan untuk generasi mandiri dan berdaya.",
-      "url": "https://news.detik.com/berita/d-8814998/wamensos-titipkan-masa-depan-siswa-sekolah-rakyat-ke-pendidik",
-      "source": "Detik",
-      "published": "2026-12-26T15:17:18+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/26/wamensos-titipkan-siswa-sekolah-rakyat-ke-tenaga-pengajar-kependidikan-1798298006053_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
     {
-      "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
-      "summary": "People flee overnight as Iran-aligned group takes control of strategic Mount al-Arous which overlooks besieged city A Houthi drone strike killed seven civilians and wounded 60 others at a school hosting displaced people in the Yemeni city of Taiz, Yemeni government authorities said. The spokesperson for the Saudi-backed Yemeni government forces, Majed Abdullah al-Nuzaily, said that the Houthis were carrying out “crimes against civilians in Taiz,” and that they had shelled residential areas on Saturday. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
-      "source": "The Guardian",
-      "published": "2026-12-26T16:23:08+00:00",
-      "image": "https://i.guim.co.uk/img/media/9891ce70e9f80f65074ded66062c735a7f2fd3b8/331_0_3308_2647/master/3308.jpg?width=140&quality=85&auto=format&fit=max&s=ee249fcca8a24de6e2ceade0bf910137"
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-26T16:48:08+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg"
     },
     {
-      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-      "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
-      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-26T16:14:23+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7863/live/ff0de870-0136-11f2-a84a-8b8cbb0ee789.jpg"
+      "title": "Heavy rain forecast after one of UK’s warmest Christmas Days on record",
+      "summary": "Met Office issues yellow weather warning for parts of southern Scotland on Boxing Day including risk of flooding Several flood warnings are in place after one of the mildest Christmases on record gave way to heavy rain and blustery conditions on Boxing Day. Four flood warnings were in place on Saturday in areas including New Brighton in Merseyside, the Mersey Estuary in Warrington, and South Hayling and South Eastoke seafront in Hampshire, according to the Environment Agency. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record",
+      "source": "The Guardian",
+      "published": "2026-12-26T16:46:55+00:00",
+      "image": "https://i.guim.co.uk/img/media/63faca6fed47153b457647be6eacf1cbd6199e25/357_21_2276_1823/master/2276.jpg?width=140&quality=85&auto=format&fit=max&s=cf9d96f9f4cf7ea14573ca5f21f64a05"
     },
     {
       "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Ibhrahim-horizontal-thumb-1798299884.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
