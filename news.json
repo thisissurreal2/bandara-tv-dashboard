@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-12-26T23:15:32.286919+00:00",
+  "updated_at": "2026-12-26T23:30:55.959247+00:00",
   "national": [
     {
-      "title": "Menhan Israel Minta Jaksa Agung Selidiki Netanyahu soal Perintah Serang Iran",
-      "summary": "Menteri Pertahanan Israel, Avigdor Lieberman, berencana menuntut Netanyahu terkait perintah serangan Iran sebelum lengser. Tuduhan melanggar hukum mencuat.",
-      "url": "https://news.detik.com/internasional/d-8815126/menhan-israel-minta-jaksa-agung-selidiki-netanyahu-soal-perintah-serang-iran",
+      "title": "Basarnas: KMP Tribuana Kandas, Seluruh 666 Penumpang Selamat",
+      "summary": "KMP Tribuana yang merupakan kapal penyeberangan dari Bakauheni menuju Merak mengalami masalah dan kandas. Seluruh 666 penumpang selamat.",
+      "url": "https://www.cnnindonesia.com/nasional/20261227062143-20-1443236/basarnas-kmp-tribuana-kandas-seluruh-666-penumpang-selamat",
+      "source": "CNN Indonesia",
+      "published": "2026-12-26T23:25:33+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2023/05/30/ilustrasi-kapal-tenggelam-5_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Johanis Tanak Klarifikasi soal Usulan Koruptor Cukup Didenda Berlipat",
+      "summary": "Wakil Ketua KPK Johanis Tanak klarifikasi pernyataan tentang denda koruptor. Ia menyinggung restorative justice.",
+      "url": "https://news.detik.com/berita/d-8815129/johanis-tanak-klarifikasi-soal-usulan-koruptor-cukup-didenda-berlipat",
       "source": "Detik",
-      "published": "2026-12-26T22:30:45+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/11/benjamin-netanyahu-1796954916444_169.jpeg?w=360&q=90"
+      "published": "2026-12-26T23:05:07+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2025/11/05/wakil-ketua-kpk-johanis-tanak-adrialdetikcom-1762348994763_169.jpeg?w=360&q=90"
     },
     {
       "title": "Liverpool gagal bawa pulang poin penuh dari Hull City",
@@ -16,17 +24,17 @@
       "source": "ANTARA",
       "published": "2026-12-26T22:29:23+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/27/1000104047.jpg"
-    },
-    {
-      "title": "Pria Ancam Bunuh Diri Sambil Bawa Bayi di Makassar",
-      "summary": "Seorang pria di Makassar mengancam bunuh diri dengan bayi di atap rumah. Polisi berhasil melakukan negosiasi dan menyelamatkan mereka berdua.",
-      "url": "https://www.cnnindonesia.com/nasional/20261226210629-20-1443216/pria-ancam-bunuh-diri-sambil-bawa-bayi-di-makassar",
-      "source": "CNN Indonesia",
-      "published": "2026-12-26T15:55:45+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2021/09/20/ilustrasi-pria-depresi_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
+    {
+      "title": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
+      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-26T23:19:31+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d244/live/4299d980-017f-11f2-83aa-1be806eb3ef7.jpg"
+    },
     {
       "title": "How Europe’s security organisation narrowly avoided a breakdown",
       "summary": "An eleventh-hour diplomatic compromise in Vienna has pulled the OSCE back from the brink of institutional paralysis.",
@@ -34,14 +42,6 @@
       "source": "Al Jazeera",
       "published": "2026-12-26T23:05:52+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b303044-1798320196.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
-      "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
-      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-26T23:03:13+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg"
     },
     {
       "title": "Three people die in ICE custody in December, marking grim record",
@@ -52,9 +52,5 @@
       "image": "https://i.guim.co.uk/img/media/9a40f2b12fd9ccc1094c625df01ad07e56914ae1/316_0_3288_2632/master/3288.jpg?width=140&quality=85&auto=format&fit=max&s=b3a568c6c7341cd81bc34dff52dd9692"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
