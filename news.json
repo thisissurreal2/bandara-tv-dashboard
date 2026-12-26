@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-26T12:15:47.802374+00:00",
+  "updated_at": "2026-12-26T12:30:42.375611+00:00",
   "national": [
+    {
+      "title": "SBY Ingatkan Bahaya Praktik Demokrasi Semu",
+      "summary": "Presiden ke-6 RI Susilo Bambang Yudhoyono mengingatkan bahaya akan praktik demokrasi semu.",
+      "url": "https://www.cnnindonesia.com/nasional/20261226190517-20-1443201/sby-ingatkan-bahaya-praktik-demokrasi-semu",
+      "source": "CNN Indonesia",
+      "published": "2026-12-26T12:30:40+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/08/16/presiden-ke-6-susilo-bambang-yudhoyono-sby-1786861843702_169.png?w=360&q=90"
+    },
     {
       "title": "1,4 Juta Kendaraan Keluar Jakarta Via Tol Selama Libur Natal",
       "summary": "Jasa Marga mencatat 1.401.720 kendaraan meninggalkan Jakarta selama libur Natal 2026, naik 16,7% dari normal. Arus kembali diperkirakan meningkat.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-26T12:02:59+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2020/11/02/melihat-lagi-potret-kendaraan-mengular-di-puncak-arus-balik-liburan-5_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Hanya ASN DKI Level Staf Gratis Naik Transjakarta, Eselon I-IV Bayar",
-      "summary": "Dinas Perhubungan Jakarta menyatakan hanya ASN level staf yang dapat menggunakan Transjakarta gratis. ASN eselon I-IV wajib membayar.",
-      "url": "https://www.cnnindonesia.com/nasional/20261226183202-20-1443197/hanya-asn-dki-level-staf-gratis-naik-transjakarta-eselon-i-iv-bayar",
-      "source": "CNN Indonesia",
-      "published": "2026-12-26T11:50:55+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/08/04/masyarakat-menggunakan-transportasi-umum-transjakarta-1785841752685_169.jpeg?w=360&q=90"
     },
     {
       "title": "Sejumlah ARMY manfaatkan transportasi umum untuk nonton konser BTS",
@@ -27,6 +27,14 @@
     }
   ],
   "international": [
+    {
+      "title": "As the US threatens Cuba, what are the possible scenarios?",
+      "summary": "Analysts say the possibility of US military action against the communist-led country in the near future is 'very real'.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-26T12:17:42+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2fa3b2-1798284210.jpg?resize=1200%2C675"
+    },
     {
       "title": "At least 14 elderly people killed in retirement home fire in Brazil",
       "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
@@ -42,15 +50,11 @@
       "source": "The Guardian",
       "published": "2026-12-26T12:00:22+00:00",
       "image": "https://i.guim.co.uk/img/media/b59acf677fc0f7e02a1449c4653401aaf3b9d18f/688_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=52e4c83fd22e4c4d2f7c216a7e1c1855"
-    },
-    {
-      "title": "PSL’s overseas spending spree driven by market reality, says Sultans owner",
-      "summary": "There is heated rivalry between the Pakistan Super League and the Indian Premier League for top international players.",
-      "url": "https://www.aljazeera.com/sports/2026/12/26/pakistan-super-league-psl-mitchell-marsh-travis-head-steve-smith-multan-sultans?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-26T11:50:13+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2305662121-1798284272.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
