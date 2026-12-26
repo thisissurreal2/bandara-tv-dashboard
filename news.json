@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-26T00:00:56.936763+00:00",
+  "updated_at": "2026-12-26T00:15:34.594531+00:00",
   "national": [
+    {
+      "title": "Pandan View Mandeh Sumbar Longsor, 25 Kendaraan Tertimbun",
+      "summary": "Longsor terjadi di kawasan wisata Pandan View di Mandeh, Kencamatan Koto XI Tarusan, Kabupaten Pesisir Selatan, Sumatra Barat, Jumat (25/12).",
+      "url": "https://www.cnnindonesia.com/nasional/20261226070559-20-1443026/pandan-view-mandeh-sumbar-longsor-25-kendaraan-tertimbun",
+      "source": "CNN Indonesia",
+      "published": "2026-12-26T00:10:47+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/01/24/ilustrasi-tanah-longsor-1769227133764_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Rekayasa Lalu Lintas dan Rute Alternatif di Sekitar GBK Selama Konser BTS",
       "summary": "Dinas Perhubungan DKI Jakarta menyiapkan rekayasa lalu lintas di sekitar GBK untuk konser BTS pada 26, 27, dan 29 Desember 2026. Simak rute latiernatifnya.",
@@ -10,23 +18,23 @@
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/23/ilustrasi-stadion-gelora-bung-karno-gbk-1798017632469_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Rumah Korban Kebakaran di Badui Dibangun Sesuai Aturan Adat",
-      "summary": "Sebanyak 21 rumah warga Badui yang hangus terbakar di Kampung Cipaler, Lebak, kini dibangun kembali dengan semangat gotong royong.",
-      "url": "https://www.cnnindonesia.com/nasional/20261225150210-20-1442918/rumah-korban-kebakaran-di-badui-dibangun-sesuai-aturan-adat",
-      "source": "CNN Indonesia",
-      "published": "2026-12-25T22:20:10+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/11/20/kebakaran-puluhan-rumah-warga-badui-luar-1795180973151_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Santa Claus terbang meriahkan Hari Natal di depan Istana Merdeka",
-      "summary": "Santa Claus berbentuk animasi terbang melayang-layang mengitari sekitar pohon Natal raksasa yang ada di area Taman ...",
-      "url": "https://www.antaranews.com/berita/5937566/santa-claus-terbang-meriahkan-hari-natal-di-depan-istana-merdeka",
+      "title": "Aston Villa sudahi penantian, Juventus belum terkalahkan di 2026/2027",
+      "summary": "Liga Europa mencatat banyak peristiwa menarik yang terjadi tahun ini termasuk keberhasilan Aston Villa menyudahi ...",
+      "url": "https://www.antaranews.com/berita/5937713/aston-villa-sudahi-penantian-juventus-belum-terkalahkan-di-2026-2027",
       "source": "ANTARA",
-      "published": "2026-12-25T15:34:40+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/25/IMG_0801.jpeg"
+      "published": "2026-12-25T23:45:08+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/05/21/2026-05-20T210109Z_1199717419_UP1EM5K1MDVRQ_RTRMADP_3_SOCCER-EUROPA-SCF-AVL-copyA.jpg"
     }
   ],
   "international": [
+    {
+      "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
+      "summary": "An air attack hits a Houthi-run Yemen fuel port as Iran's navy says mines set two tankers ablaze near Hormuz.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-26T00:00:00+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261026__D4GV6L2__v1__HighRes__YemenSaudiIsranUsIsraelWar-1-1798235455.jpg?resize=1920%2C1440"
+    },
     {
       "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
       "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
@@ -34,14 +42,6 @@
       "source": "BBC",
       "published": "2026-12-25T23:21:36+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg"
-    },
-    {
-      "title": "Brazil swelters on Christmas Day as Rio hits its highest heat alert",
-      "summary": "Sao Paulo, country's most populous city, is also under heat alert, recording highest temperature in three years.",
-      "url": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-25T23:08:46+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b2ee3f6aa-1798235126.jpg?resize=1920%2C1440"
     },
     {
       "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/26eda609d8ab78542c224729eec2679aac512315/110_0_1000_800/master/1000.jpg?width=140&quality=85&auto=format&fit=max&s=0330622dcee848ace042035bd27aa029"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
