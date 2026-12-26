@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T03:30:52.987611+00:00",
+  "updated_at": "2026-12-26T03:45:34.103699+00:00",
   "national": [
     {
       "title": "Viral Wanita Tukar Tiket Konser BTS Pakai Identitas Orang Lain, Pelaku Diciduk",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Families in DR Congo grieve over Christmas after deadly floods",
-      "summary": "Families in Kinshasa spent Christmas Day mourning loved ones killed in floods triggered by torrential rains.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/families-in-dr-congo-grieve-over-christmas-after-deadly-floods?traffic_source=rss",
+      "title": "How Ron DeSantis is using Florida law to target Muslim civil rights groups",
+      "summary": "Florida Gov. Ron DeSantis backed a state designation of Muslim civil rights group CAIR as a domestic terrorist org.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-reported-shamahi-desantis?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-26T02:48:15+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798253267.jpg?resize=1920%2C1080&quality=80"
+      "published": "2026-12-26T03:39:42+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798256357.jpg?resize=1200%2C675"
     },
     {
       "title": "Cockroaches, memes and cricket: What got India talking in 2026",
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/049ead7a0d7e01c956d29a0cdff9aee6282467d6/301_0_7212_5773/master/7212.jpg?width=140&quality=85&auto=format&fit=max&s=b81bb85f153c2d4ce585000d5c432a02"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
