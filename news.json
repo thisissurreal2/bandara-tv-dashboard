@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T19:30:46.411191+00:00",
+  "updated_at": "2026-12-26T19:45:32.178753+00:00",
   "national": [
     {
       "title": "Pendaki Perempuan Tersambar Petir di Gunung Ponteo'a Sulteng",
@@ -53,7 +53,7 @@
     }
   ],
   "feed_warnings": [
-    "Detik: URLError",
+    "Detik: TimeoutError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
