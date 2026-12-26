@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-26T18:30:45.219031+00:00",
+  "updated_at": "2026-12-26T18:45:34.922664+00:00",
   "national": [
     {
-      "title": "Pengacara: Enji Akui Konsumsi Narkoba Sepekan Sebelum Steven Tewas",
-      "summary": "Polda Metro Jaya menggeledah rumah Enji terkait narkoba. Pengacara mengonfirmasi konsumsi narkoba sebelum kematian Steven. Hasil urine positif amphetamine.",
-      "url": "https://news.detik.com/berita/d-8815057/pengacara-enji-akui-konsumsi-narkoba-sepekan-sebelum-steven-tewas",
+      "title": "Pendaki Perempuan Tersambar Petir di Gunung Ponteo'a Sulteng",
+      "summary": "Seorang pendaki perempuan bernama Sandra tewas tersambar petir saat mendaki Gunung Ponteo'a, Morowali Utara. Jenazahnya telah dievakuasi oleh tim SAR.",
+      "url": "https://news.detik.com/berita/d-8815078/pendaki-perempuan-tersambar-petir-di-gunung-ponteoa-sulteng",
       "source": "Detik",
-      "published": "2026-12-26T17:37:39+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/potret-enji-dihadirkan-dalam-olah-tkp-kasus-kematian-pengusaha-di-depok-1797833872414_169.jpeg?w=360&q=90"
+      "published": "2026-12-26T18:30:28+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2025/05/07/ilustrasi-petir-1746605565503_169.jpeg?w=360&q=90"
     },
     {
       "title": "Pria Ancam Bunuh Diri Sambil Bawa Bayi di Makassar",
@@ -52,9 +52,5 @@
       "image": "https://i.guim.co.uk/img/media/3443ceb43a905725bdcb505c9896b8253144582c/295_0_6459_5170/master/6459.jpg?width=140&quality=85&auto=format&fit=max&s=590f1025e2d4bef4640bd8f6ac7f79ce"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
