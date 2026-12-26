@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-26T11:30:43.057658+00:00",
+  "updated_at": "2026-12-26T11:45:37.039558+00:00",
   "national": [
+    {
+      "title": "Letusan Gunung yang Bikin Selat di Jepang Hilang",
+      "summary": "Peta geografi Jepang pernah berubah pada 1914 akibat bencana letusan gunung. Letusan dahsyat ini telah membuat sebuah selat laut menghilang.",
+      "url": "https://news.detik.com/berita/d-8814789/letusan-gunung-yang-bikin-selat-di-jepang-hilang",
+      "source": "Detik",
+      "published": "2026-12-26T11:32:50+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/26/peta-geografi-jepang-pernah-berubah-pada-1914-akibat-bencana-letusan-gunung-1798247654190_169.webp?w=360&q=90"
+    },
     {
       "title": "Kopdes di Lamongan Dibobol Maling, 139 Karung Beras Hilang",
       "summary": "Gerai Koperasi Desa Merah Putih di Lamongan dibobol maling, kehilangan 139 karung beras dan dua tabung gas. Polisi sedang menyelidiki kasus ini.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-26T11:10:08+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/09/03/kopdes-cigobang-muncul-di-tengah-makam-1788404048383_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "One Way Berakhir, Lalin Puncak Bogor Normal Dua Arah Sore Ini",
-      "summary": "Rekayasa lalu lintas one way di Jalan Raya Puncak berakhir, lalu lintas kembali normal. Puncak diprediksi akan mengalami arus balik wisatawan yang meningkat.",
-      "url": "https://news.detik.com/berita/d-8814754/one-way-berakhir-lalin-puncak-bogor-normal-dua-arah-sore-ini",
-      "source": "Detik",
-      "published": "2026-12-26T10:57:33+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/26/lalu-lintas-di-puncak-bogor-normal-dua-arah-sabtu-26122026-sore-1798282597040_169.jpeg?w=360&q=90"
     },
     {
       "title": "Sejumlah ARMY manfaatkan transportasi umum untuk nonton konser BTS",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Water infrastructure upgrade delays holding up 67,000 new homes in England, survey finds",
-      "summary": "Home Builders Federation says 90% of members experienced problems with water connections over past three years Delays to water infrastructure upgrades are holding up 67,000 new homes, a survey of homebuilders has found. The Home Builders Federation (HBF) said 90% of its members had experienced problems with water connections over the past three years. Continue reading...",
-      "url": "https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds",
+      "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+      "summary": "At least 11 people reported injured and water cut off in attacks after first of three planned holiday truces between Russia and Ukraine Russian strikes on Kyiv killed one person and wounded at least a dozen more just an hour after a a 48-hour Christmas ceasefire endedwith Moscow ignoring calls to extend a Christmas truce that had led to a lull in fighting. The first ⁠of three ​planned holiday pauses in Russia-Ukraine fighting ended at 11.01pm local time (21.01GMT) on Friday, just over an hour ⁠before the mayor of Kyiv reported the strikes. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
       "source": "The Guardian",
-      "published": "2026-12-26T11:15:38+00:00",
-      "image": "https://i.guim.co.uk/img/media/1048578551343dfe2f01d20476f2e4169c594b43/0_0_3344_2677/master/3344.jpg?width=140&quality=85&auto=format&fit=max&s=6a26c6f68f8b3ab4974ceab1d4dfed36"
+      "published": "2026-12-26T11:31:04+00:00",
+      "image": "https://i.guim.co.uk/img/media/9c78eedaac6a6fb14c9eec84c8a6a6d4807141f1/0_0_3751_3001/master/3751.jpg?width=140&quality=85&auto=format&fit=max&s=67285a722fe2078324ba3ac12af48c65"
     },
     {
       "title": "‘The fish almost disappeared’: At the Aral Sea’s edge, a fight for survival",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
