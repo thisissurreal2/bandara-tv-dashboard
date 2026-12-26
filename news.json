@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-26T11:00:51.800699+00:00",
+  "updated_at": "2026-12-26T11:15:32.334069+00:00",
   "national": [
+    {
+      "title": "Kopdes di Lamongan Dibobol Maling, 139 Karung Beras Hilang",
+      "summary": "Gerai Koperasi Desa Merah Putih di Lamongan dibobol maling, kehilangan 139 karung beras dan dua tabung gas. Polisi sedang menyelidiki kasus ini.",
+      "url": "https://www.cnnindonesia.com/nasional/20261226162832-12-1443149/kopdes-di-lamongan-dibobol-maling-139-karung-beras-hilang",
+      "source": "CNN Indonesia",
+      "published": "2026-12-26T11:10:08+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/09/03/kopdes-cigobang-muncul-di-tengah-makam-1788404048383_169.jpeg?w=360&q=90"
+    },
     {
       "title": "One Way Berakhir, Lalin Puncak Bogor Normal Dua Arah Sore Ini",
       "summary": "Rekayasa lalu lintas one way di Jalan Raya Puncak berakhir, lalu lintas kembali normal. Puncak diprediksi akan mengalami arus balik wisatawan yang meningkat.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-26T10:57:33+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/26/lalu-lintas-di-puncak-bogor-normal-dua-arah-sabtu-26122026-sore-1798282597040_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "FOTO: Petani Lima Puluh Kota Berjibaku Amankan Hasil Tani dari Banjir",
-      "summary": "Data sementara BPBD hingga Minggu (20/12) mencatat 973,75 hektare lahan pertanian terdampak banjir dan longsor di Lima Puluh Kota.",
-      "url": "https://www.cnnindonesia.com/nasional/20261222181227-22-1441978/foto-petani-lima-puluh-kota-berjibaku-amankan-hasil-tani-dari-banjir",
-      "source": "CNN Indonesia",
-      "published": "2026-12-26T10:40:42+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/22/petani-limapuluh-kota-berpacu-selamatkan-hasil-tani-dari-banjir-1797937862184_169.jpeg?w=360&q=90"
     },
     {
       "title": "Diserbu ribuan wisatawan, begini daya tarik Cokro River Tubing Klaten saat libur akhir tahun",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
-      "summary": "Police say 15,000 of Hasina's supporters have rallied, with some blocking highways and throwing Molotov cocktails.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-26T10:25:09+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2f9159acff-1798279513.jpg?resize=1920%2C1440"
+      "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
+      "summary": "Supporters hope secretary of state can help topple Cuban government but intervention would present risks for presidential ambitions Outside Versailles, the Miami restaurant where Cuban exiles have long gathered to denounce Havana’s communist government, an unusual protest unfolded. Demonstrators directed their grievances not at Havana, but at Washington, protesting against the Trump administration’s immigration restrictions on Cuban nationals. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
+      "source": "The Guardian",
+      "published": "2026-12-26T11:00:21+00:00",
+      "image": "https://i.guim.co.uk/img/media/7f49fd5ca4b3b5ddc612d13f9f65c65f3cffac73/325_0_3251_2600/master/3251.jpg?width=140&quality=85&auto=format&fit=max&s=8169d89dbedace477b1490b120dd979b"
     },
     {
-      "title": "Heavy rain forecast after one of UK’s warmest Christmas Days on record",
-      "summary": "Met Office issues yellow weather warning for parts of southern Scotland on Boxing Day including risk of flooding Heavy rain is expected to follow one of the UK’s warmest Christmas Days on record, as forecasters warn of possible flooding on Boxing Day. The Met Office issued a yellow warning for rain on Saturday for parts of southern Scotland and said there could be transport disruption and flooding in some areas. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record",
-      "source": "The Guardian",
-      "published": "2026-12-26T10:23:41+00:00",
-      "image": "https://i.guim.co.uk/img/media/63faca6fed47153b457647be6eacf1cbd6199e25/357_21_2276_1823/master/2276.jpg?width=140&quality=85&auto=format&fit=max&s=cf9d96f9f4cf7ea14573ca5f21f64a05"
+      "title": "‘The fish almost disappeared’: At the Aral Sea’s edge, a fight for survival",
+      "summary": "Kazakh fishing communities hope the reconstruction of Kokaral Dam will help restore their livelihoods.",
+      "url": "https://www.aljazeera.com/features/2026/12/26/the-fish-almost-disappeared-at-the-aral-seas-edge-a-fight-for-survival?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-26T10:31:39+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Orazbai-Ospanov-the-founder-of-the-Aral-Sea-museum-next-to-a-boat-carcass-in-the-Karashalan-village-1798108898.jpg?resize=1920%2C1440"
     },
     {
       "title": "Russia resumes strikes across Ukraine after ceasefire ends",
