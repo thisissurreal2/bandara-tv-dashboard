@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-12-26T08:00:46.916828+00:00",
+  "updated_at": "2026-12-26T08:15:35.778685+00:00",
   "national": [
     {
-      "title": "Pemprov DKI Tetapkan Tarif Langganan TransJ Rp 200 Ribu Per Bulan Mulai 2027",
-      "summary": "Pemprov DKI Jakarta siapkan tarif berlangganan Transjakarta Rp 200 ribu/bulan. Mulai 2027, pengguna bisa menikmati layanan tanpa batas selama sebulan.",
-      "url": "https://news.detik.com/berita/d-8814525/pemprov-dki-tetapkan-tarif-langganan-transj-rp-200-ribu-per-bulan-mulai-2027",
+      "title": "Istana Bantah Kabar Prabowo Pidato Buka Konser BTS",
+      "summary": "Mensesneg Prasetyo Hadi membantah hoaks tentang Presiden Prabowo membuka konser BTS. Ia menegaskan fokus pada keamanan dan kenyamanan penonton.",
+      "url": "https://www.cnnindonesia.com/nasional/20261226143214-20-1443113/istana-bantah-kabar-prabowo-pidato-buka-konser-bts",
+      "source": "CNN Indonesia",
+      "published": "2026-12-26T08:05:06+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/23/prabowo-subianto-meninjau-pelaksanaan-akad-kredit-massal-perumahan-rakyat-di-malang-1798008478665_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Operasi Lilin, Polda Riau Tertibkan Puluhan Mobil Ngebut di Tol Permai",
+      "summary": "Ditlantas Polda Riau menindak 49 pengendara ngebut di Tol Pekanbaru-Dumai selama Operasi Lilin Lancang Kuning 2026. Edukasi keselamatan jadi fokus utama.",
+      "url": "https://news.detik.com/melindungi-tuah-marwah/d-8814540/operasi-lilin-polda-riau-tertibkan-puluhan-mobil-ngebut-di-tol-permai",
       "source": "Detik",
-      "published": "2026-12-26T07:56:43+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/22/libur-nataru-makin-hemat-naik-transjakarta-mrt-dan-lrt-cuma-rp1-1797934281177_169.jpeg?w=360&q=90"
+      "published": "2026-12-26T08:01:47+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/26/polda-riau-menindak-puluhan-mobil-ngebut-di-tol-pekanbaru-dumai-1798272085261_169.jpeg?w=360&q=90"
     },
     {
       "title": "Pemprov berlakukan tarif terintegrasi transum di Jakarta pada 2027",
@@ -16,17 +24,25 @@
       "source": "ANTARA",
       "published": "2026-12-26T07:29:16+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/26/IMG_2532.jpeg"
-    },
-    {
-      "title": "Tarif Integrasi Transportasi Umum DKI Maksimal Rp10 Ribu per 2 Januari",
-      "summary": "Pemprov DKI Jakarta menetapkan tarif baru angkutan umum mulai 2 Januari 2027. Sistem integrasi memudahkan perjalanan dengan tarif maksimal Rp10 ribu.",
-      "url": "https://www.cnnindonesia.com/nasional/20261226141115-20-1443102/tarif-integrasi-transportasi-umum-dki-maksimal-rp10-ribu-per-2-januari",
-      "source": "CNN Indonesia",
-      "published": "2026-12-26T07:24:57+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/26/pemprov-dki-terapkan-tarif-integrasi-angkutan-umum-maksimal-rp10-ribu-mulai-2-januari-2027-1798269418176_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
+    {
+      "title": "‘This is going to take longer than Christmas’: Tracking the impact of Burnham’s rough-sleeper programme",
+      "summary": "The Guardian has been shadowing outreach workers since September. Here’s what they think of PM’s effort to help people find beds – and what needs to be done in the longer term Ten days before Christmas in Westminster, the UK’s rough sleeping capital, things are looking promising as Andy Burnham’s deadline for offering every rough sleeper in England a route off the streets nears. A “hotspot” near Victoria station, where six people were sleeping outside in September, is now empty, and the sleeping bags that once dotted the nearby area are nowhere to be seen. Continue reading...",
+      "url": "https://www.theguardian.com/society/2026/dec/26/this-is-going-to-take-longer-than-christmas-tracking-the-impact-of-burnhams-rough-sleeper-programme",
+      "source": "The Guardian",
+      "published": "2026-12-26T08:00:18+00:00",
+      "image": "https://i.guim.co.uk/img/media/30e62806c15d1dbcfcd3c0181b435c0a6fa7dc86/706_532_3731_2985/master/3731.jpg?width=140&quality=85&auto=format&fit=max&s=555f63fe49d084b352df1564c069b597"
+    },
+    {
+      "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
+      "summary": "Sudan's foreign minister calls for immediate international intervention to prevent further escalation.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-26T07:55:15+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2f6eeedcff-1798270702.jpg?resize=1920%2C1440"
+    },
     {
       "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
       "summary": "One person was killed and 13 others injured in a strike that damaged a residential building and an educational institution, officials say.",
@@ -34,22 +50,6 @@
       "source": "BBC",
       "published": "2026-12-26T07:32:20+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg"
-    },
-    {
-      "title": "At least 14 people killed in retirement home fire in southern Brazil",
-      "summary": "At least eight others were injured and brought to different hospitals in the state of Santa Catarina to recover.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-26T07:30:35+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2f65d1df1f-1798268369.jpg?resize=1200%2C630"
-    },
-    {
-      "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
-      "summary": "El Niño-related weather disasters have caused havoc in Latin America At least 17 people were killed ⁠in landslides triggered by heavy rains in Ecuador, while the death toll from a mudslide linked to the El Niño in Peru has climbed to 73. The climate phenomenon – in which the eastern Pacific warms every few years – occurs naturally, but this year El Niño is at its strongest in decades and possibly centuries , causing devastating floods in some areas and severe droughts, record heat and wildfires in others. Continue reading...",
-      "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
-      "source": "The Guardian",
-      "published": "2026-12-26T07:27:33+00:00",
-      "image": "https://i.guim.co.uk/img/media/43a5ddd4cc6bebe3b66fe78f2965d2b57f3755ef/160_0_5012_4009/master/5012.jpg?width=140&quality=85&auto=format&fit=max&s=aa700615d0eca8eee876ea7cc14f6b75"
     }
   ],
   "feed_warnings": []
