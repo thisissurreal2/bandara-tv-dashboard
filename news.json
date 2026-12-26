@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-26T06:00:46.862616+00:00",
+  "updated_at": "2026-12-26T06:15:50.493144+00:00",
   "national": [
     {
-      "title": "Kim Jong Un Resmikan Resor Ski di Perbatasan China, Dijajal Langsung Putrinya",
-      "summary": "Kim Jong Un meresmikan resor ski baru di dekat perbatasan China. Resor ini bertujuan meningkatkan pariwisata dan perekonomian Korea Utara.",
-      "url": "https://news.detik.com/internasional/d-8814353/kim-jong-un-resmikan-resor-ski-di-perbatasan-china-dijajal-langsung-putrinya",
+      "title": "Polda Metro: Tes Urine Enji Baskoro Positif Amphetamine",
+      "summary": "Polda Metro mendalami kasus tewasnya Steven Stefanus, dengan temuan positif amphetamine pada Enji. Penyelidikan melibatkan enam ahli forensik.",
+      "url": "https://news.detik.com/berita/d-8814396/polda-metro-tes-urine-enji-baskoro-positif-amphetamine",
       "source": "Detik",
-      "published": "2026-12-26T05:28:58+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/26/northkorea-politics-1798262898997_169.jpeg?w=360&q=90"
+      "published": "2026-12-26T06:06:15+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/22/enji-baskoro-1797943241178_169.jpeg?w=360&q=90"
     },
     {
       "title": "China, Thailand, Myanmar bongkar jaringan penipuan, 478 orang ditahan",
@@ -15,7 +15,7 @@
       "url": "https://www.antaranews.com/berita/5937836/china-thailand-myanmar-bongkar-jaringan-penipuan-478-orang-ditahan",
       "source": "ANTARA",
       "published": "2026-12-26T05:25:02+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2025/08/06/siber.jpg"
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/26/China.jpg"
     },
     {
       "title": "Kejar Layanan Air Pipa 100 Persen, Pramono Dukung Rencana IPO PAM JAYA",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e610/live/1228ab80-00e6-11f2-9620-f7e23a01e4fb.png"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
