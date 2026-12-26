@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-26T00:15:34.594531+00:00",
+  "updated_at": "2026-12-26T00:30:38.699023+00:00",
   "national": [
+    {
+      "title": "Pesan Damai dan Persatuan dari Para Tokoh di Natal 2026",
+      "summary": "Tokoh-tokoh menyampaikan pesan damai dan persatuan dalam Natal 2026, mengajak masyarakat untuk saling peduli dan menjaga kerukunan di tengah keberagaman.",
+      "url": "https://news.detik.com/berita/d-8814112/pesan-damai-dan-persatuan-dari-para-tokoh-di-natal-2026",
+      "source": "Detik",
+      "published": "2026-12-26T00:17:36+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/11/ilustrasi-dekorasi-natal-1796983098168_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Pandan View Mandeh Sumbar Longsor, 25 Kendaraan Tertimbun",
       "summary": "Longsor terjadi di kawasan wisata Pandan View di Mandeh, Kencamatan Koto XI Tarusan, Kabupaten Pesisir Selatan, Sumatra Barat, Jumat (25/12).",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-26T00:10:47+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/01/24/ilustrasi-tanah-longsor-1769227133764_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Rekayasa Lalu Lintas dan Rute Alternatif di Sekitar GBK Selama Konser BTS",
-      "summary": "Dinas Perhubungan DKI Jakarta menyiapkan rekayasa lalu lintas di sekitar GBK untuk konser BTS pada 26, 27, dan 29 Desember 2026. Simak rute latiernatifnya.",
-      "url": "https://news.detik.com/berita/d-8814105/rekayasa-lalu-lintas-dan-rute-alternatif-di-sekitar-gbk-selama-konser-bts",
-      "source": "Detik",
-      "published": "2026-12-25T23:56:50+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/23/ilustrasi-stadion-gelora-bung-karno-gbk-1798017632469_169.jpeg?w=360&q=90"
     },
     {
       "title": "Aston Villa sudahi penantian, Juventus belum terkalahkan di 2026/2027",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
-      "summary": "An air attack hits a Houthi-run Yemen fuel port as Iran's navy says mines set two tankers ablaze near Hormuz.",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+      "title": "King Charles warns of technology’s potential for harm in Christmas message",
+      "summary": "Britain’s King Charles III used his annual Christmas address to reflect on the potential harm that can be caused by tech",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-26T00:00:00+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261026__D4GV6L2__v1__HighRes__YemenSaudiIsranUsIsraelWar-1-1798235455.jpg?resize=1920%2C1440"
+      "published": "2026-12-26T00:19:26+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798244334.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
@@ -52,9 +52,5 @@
       "image": "https://i.guim.co.uk/img/media/26eda609d8ab78542c224729eec2679aac512315/110_0_1000_800/master/1000.jpg?width=140&quality=85&auto=format&fit=max&s=0330622dcee848ace042035bd27aa029"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
