@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-26T13:45:32.501898+00:00",
+  "updated_at": "2026-12-26T14:00:42.452616+00:00",
   "national": [
+    {
+      "title": "Ada Konser BTS di GBK, KAI Tambah 13 Perjalanan KRL hingga Dini Hari",
+      "summary": "BTS menggelar konser di Jakarta. KAI Commuter tambah 13 perjalanan KRL untuk mendukung mobilitas penonton",
+      "url": "https://news.detik.com/berita/d-8814915/ada-konser-bts-di-gbk-kai-tambah-13-perjalanan-krl-hingga-dini-hari",
+      "source": "Detik",
+      "published": "2026-12-26T13:52:35+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/01/gapeka-2026-berlaku-frekuensi-dan-kapasitas-krl-bertambah-1796113223700_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Polisi Tes Urine Awak Pesawat Nataru, 5 Orang Positif Narkoba",
       "summary": "Polisi menggelar tes urine di Bandara Soetta untuk pilot dan kru. Dari 153 yang diuji, 5 positif narkoba. Keselamatan penumpang jadi prioritas.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-26T13:35:49+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/26/bareskrim-polri-tes-urine-awak-pesawat-5-orang-positif-narkoba-1798281659440_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Polda Metro Tunjukkan Catatan Steven di Ponsel ke Keluarga",
-      "summary": "Polda Metro Jaya melakukan pemeriksaan forensik digital ponsel Steven Stefanus. Temuan catatan penting telah disampaikan kepada keluarga almarhum.",
-      "url": "https://news.detik.com/berita/d-8814834/polda-metro-tunjukkan-catatan-steven-di-ponsel-ke-keluarga",
-      "source": "Detik",
-      "published": "2026-12-26T12:38:40+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/26/konferensi-polda-metro-jaya-terkait-kasus-kematian-bos-showroom-steven-stefanus-di-rumah-enji-baskoro-1798262747287_169.jpeg?w=360&q=90"
     },
     {
       "title": "Polda Metro Jaya siagakan 1.550 personel amankan libur akhir tahun",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Pakistan shuts Al Jazeera’s Islamabad bureau after taking issue with separatist attack coverage",
-      "summary": "Ban comes after government anger over broadcaster’s reporting of attack on Reko Diq mining project Al Jazeera has said the Pakistani government has closed down its bureau in Islamabad, after authorities took issue with the Qatari-owned network’s coverage of a recent separatist attack. The government announced the ban on Friday, and Al Jazeera published CCTV footage showing Pakistani security officers entering its office to implement the shutdown. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
+      "title": "Police investigate nine new allegations against rapist and murderer Simon Levy",
+      "summary": "Claims of sexual assaults and exposure said to have taken place on London’s public transport Police investigating prolific sexual predator and murderer Simon Levy have launched probes into nine incidents alleged to have taken place on London’s public transport. Levy, 41, was given a rare whole-life tariff in August after being convicted of killing grandmother Carmenza Valencia-Trujillo , 53, in March 2025 and Sheryl Wilkins, 39, who had four children, in August 2025. He joined a group of just 76 people currently confined to jail for the rest of their lives. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/26/police-investigate-nine-new-allegations-against-rapist-and-murderer-simon-levy",
       "source": "The Guardian",
-      "published": "2026-12-26T13:18:05+00:00",
-      "image": "https://i.guim.co.uk/img/media/2f5e81fa11dcca25d74843fe33dc58f1768158b3/332_0_1666_1333/master/1666.jpg?width=140&quality=85&auto=format&fit=max&s=a1ace5de71a05b29e91910fa6e36a5e3"
+      "published": "2026-12-26T13:48:39+00:00",
+      "image": "https://i.guim.co.uk/img/media/fe72c233e1301d61ae4d1ee0143c5b0f61c68371/0_111_595_476/master/595.jpg?width=140&quality=85&auto=format&fit=max&s=aca783cb8cb29e20ea04a5f0531b5574"
     },
     {
-      "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
-      "summary": "The number of people killed in Israeli attacks across Gaza since last year's 'ceasefire' has exceeded 1,830.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
+      "title": "South African fitness influencer Sbahle Mpisane found stabbed to death",
+      "summary": "South African fitness influencer Sbahle Mpisane, known as ‘FitnessBunnie’ on social media, was found stabbed to death.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-26T13:13:59+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2faf9b0cc8-1798287259.jpg?resize=1920%2C1440"
+      "published": "2026-12-26T13:42:22+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-1798292506.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Russia resumes strikes across Ukraine after ceasefire ends",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
