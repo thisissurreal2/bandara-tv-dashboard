@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T20:15:48.409077+00:00",
+  "updated_at": "2026-12-26T20:30:42.630591+00:00",
   "national": [
     {
       "title": "Pria yang Rusak Masjid di Lamongan Diamankan",
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/3443ceb43a905725bdcb505c9896b8253144582c/295_0_6459_5170/master/6459.jpg?width=140&quality=85&auto=format&fit=max&s=590f1025e2d4bef4640bd8f6ac7f79ce"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
