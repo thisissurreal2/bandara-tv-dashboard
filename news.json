@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-26T09:30:42.599287+00:00",
+  "updated_at": "2026-12-26T09:45:31.235883+00:00",
   "national": [
+    {
+      "title": "7 Simulasi Ongkos Naik Transjakarta-MRT dengan Tarif Terintegrasi",
+      "summary": "Pemerintah Provinsi DKI Jakarta menetapkan skema baru tarif angkutan umum di Ibu Kota pada 2027 yang mengintegrasikan TransJakarta (TJ) hingga MRT Jakarta.",
+      "url": "https://www.cnnindonesia.com/nasional/20261226161932-20-1443146/7-simulasi-ongkos-naik-transjakarta-mrt-dengan-tarif-terintegrasi",
+      "source": "CNN Indonesia",
+      "published": "2026-12-26T09:42:19+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2024/03/04/ilustrasi-foto-suasana-kawasan-terminal-blok-m-jakarta-selatan_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Hujan Semalam yang Ubah Kota di Rusia Jadi 'Lautan'",
       "summary": "Hujan deras pada malam 6 hingga 7 Juli 2012 mengubah kota Krymsk di wilayah Krasnodar, Rusia selatan.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-26T09:23:18+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/26/hujan-deras-pada-malam-6-hingga-7-juli-2012-mengubah-kota-krymsk-di-wilayah-krasnodar-rusia-selatan-1798247427844_169.webp?w=360&q=90"
-    },
-    {
-      "title": "FOTO: Ziarah Kuburan Massal Peringatan 22 Tahun Tsunami Aceh",
-      "summary": "Mereka memanjatkan doa dan zikir bersama untuk mengenang bencana besar 22 tahun lalu yang telah merenggut nyawa keluarga dan orang-orang tersayang.",
-      "url": "https://www.cnnindonesia.com/nasional/20261226142207-22-1443105/foto-ziarah-kuburan-massal-peringatan-22-tahun-tsunami-aceh",
-      "source": "CNN Indonesia",
-      "published": "2026-12-26T09:10:46+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/26/indonesia-disaster-tsunami-anniversary-1798269706183_169.jpeg?w=360&q=90"
     },
     {
       "title": "Bakom imbau pelamar CPNS segera lengkapi berkas jelang H-1 penutupan",
@@ -27,6 +27,14 @@
     }
   ],
   "international": [
+    {
+      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-26T09:35:19+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg"
+    },
     {
       "title": "Chad says 56 soldiers killed in Boko Haram attack",
       "summary": "The army says 200 Boko Haram fighters also killed during attack on soldiers on patrol.",
@@ -42,15 +50,11 @@
       "source": "The Guardian",
       "published": "2026-12-26T09:00:17+00:00",
       "image": "https://i.guim.co.uk/img/media/c00e37718388eaa371f4d514861c674c5ca794e8/386_0_6105_4884/master/6105.jpg?width=140&quality=85&auto=format&fit=max&s=b08b93c70bb4b5690a73a24267a581d3"
-    },
-    {
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-26T08:34:20+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
