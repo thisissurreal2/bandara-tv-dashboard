@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-26T09:15:34.728635+00:00",
+  "updated_at": "2026-12-26T09:30:42.599287+00:00",
   "national": [
+    {
+      "title": "Hujan Semalam yang Ubah Kota di Rusia Jadi 'Lautan'",
+      "summary": "Hujan deras pada malam 6 hingga 7 Juli 2012 mengubah kota Krymsk di wilayah Krasnodar, Rusia selatan.",
+      "url": "https://news.detik.com/berita/d-8814615/hujan-semalam-yang-ubah-kota-di-rusia-jadi-lautan",
+      "source": "Detik",
+      "published": "2026-12-26T09:23:18+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/26/hujan-deras-pada-malam-6-hingga-7-juli-2012-mengubah-kota-krymsk-di-wilayah-krasnodar-rusia-selatan-1798247427844_169.webp?w=360&q=90"
+    },
     {
       "title": "FOTO: Ziarah Kuburan Massal Peringatan 22 Tahun Tsunami Aceh",
       "summary": "Mereka memanjatkan doa dan zikir bersama untuk mengenang bencana besar 22 tahun lalu yang telah merenggut nyawa keluarga dan orang-orang tersayang.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-26T09:10:46+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/26/indonesia-disaster-tsunami-anniversary-1798269706183_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Legislator PKS Apresiasi Kerja Polri Sikat Judol: Ancam Masa Depan Rakyat",
-      "summary": "Anggota Komisi III DPR RI, Adang Daradjatun, mengapresiasi langkah cepat dan tegas Bareskrim Polri dalam membongkar jaringan judol dalam tiga bulan terakhir.",
-      "url": "https://news.detik.com/berita/d-8814577/legislator-pks-apresiasi-kerja-polri-sikat-judol-ancam-masa-depan-rakyat",
-      "source": "Detik",
-      "published": "2026-12-26T08:36:33+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2023/11/01/adang-daradjatun_169.jpeg?w=360&q=90"
     },
     {
       "title": "Bakom imbau pelamar CPNS segera lengkapi berkas jelang H-1 penutupan",
@@ -27,6 +27,14 @@
     }
   ],
   "international": [
+    {
+      "title": "Chad says 56 soldiers killed in Boko Haram attack",
+      "summary": "The army says 200 Boko Haram fighters also killed during attack on soldiers on patrol.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-26T09:08:28+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/04/000_86P84R7-1777286325.jpg?resize=1200%2C675"
+    },
     {
       "title": "Unregulated gambling firms to be banned from sponsoring Premier League clubs",
       "summary": "Crackdown closes loophole that allows companies with no UK licence to work with top-tier football clubs Unregulated gambling companies will be banned from sponsoring Premier League clubs as part of a government crackdown on “irresponsible and unaccountable” operators. The ban, which will take effect in August 2027 ahead of the next football season, will block unregulated firms from sponsorship deals and physical advertising, meaning they can no longer appear on kits, stadium branding or pitch-side adverts. They will also be banned from holding naming rights for stadiums or training grounds. Continue reading...",
@@ -42,19 +50,7 @@
       "source": "BBC",
       "published": "2026-12-26T08:34:20+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg"
-    },
-    {
-      "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
-      "summary": "Sudan's foreign minister calls for immediate international intervention to prevent further escalation.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-26T07:55:15+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2f6eeedcff-1798270702.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
