@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T05:00:56.659932+00:00",
+  "updated_at": "2026-12-26T05:15:36.175689+00:00",
   "national": [
     {
       "title": "Kejar Layanan Air Pipa 100 Persen, Pramono Dukung Rencana IPO PAM JAYA",
@@ -18,15 +18,31 @@
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/30/listyo-sigit-prabowo-1796037165581_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Antam catat penghematan Rp966,7 juta dari inovasi efisiensi energi",
-      "summary": "PT ANTAM (Persero) Tbk (Antam) mencatat penghematan biaya Rp966,7 juta dari pengembangan inovasi efisiensi energi, ...",
-      "url": "https://www.antaranews.com/berita/5937791/antam-catat-penghematan-rp9667-juta-dari-inovasi-efisiensi-energi",
+      "title": "Polisi tangkap pelaku penipuan tiket konser BTS, kerugian Rp43 juta",
+      "summary": "Kepolisian menangkap seorang perempuan berinisial T yang diduga melakukan penipuan penukaran tiket konser ...",
+      "url": "https://www.antaranews.com/berita/5937818/polisi-tangkap-pelaku-penipuan-tiket-konser-bts-kerugian-rp43-juta",
       "source": "ANTARA",
-      "published": "2026-12-26T03:49:12+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/26/IMG_8817.jpg"
+      "published": "2026-12-26T04:52:20+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/09/15/IMG_20260915_073742.jpg"
     }
   ],
   "international": [
+    {
+      "title": "Al Jazeera Exclusive: Palestinian woman speaks out over Israeli army abuse",
+      "summary": "Siham Tantash recounts how Israeli soldiers assaulted her during a raid on her home before posing for a selfie.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-exclusive-palestinian-woman-speaks-out-over-israeli-army-abuse?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-26T05:01:44+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798261251.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
+      "title": "Labour MPs fear ministers running out of time to ban trail hunting",
+      "summary": "Backbenchers voice concerns Andy Burnham does not see issue as priority and will not pass laws on it before election Labour backbenchers have raised concerns that the government will fail to fulfil its manifesto promise to ban trail hunting, as groups prepare to gather for the traditional Boxing Day hunt. Animal rights groups have claimed that trail hunting is often used as cover for traditional foxhunting with dogs, which was banned by the Labour government in 2005. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/26/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting",
+      "source": "The Guardian",
+      "published": "2026-12-26T05:00:13+00:00",
+      "image": "https://i.guim.co.uk/img/media/b69733c17cf4fc9509f6cc6c7d9736b5b708f034/45_0_3808_3046/master/3808.jpg?width=140&quality=85&auto=format&fit=max&s=98a9c3250b14b8759ffff9e072417f95"
+    },
     {
       "title": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
       "summary": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
@@ -34,23 +50,11 @@
       "source": "BBC",
       "published": "2026-12-26T04:59:12+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg"
-    },
-    {
-      "title": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
-      "summary": "More than 600 people forced to evacuate on Christmas Day, while almost 100 firefighters deployed to contain blaze.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-26T04:19:01+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2023-05-15T224437Z_99663994_RC2AZ0APH2X0_RTRMADP_3_NEW-ZEALAND-FIRE-HOSTEL-1798255984.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "More wild weather on way for Australia’s south-east as Queensland braces for cyclone",
-      "summary": "Forecast comes as Sydney breaks record for coldest Christmas Day in more than 60 years and NSW SES attends 1,700 emergency callouts Get our breaking news email , free app or daily news podcast Millions of Australians are bracing for more severe weather this weekend, with meteorologists warning a tropical low in far north Queensland is likely to become the first cyclone of the summer season. A cyclone watch is in place from Cape Melville to Port Douglas, including Cooktown and Wujal Wujal, the Bureau of Meteorology says. The developing tropical low is expected to make landfall on Sunday or Monday. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone",
-      "source": "The Guardian",
-      "published": "2026-12-26T04:12:09+00:00",
-      "image": "https://i.guim.co.uk/img/media/5b77542ee61951d14115073721c719e4a894d9b2/251_0_3781_3024/master/3781.jpg?width=140&quality=85&auto=format&fit=max&s=29232319983391840a3075055914cefa"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
