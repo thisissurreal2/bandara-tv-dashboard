@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-26T10:45:33.407700+00:00",
+  "updated_at": "2026-12-26T11:00:51.800699+00:00",
   "national": [
+    {
+      "title": "One Way Berakhir, Lalin Puncak Bogor Normal Dua Arah Sore Ini",
+      "summary": "Rekayasa lalu lintas one way di Jalan Raya Puncak berakhir, lalu lintas kembali normal. Puncak diprediksi akan mengalami arus balik wisatawan yang meningkat.",
+      "url": "https://news.detik.com/berita/d-8814754/one-way-berakhir-lalin-puncak-bogor-normal-dua-arah-sore-ini",
+      "source": "Detik",
+      "published": "2026-12-26T10:57:33+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/26/lalu-lintas-di-puncak-bogor-normal-dua-arah-sabtu-26122026-sore-1798282597040_169.jpeg?w=360&q=90"
+    },
     {
       "title": "FOTO: Petani Lima Puluh Kota Berjibaku Amankan Hasil Tani dari Banjir",
       "summary": "Data sementara BPBD hingga Minggu (20/12) mencatat 973,75 hektare lahan pertanian terdampak banjir dan longsor di Lima Puluh Kota.",
@@ -16,32 +24,24 @@
       "source": "ANTARA",
       "published": "2026-12-26T10:08:45+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/26/Wisata-Susur-Sungai-Cokro-rRver-Tubing-Di-Klaten-261226-ajn-4.jpg"
-    },
-    {
-      "title": "GBK Makin Dipadati ARMY Sore Ini Jelang Konser BTS",
-      "summary": "Kompleks Gelora Bung Karno dipadati ARMY yang antusias menyaksikan konser BTS malam ini. Fans mengenakan atribut khas dan siap meramaikan acara.",
-      "url": "https://news.detik.com/berita/d-8814656/gbk-makin-dipadati-army-sore-ini-jelang-konser-bts",
-      "source": "Detik",
-      "published": "2026-12-26T10:08:38+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/26/suasana-gbk-jelang-konser-bts-1798279633936_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
     {
+      "title": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
+      "summary": "Police say 15,000 of Hasina's supporters have rallied, with some blocking highways and throwing Molotov cocktails.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-26T10:25:09+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2f9159acff-1798279513.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "Heavy rain forecast after one of UK’s warmest Christmas Days on record",
-      "summary": "Met Office issues yellow weather warning for parts of southern Scotland on Boxing Day including risk of flooding Heavy rain is expected to follow one of the UK’s warmest Christmas Days on record, as forecasters warned of possible flooding on Boxing Day. The Met Office issued a yellow warning for rain on Saturday for parts of southern Scotland and said there could be transport disruption and flooding in some areas. Continue reading...",
+      "summary": "Met Office issues yellow weather warning for parts of southern Scotland on Boxing Day including risk of flooding Heavy rain is expected to follow one of the UK’s warmest Christmas Days on record, as forecasters warn of possible flooding on Boxing Day. The Met Office issued a yellow warning for rain on Saturday for parts of southern Scotland and said there could be transport disruption and flooding in some areas. Continue reading...",
       "url": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record",
       "source": "The Guardian",
       "published": "2026-12-26T10:23:41+00:00",
       "image": "https://i.guim.co.uk/img/media/63faca6fed47153b457647be6eacf1cbd6199e25/357_21_2276_1823/master/2276.jpg?width=140&quality=85&auto=format&fit=max&s=cf9d96f9f4cf7ea14573ca5f21f64a05"
-    },
-    {
-      "title": "What’s happening along the Sudan-Ethiopia border?",
-      "summary": "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-26T09:48:32+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261219__E2ZE364__v1__HighRes__SudanEthiopiaConflict-1798187194.jpg?resize=1920%2C1440"
     },
     {
       "title": "Russia resumes strikes across Ukraine after ceasefire ends",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
