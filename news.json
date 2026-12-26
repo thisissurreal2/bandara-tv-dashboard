@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T16:30:40.558145+00:00",
+  "updated_at": "2026-12-26T16:45:30.825086+00:00",
   "national": [
     {
       "title": "Pria Ancam Bunuh Diri Sambil Bawa Bayi di Makassar",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
+      "summary": "People flee overnight as Iran-aligned group takes control of strategic Mount al-Arous which overlooks besieged city A Houthi drone strike killed seven civilians and wounded 60 others at a school hosting displaced people in the Yemeni city of Taiz, Yemeni government authorities said. The spokesperson for the Saudi-backed Yemeni government forces, Majed Abdullah al-Nuzaily, said that the Houthis were carrying out “crimes against civilians in Taiz,” and that they had shelled residential areas on Saturday. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
+      "source": "The Guardian",
+      "published": "2026-12-26T16:23:08+00:00",
+      "image": "https://i.guim.co.uk/img/media/9891ce70e9f80f65074ded66062c735a7f2fd3b8/331_0_3308_2647/master/3308.jpg?width=140&quality=85&auto=format&fit=max&s=ee249fcca8a24de6e2ceade0bf910137"
+    },
+    {
       "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
       "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
       "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
@@ -42,14 +50,6 @@
       "source": "Al Jazeera",
       "published": "2026-12-26T15:46:05+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Ibhrahim-horizontal-thumb-1798299884.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "King Charles wins Christmas Day TV ratings battle",
-      "summary": "Address to the nation was most watched programme, beating Michael McIntyre and Emma Willis to top spot King Charles has narrowly won the Christmas Day TV ratings battle, though Michael McIntyre and Emma Willis came close to taking the festive viewing crown. The king’s annual Christmas address was the most watched TV programme in the UK on Christmas Day, according to overnight data, with 3.6 million viewers tuning into his speech on the BBC alone. Narrowly behind the monarch was Michael McIntyre’s Christmas Wheel, which drew in 3.5 million viewers. Continue reading...",
-      "url": "https://www.theguardian.com/media/2026/dec/26/king-charles-wins-christmas-day-tv-ratings-battle",
-      "source": "The Guardian",
-      "published": "2026-12-26T15:41:59+00:00",
-      "image": "https://i.guim.co.uk/img/media/41c7e9cf34ca898a850c0807824a29e2d17278ec/677_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=d82b05f8442d013d148b1cf2cb4a0919"
     }
   ],
   "feed_warnings": [
