@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-26T08:15:35.778685+00:00",
+  "updated_at": "2026-12-26T08:30:42.718739+00:00",
   "national": [
+    {
+      "title": "Bakom imbau pelamar CPNS segera lengkapi berkas jelang H-1 penutupan",
+      "summary": "Pelaksana Tugas Deputi IV Deputi Bidang Pembinaan Komunikasi Pemerintah pada Badan Komunikasi Pemerintah (Bakom) RI ...",
+      "url": "https://www.antaranews.com/berita/5938025/bakom-imbau-pelamar-cpns-segera-lengkapi-berkas-jelang-h-1-penutupan",
+      "source": "ANTARA",
+      "published": "2026-12-26T08:17:30+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/01/153843.jpg"
+    },
     {
       "title": "Istana Bantah Kabar Prabowo Pidato Buka Konser BTS",
       "summary": "Mensesneg Prasetyo Hadi membantah hoaks tentang Presiden Prabowo membuka konser BTS. Ia menegaskan fokus pada keamanan dan kenyamanan penonton.",
@@ -16,23 +24,15 @@
       "source": "Detik",
       "published": "2026-12-26T08:01:47+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/26/polda-riau-menindak-puluhan-mobil-ngebut-di-tol-pekanbaru-dumai-1798272085261_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Pemprov berlakukan tarif terintegrasi transum di Jakarta pada 2027",
-      "summary": "Pemerintah Provinsi DKI Jakarta memberlakukan tarif moda transportasi umum (transum) di Jakarta mulai dari Mikrotrans, ...",
-      "url": "https://www.antaranews.com/berita/5937980/pemprov-berlakukan-tarif-terintegrasi-transum-di-jakarta-pada-2027",
-      "source": "ANTARA",
-      "published": "2026-12-26T07:29:16+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/26/IMG_2532.jpeg"
     }
   ],
   "international": [
     {
-      "title": "‘This is going to take longer than Christmas’: Tracking the impact of Burnham’s rough-sleeper programme",
+      "title": "‘This is going to take longer than Christmas’: how homelessness charities met Burnham’s rough-sleeper challenge",
       "summary": "The Guardian has been shadowing outreach workers since September. Here’s what they think of PM’s effort to help people find beds – and what needs to be done in the longer term Ten days before Christmas in Westminster, the UK’s rough sleeping capital, things are looking promising as Andy Burnham’s deadline for offering every rough sleeper in England a route off the streets nears. A “hotspot” near Victoria station, where six people were sleeping outside in September, is now empty, and the sleeping bags that once dotted the nearby area are nowhere to be seen. Continue reading...",
       "url": "https://www.theguardian.com/society/2026/dec/26/this-is-going-to-take-longer-than-christmas-tracking-the-impact-of-burnhams-rough-sleeper-programme",
       "source": "The Guardian",
-      "published": "2026-12-26T08:00:18+00:00",
+      "published": "2026-12-26T08:16:12+00:00",
       "image": "https://i.guim.co.uk/img/media/30e62806c15d1dbcfcd3c0181b435c0a6fa7dc86/706_532_3731_2985/master/3731.jpg?width=140&quality=85&auto=format&fit=max&s=555f63fe49d084b352df1564c069b597"
     },
     {
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
