@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T16:15:33.909579+00:00",
+  "updated_at": "2026-12-26T16:30:40.558145+00:00",
   "national": [
     {
       "title": "Pria Ancam Bunuh Diri Sambil Bawa Bayi di Makassar",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-26T16:14:23+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7863/live/ff0de870-0136-11f2-a84a-8b8cbb0ee789.jpg"
+    },
+    {
       "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
       "summary": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
@@ -42,14 +50,6 @@
       "source": "The Guardian",
       "published": "2026-12-26T15:41:59+00:00",
       "image": "https://i.guim.co.uk/img/media/41c7e9cf34ca898a850c0807824a29e2d17278ec/677_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=d82b05f8442d013d148b1cf2cb4a0919"
-    },
-    {
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-26T15:19:58+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg"
     }
   ],
   "feed_warnings": [
