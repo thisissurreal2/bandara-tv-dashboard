@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T14:00:42.452616+00:00",
+  "updated_at": "2026-12-26T14:15:33.328193+00:00",
   "national": [
     {
       "title": "Ada Konser BTS di GBK, KAI Tambah 13 Perjalanan KRL hingga Dini Hari",
@@ -29,11 +29,19 @@
   "international": [
     {
       "title": "Police investigate nine new allegations against rapist and murderer Simon Levy",
-      "summary": "Claims of sexual assaults and exposure said to have taken place on London’s public transport Police investigating prolific sexual predator and murderer Simon Levy have launched probes into nine incidents alleged to have taken place on London’s public transport. Levy, 41, was given a rare whole-life tariff in August after being convicted of killing grandmother Carmenza Valencia-Trujillo , 53, in March 2025 and Sheryl Wilkins, 39, who had four children, in August 2025. He joined a group of just 76 people currently confined to jail for the rest of their lives. Continue reading...",
+      "summary": "Allegations of sexual assaults and indecent exposure said to have taken place on London’s rail and bus networks Police investigating prolific sexual predator and murderer Simon Levy have launched probes into nine incidents alleged to have taken place on London’s public transport. Levy, 41, was given a rare whole-life tariff in August after being convicted of killing grandmother Carmenza Valencia-Trujillo , 53, in March 2025 and Sheryl Wilkins, 39, who had four children, in August 2025. He joined a group of less than 100 people currently confined to jail for the rest of their lives in England and Wales. Continue reading...",
       "url": "https://www.theguardian.com/uk-news/2026/dec/26/police-investigate-nine-new-allegations-against-rapist-and-murderer-simon-levy",
       "source": "The Guardian",
-      "published": "2026-12-26T13:48:39+00:00",
+      "published": "2026-12-26T14:03:37+00:00",
       "image": "https://i.guim.co.uk/img/media/fe72c233e1301d61ae4d1ee0143c5b0f61c68371/0_111_595_476/master/595.jpg?width=140&quality=85&auto=format&fit=max&s=aca783cb8cb29e20ea04a5f0531b5574"
+    },
+    {
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-26T13:50:26+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg"
     },
     {
       "title": "South African fitness influencer Sbahle Mpisane found stabbed to death",
@@ -42,15 +50,11 @@
       "source": "Al Jazeera",
       "published": "2026-12-26T13:42:22+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-1798292506.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-      "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-26T13:05:14+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
