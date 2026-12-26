@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-26T02:30:43.489068+00:00",
+  "updated_at": "2026-12-26T02:45:35.069946+00:00",
   "national": [
     {
-      "title": "Atap Masjid di Brebes Ambruk Timpa Jemaah Salat Jumat, 27 Orang Luka",
-      "summary": "Atap masjid di Dukuh Cibatur, Desa Ragatunjung, Kecamatan Paguyangan, Brebes, ambruk saat jemaah bersiap salat Jumat.",
-      "url": "https://news.detik.com/berita/d-8814178/atap-masjid-di-brebes-ambruk-timpa-jemaah-salat-jumat-27-orang-luka",
+      "title": "Jaga Libur Nataru di Monas, Personel Polda Metro Tampil Pakai Baju Adat",
+      "summary": "Polda Metro Jaya hadirkan Pos Pengamanan di Monas selama libur Natal 2026 dan Tahun Baru 2027, menawarkan atraksi budaya-pelayanan humanis bagi pengunjung.",
+      "url": "https://news.detik.com/berita/d-8814196/jaga-libur-nataru-di-monas-personel-polda-metro-tampil-pakai-baju-adat",
       "source": "Detik",
-      "published": "2026-12-26T02:12:54+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/25/atap-ambrol-1798190120885_169.jpeg?w=360&q=90"
+      "published": "2026-12-26T02:38:10+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/26/ada-atraksi-polwan-hingga-hiburan-musik-di-pos-pengamanan-pmj-di-taman-pandang-istana-jakpus-1798252631550_169.jpeg?w=360&q=90"
     },
     {
       "title": "Mensos Evaluasi Tata Kelola Sekolah Rakyat Usai Siswa Tewas di Sungai",
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b2f04bdb43a-1798243517.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
