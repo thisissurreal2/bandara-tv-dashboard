@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-26T06:30:42.216638+00:00",
+  "updated_at": "2026-12-26T06:45:29.493456+00:00",
   "national": [
+    {
+      "title": "Pelaku Penipuan Tiket Konser BTS Ditangkap, Korban Rugi Rp43 Juta",
+      "summary": "Polisi menangkap perempuan berinisial T atas dugaan penipuan tiket konser BTS. Pelaku menggunakan identitas orang lain untuk menjual tiket secara ilegal.",
+      "url": "https://www.cnnindonesia.com/nasional/20261226123128-12-1443076/pelaku-penipuan-tiket-konser-bts-ditangkap-korban-rugi-rp43-juta",
+      "source": "CNN Indonesia",
+      "published": "2026-12-26T06:40:26+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/25/suasana-jelang-konser-bts-1798183687600_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Puncak Siang Ini Berlaku One Way Arah Jakarta, Lalin Padat",
       "summary": "Polisi terapkan sistem one way di Puncak, Bogor, untuk mengatasi peningkatan volume kendaraan yang naik 25%. Kendaraan menuju Puncak disetop sementara.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-26T06:17:46+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/26/jalur-puncak-bogor-padat-sabtu-26122026-siang-ini-polisi-terapkan-one-way-arah-jakarta-1798265833506_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Pendaki Gunung Ponteo'a Sulteng Tewas Usai Tersambar Petir",
-      "summary": "Tim SAR gabungan berhasil mengevakuasi jenazah Sandra (25), pendaki yang tersambar petir di Gunung Ponteo'a. Proses evakuasi selesai setelah korban ditemukan.",
-      "url": "https://www.cnnindonesia.com/nasional/20261226122029-20-1443072/pendaki-gunung-ponteoa-sulteng-tewas-usai-tersambar-petir",
-      "source": "CNN Indonesia",
-      "published": "2026-12-26T06:15:23+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/05/10/tim-sar-evakuasi-jenazah-pendaki-korban-erupsi-gunung-dukono-1778380613740_169.jpeg?w=360&q=90"
     },
     {
       "title": "China, Thailand, Myanmar bongkar jaringan penipuan, 478 orang ditahan",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Government versus Hezbollah: Can Lebanon’s political system change?",
-      "summary": "The Lebanese political system could once again be in a period of transition, analysts say.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss",
+      "title": "War and inflation define uncertain future prospects for Iranians",
+      "summary": "Job losses, energy crises, and food shortages amplify hardships for Iranians caught in a cycle of economic instability.",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-26T06:09:11+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b279525-1797756197.jpg?resize=1920%2C1440"
+      "published": "2026-12-26T06:26:45+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2ebb43be69-1798224707.jpg?resize=1920%2C1440"
     },
     {
       "title": "At least 14 die in retirement home fire in Brazil",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e610/live/1228ab80-00e6-11f2-9620-f7e23a01e4fb.png"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
