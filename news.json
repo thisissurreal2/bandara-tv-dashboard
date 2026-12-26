@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-26T01:30:38.902084+00:00",
+  "updated_at": "2026-12-26T01:45:45.745509+00:00",
   "national": [
+    {
+      "title": "Eks Pacar Berkedok Ojol di Balik Tewasnya Remaja Disiram Air Keras",
+      "summary": "Pelaku penyiraman air keras yang menewaskan remaja A di Tangerang adalah mantan pacarnya, AS. Motifnya diduga sakit hati dan cemburu.",
+      "url": "https://news.detik.com/berita/d-8814157/eks-pacar-berkedok-ojol-di-balik-tewasnya-remaja-disiram-air-keras",
+      "source": "Detik",
+      "published": "2026-12-26T01:30:08+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2016/02/23/267bfe58-78ed-42ba-bbc5-e2e07b1df3b1_169.jpg?w=360&q=90"
+    },
     {
       "title": "13 Pendidik Sekolah Rakyat Banyuwangi Diberhentikan Sementara",
       "summary": "Kementerian Sosial memberhentikan sementara 13 tenaga pendidik di Sekolah Rakyat Banyuwangi menyusul insiden siswa RAP (10) tewas tenggelam.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-26T01:18:15+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/11/09/konferensi-pers-dua-tahun-perlindungan-sosial-1794213936714_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Bukan Cuma WNI, Calo Hajar Aswad Ternyata Berjejaring Lintas Negara",
-      "summary": "Wamenhaj Dahnil Anzar mengungkap praktik percaloan Hajar Aswad di Masjidil Haram melibatkan jaringan internasional. Percaloan ini merupakan praktik lama.",
-      "url": "https://news.detik.com/berita/d-8814121/bukan-cuma-wni-calo-hajar-aswad-ternyata-berjejaring-lintas-negara",
-      "source": "Detik",
-      "published": "2026-12-26T00:45:37+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/12/wamenhaj-dahnil-anzar-simanjuntak-1794467946714_169.jpeg?w=360&q=90"
     },
     {
       "title": "Aston Villa sudahi penantian, Juventus belum terkalahkan di 2026/2027",
@@ -36,12 +36,12 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg"
     },
     {
-      "title": "Iranians mark Christmas amid war and economic hardship",
-      "summary": "Iranians mark the Christmas season in Tehran, expressing hopes for peace and a better year ahead.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss",
+      "title": "Israeli military officer tells class to shoot four-year-old children",
+      "summary": "An Israeli military reserve officer was filmed telling a class they must be prepared to shoot children as young as four.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-26T01:01:03+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798246804.jpg?resize=1620%2C1080&quality=80"
+      "published": "2026-12-26T01:08:32+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798247282.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
@@ -52,9 +52,5 @@
       "image": "https://i.guim.co.uk/img/media/26eda609d8ab78542c224729eec2679aac512315/110_0_1000_800/master/1000.jpg?width=140&quality=85&auto=format&fit=max&s=0330622dcee848ace042035bd27aa029"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
