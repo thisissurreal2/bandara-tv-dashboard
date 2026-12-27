@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-27T11:45:32.766213+00:00",
+  "updated_at": "2026-12-27T12:00:48.912515+00:00",
   "national": [
+    {
+      "title": "Pesawat Raksasa Ini Hanya Terbang Sekali Sepanjang Sejarah, Kenapa?",
+      "summary": "Dalam sejarah perkembangan alat utama sistem senjata (alutsista), ada pesawat yang pernah mengudara hanya sekali dalam sejarah.",
+      "url": "https://news.detik.com/berita/d-8815464/pesawat-raksasa-ini-hanya-terbang-sekali-sepanjang-sejarah-kenapa",
+      "source": "Detik",
+      "published": "2026-12-27T11:58:15+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/27/hughes-h-4-hercules-1798329050486_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Kawah Putih Ciwidey Diserbu Wisawatan, Pengunjung Capai 7000 Orang",
       "summary": "Ribuan wisatawan padati Kawah Putih, Ciwidey, selama libur Nataru 2026-2027. Kunjungan meningkat 200% dibanding hari biasa.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-27T11:30:25+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/09/04/air-di-kawah-putih-menyusut-akibat-kemarau-panjang-1788504414516_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Maling Gasak Uang dan Emas di Rumah Warga Bogor, Pelaku Ditangkap",
-      "summary": "Pria berinisial JS (50) ditangkap polisi di Bogor karena mencuri uang dan emas dari rumah kontrakan. Pelaku menggunakan kunci palsu untuk masuk.",
-      "url": "https://news.detik.com/berita/d-8815782/maling-gasak-uang-dan-emas-di-rumah-warga-bogor-pelaku-ditangkap",
-      "source": "Detik",
-      "published": "2026-12-27T11:02:01+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2024/08/28/ilustrasi-pencuri-ilustrasi-maling-ilustrasi-kriminal-freepik_169.jpeg?w=360&q=90"
     },
     {
       "title": "Bandara Bali jalankan 70 penerbangan tambahan dalam 9 hari Nataru",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Rail passengers urged to avoid Sunday travel across northern England and to Scotland",
+      "summary": "Strike action and train crew shortages expected to cause significant disruption, with east coast mainline particularly affected Rail passengers have been advised to avoid travelling on Sunday across northern England and on routes into Scotland due to significant disruption to some routes. The east coast mainline between Doncaster, York, Darlington, Newcastle and Edinburgh will be particularly affected, National Rail said, along with some routes across the north-west. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/27/rail-passengers-avoid-travel-northern-england-scotland",
+      "source": "The Guardian",
+      "published": "2026-12-27T11:36:38+00:00",
+      "image": "https://i.guim.co.uk/img/media/c6fc989eba21f3d77168bdf4281c4a09eea56b1a/70_0_4201_3361/master/4201.jpg?width=140&quality=85&auto=format&fit=max&s=af8b27ecf8d088d58b4003d63f9314cd"
+    },
+    {
       "title": "Trabzonspor and Salah: Can the team and its city harness his star power?",
       "summary": "Trabzon is basking in the attention after Mohamed Salah's arrival, and the city is trying to ensure lasting gains.",
       "url": "https://www.aljazeera.com/sports/2026/12/27/mohamed-salah-trabzonspor-turkiye-star-power-lasting-gains?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-27T11:35:26+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b251d6575-1797594469_6b5b6b-1797594892.jpg?resize=1200%2C630&quality=80"
-    },
-    {
-      "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
-      "summary": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa. The police officer was seeking a free ride from the security checkpoint to a nearby market to charge several rechargeable torches he and his colleagues use for duty. It was only three days to Christmas and Sunday, who asked that only his first name be used, was worried about providing for his family amid a cost of living crisis in Africa’s third largest economy. “Look at the price of fuel and look at my salary,” he said. “Today is 22 December and we have not been paid salary, even though Christmas is near.” Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
-      "source": "The Guardian",
-      "published": "2026-12-27T11:27:19+00:00",
-      "image": "https://i.guim.co.uk/img/media/b59acf677fc0f7e02a1449c4653401aaf3b9d18f/688_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=52e4c83fd22e4c4d2f7c216a7e1c1855"
     },
     {
       "title": "Beirut flights to resume after street protests stopped air travel",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
