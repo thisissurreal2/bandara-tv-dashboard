@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-27T13:15:35.243479+00:00",
+  "updated_at": "2026-12-27T13:30:38.399901+00:00",
   "national": [
+    {
+      "title": "Daftar Rute MRT-Transjakarta yang Diperpanjang Selama Konser BTS",
+      "summary": "Sejumlah transportasi umum memperpanjang layanan operasional selama penyelenggaraan konser BTS bertajuk World Tour 'Arirang' In Jakarta.",
+      "url": "https://www.cnnindonesia.com/nasional/20261227185257-20-1443413/daftar-rute-mrt-transjakarta-yang-diperpanjang-selama-konser-bts",
+      "source": "CNN Indonesia",
+      "published": "2026-12-27T13:21:58+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/10/07/mrt-jadi-penggerak-mobilitas-warga-25-ribu-orang-padati-blok-m-setiap-hari-1791367427534_169.jpeg?w=360&q=90"
+    },
     {
       "title": "5 Fakta Terkini Kandasnya KMP Tribuana 1 di Bakauheni",
       "summary": "KMP Tribuana 1 kandas di Bakauheni akibat cuaca buruk. Sebanyak 718 orang selamat dievakuasi.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-27T13:02:11+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/27/kmp-tribuana-i-yang-kandas-di-pelabuhan-bakauheni-1798342654632_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Raup Rp858 Juta, Penipu Tiket BTS Pakai Buat DP dan Renovasi Rumah",
-      "summary": "Polisi menangkap wanita berinisial NF atas dugaan penipuan tiket konser BTS, merugikan 79 korban hingga Rp858 juta. Penyidik selidiki kasus lebih lanjut.",
-      "url": "https://www.cnnindonesia.com/nasional/20261227174526-12-1443385/raup-rp858-juta-penipu-tiket-bts-pakai-buat-dp-dan-renovasi-rumah",
-      "source": "CNN Indonesia",
-      "published": "2026-12-27T12:10:18+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/26/hari-pertama-konser-bts-1798274625738_169.jpeg?w=360&q=90"
     },
     {
       "title": "Dua gol Brenes bungkam Persik, Bhayangkara dekati empat besar",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
-      "title": "Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty",
-      "summary": "Protests and Israeli attacks have left Lebanon in a place of uncertainty about what happens next.",
-      "url": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss",
+      "title": "Israeli forces bombard several areas of southern Syria",
+      "summary": "Israeli shelling puts a pumping station that supplies 15,000 people with water out of service.",
+      "url": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-27T13:03:18+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b30e738182c-1798367032.jpg?resize=1920%2C1440"
+      "published": "2026-12-27T13:09:16+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b30f690-1798370960.jpg?resize=1920%2C1440"
     },
     {
-      "title": "Funeral procession taking place for Hezbollah commander killed in Israeli strike",
+      "title": "Cold end to 2026 expected in UK with snow possible in some areas",
+      "summary": "Temperatures continue to fall after one of mildest Christmas Days on record with yet ‘colder air’ from Wednesday The UK is expected to experience a cold end to 2027, with low temperatures expected widely and possible snow in some areas. Temperatures continue to fall after one of the mildest Christmas Days on record, with blustery showers and colder weather likely to set in next week, according to the Met Office. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/27/cold-end-2026-expected-uk-weather-snow-possible",
+      "source": "The Guardian",
+      "published": "2026-12-27T13:09:15+00:00",
+      "image": "https://i.guim.co.uk/img/media/cee2c757b565ab205e1ec0a4d0f3abf6ca3a4b34/533_0_6324_5062/master/6324.jpg?width=140&quality=85&auto=format&fit=max&s=18267cd5d0ec01abfeb241da4fc9d30e"
+    },
+    {
+      "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
       "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-27T12:53:59+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg"
-    },
-    {
-      "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
-      "summary": "PM says release of £223bn in sovereign funds ‘could be gamechanging for Ukraine’s war effort’ Andy Burnham says he will push harder with European leaders to find a way to give Ukraine access to billions of pounds in frozen Russian assets, stating the funds could help end the war by next Christmas. The prime minister’s promise came as Russian strikes resumed on Kyiv shortly after a 48-hour Christmas ceasefire ended, killing at least one person on Boxing Day. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
-      "source": "The Guardian",
-      "published": "2026-12-27T12:44:01+00:00",
-      "image": "https://i.guim.co.uk/img/media/77bba463057f15d31c548acefdba8ed93b11d5fc/951_0_4733_3789/master/4733.jpg?width=140&quality=85&auto=format&fit=max&s=12f1c9112e99ca394706001337ae861c"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
