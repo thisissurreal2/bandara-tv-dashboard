@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T20:00:49.226789+00:00",
+  "updated_at": "2026-12-27T20:10:25.450768+00:00",
   "national": [
     {
       "title": "Pria di Cimahi Ditodong Senpi Diduga Mainan, HP Dirampas Pelaku",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Minnesota man arrested in suspected road-rage shooting that killed 19-year-old",
-      "summary": "Richard Earl Leary faces second-degree murder charge while mother is accused of illicitly helping him avoid police Minnesota police arrested a 32-year-old man on Saturday accused of fatally shooting a 19-year-old man during a road rage confrontation days before Christmas – along with the suspect’s mother, who is accused of illicitly helping him avoid authorities for a time. Richard Earl Leary faces a count of second-degree murder in the killing of Oliver Veiths, which – as authorities say – is another case in the US highlighting a trend in which someone is wounded or killed in a road-rage shooting once about every 18 hours nationwide, according to research from Everytown for Gun Safety. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/27/minnesota-road-rage-arrest-fatal-shooting",
+      "title": "Caribbean countries offer to mediate talks between Cuba and the US",
+      "summary": "Caricom regional bloc says it ‘stands ready to engage’ with both governments amid tensions The Caribbean Community (Caricom) on Sunday offered to mediate talks between Cuba and the US, as speculation grows that the Trump administration could use military force to oust Cuba’s communist government, which has ruled the island since the first days of 1959 . The regional bloc, which brings together 23 developing states and territories in the region, but not the US or Cuba, said it “stands ready to engage” with both governments as an interlocutor to head off a confrontation between the two nations. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
       "source": "The Guardian",
-      "published": "2026-12-27T19:29:13+00:00",
-      "image": "https://i.guim.co.uk/img/media/4e83cdc508fed32d3d9ef356bc08917e081c7983/339_0_2941_2353/master/2941.jpg?width=140&quality=85&auto=format&fit=max&s=35ef2bfbb98e8f56dd1a847b7976401b"
+      "published": "2026-12-27T19:52:14+00:00",
+      "image": "https://i.guim.co.uk/img/media/f6cd11c813188df8c86aac5f98d3276ec400e2b1/0_0_3573_2858/master/3573.jpg?width=140&quality=85&auto=format&fit=max&s=a37baf0ba073fc35abdb18e775c4c7a1"
+    },
+    {
+      "title": "Sudan declares Ethiopia an aggressor state over alleged attacks",
+      "summary": "Sudan’s has declared Ethiopia an aggressor state, accusing it of launching attacks from its territory on December 25.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-27T19:27:35+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798399625.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
@@ -42,15 +50,11 @@
       "source": "BBC",
       "published": "2026-12-27T19:07:14+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7872/live/00063900-0225-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-      "title": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
-      "summary": "Youri Tielemans and Marcus Rashford goals help United climb off the bottom of the Premier League; Chelsea beat Coventry.",
-      "url": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-27T19:04:23+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2311909862-1798394451.jpg?resize=1200%2C675"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
