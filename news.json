@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-27T14:30:40.143043+00:00",
+  "updated_at": "2026-12-27T14:45:33.510993+00:00",
   "national": [
     {
-      "title": "Kepala BGN Ajak Publik Awasi MBG: Menunya Jelek-Bagus, Up di Medsos",
-      "summary": "Kepala BGN Sudaryono mengajak masyarakat awasi Program Makan Bergizi Gratis (MBG). Partisipasi publik penting untuk memastikan kualitas dan kebersihan makanan.",
-      "url": "https://news.detik.com/berita/d-8815990/kepala-bgn-ajak-publik-awasi-mbg-menunya-jelek-bagus-up-di-medsos",
+      "title": "BGN Ubah Aturan Kemitraan, Polri Tak Lagi Gunakan Yayasan untuk Daftar SPPG",
+      "summary": "Badan Gizi Nasional (BGN) mengubah mekanisme kemitraan Program Makan Bergizi Gratis, memungkinkan pendaftaran langsung oleh individu tanpa yayasan.",
+      "url": "https://news.detik.com/berita/d-8816008/bgn-ubah-aturan-kemitraan-polri-tak-lagi-gunakan-yayasan-untuk-daftar-sppg",
       "source": "Detik",
-      "published": "2026-12-27T13:51:51+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/27/kepala-badan-gizi-nasional-bgn-sudaryono-1798379236785.jpeg?w=360&q=90"
+      "published": "2026-12-27T14:35:23+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/27/kepala-badan-gizi-nasional-bgn-sudaryono-1798379236846.jpeg?w=360&q=90"
     },
     {
       "title": "Amran Tunjuk Eks Mendes Eko Putro Jadi Plt Setwapres",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Oregon police confirm there is video of officer shooting woman dead in parking lot",
+      "summary": "Authorities say the police officer who fatally shot Katie Timmerman in a grocery store parking lot was put on leave Oregon authorities have said there is video of the recent deadly police shooting that killed a 26-year-old woman in the parking lot of a grocery store – and that the officer who killed the woman is on leave. Both developments were in a statement from Burns police department chief Robby Tiller on Saturday, addressing the death of Katie Timmerman about two weeks earlier. Tiller published the statement as Timmerman’s family demanded answers from law enforcement officials, whom the woman’s relatives had claimed provided few details in the aftermath of the shooting. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/27/oregon-police-fatally-shot-woman-video",
+      "source": "The Guardian",
+      "published": "2026-12-27T14:30:26+00:00",
+      "image": "https://i.guim.co.uk/img/media/f4c6abe204a85016df59a803d74bfc353e054666/430_0_4250_3400/master/4250.jpg?width=140&quality=85&auto=format&fit=max&s=7eaeafaffdf4267ef1ced9659ed1e84c"
+    },
+    {
       "title": "Tracking the US warship spotted off Cuba",
       "summary": "On December 24 and 25, Al Jazeera tracked the USS Hershel 'Woody' Williams as it approached the Cuban coast.",
       "url": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-27T14:02:39+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-25T231617Z_1975810226_RC2BFPAAQZFJ_RTRMADP_3_USA-DEFENCE-CUBA-1798250826.jpg?resize=1200%2C675"
-    },
-    {
-      "title": "There were dark clouds over Australia’s economy this year. Will the sun finally break through in 2027?",
-      "summary": "Is a recession on the cards – and where next for house prices? Let’s unpack the big economy questions for the year ahead Get our breaking news email , free app or daily news podcast One year of angst about the economy ends, and another begins. It’s been tough in 2026, and the outlook is for an uncertain and potentially equally tough 2027. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook",
-      "source": "The Guardian",
-      "published": "2026-12-27T14:00:56+00:00",
-      "image": "https://i.guim.co.uk/img/media/0b577e128b72e81de03cc7e87858618d058990d7/1604_892_2330_1865/master/2330.jpg?width=140&quality=85&auto=format&fit=max&s=4e371861072bdab47abc6750de21b8aa"
     },
     {
       "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
