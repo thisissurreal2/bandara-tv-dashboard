@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-27T17:45:35.325073+00:00",
+  "updated_at": "2026-12-27T18:00:57.570030+00:00",
   "national": [
     {
-      "title": "Jalan Penghubung Jambi-Sumbar Lumpuh Akibat Longsor dan Pohon Tumbang",
-      "summary": "Jalan Sungai Penuh-Tapan lumpuh akibat longsor dan pohon tumbang. Petugas masih melakukan pembersihan.",
-      "url": "https://news.detik.com/berita/d-8816095/jalan-penghubung-jambi-sumbar-lumpuh-akibat-longsor-dan-pohon-tumbang",
+      "title": "Gunung Karangetang di Sulut Erupsi, Tinggi Kolom Abu 800 Meter",
+      "summary": "Gunung Karangetang di Sulawesi Utara erupsi, melontarkan lava pijar setinggi 300-400 meter dan kolom abu 800 meter. Waspada, zona bahaya diperluas.",
+      "url": "https://news.detik.com/berita/d-8816099/gunung-karangetang-di-sulut-erupsi-tinggi-kolom-abu-800-meter",
       "source": "Detik",
-      "published": "2026-12-27T17:09:57+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/27/petugas-saat-melakukan-pembersihan-material-longsor-jalan-sungai-penuh-tapan-batas-jambi-sumbar-1798372592236_169.jpeg?w=360&q=90"
+      "published": "2026-12-27T17:52:21+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/gunung-karangetang-di-pulau-siau-kabupaten-kepulauan-sitaro-sulut-kembali-erupsi-minggu-antaraho-pos-pga-karangetang-1798393925456_169.jpeg?w=360&q=90"
     },
     {
       "title": "Kantor DPRP Papua Terbakar, Ruang Server CCTV Hangus",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-27T17:51:10+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg"
+    },
+    {
       "title": "Gunshots at one of the biggest US malls prompts large police response",
       "summary": "No injuries were reported after shots were fired at the American Dream Mall in New Jersey on Saturday Visitors to one of the US ’s largest and most unusual malls got a scare when shots fired over the weekend prompted a large police response that by Sunday morning had not resulted in arrests. The sound of gunshots late on Saturday sent customers scurrying and seeking cover at the American Dream Mall in East Rutherford, New Jersey , which boasts on its website of having “North America’s largest indoor water park” and is one of several malls nationwide to have become tourist attractions. Continue reading...",
       "url": "https://www.theguardian.com/us-news/2026/dec/27/gunshots-american-dream-mall-police",
@@ -42,19 +50,7 @@
       "source": "Al Jazeera",
       "published": "2026-12-27T17:00:00+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798387818.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
-      "summary": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut.",
-      "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-27T16:40:24+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c55/live/d180b020-0214-11f2-83aa-1be806eb3ef7.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
