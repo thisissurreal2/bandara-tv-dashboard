@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-27T20:45:33.817355+00:00",
+  "updated_at": "2026-12-27T21:00:44.426486+00:00",
   "national": [
     {
-      "title": "Pria di Cimahi Ditodong Senpi Diduga Mainan, HP Dirampas Pelaku",
-      "summary": "Video aksi pencurian dengan kekerasan di Cimahi viral. Korban ditodong senjata api mainan dan kehilangan ponsel.",
-      "url": "https://news.detik.com/berita/d-8816104/pria-di-cimahi-ditodong-senpi-diduga-mainan-hp-dirampas-pelaku",
+      "title": "Kecelakaan Helikopter di Nepal, 4 Orang Tewas",
+      "summary": "Empat orang tewas dalam kecelakaan helikopter di Nepal. Penyebab kecelakaan masih diselidiki.",
+      "url": "https://news.detik.com/internasional/d-8816108/kecelakaan-helikopter-di-nepal-4-orang-tewas",
       "source": "Detik",
-      "published": "2026-12-27T19:33:01+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2015/06/18/8528aa02-3faf-4de5-917e-fd9445ba8a2d_169.jpg?w=360&q=90"
+      "published": "2026-12-27T20:28:42+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2017/07/02/57efc5c4-818a-4e25-9935-6dc21a17f9d0_169.jpg?w=360&q=90"
     },
     {
       "title": "72 Napi Risiko Tinggi Asal Kaltim Dipindah ke Nusakambangan",
@@ -28,33 +28,29 @@
   ],
   "international": [
     {
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-27T20:57:47+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+      "summary": "Fighting has continued to intensify in the besieged city, as officials call for stricter protection.",
+      "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-27T20:37:26+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b316758c0ef-1798399832.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "Trump Jr says campaigning for the Republican party has become ‘harder’",
       "summary": "Donald Trump Jr on a podcast says he is ‘not a fan’ of the Iran war and speaks on Republican losses in the midterms Donald Trump’ s son and namesake has acknowledged that campaigning for his father’s Republican party has become “harder” – admitting that he fears sacrificing his own credibility while suggesting the power of the president’s political endorsement no longer carries the weight it once did. Speaking with perhaps unexpected candor about his father on the Charlie Kirk Show podcast, named after the Trump ally who was assassinated in September 2025, Donald Trump Jr offered a candid assessment of the Republicans’ electoral rout in November’s midterms. Continue reading...",
       "url": "https://www.theguardian.com/us-news/2026/dec/27/donald-trump-jr-republican-party",
       "source": "The Guardian",
       "published": "2026-12-27T20:34:30+00:00",
       "image": "https://i.guim.co.uk/img/media/0da67b932702c459cce0bdf0f74eb3ca305df3d2/492_0_4916_3933/master/4916.jpg?width=140&quality=85&auto=format&fit=max&s=5be64bf61bba7b8da42b2296ad454400"
-    },
-    {
-      "title": "Polls close in Serbia's election for new president weeks after Vučić ousted",
-      "summary": "The campaign has been overshadowed by a factory explosion earlier this month, in which 20 people were killed and 1,800 were injured.",
-      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-27T20:01:39+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b88/live/24789bd0-0206-11f2-a9ee-63164e9a10c6.jpg"
-    },
-    {
-      "title": "Can Iraq’s PM bring armed factions under government control?",
-      "summary": "He has pledged to end their activities within six months.",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-27T19:53:49+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798397570.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
