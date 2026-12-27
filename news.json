@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-27T01:58:44.548381+00:00",
+  "updated_at": "2026-12-27T02:00:50.087178+00:00",
   "national": [
+    {
+      "title": "Semeru erupsi empat kali dengan tinggi letusan hingga 1 km",
+      "summary": "Gunung Semeru yang memiliki ketinggian 3.676 meter di atas permukaan laut (mdpl) tercatat mengalami erupsi sebanyak ...",
+      "url": "https://www.antaranews.com/berita/5938499/semeru-erupsi-empat-kali-dengan-tinggi-letusan-hingga-1-km",
+      "source": "ANTARA",
+      "published": "2026-12-27T01:54:57+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/27/1001424303.jpg"
+    },
+    {
+      "title": "Pengacara Sebut Enji Tak di Bawah Pengaruh Narkoba Saat Steven Tewas",
+      "summary": "Tidak disebutkan bahwa pada hari kejadian Enji sedang menggunakan atau berada di bawah pengaruh narkotika, kata Ikhsan Tualeka.",
+      "url": "https://news.detik.com/berita/d-8815196/pengacara-sebut-enji-tak-di-bawah-pengaruh-narkoba-saat-steven-tewas",
+      "source": "Detik",
+      "published": "2026-12-27T01:35:41+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/22/enji-baskoro-1797943241258_169.jpeg?w=360&q=90"
+    },
     {
       "title": "KMP Tribuana 1 yang Kandas Dievakuasi, Ratusan Penumpang Dialihkan",
       "summary": "KMP Tribuana 1 berhasil lepas dari area kandas di perairan Bakauheni, Lampung Selatan. Seluruh penumpang kini dialihkan ke kapal lain.",
@@ -8,22 +24,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-27T01:26:17+00:00",
       "image": "https://akcdn.detik.net.id/visual/2025/04/04/arus-balik-pemudik-di-pelabuhan-merak-1743752390367_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Konser 43 tahun Slank",
-      "summary": "Grup band Slank beraksi saat konser yang bertajuk Hey 43 Slank Utopia Pulau Biru di Ecopark Ancol, Jakarta, Sabtu ...",
-      "url": "https://www.antaranews.com/foto/5938469/konser-43-tahun-slank",
-      "source": "ANTARA",
-      "published": "2026-12-27T00:49:39+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/27/Konser-43-Tahun-Slank-261226-Adm-3.jpg"
-    },
-    {
-      "title": "Komisi III DPR Apresiasi Polda Metro Terbuka soal Enji Positif Amphetamine",
-      "summary": "Wakil Ketua Komisi III DPR RI, Ahmad Sahroni, apresiasi Polda Metro Jaya atas keterbukaan hasil tes urine Enji Baskoro yang positif amphetamine.",
-      "url": "https://news.detik.com/berita/d-8815156/komisi-iii-dpr-apresiasi-polda-metro-terbuka-soal-enji-positif-amphetamine",
-      "source": "Detik",
-      "published": "2026-12-27T00:44:39+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/07/17/wakil-ketua-komisi-iii-dpr-ahmad-sahroni-dokistimewa-1784267575159_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
@@ -52,9 +52,5 @@
       "image": "https://i.guim.co.uk/img/media/dfe97c971e8e8b12f21ca5193771f1f2f98c1f0f/379_0_2997_2398/master/2997.jpg?width=140&quality=85&auto=format&fit=max&s=d7d5e9e9d3106ca3e023bbbdbc0f729a"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
