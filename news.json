@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T12:15:33.645480+00:00",
+  "updated_at": "2026-12-27T12:30:39.031318+00:00",
   "national": [
     {
       "title": "Raup Rp858 Juta, Penipu Tiket BTS Pakai Buat DP dan Renovasi Rumah",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-      "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
-      "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+      "title": "Hezbollah's top military commander killed in Israeli air strike",
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-27T12:01:12+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a14/live/40acc630-01e5-11f2-b488-ff1f5519e1dd.jpg"
+      "published": "2026-12-27T12:29:32+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a24/live/58f0f0b0-01cf-11f2-857b-116d6e26972c.jpg"
+    },
+    {
+      "title": "Why have US lawmakers warned Trump over attacking Cuba?",
+      "summary": "Trump's threat draws backlash as lawmakers warn of potential unconstitutional actions without Congress approval.",
+      "url": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-27T12:13:07+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2db2141d50c-1798156820.jpg?resize=1920%2C1440"
     },
     {
       "title": "Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart",
@@ -42,14 +50,6 @@
       "source": "The Guardian",
       "published": "2026-12-27T12:00:52+00:00",
       "image": "https://i.guim.co.uk/img/media/25ead1d38529a6b39cf27833dfd38c5148502507/495_0_4893_3915/master/4893.jpg?width=140&quality=85&auto=format&fit=max&s=009747ff765f969973b425383649f016"
-    },
-    {
-      "title": "Trabzonspor and Salah: Can the team and its city harness his star power?",
-      "summary": "Trabzon is basking in the attention after Mohamed Salah's arrival, and the city is trying to ensure lasting gains.",
-      "url": "https://www.aljazeera.com/sports/2026/12/27/mohamed-salah-trabzonspor-turkiye-star-power-lasting-gains?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-27T11:35:26+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b251d6575-1797594469_6b5b6b-1797594892.jpg?resize=1200%2C630&quality=80"
     }
   ],
   "feed_warnings": [
