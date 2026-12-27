@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-12-27T02:30:37.824218+00:00",
+  "updated_at": "2026-12-27T02:45:37.939466+00:00",
   "national": [
     {
-      "title": "Polda Kaltara Komitmen Sukseskan Poliran, Kolaborasi dengan Pemda-Pengusaha",
-      "summary": "Kapolri Jenderal Suyudi Ario Seto kunjungi Tarakan, luncurkan program Poliran untuk bantu pengangguran.",
-      "url": "https://news.detik.com/berita/d-8814418/polda-kaltara-komitmen-sukseskan-poliran-kolaborasi-dengan-pemda-pengusaha",
+      "title": "KMP Tribuana 1 Kandas di Bakauheni, 718 Orang Berhasil Dievakuasi",
+      "summary": "KMP Tribuana 1 yang mengalami kandas di perairan Pulau Kelapa, Bakauheni berhasil dievakuasi Minggu (27/12).",
+      "url": "https://www.cnnindonesia.com/nasional/20261227094108-20-1443262/kmp-tribuana-1-kandas-di-bakauheni-718-orang-berhasil-dievakuasi",
+      "source": "CNN Indonesia",
+      "published": "2026-12-27T02:43:44+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/27/kmp-tribuana-1-1798338717102_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Polisi Sita Cartridge Vape Isi Etomidate dan Bong Usai Geledah Rumah Enji",
+      "summary": "Polisi menggeledah rumah Enji di Depok terkait narkoba, menyita pod etomidate dan alat hisap.",
+      "url": "https://news.detik.com/berita/d-8815236/polisi-sita-cartridge-vape-isi-etomidate-dan-bong-usai-geledah-rumah-enji",
       "source": "Detik",
-      "published": "2026-12-27T02:01:34+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/kapolri-jenderal-suyudi-saat-kunker-di-kaltara-1797401498273_169.jpeg?w=360&q=90"
+      "published": "2026-12-27T02:41:26+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/rumah-enji-1797806413974_169.jpeg?w=360&q=90"
     },
     {
       "title": "Semeru erupsi empat kali dengan tinggi letusan hingga 1 km",
@@ -16,17 +24,17 @@
       "source": "ANTARA",
       "published": "2026-12-27T01:54:57+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/27/1001424303.jpg"
-    },
-    {
-      "title": "KMP Tribuana 1 yang Kandas Dievakuasi, Ratusan Penumpang Dialihkan",
-      "summary": "KMP Tribuana 1 berhasil lepas dari area kandas di perairan Bakauheni, Lampung Selatan. Seluruh penumpang kini dialihkan ke kapal lain.",
-      "url": "https://www.cnnindonesia.com/nasional/20261227082346-20-1443257/kmp-tribuana-1-yang-kandas-dievakuasi-ratusan-penumpang-dialihkan",
-      "source": "CNN Indonesia",
-      "published": "2026-12-27T01:26:17+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2025/04/04/arus-balik-pemudik-di-pelabuhan-merak-1743752390367_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
+    {
+      "title": "Could Sudan’s eastern front trigger a wider regional conflict?",
+      "summary": "Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation.",
+      "url": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-27T02:30:37+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2f6eeedcff-1798270702.jpg?resize=1920%2C1440"
+    },
     {
       "title": "Electrolux reveals 18,000 online shoppers’ credit card details may have been exposed in cyber breach",
       "summary": "Appliance giant says ‘malicious script’ discovered on Christmas Day had been embedded on its websites since 1 September Get our breaking news email , free app or daily news podcast Credit card details of approximately 18,000 customers of appliance giant Electrolux may have been compromised by malicious code the company says was infecting its retail websites for months. Five Australian retail websites of appliance giant Electrolux were back online and “operating normally” on Sunday after the company discovered a “potential breach” and shut down its e-commerce operations on Christmas Day. Continue reading...",
@@ -34,14 +42,6 @@
       "source": "The Guardian",
       "published": "2026-12-27T01:57:17+00:00",
       "image": "https://i.guim.co.uk/img/media/332e39bb545e4db46aa7b03110b5b106d3468faa/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=5a0e16d402e5f3e869fcd5980e01e4d7"
-    },
-    {
-      "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
-      "summary": "Lebanon’s national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport.",
-      "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-27T01:53:44+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-26T163607Z_694327993_RC2RFPAK8U7U_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-1798329030.jpg?resize=1920%2C1440"
     },
     {
       "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d244/live/4299d980-017f-11f2-83aa-1be806eb3ef7.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
