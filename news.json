@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-27T08:15:33.263596+00:00",
+  "updated_at": "2026-12-27T08:30:45.402604+00:00",
   "national": [
+    {
+      "title": "Arus Balik Natal, 48 Ribu Penumpang KA Tiba di Jakarta",
+      "summary": "PT KAI Daop 1 Jakarta mencatat 48.088 penumpang KAJJ tiba pada 27 Desember 2026, meningkat 9,9% dari hari sebelumnya, menandai arus balik libur Natal.",
+      "url": "https://www.cnnindonesia.com/nasional/20261227144807-20-1443337/arus-balik-natal-48-ribu-penumpang-ka-tiba-di-jakarta",
+      "source": "CNN Indonesia",
+      "published": "2026-12-27T08:20:08+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/19/penumpang-padati-stasiun-pasar-senen-untuk-mudik-dan-liburan-nataru-1797655527572_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Wanita Penipu Tiket Konser BTS Raup Rp 858 Juta, Duitnya untuk DP Rumah",
       "summary": "Wanita berinisial NF ditangkap atas penipuan tiket konser BTS. Korban mengalami kerugian Rp 858 juta.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-27T08:06:55+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/10/05/kabid-humas-polda-metro-jaya-kombes-budi-hermanto-1791215651176_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Sejarah LDII yang Dinyatakan Sesat oleh MUI",
-      "summary": "Majelis Ulama Indonesia (MUI) menyatakan ajaran LDII menyesatkan. MUI juga memberlakukan Fatwa 1978 terkait Islam Jamaah.",
-      "url": "https://www.cnnindonesia.com/nasional/20261227142036-20-1443334/sejarah-ldii-yang-dinyatakan-sesat-oleh-mui",
-      "source": "CNN Indonesia",
-      "published": "2026-12-27T07:50:12+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2023/03/21/lembaga-dakwah-islam-indonesia-ldii_169.jpeg?w=360&q=90"
     },
     {
       "title": "Korlantas Polri: Kecelakaan menurun 12,77 persen selama Nataru",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2fb051e6cd-1798287441.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: TimeoutError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
