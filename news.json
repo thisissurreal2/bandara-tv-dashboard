@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-27T04:45:33.678064+00:00",
+  "updated_at": "2026-12-27T05:00:53.153061+00:00",
   "national": [
+    {
+      "title": "KMP Tribuana 1 Tabrak Terumbu Karang, Ratusan Penumpang Dievakuasi",
+      "summary": "KMP Tribuana 1 yang mengalami kandas di perairan Pulau Kelapa, Bakauheni berhasil dievakuasi pada Minggu (27/12).",
+      "url": "https://www.cnnindonesia.com/nasional/20261227113040-24-1443303/kmp-tribuana-1-tabrak-terumbu-karang-ratusan-penumpang-dievakuasi",
+      "source": "CNN Indonesia",
+      "published": "2026-12-27T04:55:57+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/27/thumbnail-video-1798346029570_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Pemprov DKI Pastikan Tarif Integrasi Transum demi Ongkos Warga Tak Membengkak",
       "summary": "Pemprov DKI akan menerapkan tarif baru Transjakarta mulai 2 Januari 2027. Skema tarif integrasi ini ditujukan untuk menekan ongkos perjalanan.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-27T04:31:02+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/22/libur-nataru-makin-hemat-naik-transjakarta-mrt-dan-lrt-cuma-rp1-1797934281111_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Isi Surat Bos Showroom untuk Keluarga Sebelum Tewas di Rumah Enji",
-      "summary": "Polda Metro Jaya mengungkap isi surat bos showroom mobil Steven Stevanus untuk keluarga, sebelum tewas di rumah Enji Baskoro.",
-      "url": "https://www.cnnindonesia.com/nasional/20261227105858-12-1443299/isi-surat-bos-showroom-untuk-keluarga-sebelum-tewas-di-rumah-enji",
-      "source": "CNN Indonesia",
-      "published": "2026-12-27T04:25:26+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/21/kasus-tewasnya-bos-showroom-di-rumah-enji-1797828882390_169.jpeg?w=360&q=90"
     },
     {
       "title": "BTS ARIRANG tayang di bioskop Indonesia, tiket mulai Rp450 Ribu",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798344651.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
