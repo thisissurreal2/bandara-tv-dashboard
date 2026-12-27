@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T21:30:37.357516+00:00",
+  "updated_at": "2026-12-27T21:45:34.424466+00:00",
   "national": [
     {
       "title": "Korlantas Polri: Angka Kecelakaan selama Nataru Turun 12,77 Persen",
@@ -37,7 +37,7 @@
     },
     {
       "title": "Serbia’s Saičić set to win presidential election, exit polls suggest",
-      "summary": "Student-backed professor takes 83.7% of vote, according to preliminary data, in race boycotted by main ⁠opposition Serbia’s Radomir Saičić is set to win a presidential race boycotted by the main ⁠opposition party and overshadowed by ⁠a deadly ​early December munitions plant explosion, the pollster Crta said on Sunday. Saičić, a 65-year-old chemistry professor backed by the student-led Student List movement that won ⁠an overwhelming majority in the 25 October parliamentary election, has won 83.7% of the vote, Crta said, according to preliminary data. Continue reading...",
+      "summary": "Student-backed professor takes 83.7% of vote, according to preliminary data, in race boycotted by main ⁠opposition Serbia’s Radomir Saičić is expected to win a presidential race boycotted by the main ⁠opposition party and overshadowed by ⁠ a deadly ​early December munitions plant explosion , the pollster CRTA said on Sunday. Saičić, a 65-year-old chemistry professor backed by the student-led Student List movement that won ⁠an overwhelming majority in the 25 October parliamentary election , has won 83.7% of the vote according to preliminary data, CRTA said. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
       "source": "The Guardian",
       "published": "2026-12-27T21:02:56+00:00",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-27T200423Z_491332687_RC2KGPALFIIN_RTRMADP_3_SERBIA-ELECTION-PRESIDENT-1798402261.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
