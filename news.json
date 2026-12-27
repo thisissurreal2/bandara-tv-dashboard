@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-12-27T01:00:48.548581+00:00",
+  "updated_at": "2026-12-27T01:15:32.820870+00:00",
   "national": [
     {
-      "title": "Basarnas: KMP Tribuana 1 Kandas Akibat Cuaca Buruk",
-      "summary": "Basarnas mengungkap KMP Tribuana 1 yang kandas di P. Kelapa, Bakauheni, Lampung dikarenakan cuaca buruk.",
-      "url": "https://www.cnnindonesia.com/nasional/20261227073654-20-1443242/basarnas-kmp-tribuana-1-kandas-akibat-cuaca-buruk",
+      "title": "KSOP Bakauheni Evakuasi KMP Tribuana 1",
+      "summary": "KSOP Kelas IV Bakauheni telah mengevakuasi KMP Tribuana 1 yang kandas di P. Kelapa, Bakauheni, Lampung pada Minggu (27/12).",
+      "url": "https://www.cnnindonesia.com/nasional/20261227075812-20-1443252/ksop-bakauheni-evakuasi-kmp-tribuana-1",
       "source": "CNN Indonesia",
-      "published": "2026-12-27T00:41:05+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2024/03/30/penyeberangan-merak-ke-bakauheni_169.jpeg?w=360&q=90"
+      "published": "2026-12-27T01:00:48+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/17/kapasitas-angkutan-laut-untuk-libur-akhir-tahun-1797507745641_169.jpeg?w=360&q=90"
     },
     {
-      "title": "KMP Tribuana 1 Kandas di Perairan Lampung",
-      "summary": "Kapal KMP Tribuana 1 kandas di Pulau Kelapa saat menuju Merak. Evakuasi sedang direncanakan.",
-      "url": "https://news.detik.com/berita/d-8815153/kmp-tribuana-1-kandas-di-perairan-lampung",
+      "title": "Komisi III DPR Apresiasi Polda Metro Terbuka soal Enji Positif Amphetamine",
+      "summary": "Wakil Ketua Komisi III DPR RI, Ahmad Sahroni, apresiasi Polda Metro Jaya atas keterbukaan hasil tes urine Enji Baskoro yang positif amphetamine.",
+      "url": "https://news.detik.com/berita/d-8815156/komisi-iii-dpr-apresiasi-polda-metro-terbuka-soal-enji-positif-amphetamine",
       "source": "Detik",
-      "published": "2026-12-27T00:32:20+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2022/06/26/kapal-motor-penumpang-kmp-nusa-dua-kandas-di-perairan-gilimanuk-jembrana-bali-minggu-2662022-pagi-kapal-mengalami-mati-mesin-p_169.jpeg?w=360&q=90"
+      "published": "2026-12-27T00:44:39+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/07/17/wakil-ketua-komisi-iii-dpr-ahmad-sahroni-dokistimewa-1784267575159_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Atlet muda Indonesia bersinar di 2026",
-      "summary": "Sejumlah atlet muda Indonesia sukses bersinar dan mengharumkan nama tanah air di ajang dunia sepanjang 2026. Hal ini ...",
-      "url": "https://www.antaranews.com/infografik/5938436/atlet-muda-indonesia-bersinar-di-2026",
+      "title": "KMP Tribuana 1 kandas di perairan Bakauheni, 666 orang di kapal",
+      "summary": "Kapal motor penyeberangan (KMP) Tribuana 1 mengalami kandas di perairan Pulau Kelapa, tepatnya di depan Dermaga 3 ...",
+      "url": "https://www.antaranews.com/berita/5938457/kmp-tribuana-1-kandas-di-perairan-bakauheni-666-orang-di-kapal",
       "source": "ANTARA",
-      "published": "2026-12-26T23:30:00+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/27/20261227-Atlet-muda-Indonesia-bersinar-di-2026.jpg"
+      "published": "2026-12-27T00:39:09+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/27/aa8d3d4d-082c-42d3-b6da-32b91f1c307b.jpeg"
     }
   ],
   "international": [
     {
-      "title": "Scores reported injured as Pro-Netanyahu protesters clash with Israeli police",
+      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
       "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
       "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
@@ -52,9 +52,5 @@
       "image": "https://i.guim.co.uk/img/media/dfe97c971e8e8b12f21ca5193771f1f2f98c1f0f/379_0_2997_2398/master/2997.jpg?width=140&quality=85&auto=format&fit=max&s=d7d5e9e9d3106ca3e023bbbdbc0f729a"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
