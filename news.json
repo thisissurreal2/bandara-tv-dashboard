@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-27T17:00:45.369601+00:00",
+  "updated_at": "2026-12-27T17:15:33.480599+00:00",
   "national": [
     {
-      "title": "Kasus Penipuan Tiket BTS dalam Angka: Total Laporan, Kerugian Miliaran",
-      "summary": "Kasus penipuan tiket konser BTS di Jakarta mengemuka hingga kerugian korban lebih dari Rp 1,8 miliar. Polisi mendalami modus dan aliran dana pelaku.",
-      "url": "https://news.detik.com/berita/d-8816079/kasus-penipuan-tiket-bts-dalam-angka-total-laporan-kerugian-miliaran",
+      "title": "Jalan Penghubung Jambi-Sumbar Lumpuh Akibat Longsor dan Pohon Tumbang",
+      "summary": "Jalan Sungai Penuh-Tapan lumpuh akibat longsor dan pohon tumbang. Petugas masih melakukan pembersihan.",
+      "url": "https://news.detik.com/berita/d-8816095/jalan-penghubung-jambi-sumbar-lumpuh-akibat-longsor-dan-pohon-tumbang",
       "source": "Detik",
-      "published": "2026-12-27T16:02:32+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/10/02/sebanyak-2820-personel-dilibatkan-pengamanan-pertandingan-fifa-asean-cup-2026-antara-vietnam-melawan-pakistan-di-stadion-gbk-d-1790936115266_169.jpeg?w=360&q=90"
+      "published": "2026-12-27T17:09:57+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/27/petugas-saat-melakukan-pembersihan-material-longsor-jalan-sungai-penuh-tapan-batas-jambi-sumbar-1798372592236_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Gunung Karangetang Sulut Erupsi, Lontarkan Lava Pijar Ratusan Meter",
-      "summary": "Gunung Karangetang di Sulawesi Utara erupsi lontarkan lava pijar setinggi 400m. Masyarakat diminta waspada dan hindari zona bahaya.",
-      "url": "https://www.cnnindonesia.com/nasional/20261227222134-20-1443446/gunung-karangetang-sulut-erupsi-lontarkan-lava-pijar-ratusan-meter",
+      "title": "Kantor DPRP Papua Terbakar, Ruang Server CCTV Hangus",
+      "summary": "Polda Papua selidiki kebakaran di Kantor DPRP yang menghanguskan ruang server CCTV. Tidak ada korban jiwa, namun kerusakan signifikan terjadi.",
+      "url": "https://www.cnnindonesia.com/nasional/20261227225508-20-1443450/kantor-dprp-papua-terbakar-ruang-server-cctv-hangus",
       "source": "CNN Indonesia",
-      "published": "2026-12-27T16:00:36+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2015/05/13/de135324-f43e-4784-9cb6-60d1b11dcaaf_169.jpg?w=360&q=90"
+      "published": "2026-12-27T17:01:08+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2024/03/30/ilustrasi-ledakan-3_169.jpeg?w=360&q=90"
     },
     {
       "title": "IRGC: Dua kapal tanker minyak tabrak ranjau di Selat Hormuz",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "At least 21 killed in stadium crush before French rapper’s Cameroon show",
-      "summary": "Thousands tried to pass through small entrances at venue for Tiakola concert At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola. Witnesses told Reuters the crush happened after thousands of people tried to pass through small entrances at the concert venue, a military stadium in the capital, Yaoundé, on Saturday night. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+      "title": "Michigan governor says she would like meet the men who plotted to kidnap her",
+      "summary": "‘I want to understand what’s going on,’ Gretchen Whitmer said in an interview when talking about 2020 kidnap plot Gretchen Whitmer, Michigan’s outgoing governor, said she would like meet the men who plotted to kidnap her in 2020 – but the Democrat has been advised not to do so until the appeals process of the rightwing militia members convicted at trial is completed. “Eventually I would,” Whitmer told CNN in an interview on Sunday. “I’m interested in understanding the state of the country where a dozen people came together and plotted a kidnapping and murder. I want to understand what’s going on.” Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/27/gretchen-whitmer-michigan-governor-kidnap-plot",
       "source": "The Guardian",
-      "published": "2026-12-27T16:48:23+00:00",
-      "image": "https://i.guim.co.uk/img/media/a1a0ef587e5d6c37e99eb525b123a41093768d8f/158_0_1737_1390/master/1737.jpg?width=140&quality=85&auto=format&fit=max&s=49b2c939720415c1cbf4187efc2e7d96"
+      "published": "2026-12-27T16:55:38+00:00",
+      "image": "https://i.guim.co.uk/img/media/f58ef0e0619a1269c21d9833633ff2df42907861/1431_222_4156_3324/master/4156.jpg?width=140&quality=85&auto=format&fit=max&s=596a9669467bc59bd41b4c63b8a5d894"
     },
     {
       "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798389325.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
