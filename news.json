@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-27T23:15:51.893233+00:00",
+  "updated_at": "2026-12-27T23:30:42.749036+00:00",
   "national": [
+    {
+      "title": "Kajian MUI soal LDII Sesat: Anggap Umat di Luar Kelompok Kafir dan Najis",
+      "summary": "MUI menetapkan LDII sebagai kelanjutan ajaran Islam Jamaah yang sesat. Keputusan ini diambil setelah 20 tahun penanganan dan kajian mendalam.",
+      "url": "https://www.cnnindonesia.com/nasional/20261227223624-20-1443449/kajian-mui-soal-ldii-sesat-anggap-umat-di-luar-kelompok-kafir-najis",
+      "source": "CNN Indonesia",
+      "published": "2026-12-27T23:16:28+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2023/03/21/lembaga-dakwah-islam-indonesia-ldii_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Bikin Geleng Kepala, Dugaan Tipu-tipu Jastip Tiket BTS Buat DP Rumah",
       "summary": "NF diduga melakukan penipuan hingga ratusan juta rupiah. Sebagian korban 'ARMY' juga telah mendata kerugian korban mulai dari Rp 10-50 juta",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-27T23:01:09+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/27/penggemar-bts-dari-berbagai-kota-datang-ke-jakarta-1798370456520_43.jpeg?w=360&q=90"
-    },
-    {
-      "title": "ARMY Kena Tipu Tiket BTS Usai Bayar Rp177,6 Juta Lewat COD",
-      "summary": "Polisi ungkap penipuan tiket konser BTS oleh pelaku VN, merugikan fans hingga Rp177,6 juta.",
-      "url": "https://www.cnnindonesia.com/nasional/20261227183246-12-1443397/army-kena-tipu-tiket-bts-usai-bayar-rp1776-juta-lewat-cod",
-      "source": "CNN Indonesia",
-      "published": "2026-12-27T23:00:10+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/26/jasa-make-up-penggemar-bts-1798275191465_169.jpeg?w=360&q=90"
     },
     {
       "title": "Arsenal gagal menjauh di puncak usai ditahan imbang Crystal Palace 1-1",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Arsenal draw at relegation-threated Crystal Palace as Disasi levels late",
-      "summary": "Kai Havertz opener cancelled out by Axel Disasi's dramatic equaliser as Premier League leaders and holders frustrated.",
-      "url": "https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-27T23:03:37+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-27T205713Z_1460246817_UP1EMCR1M7CBP_RTRMADP_3_SOCCER-ENGLAND-CRY-ARS-1798408523.jpg?resize=1920%2C1440"
-    },
-    {
       "title": "US family killed in crash while driving wrongfully accused son home from jail",
       "summary": "Two parents and two brothers in Lopez family died in New York on Wednesday after a box truck struck their car A community in Brooklyn, New York , is mourning the loss of four family members who were killed in car crash after picking up a son who had been wrongfully accused of rape and arrested, before being cleared and released from an upstate New York detention center. Jordy Lopez, 26, had been arrested by US marshals at his Brooklyn home last week on allegations he had raped an underage girl in Lewis county, New York, which is about 300 miles (480km) north of his home. Continue reading...",
       "url": "https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail",
       "source": "The Guardian",
       "published": "2026-12-27T22:50:23+00:00",
       "image": "https://i.guim.co.uk/img/media/a1225d03b7216b578338afc7e58024247d885c2f/244_0_1830_1465/master/1830.jpg?width=140&quality=85&auto=format&fit=max&s=d5233ee37b206e6ebd64f91647dae54f"
+    },
+    {
+      "title": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
+      "summary": "Dr Hussam Abu Safia enters his third year in Israeli detention without charge or trial.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-27T22:41:07+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798411200.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
