@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T14:15:30.868699+00:00",
+  "updated_at": "2026-12-27T14:30:40.143043+00:00",
   "national": [
     {
       "title": "Kepala BGN Ajak Publik Awasi MBG: Menunya Jelek-Bagus, Up di Medsos",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Tracking the US warship spotted off Cuba",
+      "summary": "On December 24 and 25, Al Jazeera tracked the USS Hershel 'Woody' Williams as it approached the Cuban coast.",
+      "url": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-27T14:02:39+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-25T231617Z_1975810226_RC2BFPAAQZFJ_RTRMADP_3_USA-DEFENCE-CUBA-1798250826.jpg?resize=1200%2C675"
+    },
+    {
       "title": "There were dark clouds over Australia’s economy this year. Will the sun finally break through in 2027?",
       "summary": "Is a recession on the cards – and where next for house prices? Let’s unpack the big economy questions for the year ahead Get our breaking news email , free app or daily news podcast One year of angst about the economy ends, and another begins. It’s been tough in 2026, and the outlook is for an uncertain and potentially equally tough 2027. Continue reading...",
       "url": "https://www.theguardian.com/business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook",
@@ -42,14 +50,6 @@
       "source": "BBC",
       "published": "2026-12-27T13:34:38+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-      "title": "Israeli forces bombard several areas of southern Syria",
-      "summary": "Israeli shelling puts a pumping station that supplies 15,000 people with water out of service.",
-      "url": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-27T13:09:16+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b30f690-1798370960.jpg?resize=1920%2C1440"
     }
   ],
   "feed_warnings": [
