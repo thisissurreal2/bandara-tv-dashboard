@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T01:30:41.552976+00:00",
+  "updated_at": "2026-12-27T01:45:37.398890+00:00",
   "national": [
     {
       "title": "KMP Tribuana 1 yang Kandas Dievakuasi, Ratusan Penumpang Dialihkan",
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/dfe97c971e8e8b12f21ca5193771f1f2f98c1f0f/379_0_2997_2398/master/2997.jpg?width=140&quality=85&auto=format&fit=max&s=d7d5e9e9d3106ca3e023bbbdbc0f729a"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
