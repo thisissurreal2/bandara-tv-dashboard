@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T00:00:50.503059+00:00",
+  "updated_at": "2026-12-27T00:15:31.904397+00:00",
   "national": [
     {
       "title": "Serangan Drone Houthi Hantam Sekolah di Yaman, 7 Orang Tewas",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Pro-Netanyahu protesters clash with Israeli police leaving 31 officers injured",
-      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+      "summary": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
+      "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-26T23:50:12+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d244/live/4299d980-017f-11f2-83aa-1be806eb3ef7.jpg"
+      "published": "2026-12-27T00:03:03+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81df/live/40accde0-fe0e-11f1-946f-6352b676968a.jpg"
+    },
+    {
+      "title": "Dominican Republic seizes Cuba-bound fuel shipment",
+      "summary": "Dominican authorities confiscate diesel from Comoros-flagged vessel with help from two US government agencies.",
+      "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-27T00:00:02+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-26T015010Z_1340071638_RC2REPALJQTL_RTRMADP_3_CHRISTMAS-SEASON-CUBA-1798324854.jpg?resize=1920%2C1440"
     },
     {
       "title": "Millions of Americans celebrate beginning of 60th anniversary of Kwanzaa",
@@ -42,15 +50,11 @@
       "source": "The Guardian",
       "published": "2026-12-26T23:44:34+00:00",
       "image": "https://i.guim.co.uk/img/media/dfe97c971e8e8b12f21ca5193771f1f2f98c1f0f/379_0_2997_2398/master/2997.jpg?width=140&quality=85&auto=format&fit=max&s=d7d5e9e9d3106ca3e023bbbdbc0f729a"
-    },
-    {
-      "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
-      "summary": "According to police, five officers hurt and three 'rioters' arrested after protesters clashed with security forces.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-26T23:26:07+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b303c76-1798323318.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
