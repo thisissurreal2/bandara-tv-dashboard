@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T17:30:55.930191+00:00",
+  "updated_at": "2026-12-27T17:45:35.325073+00:00",
   "national": [
     {
       "title": "Jalan Penghubung Jambi-Sumbar Lumpuh Akibat Longsor dan Pohon Tumbang",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c55/live/d180b020-0214-11f2-83aa-1be806eb3ef7.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
