@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T05:30:54.754329+00:00",
+  "updated_at": "2026-12-27T05:45:35.255288+00:00",
   "national": [
     {
       "title": "Kapolri Beber Jaringan Narkoba Air Itam Ledi dapat Pasokan dari Aceh",
@@ -36,7 +36,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg"
     },
     {
-      "title": "Up to $88 per swim: Victorian council latest to consider closing or scaling back public pools over cost",
+      "title": "Up to $88 a swim: Victorian council latest to consider closing or scaling back public pools over cost",
       "summary": "Estimated $13.4bn needed to repair or replace 500 Australian public pools reaching end of lifespan, Royal Life Saving Australia says Get our breaking news email , free app or daily news podcast Five public pools in a cluster of small towns in central Victoria have become the latest to face the threat of permanent closure, just as Royal Life Saving Australia launched a national plan to save the nation’s swimming infrastructure. The regional council of Loddon Shire, north of Bendigo, voted this month to accept the recommendations of an external review giving a bleak outlook on the viability of public pools in the small goldfield communities of Boort, Inglewood, Mitiamo, Pyramid Hill and Wedderburn. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/27/up-to-88-per-swim-victorian-council-latest-to-consider-closing-or-scaling-back-public-pools-over-cost",
       "source": "The Guardian",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798347934.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
