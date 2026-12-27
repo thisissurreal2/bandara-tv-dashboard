@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-27T07:45:38.333148+00:00",
+  "updated_at": "2026-12-27T08:01:05.824600+00:00",
   "national": [
+    {
+      "title": "Sejarah LDII yang Dinyatakan Sesat oleh MUI",
+      "summary": "Majelis Ulama Indonesia (MUI) menyatakan ajaran LDII menyesatkan. MUI juga memberlakukan Fatwa 1978 terkait Islam Jamaah.",
+      "url": "https://www.cnnindonesia.com/nasional/20261227142036-20-1443334/sejarah-ldii-yang-dinyatakan-sesat-oleh-mui",
+      "source": "CNN Indonesia",
+      "published": "2026-12-27T07:50:12+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2023/03/21/lembaga-dakwah-islam-indonesia-ldii_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Korlantas Polri: Kecelakaan menurun 12,77 persen selama Nataru",
       "summary": "Korps Lalu Lintas (Korlantas) Polri menyebut kejadian kecelakaan lalu lintas menurun 12,77 persen selama momen Natal ...",
@@ -16,24 +24,16 @@
       "source": "Detik",
       "published": "2026-12-27T07:00:19+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/27/rumah-mewah-milik-bandar-narkoba-air-itam-ledi-di-palembang-sumsel-1798354681228_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "MUI Nyatakan LDII Sesat",
-      "summary": "MUI resmi menyatakan ajaran dan praktik keagamaan Lembaga Dakwah Islam Indonesia (LDII) menyesatkan serta menyimpang dari ajaran dasar Islam.",
-      "url": "https://www.cnnindonesia.com/nasional/20261227131948-20-1443328/mui-nyatakan-ldii-sesat",
-      "source": "CNN Indonesia",
-      "published": "2026-12-27T06:24:12+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/07/25/ilustrasi-gedung-mui-1784968361783_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
     {
-      "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
-      "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-27T07:26:19+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg"
+      "published": "2026-12-27T07:45:52+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg"
     },
     {
       "title": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/99f1653edf3b97b1bed4d2f8ae16617707ada48f/708_986_2005_1605/master/2005.jpg?width=140&quality=85&auto=format&fit=max&s=3bc29c99e4ad22f28675e8fd6de71e6d"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: TimeoutError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
