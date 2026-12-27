@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-27T16:00:48.643934+00:00",
+  "updated_at": "2026-12-27T16:15:34.834215+00:00",
   "national": [
     {
-      "title": "Libur Nataru, IKN Diserbu 97.880 Wisatawan",
-      "summary": "Otorita IKN mencatat 97 ribu kunjungan wisatawan selama libur Nataru 2026-2027. Berbagai kegiatan menarik dan fasilitas baru disediakan untuk pengunjung.",
-      "url": "https://www.cnnindonesia.com/nasional/20261227203432-20-1443435/libur-nataru-ikn-diserbu-97880-wisatawan",
+      "title": "Gunung Karangetang Sulut Erupsi, Lontarkan Lava Pijar Ratusan Meter",
+      "summary": "Gunung Karangetang di Sulawesi Utara erupsi lontarkan lava pijar setinggi 400m. Masyarakat diminta waspada dan hindari zona bahaya.",
+      "url": "https://www.cnnindonesia.com/nasional/20261227222134-20-1443446/gunung-karangetang-sulut-erupsi-lontarkan-lava-pijar-ratusan-meter",
       "source": "CNN Indonesia",
-      "published": "2026-12-27T15:40:18+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/27/jumlah-pengunjung-ikn-periode-libur-akhir-tahun-1798344417466_169.jpeg?w=360&q=90"
+      "published": "2026-12-27T16:00:36+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2015/05/13/de135324-f43e-4784-9cb6-60d1b11dcaaf_169.jpg?w=360&q=90"
     },
     {
       "title": "Urai Kepadatan, Contraflow di Tol Cikampek Diperpanjang hingga Km 72",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-      "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-27T15:37:15+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg"
+      "title": "‘David v Goliath’: mother fights for safer buildings after son’s fatal balcony fall",
+      "summary": "Fiona Garrett launched the No More Falls campaign after her 23-year-old son died when a corroded railing gave way When Fiona Garrett received the news in January that her 23-year-old son had died suddenly, her mind raced through possibilities. At 17, Joshua Robbins had left rural Northern Ireland to live with his father in London, and she had worried about how he would cope with life in the capital. “I was terrified of the higher crime rates there,” Garrett said. “I immediately thought Josh had been stabbed or he’d been mugged or run over. I never thought it would be something to do with his housing.” Continue reading...",
+      "url": "https://www.theguardian.com/society/2026/dec/27/david-v-goliath-mother-fights-for-safer-buildings-after-sons-fatal-balcony-fall",
+      "source": "The Guardian",
+      "published": "2026-12-27T16:00:55+00:00",
+      "image": "https://i.guim.co.uk/img/media/18c0e7cfbfacea6a3605755f1c0f8799b67ea904/0_87_1307_1044/master/1307.jpg?width=140&quality=85&auto=format&fit=max&s=2bcb8f04daa99f80e2fb1264a4453d8a"
     },
     {
-      "title": "Rail passengers urged to avoid Sunday travel across northern England and to Scotland",
-      "summary": "Strike action and train crew shortages expected to cause significant disruption, particularly on east coast mainline Rail passengers have been advised to avoid travelling on Sunday across northern England and on routes into Scotland due to significant disruption to some routes. The east coast mainline between Doncaster, York, Darlington, Newcastle and Edinburgh would be particularly affected, National Rail said, along with some routes across the north-west. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/27/rail-passengers-avoid-travel-northern-england-scotland",
-      "source": "The Guardian",
-      "published": "2026-12-27T15:28:41+00:00",
-      "image": "https://i.guim.co.uk/img/media/c6fc989eba21f3d77168bdf4281c4a09eea56b1a/70_0_4201_3361/master/4201.jpg?width=140&quality=85&auto=format&fit=max&s=af8b27ecf8d088d58b4003d63f9314cd"
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-27T16:00:48+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
       "title": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/27_12_MSV_-El-Nino-Flood_WIDE-THUMB-1798384860.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
