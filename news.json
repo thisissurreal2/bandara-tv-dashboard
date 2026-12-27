@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-27T04:15:49.800321+00:00",
+  "updated_at": "2026-12-27T04:30:38.149042+00:00",
   "national": [
+    {
+      "title": "Isi Surat Bos Showroom untuk Keluarga Sebelum Tewas di Rumah Enji",
+      "summary": "Polda Metro Jaya mengungkap isi surat bos showroom mobil Steven Stevanus untuk keluarga, sebelum tewas di rumah Enji Baskoro.",
+      "url": "https://www.cnnindonesia.com/nasional/20261227105858-12-1443299/isi-surat-bos-showroom-untuk-keluarga-sebelum-tewas-di-rumah-enji",
+      "source": "CNN Indonesia",
+      "published": "2026-12-27T04:25:26+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/21/kasus-tewasnya-bos-showroom-di-rumah-enji-1797828882390_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Pria di Florida Bunuh 3 Anak dan 1 Wanita Lalu Telepon 911",
       "summary": "Empat orang tewas, termasuk tiga anak, dalam penusukan di St. Petersburg, Florida. Pelaku, Jonathan Haight, kini dirawat di ICU dan didakwa pembunuhan.",
@@ -16,14 +24,6 @@
       "source": "ANTARA",
       "published": "2026-12-27T04:00:22+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/27/IMG_8723.jpeg"
-    },
-    {
-      "title": "Kronologi Pembelian Senjata Api Antara Enji dan Steven",
-      "summary": "Polisi mendalami rangkaian transaksi senjata api jenis Glock 26 antara Henry Baskoro Hendarso (HBH) alias Enji Baskoro dengan pengusaha showroom mobil Steven.",
-      "url": "https://www.cnnindonesia.com/nasional/20261227104943-12-1443297/kronologi-pembelian-senjata-api-antara-enji-dan-steven",
-      "source": "CNN Indonesia",
-      "published": "2026-12-27T03:53:43+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/21/kasus-bos-showroom-tewas-yang-seret-enji-1797827111824_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b3087bd6a2b-1798342589.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
