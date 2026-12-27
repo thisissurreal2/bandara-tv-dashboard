@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-27T18:00:57.570030+00:00",
+  "updated_at": "2026-12-27T18:15:31.314833+00:00",
   "national": [
+    {
+      "title": "Longsor di Mamuju Sulbar, Akses Jalan Terputus",
+      "summary": "Hujan deras disertai angin kencang memicu tanah longsor di Desa Tapandullu, Kecamatan Simboro dan Kepulauan, Kabupaten Mamuju, Sulawesi Barat.",
+      "url": "https://www.cnnindonesia.com/nasional/20261227203202-20-1443433/longsor-di-mamuju-sulbar-akses-jalan-terputus",
+      "source": "CNN Indonesia",
+      "published": "2026-12-27T18:00:07+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/19/jalan-antar-provinsi-tertimbun-material-longsor-1797667156983_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Gunung Karangetang di Sulut Erupsi, Tinggi Kolom Abu 800 Meter",
       "summary": "Gunung Karangetang di Sulawesi Utara erupsi, melontarkan lava pijar setinggi 300-400 meter dan kolom abu 800 meter. Waspada, zona bahaya diperluas.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-27T17:52:21+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/gunung-karangetang-di-pulau-siau-kabupaten-kepulauan-sitaro-sulut-kembali-erupsi-minggu-antaraho-pos-pga-karangetang-1798393925456_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Kantor DPRP Papua Terbakar, Ruang Server CCTV Hangus",
-      "summary": "Polda Papua selidiki kebakaran di Kantor DPRP yang menghanguskan ruang server CCTV. Tidak ada korban jiwa, namun kerusakan signifikan terjadi.",
-      "url": "https://www.cnnindonesia.com/nasional/20261227225508-20-1443450/kantor-dprp-papua-terbakar-ruang-server-cctv-hangus",
-      "source": "CNN Indonesia",
-      "published": "2026-12-27T17:01:08+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2024/03/30/ilustrasi-ledakan-3_169.jpeg?w=360&q=90"
     },
     {
       "title": "IRGC: Dua kapal tanker minyak tabrak ranjau di Selat Hormuz",
@@ -27,6 +27,14 @@
     }
   ],
   "international": [
+    {
+      "title": "Ebola cases soar to 14,000 in DR Congo",
+      "summary": "A sharp surge from the previous day's numbers and the latest in the country's fastest-growing Ebola outbreak.",
+      "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-27T18:01:45+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b314c81-1798392961.jpg?resize=1920%2C1440"
+    },
     {
       "title": "Funeral held for Hezbollah commander killed in Israeli strike",
       "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
@@ -42,15 +50,11 @@
       "source": "The Guardian",
       "published": "2026-12-27T17:14:56+00:00",
       "image": "https://i.guim.co.uk/img/media/e3c9751f1f929e07aac7379f67bd188b273ca7c4/1000_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=2ed5c297d873d42d9da64ed60047ab5e"
-    },
-    {
-      "title": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
-      "summary": "Estonian Foreign Minister Margus Tsahkna says Europe ‘can’t crack now’ on full support for Ukraine against Russia.",
-      "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-27T17:00:00+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798387818.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
