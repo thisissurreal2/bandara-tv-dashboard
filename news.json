@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T18:30:38.881350+00:00",
+  "updated_at": "2026-12-27T18:45:35.173103+00:00",
   "national": [
     {
       "title": "Longsor di Mamuju Sulbar, Akses Jalan Terputus",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
-      "summary": "Officials said arms store was among targets in Bekaa region, and strikes followed earlier ones against militant group Israel has launched a wave of airstrikes in Lebanon’s eastern Bekaa region, a Hezbollah stronghold, in a further escalation in Israeli military action in Lebanon since Gadi Eisenkot took over as prime minister earlier this ⁠month. Two airstrikes targeted a building in the village ⁠of Nabi Chit and followed an Israeli military evacuation warning – the first in Lebanon since early September – urging residents to move at least 300 metres away from what it said were Hezbollah facilities. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+      "title": "Man charged with racially aggravated criminal damage over incidents at east London mosque",
+      "summary": "Vasile Batiu, 40, was arrested on 24 December in connection with two incidents at Hasanah Centre, Stratford A man has been charged with two counts of racially aggravated criminal damage in connection with two separate incidents at an east London mosque. Worshippers had been praying inside the Hasanah Centre in Stratford on 16 December when a metal projectile measuring about 60cm (2ft) long entered through a window, travelling through the building and embedding itself in a wall. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/27/man-charged-racially-aggravated-criminal-damage-east-london-mosque-stratford",
       "source": "The Guardian",
-      "published": "2026-12-27T18:18:58+00:00",
-      "image": "https://i.guim.co.uk/img/media/b55fec81ae2bf88c8955a2ff3b28498fec9a4d3c/1_19_2343_1875/master/2343.jpg?width=140&quality=85&auto=format&fit=max&s=1ced50839046bbba749dfb0c6ab07c7b"
+      "published": "2026-12-27T18:34:35+00:00",
+      "image": "https://i.guim.co.uk/img/media/07bebece894a549c89f2c1cab1c41a23293dac1b/591_0_8858_7087/master/8858.jpg?width=140&quality=85&auto=format&fit=max&s=51acd7f51584b20c098d84092b2bdabd"
     },
     {
       "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798394624.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
