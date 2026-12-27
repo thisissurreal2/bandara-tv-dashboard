@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-27T07:30:41.954492+00:00",
+  "updated_at": "2026-12-27T07:45:38.333148+00:00",
   "national": [
+    {
+      "title": "Korlantas Polri: Kecelakaan menurun 12,77 persen selama Nataru",
+      "summary": "Korps Lalu Lintas (Korlantas) Polri menyebut kejadian kecelakaan lalu lintas menurun 12,77 persen selama momen Natal ...",
+      "url": "https://www.antaranews.com/berita/5938727/korlantas-polri-kecelakaan-menurun-1277-persen-selama-nataru",
+      "source": "ANTARA",
+      "published": "2026-12-27T07:36:25+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/25/jumlah-volume-kendaraan-yang-keluar-jakarta-2936957.jpg"
+    },
+    {
+      "title": "Penampakan Rumah Mewah Bandar Narkoba Air Itam Ledi di Palembang",
+      "summary": "Bareskrim Polri, BNN, dan Polda Sumsel menyita rumah mewah bandar narkoba Ledi. Ini penampakannya.",
+      "url": "https://news.detik.com/berita/d-8815530/penampakan-rumah-mewah-bandar-narkoba-air-itam-ledi-di-palembang",
+      "source": "Detik",
+      "published": "2026-12-27T07:00:19+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/27/rumah-mewah-milik-bandar-narkoba-air-itam-ledi-di-palembang-sumsel-1798354681228_169.jpeg?w=360&q=90"
+    },
     {
       "title": "MUI Nyatakan LDII Sesat",
       "summary": "MUI resmi menyatakan ajaran dan praktik keagamaan Lembaga Dakwah Islam Indonesia (LDII) menyesatkan serta menyimpang dari ajaran dasar Islam.",
@@ -8,22 +24,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-27T06:24:12+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/07/25/ilustrasi-gedung-mui-1784968361783_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Said Abdullah Pertimbangkan Gelaran Berani Berkomedi Jadi Agenda Tahunan",
-      "summary": "Antusiasme masyarakat terhadap Berani Berkomedi 2026 dorong DPD PDI Perjuangan Jatim untuk jadikannya agenda tahunan, memperluas ruang kreativitas dan kritik.",
-      "url": "https://news.detik.com/berita/d-8815470/said-abdullah-pertimbangkan-gelaran-berani-berkomedi-jadi-agenda-tahunan",
-      "source": "Detik",
-      "published": "2026-12-27T06:15:44+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/27/ketua-dpd-pdi-perjuangan-jawa-timur-mh-said-abdullah-1798350297858_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Polda Lampung: 50 personel dikerahkan evakuasi penumpang kapal kandas",
-      "summary": "Kepolisian Daerah (Polda) Lampung menyebutkan sebanyak 50 personel gabungan dikerahkan dalam melakukan evakuasi ...",
-      "url": "https://www.antaranews.com/berita/5938682/polda-lampung-50-personel-dikerahkan-evakuasi-penumpang-kapal-kandas",
-      "source": "ANTARA",
-      "published": "2026-12-27T06:10:49+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/27/1001452031.jpg"
     }
   ],
   "international": [
@@ -44,7 +44,7 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2fb051e6cd-1798287441.jpg?resize=1920%2C1440"
     },
     {
-      "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns, prosecutor warns",
+      "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
       "summary": "Hasina will attempt to enter Bangladesh on Monday, her Awami League party says, after living in exile in India since fleeing mass uprising in 2024 Ousted Bangladesh prime minister Sheikh Hasina faces immediate arrest if she returns from exile in India, the country’s chief prosecutor warned on Sunday, a day before her avowed homecoming. Hasina, who faces a death sentence for crimes against humanity, will attempt to enter Bangladesh on Monday through the Benapole crossing on the border with India, her Awami League party said. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
       "source": "The Guardian",
@@ -52,9 +52,5 @@
       "image": "https://i.guim.co.uk/img/media/99f1653edf3b97b1bed4d2f8ae16617707ada48f/708_986_2005_1605/master/2005.jpg?width=140&quality=85&auto=format&fit=max&s=3bc29c99e4ad22f28675e8fd6de71e6d"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
