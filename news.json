@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-27T12:30:39.031318+00:00",
+  "updated_at": "2026-12-27T12:45:35.111606+00:00",
   "national": [
+    {
+      "title": "Diguyur Hujan Lebat, 5 Wilayah di Singkawang Barat Kalbar Terendam Banjir",
+      "summary": "Lima titik di Singkawang Barat terendam banjir usai diguyur hujan deras. Banjir menggenangi sejumlah kawasan permukiman hingga pusat aktivitas masyarakat.",
+      "url": "https://news.detik.com/berita/d-8815895/diguyur-hujan-lebat-5-wilayah-di-singkawang-barat-kalbar-terendam-banjir",
+      "source": "Detik",
+      "published": "2026-12-27T12:40:12+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/27/banjir-yang-terjadi-di-singkawang-barat-minggu-antaraho-rudi-1798375183877_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Raup Rp858 Juta, Penipu Tiket BTS Pakai Buat DP dan Renovasi Rumah",
       "summary": "Polisi menangkap wanita berinisial NF atas dugaan penipuan tiket konser BTS, merugikan 79 korban hingga Rp858 juta. Penyidik selidiki kasus lebih lanjut.",
@@ -16,14 +24,6 @@
       "source": "ANTARA",
       "published": "2026-12-27T11:58:51+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/23/persib-bandung-imbang-melawan-bhayangkara-lampung-2936018.jpg"
-    },
-    {
-      "title": "Pesawat Raksasa Ini Hanya Terbang Sekali Sepanjang Sejarah, Kenapa?",
-      "summary": "Dalam sejarah perkembangan alat utama sistem senjata (alutsista), ada pesawat yang pernah mengudara hanya sekali dalam sejarah.",
-      "url": "https://news.detik.com/berita/d-8815464/pesawat-raksasa-ini-hanya-terbang-sekali-sepanjang-sejarah-kenapa",
-      "source": "Detik",
-      "published": "2026-12-27T11:58:15+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/27/hughes-h-4-hercules-1798329050486_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
@@ -32,7 +32,7 @@
       "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-27T12:29:32+00:00",
+      "published": "2026-12-27T12:36:21+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a24/live/58f0f0b0-01cf-11f2-857b-116d6e26972c.jpg"
     },
     {
@@ -52,9 +52,5 @@
       "image": "https://i.guim.co.uk/img/media/25ead1d38529a6b39cf27833dfd38c5148502507/495_0_4893_3915/master/4893.jpg?width=140&quality=85&auto=format&fit=max&s=009747ff765f969973b425383649f016"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
