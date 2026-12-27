@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-27T04:30:38.149042+00:00",
+  "updated_at": "2026-12-27T04:45:33.678064+00:00",
   "national": [
+    {
+      "title": "Pemprov DKI Pastikan Tarif Integrasi Transum demi Ongkos Warga Tak Membengkak",
+      "summary": "Pemprov DKI akan menerapkan tarif baru Transjakarta mulai 2 Januari 2027. Skema tarif integrasi ini ditujukan untuk menekan ongkos perjalanan.",
+      "url": "https://news.detik.com/berita/d-8815369/pemprov-dki-pastikan-tarif-integrasi-transum-demi-ongkos-warga-tak-membengkak",
+      "source": "Detik",
+      "published": "2026-12-27T04:31:02+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/22/libur-nataru-makin-hemat-naik-transjakarta-mrt-dan-lrt-cuma-rp1-1797934281111_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Isi Surat Bos Showroom untuk Keluarga Sebelum Tewas di Rumah Enji",
       "summary": "Polda Metro Jaya mengungkap isi surat bos showroom mobil Steven Stevanus untuk keluarga, sebelum tewas di rumah Enji Baskoro.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-27T04:25:26+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/21/kasus-tewasnya-bos-showroom-di-rumah-enji-1797828882390_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Pria di Florida Bunuh 3 Anak dan 1 Wanita Lalu Telepon 911",
-      "summary": "Empat orang tewas, termasuk tiga anak, dalam penusukan di St. Petersburg, Florida. Pelaku, Jonathan Haight, kini dirawat di ICU dan didakwa pembunuhan.",
-      "url": "https://news.detik.com/internasional/d-8815351/pria-di-florida-bunuh-3-anak-dan-1-wanita-lalu-telepon-911",
-      "source": "Detik",
-      "published": "2026-12-27T04:11:07+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2015/10/21/c0ddb45e-7ff8-4194-9c58-696ea92b53bc_169.jpg?w=360&q=90"
     },
     {
       "title": "BTS ARIRANG tayang di bioskop Indonesia, tiket mulai Rp450 Ribu",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Bunnings warns all online customers they may have been affected in cyber-attack",
+      "summary": "Hardware giant’s emails come as Electrolux reveals 18,000 online customers’ credit card details could have been stolen Get our breaking news email , free app or daily news podcast Bunnings has warned all its online shoppers they may have been affected by a hack earlier this month, as appliance giant Electrolux revealed credit card details of about 18,000 customers could have been compromised. Electrolux discovered a “potential breach” and shut down its e-commerce operations on Christmas Day, telling customers malicious code had been on its retail websites for months. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
+      "source": "The Guardian",
+      "published": "2026-12-27T04:26:39+00:00",
+      "image": "https://i.guim.co.uk/img/media/3dde6dcea72f3c45119df8c189674e819d73d9c5/250_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=b0e6772ee8e73a4790fc949de9933dc8"
+    },
+    {
       "title": "People killed in crush at Cameroon stadium before Tiakola concert",
       "summary": "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say.",
       "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
@@ -36,25 +44,13 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg"
     },
     {
-      "title": "‘The church abandoned us’: Kerala nun on her fight for justice against Catholic bishop",
-      "summary": "When Bishop Franco Mulakkal was acquitted in 2022 of the alleged rape of Sister Ranit, she was forced into business making clothes with fellow nuns while awaiting her appeal In the backroom of a crumbling convent, the gentle hum of sewing machines cuts through the heady afternoon heat of Kottayam. Three nuns sit quietly at work, embroidering flowers on to collars and arranging racks of red gingham dresses for sale. For Sister Ranit and her fellow nuns, this small clothing enterprise is not simply a hobby; it signifies survival and resistance. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/27/kerala-nun-fight-for-justice-catholic-bishop",
-      "source": "The Guardian",
-      "published": "2026-12-27T04:00:40+00:00",
-      "image": "https://i.guim.co.uk/img/media/ef23bb384b1ed8d757085944f98dc5897cdb096b/628_0_3614_2892/master/3614.jpg?width=140&quality=85&auto=format&fit=max&s=39c534282160dd1ef6d9b348137c9d1a"
-    },
-    {
-      "title": "Serbia heads to presidential polls in shadow of deadly factory blasts",
-      "summary": "Student-backed candidate leads Serbia’s presidential race after deadly factory blasts disrupted campaigning.",
-      "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss",
+      "title": "Israel releases footage of deadly airstrike in southern Syria",
+      "summary": "Israel’s military released footage on Sunday of an airstrike it says killed an individual in southern Syria.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-27T03:55:34+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b3087bd6a2b-1798342589.jpg?resize=1920%2C1440"
+      "published": "2026-12-27T04:11:01+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798344651.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
