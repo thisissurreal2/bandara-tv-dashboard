@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-27T16:15:34.834215+00:00",
+  "updated_at": "2026-12-27T16:30:39.932584+00:00",
   "national": [
+    {
+      "title": "Kasus Penipuan Tiket BTS dalam Angka: Total Laporan, Kerugian Miliaran",
+      "summary": "Kasus penipuan tiket konser BTS di Jakarta mengemuka hingga kerugian korban lebih dari Rp 1,8 miliar. Polisi mendalami modus dan aliran dana pelaku.",
+      "url": "https://news.detik.com/berita/d-8816079/kasus-penipuan-tiket-bts-dalam-angka-total-laporan-kerugian-miliaran",
+      "source": "Detik",
+      "published": "2026-12-27T16:02:32+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/10/02/sebanyak-2820-personel-dilibatkan-pengamanan-pertandingan-fifa-asean-cup-2026-antara-vietnam-melawan-pakistan-di-stadion-gbk-d-1790936115266_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Gunung Karangetang Sulut Erupsi, Lontarkan Lava Pijar Ratusan Meter",
       "summary": "Gunung Karangetang di Sulawesi Utara erupsi lontarkan lava pijar setinggi 400m. Masyarakat diminta waspada dan hindari zona bahaya.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-27T16:00:36+00:00",
       "image": "https://akcdn.detik.net.id/visual/2015/05/13/de135324-f43e-4784-9cb6-60d1b11dcaaf_169.jpg?w=360&q=90"
-    },
-    {
-      "title": "Urai Kepadatan, Contraflow di Tol Cikampek Diperpanjang hingga Km 72",
-      "summary": "Lalu lintas di Tol Cikampek arah Jakarta padat saat arus balik Natal. Contraflow diperpanjang hingga Km 72 untuk mengurai kepadatan.",
-      "url": "https://news.detik.com/berita/d-8816058/urai-kepadatan-contraflow-di-tol-cikampek-diperpanjang-hingga-km-72",
-      "source": "Detik",
-      "published": "2026-12-27T15:31:14+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/27/kakorlantas-polri-irjen-aries-syahbudin-devidetik-1798385456312_169.jpeg?w=360&q=90"
     },
     {
       "title": "IRGC: Dua kapal tanker minyak tabrak ranjau di Selat Hormuz",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-27T16:28:24+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg"
+    },
+    {
       "title": "‘David v Goliath’: mother fights for safer buildings after son’s fatal balcony fall",
       "summary": "Fiona Garrett launched the No More Falls campaign after her 23-year-old son died when a corroded railing gave way When Fiona Garrett received the news in January that her 23-year-old son had died suddenly, her mind raced through possibilities. At 17, Joshua Robbins had left rural Northern Ireland to live with his father in London, and she had worried about how he would cope with life in the capital. “I was terrified of the higher crime rates there,” Garrett said. “I immediately thought Josh had been stabbed or he’d been mugged or run over. I never thought it would be something to do with his housing.” Continue reading...",
       "url": "https://www.theguardian.com/society/2026/dec/27/david-v-goliath-mother-fights-for-safer-buildings-after-sons-fatal-balcony-fall",
       "source": "The Guardian",
       "published": "2026-12-27T16:00:55+00:00",
       "image": "https://i.guim.co.uk/img/media/18c0e7cfbfacea6a3605755f1c0f8799b67ea904/0_87_1307_1044/master/1307.jpg?width=140&quality=85&auto=format&fit=max&s=2bcb8f04daa99f80e2fb1264a4453d8a"
-    },
-    {
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-27T16:00:48+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
       "title": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/27_12_MSV_-El-Nino-Flood_WIDE-THUMB-1798384860.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
