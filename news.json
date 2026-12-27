@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-12-27T00:30:41.105369+00:00",
+  "updated_at": "2026-12-27T00:45:36.618468+00:00",
   "national": [
     {
-      "title": "Serangan Drone Houthi Hantam Sekolah di Yaman, 7 Orang Tewas",
-      "summary": "Serangan drone Houthi menargetkan sekolah di Taiz, Yaman. Serangan tersebut menewaskan 7 orang",
-      "url": "https://news.detik.com/internasional/d-8815136/serangan-drone-houthi-hantam-sekolah-di-yaman-7-orang-tewas",
+      "title": "Basarnas: KMP Tribuana 1 Kandas Akibat Cuaca Buruk",
+      "summary": "Basarnas mengungkap KMP Tribuana 1 yang kandas di P. Kelapa, Bakauheni, Lampung dikarenakan cuaca buruk.",
+      "url": "https://www.cnnindonesia.com/nasional/20261227073654-20-1443242/basarnas-kmp-tribuana-1-kandas-akibat-cuaca-buruk",
+      "source": "CNN Indonesia",
+      "published": "2026-12-27T00:41:05+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2024/03/30/penyeberangan-merak-ke-bakauheni_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "KMP Tribuana 1 Kandas di Perairan Lampung",
+      "summary": "Kapal KMP Tribuana 1 kandas di Pulau Kelapa saat menuju Merak. Evakuasi sedang direncanakan.",
+      "url": "https://news.detik.com/berita/d-8815153/kmp-tribuana-1-kandas-di-perairan-lampung",
       "source": "Detik",
-      "published": "2026-12-26T23:51:00+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/23/yemen-saudi-iran-us-israel-war-1795449918751_169.jpeg?w=360&q=90"
+      "published": "2026-12-27T00:32:20+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2022/06/26/kapal-motor-penumpang-kmp-nusa-dua-kandas-di-perairan-gilimanuk-jembrana-bali-minggu-2662022-pagi-kapal-mengalami-mati-mesin-p_169.jpeg?w=360&q=90"
     },
     {
       "title": "Atlet muda Indonesia bersinar di 2026",
@@ -16,17 +24,17 @@
       "source": "ANTARA",
       "published": "2026-12-26T23:30:00+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/27/20261227-Atlet-muda-Indonesia-bersinar-di-2026.jpg"
-    },
-    {
-      "title": "Basarnas: KMP Tribuana Kandas, Seluruh 666 Penumpang Selamat",
-      "summary": "KMP Tribuana yang merupakan kapal penyeberangan dari Bakauheni menuju Merak mengalami masalah dan kandas. Seluruh 666 penumpang selamat.",
-      "url": "https://www.cnnindonesia.com/nasional/20261227062143-20-1443236/basarnas-kmp-tribuana-kandas-seluruh-666-penumpang-selamat",
-      "source": "CNN Indonesia",
-      "published": "2026-12-26T23:25:33+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2023/05/30/ilustrasi-kapal-tenggelam-5_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
+    {
+      "title": "Scores reported injured as Pro-Netanyahu protesters clash with Israeli police",
+      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-27T00:40:13+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d244/live/4299d980-017f-11f2-83aa-1be806eb3ef7.jpg"
+    },
     {
       "title": "Arab bus driver attacked by group of yeshiva Jews",
       "summary": "An Arab bus driver was injured after being attacked in an illegal Israeli settlement on Saturday.",
@@ -34,14 +42,6 @@
       "source": "Al Jazeera",
       "published": "2026-12-27T00:12:17+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798330331.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
-      "summary": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
-      "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-27T00:03:03+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81df/live/40accde0-fe0e-11f1-946f-6352b676968a.jpg"
     },
     {
       "title": "Millions of Americans celebrate beginning of 60th anniversary of Kwanzaa",
@@ -52,9 +52,5 @@
       "image": "https://i.guim.co.uk/img/media/dfe97c971e8e8b12f21ca5193771f1f2f98c1f0f/379_0_2997_2398/master/2997.jpg?width=140&quality=85&auto=format&fit=max&s=d7d5e9e9d3106ca3e023bbbdbc0f729a"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
