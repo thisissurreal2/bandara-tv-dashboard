@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-27T11:15:37.955369+00:00",
+  "updated_at": "2026-12-27T11:30:40.818450+00:00",
   "national": [
+    {
+      "title": "Penipu Tiket BTS Gunakan Uang untuk Jalan-jalan ke Luar Negeri",
+      "summary": "Polisi menangkap seorang perempuan berinisial VN yang diduga terlibat kasus dugaan tindak pidana penipuan atau penggelapan dana tiket konser BTS.",
+      "url": "https://www.cnnindonesia.com/nasional/20261227171502-12-1443375/penipu-tiket-bts-gunakan-uang-untuk-jalan-jalan-ke-luar-negeri",
+      "source": "CNN Indonesia",
+      "published": "2026-12-27T11:21:02+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/26/army-bts-di-gbk-1798275987969_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Maling Gasak Uang dan Emas di Rumah Warga Bogor, Pelaku Ditangkap",
       "summary": "Pria berinisial JS (50) ditangkap polisi di Bogor karena mencuri uang dan emas dari rumah kontrakan. Pelaku menggunakan kunci palsu untuk masuk.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-27T11:02:01+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2024/08/28/ilustrasi-pencuri-ilustrasi-maling-ilustrasi-kriminal-freepik_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Ledi Bandar Narkoba Sumsel Dulunya Pilot Remix 'Sikok Bagi Duo'",
-      "summary": "Bandar narkoba Ledi, dikenal sebagai DJ remix, diduga mengendalikan jaringan peredaran narkotika di Sumsel. Polisi amankan 30 orang terkait kasus ini.",
-      "url": "https://www.cnnindonesia.com/nasional/20261227165024-12-1443371/ledi-bandar-narkoba-sumsel-dulunya-pilot-remix-sikok-bagi-duo",
-      "source": "CNN Indonesia",
-      "published": "2026-12-27T10:50:31+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/27/dj-remix-sikok-bagi-duo-jadi-pilot-narkoba-ke-pesta-1798364161238_169.png?w=360&q=90"
     },
     {
       "title": "Bandara Bali jalankan 70 penerbangan tambahan dalam 9 hari Nataru",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
