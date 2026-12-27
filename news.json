@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T10:31:00.935064+00:00",
+  "updated_at": "2026-12-27T10:45:30.782220+00:00",
   "national": [
     {
       "title": "Jaringan Narkoba Ledi di Sumsel Dapat Pasokan dari Aceh",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Cuba approves homegrown Alzheimer’s drug",
-      "summary": "NeuralCIM is approved as health system struggles under US fuel blockade.",
-      "url": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-27T10:14:17+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/s1-1798365412.jpg?resize=1200%2C675"
+      "title": "Cat-astrophe at No 10? Burnham’s pet dog plan gives staff paws for thought",
+      "summary": "PM working on ‘diplomatic implications’ of Axel’s arrival for Larry, Downing Street’s chief mouser and ‘national treasure’ Andy Burnham’s new year resolution to bring his dog, Axel, to live on Downing Street has prompted concern inside government over how the new arrival might affect its most popular resident: Larry the cat. No 10 staff fear the prime minister’s bichon-poo could spook the 19-year-old tabby, who, during his years at Britain’s most famous political address, has caught a mischief of mice and outlasted six prime ministers. Continue reading...",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/27/larry-cat-andy-burnham-no-10",
+      "source": "The Guardian",
+      "published": "2026-12-27T10:34:07+00:00",
+      "image": "https://i.guim.co.uk/img/media/2ff090f6e128ef5c381d55b3cf82a1ecc2474bd5/1249_0_6245_4998/master/6245.jpg?width=140&quality=85&auto=format&fit=max&s=1ffef6a1db70fe9b36f127f55c671e05"
     },
     {
-      "title": "Charles Dickens’ Bleak House decoded in new exhibition to mark 175th anniversary",
-      "summary": "Display of one of author’s greatest novels examines how it was written against a backdrop of personal tragedy When Charles Dickens published the first monthly instalment of his hefty tome Bleak House, the 25,000 print run sold out on day one and was reprinted twice. With future print runs upped to 40,000, an eager public paid a shilling a copy. Reviews of the book, published later, were mixed. “Dull and wearisome,” said the Spectator. “Fails in the illustration of a plot,” opined the Illustrated London News. Unfazed, Dickens reported to family and friends, it was “merrily blazing away” and “doing really well”. Continue reading...",
-      "url": "https://www.theguardian.com/artanddesign/2026/dec/27/charles-dickens-bleak-house-exhibition-175th-anniversary",
-      "source": "The Guardian",
-      "published": "2026-12-27T10:00:47+00:00",
-      "image": "https://i.guim.co.uk/img/media/94971fad146e6484320fde1ab5212d94456edaf1/260_0_4204_3363/master/4204.jpg?width=140&quality=85&auto=format&fit=max&s=0a7b621ff9edbf8892fc10ef58324d5f"
+      "title": "Fire engulfs retirement home in Brazil, killing more than a dozen residents",
+      "summary": "A fire broke out at a retirement home in southern Brazil on Christmas Day, killing at least 14 people.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/fire-engulfs-retirement-home-in-brazil-killing-more-than-a-dozen-residents?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-27T10:33:45+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798367588.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Beirut flights to resume after street protests stopped air travel",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
