@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-27T09:30:42.470399+00:00",
+  "updated_at": "2026-12-27T09:45:35.691807+00:00",
   "national": [
+    {
+      "title": "Bandar Narkoba Ledi Punya Rumah Mewah hingga Tambak dan Kebun Sawit",
+      "summary": "Bandar narkoba berinisial Ledi yang diduga mengendalikan jaringan peredaran gelap narkotika di Sumatera Selatan (Sumsel) diketahui memiliki sejumlah aset.",
+      "url": "https://www.cnnindonesia.com/nasional/20261227161008-12-1443357/bandar-narkoba-ledi-punya-rumah-mewah-hingga-tambak-dan-kebun-sawit",
+      "source": "CNN Indonesia",
+      "published": "2026-12-27T09:36:02+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/27/rumah-mewah-milik-bandar-narkoba-air-itam-ledi-di-palembang-sumsel-1798359606250_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Bandar Ledi Sulap Uang Jual Narkoba Jadi Rumah hingga Kebun Sawit",
       "summary": "Dittipidnarkoba Polri ungkap aset bandar narkoba Ledi di Sumsel, termasuk rumah mewah, kendaraan, dan kebun sawit.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-27T09:19:18+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/27/bandar-narkoba-air-itam-ledi-1798363126680_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Puncak Bogor Macet Sore Ini, One Way Arah Jakarta Diberlakukan",
-      "summary": "Arus lalu lintas di Puncak, Bogor, diberlakukan sistem satu arah menuju Jakarta untuk mengantisipasi lonjakan wisatawan pascalibur Natal 2026.",
-      "url": "https://www.cnnindonesia.com/nasional/20261227155439-20-1443355/puncak-bogor-macet-sore-ini-one-way-arah-jakarta-diberlakukan",
-      "source": "CNN Indonesia",
-      "published": "2026-12-27T09:10:21+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/03/23/kepadatan-kendaraan-di-jalur-wisata-puncak-bogor-1774245862628_169.jpeg?w=360&q=90"
     },
     {
       "title": "Polda Metro bongkar modus penipuan tiket BTS lewat tautan Google Form",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
+      "summary": "Yemeni forces, backed by the Saudi coalition, have claimed a series of attacks on the Houthis across Taiz and Lahij.",
+      "url": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-27T09:41:08+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2daa9ca06e-1798154908.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "Beirut flights to resume after street protests stopped air travel",
       "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
       "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-27T09:18:03+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-      "title": "Photos: Chaos lingers at Beirut airport despite road reopening efforts",
-      "summary": "Travellers navigate dusty roadsides while volunteers offer help during chaos near Beirut airport after road closures.",
-      "url": "https://www.aljazeera.com/gallery/2026/12/27/photos-chaos-lingers-at-beirut-airport-despite-road-reopening-efforts?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-27T09:00:30+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26360445621965-1798356443.jpg?resize=1920%2C1440"
     },
     {
       "title": "Vinyl revival: UK record sales on track to have risen by up to 10% this year",
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/df16cd028f6dff8000c7e1d24122a9695e134d26/608_0_4295_3436/master/4295.jpg?width=140&quality=85&auto=format&fit=max&s=01cf1723129420b841ef920dc621216b"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
