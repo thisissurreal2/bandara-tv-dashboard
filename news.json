@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-27T19:00:45.876683+00:00",
+  "updated_at": "2026-12-27T19:15:34.058781+00:00",
   "national": [
     {
-      "title": "Longsor di Mamuju Sulbar, Akses Jalan Terputus",
-      "summary": "Hujan deras disertai angin kencang memicu tanah longsor di Desa Tapandullu, Kecamatan Simboro dan Kepulauan, Kabupaten Mamuju, Sulawesi Barat.",
-      "url": "https://www.cnnindonesia.com/nasional/20261227203202-20-1443433/longsor-di-mamuju-sulbar-akses-jalan-terputus",
+      "title": "72 Napi Risiko Tinggi Asal Kaltim Dipindah ke Nusakambangan",
+      "summary": "Ditjenpas memindahkan 72 narapidana berisiko tinggi dari Kalimantan Timur ke Lapas Nusakambangan. Pemindahan berdasarkan asesmen keamanan dan ketertiban.",
+      "url": "https://www.cnnindonesia.com/nasional/20261227202135-12-1443432/72-napi-risiko-tinggi-asal-kaltim-dipindah-ke-nusakambangan",
       "source": "CNN Indonesia",
-      "published": "2026-12-27T18:00:07+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/19/jalan-antar-provinsi-tertimbun-material-longsor-1797667156983_169.jpeg?w=360&q=90"
+      "published": "2026-12-27T19:01:19+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2025/10/16/ammar-zoni-dan-sejumlah-tahanan-digiring-ke-nusakambangan-1760581483396_169.jpeg?w=360&q=90"
     },
     {
       "title": "Gunung Karangetang di Sulut Erupsi, Tinggi Kolom Abu 800 Meter",
@@ -28,33 +28,29 @@
   ],
   "international": [
     {
+      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+      "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+      "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-27T19:07:14+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7872/live/00063900-0225-11f2-857b-116d6e26972c.jpg"
+    },
+    {
+      "title": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
+      "summary": "Youri Tielemans and Marcus Rashford goals help United climb off the bottom of the Premier League; Chelsea beat Coventry.",
+      "url": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-27T19:04:23+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2311909862-1798394451.jpg?resize=1200%2C675"
+    },
+    {
       "title": "Colorado authorities arrest 75-year-old man over 1970 murder of teen girl",
       "summary": "William Lewis charged with murder of Marilee Burt, 15, after his DNA swab matched evidence recovered from her body Colorado authorities investigating the 1970 killing and sexual assault of a teen cheerleader jailed a 75-year-old man as the suspect in the case two days before Christmas, according to authorities. William Lewis was arrested in the slaying of Marilee Burt, 15, after his DNA purportedly matched evidence recovered from her body – a technique that for years has been gaining prominence among law enforcement officials seeking to identify suspects in decades-old cases which could not immediately be solved. Continue reading...",
       "url": "https://www.theguardian.com/us-news/2026/dec/27/colorado-arrest-murder-cold-case",
       "source": "The Guardian",
       "published": "2026-12-27T18:46:12+00:00",
       "image": "https://i.guim.co.uk/img/media/d3861cb325ece29118a2a5fba00e6fb1555b860f/0_123_1806_1445/master/1806.jpg?width=140&quality=85&auto=format&fit=max&s=8072d0c4a997b49e8e8674fa79823a02"
-    },
-    {
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-27T18:18:37+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
-      "summary": "Ethiopia’s Minister Advisor for East African Affairs, denies RSF forces launched attacks from Ethiopian territory.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-27T18:04:36+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798394624.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
