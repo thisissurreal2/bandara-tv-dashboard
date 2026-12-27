@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-27T03:01:00.470973+00:00",
+  "updated_at": "2026-12-27T03:15:30.558562+00:00",
   "national": [
     {
-      "title": "KMP Tribuana 1 Kandas di Bakauheni, 718 Orang Berhasil Dievakuasi",
-      "summary": "KMP Tribuana 1 yang mengalami kandas di perairan Pulau Kelapa, Bakauheni berhasil dievakuasi Minggu (27/12).",
-      "url": "https://www.cnnindonesia.com/nasional/20261227094108-20-1443262/kmp-tribuana-1-kandas-di-bakauheni-718-orang-berhasil-dievakuasi",
+      "title": "Polisi Dalami Pembelian Glock 26 Steven Sebelum Tewas di Rumah Enji",
+      "summary": "Polda Metro Jaya mendalami rangkaian transaksi senjata api jenis Glock 26 antara Enji Baskoro dengan bos showroom mobil Steven Stefanus.",
+      "url": "https://www.cnnindonesia.com/nasional/20261227094428-12-1443264/polisi-dalami-pembelian-glock-26-steven-sebelum-tewas-di-rumah-enji",
       "source": "CNN Indonesia",
-      "published": "2026-12-27T02:43:44+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/27/kmp-tribuana-1-1798338717102_169.jpeg?w=360&q=90"
+      "published": "2026-12-27T03:08:43+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/21/kasus-tewasnya-bos-showroom-di-rumah-enji-1797828883120_169.jpeg?w=360&q=90"
     },
     {
       "title": "Polisi Sita Cartridge Vape Isi Etomidate dan Bong Usai Geledah Rumah Enji",
@@ -49,8 +49,12 @@
       "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-27T00:40:13+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d244/live/4299d980-017f-11f2-83aa-1be806eb3ef7.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d33f/live/f5cf7410-01a2-11f2-9837-c380dafa2d95.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
