@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-27T15:15:35.225970+00:00",
+  "updated_at": "2026-12-27T15:30:42.190533+00:00",
   "national": [
+    {
+      "title": "IRGC: Dua kapal tanker minyak tabrak ranjau di Selat Hormuz",
+      "summary": "Dua kapal tanker minyak dilaporkan menghantam ranjau saat berupaya melintasi jalur pelayaran di Selat Hormuz tanpa ...",
+      "url": "https://www.antaranews.com/berita/5939024/irgc-dua-kapal-tanker-minyak-tabrak-ranjau-di-selat-hormuz",
+      "source": "ANTARA",
+      "published": "2026-12-27T14:35:39+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/11/01/Ship-fires-in-Hormuz-strait.jpg"
+    },
     {
       "title": "BGN Ubah Aturan Kemitraan, Polri Tak Lagi Gunakan Yayasan untuk Daftar SPPG",
       "summary": "Badan Gizi Nasional (BGN) mengubah mekanisme kemitraan Program Makan Bergizi Gratis, memungkinkan pendaftaran langsung oleh individu tanpa yayasan.",
@@ -16,17 +24,17 @@
       "source": "CNN Indonesia",
       "published": "2026-12-27T13:50:23+00:00",
       "image": "https://akcdn.detik.net.id/visual/2019/03/15/690f4d71-5ea0-4924-933d-2f2ce8a411b5_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Parade Hanbok sambut kedatangan grup boy band BTS di Jakarta",
-      "summary": "Sejumlah model berjalan mengenakan pakaian tradisional Korea Hanbok saat acara Parade Hanbok di SCBD Weekland, Jakarta, ...",
-      "url": "https://www.antaranews.com/foto/5938988/parade-hanbok-sambut-kedatangan-grup-boy-band-bts-di-jakarta",
-      "source": "ANTARA",
-      "published": "2026-12-27T13:34:34+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/27/Parade-Hanbok-di-Jakarta-271226-Jnt-1.JPG.jpg"
     }
   ],
   "international": [
+    {
+      "title": "Vodafone says ‘limited information about some customers’ affected by cyber-attack",
+      "summary": "Telecoms firm is latest UK company to be hit and it says breach on 22 December involved fewer than 25,000 customers Cybercriminals stepped up their attacks on major British businesses through the festive period with Vodafone becoming the latest to suffer an attack on its customer records systems. The FTSE 100-listed company, which operates the largest mobile phone network in the UK and has about 30 million customers, said the breach on 22 December affected “limited parts” of its systems and compromised “limited information about some customers”. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
+      "source": "The Guardian",
+      "published": "2026-12-27T15:18:24+00:00",
+      "image": "https://i.guim.co.uk/img/media/893bd39eadb939f26880456f38c7d1be9f33be96/479_30_2834_2269/master/2834.jpg?width=140&quality=85&auto=format&fit=max&s=f8662254a5ffa9cf9797c34d484f3ade"
+    },
     {
       "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
       "summary": "Al Jazeera’s Malik Traina reports from a boat in the Strait of Hormuz as vessels come under attack.",
@@ -36,21 +44,17 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798383893.jpg?resize=1920%2C1080&quality=80"
     },
     {
-      "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
-      "summary": "King – starring Shah Rukh Khan – has fight sequence removed that showed women dressed as goddess Durga Controversy has hit the latest Bollywood blockbuster starring the Indian cinema idol Shah Rukh Khan, barely a week after its global premiere . The makers of the much-anticipated action film King decided to remove a fight scene showing women dressed as the Hindu goddess Durga after protests from rightwing Hindu groups. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
-      "source": "The Guardian",
-      "published": "2026-12-27T14:46:18+00:00",
-      "image": "https://i.guim.co.uk/img/media/72292e3c410c093c038c0774092ffb73ab20e9a7/49_0_1040_832/master/1040.jpg?width=140&quality=85&auto=format&fit=max&s=bcd53e7fc2a0de93879e35a976b8090a"
-    },
-    {
-      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-      "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "summary": "At least 10 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-27T13:34:38+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg"
+      "published": "2026-12-27T15:04:29+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
