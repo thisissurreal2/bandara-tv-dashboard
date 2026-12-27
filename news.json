@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T19:15:34.058781+00:00",
+  "updated_at": "2026-12-27T19:30:40.300989+00:00",
   "national": [
     {
       "title": "72 Napi Risiko Tinggi Asal Kaltim Dipindah ke Nusakambangan",
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/d3861cb325ece29118a2a5fba00e6fb1555b860f/0_123_1806_1445/master/1806.jpg?width=140&quality=85&auto=format&fit=max&s=8072d0c4a997b49e8e8674fa79823a02"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
