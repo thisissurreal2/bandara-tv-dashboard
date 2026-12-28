@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-28T04:00:51.811791+00:00",
+  "updated_at": "2026-12-28T04:15:32.741743+00:00",
   "national": [
+    {
+      "title": "MUI ingatkan agar tak jadikan fatwa soal LDII pembenaran persekusi",
+      "summary": "Majelis Ulama Indonesia (MUI) mengingatkan publik agar tidak menjadikan fatwa MUI tentang Lembaga Dakwah Islam ...",
+      "url": "https://www.antaranews.com/berita/5939378/mui-ingatkan-agar-tak-jadikan-fatwa-soal-ldii-pembenaran-persekusi",
+      "source": "ANTARA",
+      "published": "2026-12-28T04:07:37+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2025/11/04/20251104_135650_1.jpg"
+    },
     {
       "title": "Stasiun LRT Jakarta Proklamasi dan Matraman Resmi Beroperasi",
       "summary": "Stasiun LRT Jakarta Proklamasi dan Matraman resmi beroperasi mulai Senin (28/12) usai diresmikan Menhub Dudy Purwagandhi dan Gubernur DKI Pramono Anung.",
@@ -16,24 +24,16 @@
       "source": "Detik",
       "published": "2026-12-28T03:54:47+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/03/23/monas-jadi-magnet-wisata-keluarga-di-ibu-kota-1774249652507_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Wapres Amran pimpin rapat percepatan investasi, bahas regulasi",
-      "summary": "Wakil Presiden (Wapres) Andi Amran Sulaiman memimpin rapat koordinasi percepatan investasi bersama sejumlah jajaran ...",
-      "url": "https://www.antaranews.com/berita/5939306/wapres-amran-pimpin-rapat-percepatan-investasi-bahas-regulasi",
-      "source": "ANTARA",
-      "published": "2026-12-28T02:32:14+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/28/14e72aa9-ebab-4bec-b2ba-cbd582c42491.jpeg"
     }
   ],
   "international": [
     {
-      "title": "Japan executes two death-row inmates, local media report",
-      "summary": "Satoshi Uematsu, one of the two executed prisoners, killed 19 people in a 2016 stabbing rampage at a care home.",
-      "url": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report?traffic_source=rss",
+      "title": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
+      "summary": "The US president resumes attacks on the central bank, demanding lower interest rates.",
+      "url": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-28T03:41:31+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2016-07-26T120000Z_653325680_S1AETRWSMAAA_RTRMADP_3_JAPAN-ATTACK-1798425101.jpg?resize=1920%2C1424"
+      "published": "2026-12-28T03:55:21+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26096607026275-1798418324_f37681-1798420574.jpg?resize=1200%2C630&quality=80"
     },
     {
       "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/6c96c44b5f5b60a7befa98a5def2c63ebdd7ba55/760_0_4037_3230/master/4037.jpg?width=140&quality=85&auto=format&fit=max&s=39085f0161da501d3b42f69b08a2a440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
