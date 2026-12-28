@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T19:15:33.197856+00:00",
+  "updated_at": "2026-12-28T19:30:44.792938+00:00",
   "national": [
     {
       "title": "Kubu Febrie Klaim Temuan Emas 74 Kg di Rumah Sentul Didramatisasi",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
