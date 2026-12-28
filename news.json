@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-28T11:00:48.463779+00:00",
+  "updated_at": "2026-12-28T11:15:39.539287+00:00",
   "national": [
     {
-      "title": "Peringatan BNPB: 14 Provinsi Potensi Hujan Lebat Selasa Esok",
-      "summary": "BNPB mengingatkan 14 provinsi waspadai curah hujan lebat yang berpotensi banjir dan tanah longsor. Masyarakat diminta berhati-hati saat liburan akhir tahun.",
-      "url": "https://www.cnnindonesia.com/nasional/20261228174144-20-1443788/peringatan-bnpb-14-provinsi-potensi-hujan-lebat-selasa-esok",
+      "title": "LDII Tolak Fatwa Sesat MUI",
+      "summary": "Ketua Umum Dody Taufiq Wijaya menegaskan menolak fatwa MUI yang menyebut mereka sesat.",
+      "url": "https://www.cnnindonesia.com/nasional/20261228175508-20-1443793/ldii-tolak-fatwa-sesat-mui",
       "source": "CNN Indonesia",
-      "published": "2026-12-28T10:53:07+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2025/08/12/hujan-lebat-guyur-jakarta-1754995964709_169.jpeg?w=360&q=90"
+      "published": "2026-12-28T11:13:11+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2023/03/21/lembaga-dakwah-islam-indonesia-ldii_169.jpeg?w=360&q=90"
     },
     {
       "title": "Kebakaran di Karet Tengsin Jakpus, Asap Hitam Terlihat dari Area Sudirman",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "US launches ‘precision strike’ against Cuba, Trump says",
-      "summary": "Washington previously imposed an oil blockade and sanctions, devastating Cuba’s health systems and public services US attacks Cuba – latest updates Donald Trump has said the ⁠US ​military launched a precision strike on Cuba to “eliminate” the country’s drone and missile programme. The president declared the attack a success and warned the Cuban government that any retaliation would be met with a far greater show of force. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
+      "title": "Weight-loss drugs could slow ageing process, say scientists",
+      "summary": "Studies in animals show GLP-1s have effect on life expectancy independent of their ability to cut body mass Weight-loss drugs have revolutionised health, from type 2 diabetes to obesity and cardiovascular disease. Now researchers say they could influence a fundamental life process: ageing. Medications that mimic GLP-1 and other gut hormones in the body, including Mounjaro, Wegovy and Ozempic, are used in nearly one in 10 homes in the UK, according to a recent survey. The approval of new tablet-based forms this year and a rise in male users is expected to further boost uptake. Continue reading...",
+      "url": "https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists",
       "source": "The Guardian",
-      "published": "2026-12-28T10:49:45+00:00",
-      "image": "https://i.guim.co.uk/img/media/c606f8f0282069346120534e59763c4d7095e2c6/481_0_3872_3098/master/3872.jpg?width=140&quality=85&auto=format&fit=max&s=e4db37609560d3e670da8ab00b5f63e6"
+      "published": "2026-12-28T11:00:18+00:00",
+      "image": "https://i.guim.co.uk/img/media/edf292a6f5f15106124c45a083d811dc8760bace/672_0_4368_3494/master/4368.jpg?width=140&quality=85&auto=format&fit=max&s=23923d5422864cd887b112479a67af7b"
     },
     {
-      "title": "From the Bay of Pigs to Havana air strikes: A timeline of US-Cuba tensions",
-      "summary": "US-Cuba ties were snapped after Fidel Castro led Cuba's 1959 Communist revolution that toppled US-backed dictator.",
-      "url": "https://www.aljazeera.com/news/2026/12/28/from-the-bay-of-pigs-to-havana-air-strikes-a-timeline-of-us-cuba-tensions?traffic_source=rss",
+      "title": "Kremlin condemns US strike on Cuba, calling it ‘unprovoked’",
+      "summary": "Kremlin aide Yuri Ushakov has called the US strikes on Cuba ‘unprecedented’.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/kremlin-condemns-us-strike-on-cuba-calling-it?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-28T10:44:34+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b323609-1798452745.jpg?resize=1920%2C1440"
+      "published": "2026-12-28T11:00:17+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798455611.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Why has the US struck Cuba and what do we know so far?",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/472e/live/0e9d24c0-029c-11f2-857b-116d6e26972c.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: TimeoutError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
