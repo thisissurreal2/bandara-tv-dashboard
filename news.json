@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T19:30:44.792938+00:00",
+  "updated_at": "2026-12-28T19:45:47.841220+00:00",
   "national": [
     {
       "title": "Kubu Febrie Klaim Temuan Emas 74 Kg di Rumah Sentul Didramatisasi",
@@ -29,10 +29,10 @@
   "international": [
     {
       "title": "London has had biggest exodus of residents among global capitals, says OECD",
-      "summary": "Economist calls for Andy Burnham to back city’s revival after net loss of 1.8m people to other parts of UK London has experienced the largest exodus of residents among capital cities in the industrialised world since 2006, the Organisation for Economic Co-operation and Development has found. There was a net loss of about 1.8 million domestic residents to the rest of the UK between 2006 and 2025, including more than 130,000 in the year to mid-2025 alone, according to the OECD report, as the city’s housing costs outweighed the benefits of its higher average income . Continue reading...",
+      "summary": "Economists call for Andy Burnham to back city’s revival after net loss of 1.8 million people to other parts of UK London has experienced the largest exodus of residents among capital cities in the industrialised world since 2006, the Organisation for Economic Co-operation and Development has found. There was a net loss of about 1.8 million domestic residents to the rest of the UK between 2006 and 2025, including more than 130,000 in the year to mid-2025 alone, according to the OECD report, as the city’s housing costs outweighed the benefits of its higher average income . Continue reading...",
       "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
       "source": "The Guardian",
-      "published": "2026-12-28T18:57:26+00:00",
+      "published": "2026-12-28T19:39:02+00:00",
       "image": "https://i.guim.co.uk/img/media/7b0efe78b39588cb9db9363a5b80f8aa5f8840d3/216_0_4426_3543/master/4426.jpg?width=140&quality=85&auto=format&fit=max&s=dd045da62928b8f0d08f02a0d1fc4d2a"
     },
     {
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
