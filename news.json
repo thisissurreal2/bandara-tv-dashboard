@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-28T07:15:32.887219+00:00",
+  "updated_at": "2026-12-28T07:30:37.446254+00:00",
   "national": [
     {
-      "title": "Banjir Masih Kepung 2 Kecamatan di Kepulauan Natuna Kepri",
-      "summary": "BNPB melaporkan banjir masih merendam Kecamatan Serasan dan Serasan Timur di Natuna, Kepri.",
-      "url": "https://www.cnnindonesia.com/nasional/20261228135711-20-1443636/banjir-masih-kepung-2-kecamatan-di-kepulauan-natuna-kepri",
+      "title": "Wacana Perubahan Nomenklatur Kepala Staf TNI Jadi Panglima Angkatan",
+      "summary": "Anggota DPR TB Hasanuddin merespons wacana perubahan nomenklatur dari kepala staf TNI menjadi Panglima Angkatan",
+      "url": "https://www.cnnindonesia.com/nasional/20261228140956-32-1443642/wacana-perubahan-nomenklatur-kepala-staf-tni-jadi-panglima-angkatan",
       "source": "CNN Indonesia",
-      "published": "2026-12-28T07:13:15+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/27/banjir-rendam-ribuan-rumah-di-sarolangun-jambi-1798370382609_169.jpeg?w=360&q=90"
+      "published": "2026-12-28T07:25:38+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2018/07/05/8df31fcf-e6aa-4ae1-9377-ba5329a5865b_169.jpeg?w=360&q=90"
     },
     {
       "title": "Selesai Rehab di BNN Akibat Sakau, Fahd Arafiq Kembali ke Rutan KPK",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Israeli air strike interrupts live report in eastern Lebanon",
+      "summary": "An Israeli air strike hit a building in Nabi Sheet, eastern Lebanon, interrupting a live television report.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-28T07:12:14+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798441888.jpg?resize=1785%2C1080&quality=80"
+    },
+    {
       "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
       "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
       "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
@@ -42,15 +50,11 @@
       "source": "The Guardian",
       "published": "2026-12-28T07:00:14+00:00",
       "image": "https://i.guim.co.uk/img/media/d079a06ad9f497137112b6b895a563455d53ba97/105_0_1058_846/master/1058.jpg?width=140&quality=85&auto=format&fit=max&s=013bf6f58baf103046304d06d903037c"
-    },
-    {
-      "title": "2026 was the year of protest; 2027 can be the year of solutions",
-      "summary": "Governments can and must go beyond taxing the rich and investing in social services.",
-      "url": "https://www.aljazeera.com/opinions/2026/12/28/2026-was-the-year-of-protest-2027-can-be-the-year-of-solutions?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-28T06:52:20+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-19T140634Z_672500573_RC22BPAJP87M_RTRMADP_3_FRANCE-PROTEST-1798440500.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
