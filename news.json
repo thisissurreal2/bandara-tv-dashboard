@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-28T16:15:37.670412+00:00",
+  "updated_at": "2026-12-28T16:18:10.180728+00:00",
   "national": [
+    {
+      "title": "Istana Gelar Berkat Natal untuk Rakyat di Berbagai Wilayah RI",
+      "summary": "Istana menggelar 'Natal Istana untuk Rakyat' di Monas dan empat provinsi lainnya. Ribuan masyarakat merayakan dengan hiburan, sembako, dan kebersamaan.",
+      "url": "https://news.detik.com/berita/d-8817622/istana-gelar-berkat-natal-untuk-rakyat-di-berbagai-wilayah-ri",
+      "source": "Detik",
+      "published": "2026-12-28T16:09:18+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/istana-gelar-berkat-natal-untuk-rakyat-1798474129656_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Raffi Ahmad Ungkap Alasan Hadiri Sidang Tertutup Kasus Silva",
       "summary": "Raffi Ahmad hadir di sidang kasus pembunuhan Silva sebagai Utusan Khusus Presiden dan ayah. Ia menegaskan dukungan moral tanpa intervensi hukum.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-28T15:44:29+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/28/kawal-sidang-silva-di-pn-surabaya-raffi-ahmad-tegaskan-tak-intervensi-hukum-1798427907776_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Rumah Bandar Narkoba Ledi Disita, Rencana Jadi Tempat Singgah Pasien Kanker",
-      "summary": "Bareskrim Polri sita aset bandar narkoba Ledi di Sumsel, termasuk rumah untuk dijadikan rumah singgah pasien kanker. 30 orang ditangkap dalam operasi ini.",
-      "url": "https://news.detik.com/berita/d-8817607/rumah-bandar-narkoba-ledi-disita-rencana-jadi-tempat-singgah-pasien-kanker",
-      "source": "Detik",
-      "published": "2026-12-28T15:35:48+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/penampakan-rumah-megah-bak-istana-milik-ledi-bandar-narkoba-di-pali-sumatera-selatan-1798441900107_169.jpeg?w=360&q=90"
     },
     {
       "title": "Jalan Tol Cipali dilintasi 871 ribu kendaraan selama libur Natal 2026",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b108/live/aa94a1e0-02cf-11f2-857b-116d6e26972c.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
