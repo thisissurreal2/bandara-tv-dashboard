@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-28T05:59:05.878188+00:00",
+  "updated_at": "2026-12-28T06:00:48.655717+00:00",
   "national": [
+    {
+      "title": "Viral Pria Ancam PKL di Bandung Barat Pakai Airsoft Gun",
+      "summary": "Polisi bergerak cepat menindaklanjuti informasi tersebut. Pelaku pun diamankan.",
+      "url": "https://news.detik.com/berita/d-8816595/viral-pria-ancam-pkl-di-bandung-barat-pakai-airsoft-gun",
+      "source": "Detik",
+      "published": "2026-12-28T05:56:04+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/tangkapan-layar-aksi-pria-todong-airsoft-gun-di-cililin-1798429465560_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Pramono: BTS Tidak ke Balai Kota, Sudah Kunjungi Monas",
       "summary": "Gubernur DKI Jakarta Pramono Anung mengonfirmasi BTS tidak akan mengunjungi Balai Kota, meski telah ke Monas. Mereka berencana jalan-jalan di Jakarta.",
@@ -10,20 +18,12 @@
       "image": "https://akcdn.detik.net.id/visual/2026/12/28/bts-world-tour-arirang-in-jakarta-2026-1798425727547_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Sebanyak 376 ribu lebih kendaraan masuk Jakarta pada H+1 dan H+2 Natal",
-      "summary": "PT Jasa Marga (Persero) Tbk mencatat sebanyak 376.379 kendaraan masuk Jakarta pada periode H+1 dan H+2 Hari Raya Natal ...",
-      "url": "https://www.antaranews.com/berita/5939492/sebanyak-376-ribu-lebih-kendaraan-masuk-jakarta-pada-h-1-dan-h-2-natal",
+      "title": "Kemkomdigi siapkan \"SMS Blast\" peringatan dini bencana selama Nataru",
+      "summary": "Kementerian Komunikasi dan Digital (Kemkomdigi) menyiagakan sistem penyampaian peringatan dini bencana melalui SMS ...",
+      "url": "https://www.antaranews.com/berita/5939528/kemkomdigi-siapkan-sms-blast-peringatan-dini-bencana-selama-nataru",
       "source": "ANTARA",
-      "published": "2026-12-28T05:27:47+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/28/716333.jpg"
-    },
-    {
-      "title": "Sopir Truk Meninggal di Pelabuhan BBJ Serang Saat Antre Masuk Kapal",
-      "summary": "Sopir truk ditemukan meninggal di Pelabuhan BBJ, Serang. Diduga sakit, jenazah dievakuasi ke RSUD Cilegon untuk penanganan lebih lanjut.",
-      "url": "https://news.detik.com/berita/d-8816466/sopir-truk-meninggal-di-pelabuhan-bbj-serang-saat-antre-masuk-kapal",
-      "source": "Detik",
-      "published": "2026-12-28T04:38:44+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/sopir-truk-meninggal-saat-antre-masuk-kapal-di-pelabuhan-bbj-serang-1798432664930_169.png?w=360&q=90"
+      "published": "2026-12-28T05:51:11+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/28/IMG-20261228-WA0885.jpg"
     }
   ],
   "international": [
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
