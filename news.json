@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T08:45:36.035922+00:00",
+  "updated_at": "2026-12-28T09:00:51.665442+00:00",
   "national": [
     {
       "title": "Wacana Kepala Staf Jadi Panglima Angkatan, TNI Buka Suara",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Smoke rises and explosions heard above Cuba after US strikes",
+      "summary": "Smoke rises and explosions heard above Cuba after US strikes",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/smoke-rises-and-explosions-heard-above-cuba-after-us-strikes?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-28T08:35:44+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/cuba-1798446929.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
       "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
       "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
       "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
@@ -42,14 +50,6 @@
       "source": "The Guardian",
       "published": "2026-12-28T08:24:49+00:00",
       "image": "https://i.guim.co.uk/img/media/ac8d5f2e719a3dee971a5cb44a960b8fa97ca236/209_0_2088_1671/master/2088.jpg?width=140&quality=85&auto=format&fit=max&s=ef19254570c5750ae4fb62e27bf46d17"
-    },
-    {
-      "title": "Political earthquake: Serbia elects student-backed professor as president",
-      "summary": "Anticorruption candidate Radomir Saicic elected Serbia's president, ending Aleksandar Vucic’s long grip on power.",
-      "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-28T07:51:47+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b3214cba99e-1798444235.jpg?resize=1920%2C1440"
     }
   ],
   "feed_warnings": [
