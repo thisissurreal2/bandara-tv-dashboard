@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T15:15:33.839871+00:00",
+  "updated_at": "2026-12-28T15:30:46.695649+00:00",
   "national": [
     {
       "title": "Komisi VIII DPR Imbau Warga Tak Main Hakim Sendiri Usai LDII Dicap Sesat",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Indian students detained during protest against US strike on Cuba",
-      "summary": "Indian police detained students in New Delhi as they protested the US attack on Cuba.",
-      "url": "https://www.aljazeera.com/video/2026/12/28/indian-students-detained-during-protest-against-us-strike-on-cuba?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-28T15:04:43+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798470239.jpg?resize=1918%2C1080&quality=80"
+      "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
+      "summary": "Hundreds of Cuban Americans in Miami take to the streets with Trump banners and chants to celebrate the US attack US attacks Cuba – live updates The Cuban exile community in Miami’s neighborhood known as Little Havana filled the streets early on Monday to celebrate the US strike on their homeland, with police forced to close roads to contain the crowds. Hundreds in the south Florida Cuban-American stronghold west of downtown Miami gathered at the Cafe Versailles, the Cuban restaurant on Calle Ocho, the district’s main thoroughfare. Residents have traditionally assembled at the popular watering hole to mark significant moments in Cuban history, such as the death of dictator Fidel Castro in 2016. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction",
+      "source": "The Guardian",
+      "published": "2026-12-28T15:13:59+00:00",
+      "image": "https://i.guim.co.uk/img/media/c3311b74a4eb9731396acaffee32cd67796de3c9/720_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=9a4627f763a78e47eef20ff985bf6ada"
     },
     {
-      "title": "‘Just give him a chance’: Andy Burnham’s constituents on his first months in office",
-      "summary": "People in Ashton-in-Makerfield, Greater Manchester, reflect on being represented by the new prime minister A year ago, the market town of Ashton-in-Makerfield, in the metropolitan borough of Wigan, Greater Manchester, was not particularly used to publicity. But when Josh Simons announced in May that he would step down as the local MP, paving the way for Andy Burnham to return to parliament, the media descended en masse . Months on from the momentous byelection on 18 June, the circus has left town but residents of Ashton-in-Makerfield and the wider constituency of Makerfield are now represented by the most important politician in the country. Continue reading...",
-      "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-constituents-ashton-in-makerfield-greater-manchester",
-      "source": "The Guardian",
-      "published": "2026-12-28T15:00:23+00:00",
-      "image": "https://i.guim.co.uk/img/media/92b1a1c328d688bf26c448d5fd3975b9b0155b2c/1050_65_2089_1671/master/2089.jpg?width=140&quality=85&auto=format&fit=max&s=2f0028ccae256f07eab7dcc5d98b63a0"
+      "title": "Jerusalem Daily: political divisions spill into Israeli classrooms",
+      "summary": "A teacher’s remarks about Arabs and anti-government protests have sparked a brawl between students in Israel.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/jerusalem-daily-political-divisions-spill-into-israeli-classrooms?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-28T14:55:28+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798469678.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b108/live/aa94a1e0-02cf-11f2-857b-116d6e26972c.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
