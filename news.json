@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T20:00:48.935136+00:00",
+  "updated_at": "2026-12-28T20:15:33.114074+00:00",
   "national": [
     {
       "title": "Kubu Febrie Klaim Temuan Emas 74 Kg di Rumah Sentul Didramatisasi",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
-      "summary": "Labour MPs and Lib Dem leader Ed Davey call on PM to condemn strike as breach of international law US attacks Cuba – latest updates Why has US attacked Cuba and what might happen next? The UK government has expressed “concern” about the US strike on Cuba , saying it is “vital to uphold international law”. The statement stopped short of condemning the US actions or accusing Donald Trump of violating international law, as France’s Emmanuel Macron has done. On Monday night, 43 MPs and peers wrote to the prime minister, Andy Burnham, and the foreign secretary, Ed Miliband, demanding the UK give its unequivocal condemnation. “Silence or ambiguity in the face of such clear violations of international law is unacceptable,” the letter says. Continue reading...",
-      "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
+      "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
+      "summary": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth US attacks Cuba – live updates Why has the US attacked Cuba? Get our breaking news email , free app or daily news podcast Rallies in support of Cuba are planned in several Australian cities after the US president, Donald Trump, celebrated “precision strikes” on Havana to “eliminate” the country’s drone and missile program. Federal politicians warned about the dangers of Australia’s US alliance, with the Greens leader, David Shoebridge, describing the strikes as “another criminal act” by the US military following its protracted campaign with Iran. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
       "source": "The Guardian",
-      "published": "2026-12-28T19:41:14+00:00",
-      "image": "https://i.guim.co.uk/img/media/ff042518b45d8e80ee8998174ee93bbab7c9728e/1294_0_6471_5176/master/6471.jpg?width=140&quality=85&auto=format&fit=max&s=21d8e82a5cdb8fac5f1174e75a739bc6"
+      "published": "2026-12-28T20:02:43+00:00",
+      "image": "https://i.guim.co.uk/img/media/3c30d0ead2ec3e5b912bb305f84e647766bb6ff1/799_0_4285_3430/master/4285.jpg?width=140&quality=85&auto=format&fit=max&s=0d5852dc417f3e7471777dfc1e8c3552"
     },
     {
       "title": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
