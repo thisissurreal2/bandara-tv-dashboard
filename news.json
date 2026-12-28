@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T01:00:49.062424+00:00",
+  "updated_at": "2026-12-28T01:15:36.764184+00:00",
   "national": [
     {
       "title": "Polisi Acak-Acak Komplotan Bandar Narkoba Ledi DJ Remix Sikok Bagi Duo",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Serbia’s Saicic set to win presidential vote",
-      "summary": "Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
+      "title": "Key Malaysian political coalition heeds king, agrees to stay in government",
+      "summary": "The king has ordered ministers from the Barisan Nasional coalition to remain in office to ensure stability.",
+      "url": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-28T00:37:14+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798418143.jpg?resize=1620%2C1080&quality=80"
+      "published": "2026-12-28T00:52:59+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-21T160508Z_1642718020_RC2FCPA1YLMX_RTRMADP_3_MALAYSIA-POLITICS-1798409446.jpg?resize=1920%2C1440"
     },
     {
       "title": "TUC: government cannot solve cost of living crisis ‘by giving workers real-terms pay cuts’",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
