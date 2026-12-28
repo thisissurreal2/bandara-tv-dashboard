@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-28T00:30:46.114850+00:00",
+  "updated_at": "2026-12-28T00:45:32.330996+00:00",
   "national": [
     {
-      "title": "Respons MUI soal LDII, Menag Ingatkan Warga Tak Main Hakim Sendiri",
-      "summary": "Kemenag menghormati SK MUI Nomor Kep-127/DP-MUI/XI/2026 tentang LDII. Menag Nasaruddin Umar meminta masyarakat tenang dan tidak melakukan persekusi.",
-      "url": "https://www.cnnindonesia.com/nasional/20261228071813-20-1443471/respons-mui-soal-ldii-menag-ingatkan-warga-tak-main-hakim-sendiri",
+      "title": "Kementerian ATR/BPN Tak Lagi Tangani Konflik Agraria, Beralih ke BRAN",
+      "summary": "Kementerian ATR/BPN kini tidak lagi memiliki kewenangan menangani konflik agraria. Tugas itu beralih ke BRAN, badan yang baru dibentuk oleh Presiden Prabowo.",
+      "url": "https://www.cnnindonesia.com/nasional/20261228065627-20-1443468/kementerian-atr-bpn-tak-lagi-tangani-konflik-agraria-beralih-ke-bran",
       "source": "CNN Indonesia",
-      "published": "2026-12-28T00:25:06+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/08/28/menteri-agama-ri-nasaruddin-umar-1787890420028_169.jpeg?w=360&q=90"
+      "published": "2026-12-28T00:33:18+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/19/gedung-kementerian-atrbpn-1795085786239_169.png?w=360&q=90"
     },
     {
       "title": "Antara Kritik Usul Koruptor Cukup Didenda Berlipat dan Klarifikasi Waka KPK",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
+      "summary": "UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history.",
+      "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-28T00:17:14+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b3175c27bbf7-1798403522.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "TUC: government cannot solve cost of living crisis ‘by giving workers real-terms pay cuts’",
       "summary": "Andy Burnham must end wage stagnation and ensure workers benefit from economic growth in 2027, union’s general secretary warns Andy Burnham must ensure Britain’s workers benefit from economic growth in 2027, after two lost decades for living standards, the Trades Union Congress (TUC) has warned. TUC research shows that the annual pay of the average worker is just £844 higher in real terms than it was before the global financial crisis of 2008. The study showed that, had wages continued rising at the same pace as before the crash, the worker would now be taking home £18,400 more each year. Continue reading...",
       "url": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts",
       "source": "The Guardian",
       "published": "2026-12-28T00:01:05+00:00",
       "image": "https://i.guim.co.uk/img/media/8943148b5130aa34a06ae757584d1fc4bf18de3e/1155_0_6004_4802/master/6004.jpg?width=140&quality=85&auto=format&fit=max&s=0049adec220518a8947ca0030066155f"
-    },
-    {
-      "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
-      "summary": "One police officer killed, another injured as Bangladeshi government promises to arrest the former prime minister.",
-      "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-27T23:30:10+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b318e9ead33-1798409886.jpg?resize=1920%2C1440"
     },
     {
       "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
