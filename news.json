@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T08:30:58.205971+00:00",
+  "updated_at": "2026-12-28T08:45:36.035922+00:00",
   "national": [
     {
       "title": "Wacana Kepala Staf Jadi Panglima Angkatan, TNI Buka Suara",
@@ -18,12 +18,12 @@
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/menilik-perkembangan-kampung-nelayan-merah-putih-di-era-pemerintahan-prabowo-1798446069983.jpeg?w=360&q=90"
     },
     {
-      "title": "Donald Trump sebut militer AS telah lancarkan serangan ke Kuba",
-      "summary": "Presiden Amerika Serikat Donald Trump menyebut pasukan militer AS telah melakukan sebuah serangan terarah ke Kuba, ...",
-      "url": "https://www.antaranews.com/berita/5939747/donald-trump-sebut-militer-as-telah-lancarkan-serangan-ke-kuba",
+      "title": "Kemenhaj imbau jamaah segera bayar Dam sebelum 31 Desember",
+      "summary": "Kementerian Haji dan Umrah (Kemenhaj) melaporkan progres pembayaran Dam jamaah calon haji 2027 telah mencapai 61,9 ...",
+      "url": "https://www.antaranews.com/berita/5939765/kemenhaj-imbau-jamaah-segera-bayar-dam-sebelum-31-desember",
       "source": "ANTARA",
-      "published": "2026-12-28T08:12:47+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/15/thumbs_b_c_d8368438f0c0c39ccc492466bcd4e3cc.jpg"
+      "published": "2026-12-28T08:18:30+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/28/24560.jpg"
     }
   ],
   "international": [
@@ -36,21 +36,25 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg"
     },
     {
+      "title": "Sikh temple shooting in northern California injures at least six",
+      "summary": "Police say one suspect arrested after shooting at busy temple in French Camp on Sunday A shooting at a Sikh temple in northern California has left six people in hospital, authorities said. The shooting was reported at the temple in French Camp shortly after 5pm on Sunday, the San Joaquin county sheriff’s office said. Guardian staff contributed reporting Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california",
+      "source": "The Guardian",
+      "published": "2026-12-28T08:24:49+00:00",
+      "image": "https://i.guim.co.uk/img/media/ac8d5f2e719a3dee971a5cb44a960b8fa97ca236/209_0_2088_1671/master/2088.jpg?width=140&quality=85&auto=format&fit=max&s=ef19254570c5750ae4fb62e27bf46d17"
+    },
+    {
       "title": "Political earthquake: Serbia elects student-backed professor as president",
       "summary": "Anticorruption candidate Radomir Saicic elected Serbia's president, ending Aleksandar Vucic’s long grip on power.",
       "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-28T07:51:47+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b3214cba99e-1798444235.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "US launches ‘precision strike’ against Cuba, Trump says",
-      "summary": "Washington previously imposed an oil blockade and sanctions, devastating Cuba’s health systems and public services US attacks Cuba – follow live President ⁠Donald Trump said on ⁠Monday that the ⁠US ​military had launched a ⁠precision strike against Cuba. “Our strike on Cuba was completely successful, and all offensive weapons, of which ⁠there were many, have been eliminated and destroyed,” Trump said in his Truth Social ⁠post, saying a military facility and naval shipyard were ​hit. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
-      "source": "The Guardian",
-      "published": "2026-12-28T07:45:11+00:00",
-      "image": "https://i.guim.co.uk/img/media/eb2153d68d07f4625f418bc78905b89d4e0690bf/523_0_5242_4192/master/5242.jpg?width=140&quality=85&auto=format&fit=max&s=6d8dee7ae89f76c6bd3b6f45c5bdfc97"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
