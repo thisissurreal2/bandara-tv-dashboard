@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T02:00:46.826507+00:00",
+  "updated_at": "2026-12-28T02:15:38.826762+00:00",
   "national": [
     {
       "title": "Puncak Arus Balik Natal Lewat, Lalin Arah Jakarta Normal Hari Ini",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
+      "summary": "Beyond the Valley festival cancels two days as Victoria and SA swelter while temperatures in Sydney to soar and then drop for New Year’s Eve Extreme to catastrophic fire conditions are expected for much of Victoria and South Australia on Tuesday amid intense heat, with Melbourne forecast to hit 40C, ahead of a stormy New Year’s Eve for Sydney and Brisbane. It comes as Beyond the Valley, a major music festival in Victoria, made the “difficult decision” not to proceed with the first two days of the festival just hours before it was scheduled to start due to concern over the extreme conditions. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
+      "source": "The Guardian",
+      "published": "2026-12-28T02:00:06+00:00",
+      "image": "https://i.guim.co.uk/img/media/cb27ea99842e27ef6f0a5d8df3b59ae697482156/444_0_4438_3550/master/4438.jpg?width=140&quality=85&auto=format&fit=max&s=16f4d76d488b60e38d41a86524c78b2f"
+    },
+    {
       "title": "Third Christmas stampede in Nigeria kills 12",
       "summary": "Dozens have been crushed to death in three stampedes in Nigeria during the Christmas holiday period.",
       "url": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-28T01:29:16+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26360545769407-1798417875.jpg?resize=1920%2C1180"
-    },
-    {
-      "title": "VietJet puts Qantas and Virgin on notice as it seeks to ‘shake-up’ domestic flights in Australia",
-      "summary": "New airline’s first plane arrives as it makes pitch of putting ‘fun’ back in air travel – but it needs regulatory approval The next challenger to Australia’s domestic airline duopoly has entered the gauntlet, with VietJet Australia’s first plane landing in the country on Christmas Eve and a second due to arrive in January. The new airline, backed by Vietnamese carrier VietJet Air, is hoping to pass regulatory hurdles in time to offer capital city flights in Australia in the new year. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/28/vietjet-australia-qantas-virgin-on-notice-domestic-flights",
-      "source": "The Guardian",
-      "published": "2026-12-28T01:18:43+00:00",
-      "image": "https://i.guim.co.uk/img/media/3b0314fe789b3cd8cd0de79a629ba12e697bb1de/798_48_4961_3970/master/4961.jpg?width=140&quality=85&auto=format&fit=max&s=0e7c43e220cd708e1204c4f7d91ebac4"
     },
     {
       "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
@@ -53,7 +53,7 @@
     }
   ],
   "feed_warnings": [
-    "Detik: URLError",
+    "Detik: TimeoutError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
