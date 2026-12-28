@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T18:00:51.181315+00:00",
+  "updated_at": "2026-12-28T18:15:38.380460+00:00",
   "national": [
     {
       "title": "70 Polisi di Riau Dipecat Sepanjang 2026, Mayoritas Kasus Narkoba",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Poundstretcher nears administration, putting thousands of jobs at risk",
-      "summary": "Notice to kick off process expected as early as Tuesday after efforts to find viable offer for budget retailer fail, report says The budget retail chain Poundstretcher is said to be considering calling in administrators, in a move that would threaten more than 3,000 jobs. Directors of the retailer, which is owned by a US private equity investor, are expected to file a notice of intention to appoint administrators as early as Tuesday, Sky News reported. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk",
+      "title": "Brazil leads leftwing Latin America in denouncing Trump’s Cuba attack",
+      "summary": "Lula’s general secretariat minister calls US strikes ‘imperialist aggression against the entire continent’ US attacks Cuba – live updates Why has the US attacked Cuba? Leftwing governments and politicians across Latin America have condemned Donald Trump’s strikes on Cuba , with the region’s largest democracy, Brazil, denouncing what it called “a flagrant violation of international law”. “The Brazilian government condemns in the strongest terms the military attacks perpetrated by the United States against the Republic of Cuba,” the country’s foreign ministry said on Monday, as Latin America woke up to reports of the US president’s latest intervention in a region he hopes to dominate through his controversial “Donroe doctrine” . Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack",
       "source": "The Guardian",
-      "published": "2026-12-28T17:46:51+00:00",
-      "image": "https://i.guim.co.uk/img/media/3523308c7677b1792f54d2146bc1f1e8ab342db6/1341_0_6726_5381/master/6726.jpg?width=140&quality=85&auto=format&fit=max&s=4aa17544849c93cee46c81c8f2289e6f"
+      "published": "2026-12-28T18:00:26+00:00",
+      "image": "https://i.guim.co.uk/img/media/b70ed80ff01c466724a861db1982ff5c013fd225/444_0_3709_2967/master/3709.jpg?width=140&quality=85&auto=format&fit=max&s=70430e916404339c803ec79e87c3454f"
     },
     {
-      "title": "Major airlines halt flights to Cuba after US air strikes",
-      "summary": "FAA extends airspace restrictions after US attack; airlines reroute flights to avoid Cuban airspace.",
-      "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
+      "title": "Building in Istanbul collapses onto highway during demolition",
+      "summary": "An 11-storey building collapsed onto a highway in Istanbul while it was undergoing controlled demolition.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/building-in-istanbul-collapses-onto-highway-during-demolition?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-28T17:12:17+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b328d38-1798475064.jpg?resize=1920%2C1440"
+      "published": "2026-12-28T17:37:18+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798479406.jpg?resize=1200%2C675"
     },
     {
       "title": "Why has the US struck Cuba and what do we know so far?",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
