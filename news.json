@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-28T21:15:33.826334+00:00",
+  "updated_at": "2026-12-28T21:30:41.503717+00:00",
   "national": [
+    {
+      "title": "Presiden Diaz-Canel Sebut Trump Kejam: AS Ingin Musnahkan Rakyat Kuba!",
+      "summary": "Presiden Kuba Miguel Díaz-Canel menyebut Trump kejam dan menuduh AS berusaha memusnahkan rakyat Kuba. Dia mendukung dialog dengan syarat kedaulatan dihormati.",
+      "url": "https://news.detik.com/internasional/d-8817675/presiden-diaz-canel-sebut-trump-kejam-as-ingin-musnahkan-rakyat-kuba",
+      "source": "Detik",
+      "published": "2026-12-28T21:10:01+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/03/18/miguel-diaz-canel-dan-donald-trump-1773812118145_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Kuasa Hukum Keluarga Silva Ungkap Kesaksian Korban Perundungan CAN",
       "summary": "Enam saksi korban perundungan hadir di sidang kasus kematian siswi SMAN 7 Malang, Silva. Mereka mengalami trauma dan ketakutan bertemu terdakwa.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-28T21:00:26+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/23/sidang-lanjutan-kasus-perundungan-dan-pembunuhan-silva-1798014429001_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "BRAN Tegaskan Warga Penerima Redistribusi Lahan akan Didampingi Hingga Berdaya",
-      "summary": "Kepala BRAN Dedi Prasetyo menegaskan pendampingan pemerintah untuk penerima manfaat redistribusi tanah, guna meningkatkan kesejahteraan masyarakat di Jatim.",
-      "url": "https://news.detik.com/berita/d-8817673/bran-tegaskan-warga-penerima-redistribusi-lahan-akan-didampingi-hingga-berdaya",
-      "source": "Detik",
-      "published": "2026-12-28T20:23:47+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/29/kepala-bran-dedi-prasetyo-1798489408253_169.jpeg?w=360&q=90"
     },
     {
       "title": "Jalan Tol Cipali dilintasi 871 ribu kendaraan selama libur Natal 2026",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Man charged with murder after body found in freezer in NSW Snowy Mountains",
-      "summary": "Police forced entry into Cooma home where body of a 92-year-old man was discovered on Sunday Get our breaking news email , free app or daily news podcast A New South Wales man has been charged with domestic violence murder after the body of a 92-year-old man was allegedly found in a freezer in the state’s south. NSW police said they were called to a home in Cooma at about 6.30pm on Sunday for a welfare check. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb",
+      "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
+      "summary": "President refuses to rule out further action, signalling possible push to topple island’s government US attacks Cuba – live updates Why has the US attacked Cuba? Donald Trump has warned the US “may go all the way” after Monday’s airstrikes on Cuba, signalling a possible push to topple the island’s communist government despite furious global criticism of the US president’s latest unilateral military action. Although Trump had claimed that the “precision strike” , launched in the early hours of Monday morning, had been intended to eliminate what he said was Cuba’s “significant” offensive drone and missile programme, he refused to rule out further action should diplomatic solutions fail. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
       "source": "The Guardian",
-      "published": "2026-12-28T20:59:25+00:00",
-      "image": "https://i.guim.co.uk/img/media/8fae3335b5e3af4f9c1bfb011b6dcd2ab1126055/909_0_4796_3837/master/4796.jpg?width=140&quality=85&auto=format&fit=max&s=1edb98bbf1f0572f121a1aa402da3b2b"
+      "published": "2026-12-28T21:19:24+00:00",
+      "image": "https://i.guim.co.uk/img/media/8099853c06e02d649ed570a425ed6cb366efe74b/317_0_3402_2721/master/3402.jpg?width=140&quality=85&auto=format&fit=max&s=265abe4f204e9a940791cdaf56172d43"
     },
     {
       "title": "Who are January’s top 10 transfer window targets? Vinicius, Nusa, Rashford?",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
