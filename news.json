@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-28T05:00:54.026821+00:00",
+  "updated_at": "2026-12-28T05:15:34.404650+00:00",
   "national": [
+    {
+      "title": "Sidang Pembunuhan Siswi Malang Memanas, Hotman Paris Dihadang Ormas",
+      "summary": "Pengacara Hotman Paris sempat dihadang massa ormas di selasar PN Surabaya saat hendak mengawal sidang kasus pembunuhan siswi SMAN 7 Malang, Senin (28/12).",
+      "url": "https://www.cnnindonesia.com/nasional/20261228120411-12-1443577/sidang-pembunuhan-siswi-malang-memanas-hotman-paris-dihadang-ormas",
+      "source": "CNN Indonesia",
+      "published": "2026-12-28T05:12:29+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/28/hotman-paris-sempat-diadang-ormas-masuk-ruang-sidang-kasus-silva-1798433405966_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Sopir Truk Meninggal di Pelabuhan BBJ Serang Saat Antre Masuk Kapal",
       "summary": "Sopir truk ditemukan meninggal di Pelabuhan BBJ, Serang. Diduga sakit, jenazah dievakuasi ke RSUD Cilegon untuk penanganan lebih lanjut.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-28T04:38:44+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/sopir-truk-meninggal-saat-antre-masuk-kapal-di-pelabuhan-bbj-serang-1798432664930_169.png?w=360&q=90"
-    },
-    {
-      "title": "Ganjil Genap Ditiadakan di Hari Terakhir Konser BTS 29 Desember",
-      "summary": "DKI Jakarta meniadakan kebijakan ganjil genap pada gelaran konser ketiga BTS di Stadion Utama Gelora Bung Karno (SUGBK), Selasa (29/12).",
-      "url": "https://www.cnnindonesia.com/nasional/20261228112707-20-1443562/ganjil-genap-ditiadakan-di-hari-terakhir-konser-bts-29-desember",
-      "source": "CNN Indonesia",
-      "published": "2026-12-28T04:36:33+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/28/stasiun-lrt-jakarta-proklamasi-dan-matraman-mulai-beroperasi-usai-diresmikan-menhub-dan-gubernur-dki-1798430046650_169.jpeg?w=360&q=90"
     },
     {
       "title": "Polda Metro Jaya tahan empat tersangka penipuan tiket konser BTS",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Cyclone threat passes as heavy rain lashes far north Queensland",
+      "summary": "Risk of flash flooding on Tuesday and Wednesday remains as 96mm falls at Cape Flattery An intense storm has come ashore in north Queensland but, despite earlier warnings, a cyclone did not form, the Bureau of Meteorology says. Senior meteorologist Angus Hines said the tropical low crossed onto land from the east at about midday, Queensland time, 50km north of Cape Flattery. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
+      "source": "The Guardian",
+      "published": "2026-12-28T05:03:56+00:00",
+      "image": "https://i.guim.co.uk/img/media/1eba36fe1929361c90668a7f36d77ac54d921e32/61_0_1149_919/master/1149.jpg?width=140&quality=85&auto=format&fit=max&s=df4755f222e32bafa3a5b19e92b8d1bd"
+    },
+    {
       "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
       "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-28T04:52:41+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg"
-    },
-    {
-      "title": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
-      "summary": "Beyond the Valley festival cancels two days as Victoria and SA swelter while temperatures in Sydney to soar and then drop for New Year’s Eve Extreme to catastrophic fire conditions are expected for much of Victoria and South Australia on Tuesday amid intense heat, with Melbourne forecast to hit 40C, ahead of a stormy New Year’s Eve for Sydney and Brisbane. It comes as Beyond the Valley, a major music festival in Victoria, made the “difficult decision” not to proceed with the first two days of the festival just hours before it was scheduled to start due to concern over the extreme conditions. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
-      "source": "The Guardian",
-      "published": "2026-12-28T04:38:04+00:00",
-      "image": "https://i.guim.co.uk/img/media/cb27ea99842e27ef6f0a5d8df3b59ae697482156/444_0_4438_3550/master/4438.jpg?width=140&quality=85&auto=format&fit=max&s=16f4d76d488b60e38d41a86524c78b2f"
     },
     {
       "title": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
