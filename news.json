@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T17:45:33.452310+00:00",
+  "updated_at": "2026-12-28T18:00:51.181315+00:00",
   "national": [
     {
       "title": "70 Polisi di Riau Dipecat Sepanjang 2026, Mayoritas Kasus Narkoba",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Iran dismisses leaked US talks proposal as spin before ‘another attack’",
-      "summary": "Tehran says US attack on Cuba another example of Trump’s disregard for international law over use of force US attacks Cuba – live updates The leak to US media of a three-week-old letter from the US vice-president, JD Vance, and the treasury secretary, Scott Bessent, to the Iranian leadership seeking direct talks was a “piece of propaganda designed to prepare the ground for another attack on Iran”, the Iranian leadership said on Monday. The briefing to US media claimed Vance and Bessent had on 5 December written a letter to the Iranian leadership, delivered through what the US described as multiple channels, seeking talks within days, but there had been no positive response from Iran. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
+      "title": "Poundstretcher nears administration, putting thousands of jobs at risk",
+      "summary": "Notice to kick off process expected as early as Tuesday after efforts to find viable offer for budget retailer fail, report says The budget retail chain Poundstretcher is said to be considering calling in administrators, in a move that would threaten more than 3,000 jobs. Directors of the retailer, which is owned by a US private equity investor, are expected to file a notice of intention to appoint administrators as early as Tuesday, Sky News reported. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk",
       "source": "The Guardian",
-      "published": "2026-12-28T17:16:46+00:00",
-      "image": "https://i.guim.co.uk/img/media/37da827a7fde9fcc45f2f360ef8b15fba09a9804/0_87_5606_4487/master/5606.jpg?width=140&quality=85&auto=format&fit=max&s=8d09e4824b4baf41cbcc198f139392ae"
+      "published": "2026-12-28T17:46:51+00:00",
+      "image": "https://i.guim.co.uk/img/media/3523308c7677b1792f54d2146bc1f1e8ab342db6/1341_0_6726_5381/master/6726.jpg?width=140&quality=85&auto=format&fit=max&s=4aa17544849c93cee46c81c8f2289e6f"
     },
     {
       "title": "Major airlines halt flights to Cuba after US air strikes",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
