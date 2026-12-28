@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-28T14:30:43.853767+00:00",
+  "updated_at": "2026-12-28T14:45:35.045202+00:00",
   "national": [
+    {
+      "title": "Wamendagri Ribka Haluk Dampingi Presiden Prabowo Resmikan RSUP Jayapura",
+      "summary": "Wamendagri Ribka Haluk hadir dalam peresmian RSUP Jayapura oleh Presiden Prabowo. RS ini dilengkapi teknologi modern untuk pelayanan kesehatan di Papua.",
+      "url": "https://news.detik.com/berita/d-8817562/wamendagri-ribka-haluk-dampingi-presiden-prabowo-resmikan-rsup-jayapura",
+      "source": "Detik",
+      "published": "2026-12-28T14:37:16+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/wamendagri-ribka-haluk-dampingi-presiden-prabowo-resmikan-rsup-jayapura-1798468596565_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Prabowo Akui 2 Tahun Komunikasi Pemerintah Kurang: Sedang Bekerja",
       "summary": "Prabowo mengakui komunikasi pemerintah kurang selama dua tahun terakhir, karena fokus pada kerja dan investasi.",
@@ -16,14 +24,6 @@
       "source": "ANTARA",
       "published": "2026-12-28T13:16:27+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/28/1001730382.jpg"
-    },
-    {
-      "title": "Prabowo: 2 Tahun Ini Komunikasi Pemerintah Kurang, karena Kita Sedang Kerja",
-      "summary": "Presiden Prabowo mengakui komunikasi pemerintah kurang selama dua tahun. Ia fokus mengejar ketertinggalan, terutama di sektor pendidikan dan infrastruktur.",
-      "url": "https://news.detik.com/berita/d-8817453/prabowo-2-tahun-ini-komunikasi-pemerintah-kurang-karena-kita-sedang-kerja",
-      "source": "Detik",
-      "published": "2026-12-28T12:40:56+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/presiden-prabowo-1798461608533_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
@@ -36,25 +36,21 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/472e/live/0e9d24c0-029c-11f2-857b-116d6e26972c.jpg"
     },
     {
-      "title": "Sikh temple shooting in California leaves multiple injured",
-      "summary": "Six people have been injured after a shooting occurred at a Sikh temple in California’s San Joaquin County.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sikh-temple-shooting-in-california-leaves-multiple-injured?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-28T14:19:38+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798467492.jpg?resize=1920%2C1080&quality=80"
+      "title": "Bayer to resume early UK access to cancer drugs after VAT lifted",
+      "summary": "Treasury decision to lift tax on free ‘innovative treatments’ comes as UK seeks to attract pharma investment The drug company Bayer has said it will start accepting new patients again on a scheme to give free early access to medicines, after the government removed VAT charges following lobbying from the industry. The German pharmaceutical and agricultural chemicals company said it would be able to give out certain cancer drugs in the UK free of charge after the government changed tax laws in October to prevent VAT being charged on medicines donated free of charge. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
+      "source": "The Guardian",
+      "published": "2026-12-28T14:22:56+00:00",
+      "image": "https://i.guim.co.uk/img/media/62054d64e9f984a6463baa547a6b139bf15be537/451_0_3908_3126/master/3908.jpg?width=140&quality=85&auto=format&fit=max&s=0e5b77778f3dbbd1298a6a72401cdb65"
     },
     {
-      "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
-      "summary": "Conditions were ostensibly great for the cryptocurrency, and yet it lost almost half of its value in dollar terms Financial conditions, you might think, were terrific for bitcoin in 2026. If the cryptocurrency is meant to be a store of value in this uncertain world of currency debasement, inflation, reckless government spending and general geopolitical turmoil, the newsflow was excellent. The International Monetary Fund continued to warn of the profligate ways of the US government and said global debt-to-GDP ratios were at their highest level since the second world war . Energy prices and on-off closures of the strait of Hormuz put a rocket under inflation. The Iran war remains unresolved. Continue reading...",
-      "url": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
-      "source": "The Guardian",
-      "published": "2026-12-28T14:15:21+00:00",
-      "image": "https://i.guim.co.uk/img/media/93a9369842df1323be8b777415e963d56dee0139/509_0_3885_3110/master/3885.jpg?width=140&quality=85&auto=format&fit=max&s=32921ba349f55deb3e38bd5ea4b4dcd0"
+      "title": "Protesters demolish party office of ousted Bangladeshi PM Sheikh Hasina",
+      "summary": "Protesters used an excavator to demolish an Awami League office in Bangladesh’s capital, Dhaka.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/protesters-demolish-party-office-of-ousted-bangladeshi-pm-sheikh-hasina?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-28T14:11:25+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798467057.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
