@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-28T09:00:51.665442+00:00",
+  "updated_at": "2026-12-28T09:15:33.061512+00:00",
   "national": [
+    {
+      "title": "Pemerintah Ajak Semua Pihak Optimistis dan Berkolaborasi Dorong Ekonomi",
+      "summary": "Pemerintah apresiasi masukan tokoh tentang perekonomian Indonesia 2026. Pertumbuhan ekonomi stabil, inflasi terkendali, dan lapangan kerja meningkat.",
+      "url": "https://news.detik.com/berita/d-8817038/pemerintah-ajak-semua-pihak-optimistis-dan-berkolaborasi-dorong-ekonomi",
+      "source": "Detik",
+      "published": "2026-12-28T09:13:52+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/kemenko-perekonomian-1798449181689_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Wacana Kepala Staf Jadi Panglima Angkatan, TNI Buka Suara",
       "summary": "TNI menanggapi wacana perubahan nomenklatur Kepala Staf Angkatan menjadi Panglima Angkatan.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-28T08:28:47+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/06/09/kapuspen-tni-brigjen-muhammad-nas-1780989758714_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Menilik Perkembangan Kampung Nelayan Merah Putih di Era Pemerintahan Prabowo",
-      "summary": "Program Kampung Nelayan Merah Putih (KNMP) memperkuat ekonomi masyarakat pesisir melalui pembangunan fasilitas, koperasi, dan pemasaran hasil tangkapan nelayan.",
-      "url": "https://news.detik.com/infografis/d-8816916/menilik-perkembangan-kampung-nelayan-merah-putih-di-era-pemerintahan-prabowo",
-      "source": "Detik",
-      "published": "2026-12-28T08:22:11+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/menilik-perkembangan-kampung-nelayan-merah-putih-di-era-pemerintahan-prabowo-1798446069983.jpeg?w=360&q=90"
     },
     {
       "title": "Kemenhaj imbau jamaah segera bayar Dam sebelum 31 Desember",
@@ -28,33 +28,29 @@
   ],
   "international": [
     {
+      "title": "US launches ‘precision strike’ against Cuba, Trump says",
+      "summary": "Washington previously imposed an oil blockade and sanctions, devastating Cuba’s health systems and public services US attacks Cuba – follow live Donald Trump has said the ⁠US ​military launched a precision strike on Cuba to “eliminate” the country’s drone and missile programme. The president declared the attack a success but warned the Cuban government that any retaliation would be met with a far greater show of force. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
+      "source": "The Guardian",
+      "published": "2026-12-28T09:04:27+00:00",
+      "image": "https://i.guim.co.uk/img/media/eb2153d68d07f4625f418bc78905b89d4e0690bf/523_0_5242_4192/master/5242.jpg?width=140&quality=85&auto=format&fit=max&s=6d8dee7ae89f76c6bd3b6f45c5bdfc97"
+    },
+    {
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-28T08:56:46+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/472e/live/0e9d24c0-029c-11f2-857b-116d6e26972c.jpg"
+    },
+    {
       "title": "Smoke rises and explosions heard above Cuba after US strikes",
       "summary": "Smoke rises and explosions heard above Cuba after US strikes",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/smoke-rises-and-explosions-heard-above-cuba-after-us-strikes?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-28T08:35:44+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/cuba-1798446929.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-28T08:29:23+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg"
-    },
-    {
-      "title": "Sikh temple shooting in northern California injures at least six",
-      "summary": "Police say one suspect arrested after shooting at busy temple in French Camp on Sunday A shooting at a Sikh temple in northern California has left six people in hospital, authorities said. The shooting was reported at the temple in French Camp shortly after 5pm on Sunday, the San Joaquin county sheriff’s office said. Guardian staff contributed reporting Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california",
-      "source": "The Guardian",
-      "published": "2026-12-28T08:24:49+00:00",
-      "image": "https://i.guim.co.uk/img/media/ac8d5f2e719a3dee971a5cb44a960b8fa97ca236/209_0_2088_1671/master/2088.jpg?width=140&quality=85&auto=format&fit=max&s=ef19254570c5750ae4fb62e27bf46d17"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
