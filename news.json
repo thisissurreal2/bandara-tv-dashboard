@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-28T16:45:38.597066+00:00",
+  "updated_at": "2026-12-28T17:00:47.088007+00:00",
   "national": [
+    {
+      "title": "70 Polisi di Riau Dipecat Sepanjang 2026, Mayoritas Kasus Narkoba",
+      "summary": "Polda Riau menjatuhkan sanksi PTDH kepada 70 personel terkait pelanggaran narkotika. Kapolda Arman menegaskan komitmen bersih-bersih institusi kepolisian.",
+      "url": "https://www.cnnindonesia.com/nasional/20261228220818-12-1443868/70-polisi-di-riau-dipecat-sepanjang-2026-mayoritas-kasus-narkoba",
+      "source": "CNN Indonesia",
+      "published": "2026-12-28T17:00:39+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/10/ilustrasi-polisi-1794309378280_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Istana Gelar Berkat Natal untuk Rakyat di Berbagai Wilayah RI",
       "summary": "Istana menggelar 'Natal Istana untuk Rakyat' di Monas dan empat provinsi lainnya. Ribuan masyarakat merayakan dengan hiburan, sembako, dan kebersamaan.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-28T16:09:18+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/istana-gelar-berkat-natal-untuk-rakyat-1798474129656_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Raffi Ahmad Ungkap Alasan Hadiri Sidang Tertutup Kasus Silva",
-      "summary": "Raffi Ahmad hadir di sidang kasus pembunuhan Silva sebagai Utusan Khusus Presiden dan ayah. Ia menegaskan dukungan moral tanpa intervensi hukum.",
-      "url": "https://www.cnnindonesia.com/nasional/20261228200102-12-1443844/raffi-ahmad-ungkap-alasan-hadiri-sidang-tertutup-kasus-silva",
-      "source": "CNN Indonesia",
-      "published": "2026-12-28T15:44:29+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/28/kawal-sidang-silva-di-pn-surabaya-raffi-ahmad-tegaskan-tak-intervensi-hukum-1798427907776_169.jpeg?w=360&q=90"
     },
     {
       "title": "Jalan Tol Cipali dilintasi 871 ribu kendaraan selama libur Natal 2026",
@@ -36,21 +36,25 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg"
     },
     {
-      "title": "US markets dip amid geopolitical tensions and Cuba military strike",
-      "summary": "Defence stocks outperform as broader market drops; Lockheed Martin, Northrop Grumman, and RTX see slight gains.",
-      "url": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-28T16:35:06+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b327f61a813-1798471521.jpg?resize=1920%2C1440"
-    },
-    {
       "title": "Two arrested after man and teenage girl die in jetski incident at Melbourne beach",
       "summary": "Premier Jess Wilson says deaths are ‘devastating’ and promises to look at restrictions on the use of jetskis Get our breaking news email , free app or daily news podcast Police are investigating the deaths of two swimmers after they were struck by a jetski at a beach in a Melbourne suburb as Victoria’s premier hinted at a crackdown on the use of the powerful leisure vessels. A group of people were in the ocean near Altona pier when two of them were struck at about 5.30pm on Monday, Victoria police said in a statement. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
       "source": "The Guardian",
       "published": "2026-12-28T16:16:31+00:00",
       "image": "https://i.guim.co.uk/img/media/7cc8a2e9bd490ff53ad5ca5243c8e75edbf0d979/0_0_3468_2777/master/3468.jpg?width=140&quality=85&auto=format&fit=max&s=b6bf7db2d2ed7b60b568c69b60c61920"
+    },
+    {
+      "title": "Did Cuba’s missiles, drones really pose a threat to the US?",
+      "summary": "Experts note no evidence has been presented to back up US claims that Havana possesses offensive drone capabilities.",
+      "url": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-28T16:06:56+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b327ea9-1798471337.jpg?resize=1200%2C675"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
