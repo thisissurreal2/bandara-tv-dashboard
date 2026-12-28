@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T16:18:10.180728+00:00",
+  "updated_at": "2026-12-28T16:30:46.099101+00:00",
   "national": [
     {
       "title": "Istana Gelar Berkat Natal untuk Rakyat di Berbagai Wilayah RI",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Democratic ‘gang of eight’ members say they weren’t briefed before Cuba strikes",
-      "summary": "People familiar tell the Guardian senior leaders in Congress weren’t notified despite White House claiming they were US attacks Cuba – live updates Multiple Democratic members of the “gang of eight”, the senior leaders in Congress who are typically briefed on the most sensitive intelligence and military operations, say they were not briefed or consulted before Donald Trump’s strikes on Cuba, despite the White House claiming the group had been notified. An administration official told the Wall Street Journal that the “gang of eight” had been notified before the early morning strikes. At a press conference at Mar-a-Lago on Monday morning, Trump said that “Marco [Rubio] called everyone last night, some were not there, some didn’t pick up their phone, some did”, referring to his secretary of state. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/28/cuba-military-strike-us-congress-reaction",
+      "title": "Two arrested after man and teenage girl die in jetski incident at Melbourne beach",
+      "summary": "Premier Jess Wilson says deaths are ‘devastating’ and promises to look at restrictions on the use of jetskis Get our breaking news email , free app or daily news podcast Police are investigating the deaths of two swimmers after they were struck by a jetski at a beach in a Melbourne suburb as Victoria’s premier hinted at a crackdown on the use of the powerful leisure vessels. A group of people were in the ocean near Altona pier when two of them were struck at about 5.30pm on Monday, Victoria police said in a statement. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
       "source": "The Guardian",
-      "published": "2026-12-28T15:54:02+00:00",
-      "image": "https://i.guim.co.uk/img/media/8b0c068f81de0267a791791db766d1625fd5dc06/437_0_4371_3497/master/4371.jpg?width=140&quality=85&auto=format&fit=max&s=d0c0aa8ee7add16e37f0fdae235de4eb"
+      "published": "2026-12-28T16:16:31+00:00",
+      "image": "https://i.guim.co.uk/img/media/7cc8a2e9bd490ff53ad5ca5243c8e75edbf0d979/0_0_3468_2777/master/3468.jpg?width=140&quality=85&auto=format&fit=max&s=b6bf7db2d2ed7b60b568c69b60c61920"
     },
     {
-      "title": "From Roosevelt to Trump, what’s behind the US’ anti-Cuba policy?",
-      "summary": "The US has long maintained an anti-Cuba policy and also sought control over the island.",
-      "url": "https://www.aljazeera.com/news/2026/12/28/from-roosevelt-to-trump-whats-behind-the-us-anti-cuba-policy?traffic_source=rss",
+      "title": "Did Cuba’s missiles, drones really pose a threat to the US?",
+      "summary": "Experts note no evidence has been presented to back up US claims that Havana possesses offensive drone capabilities.",
+      "url": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-28T15:34:24+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-28T105000Z_1059004119_RC2XGPABF73V_RTRMADP_3_CUBA-CRISIS-USA-REACTIONS-1798455798.jpg?resize=1920%2C1440"
+      "published": "2026-12-28T16:06:56+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b327ea9-1798471337.jpg?resize=1200%2C675"
     },
     {
       "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b108/live/aa94a1e0-02cf-11f2-857b-116d6e26972c.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
