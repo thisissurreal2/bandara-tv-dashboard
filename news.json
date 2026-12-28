@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-28T11:30:38.586318+00:00",
+  "updated_at": "2026-12-28T11:45:32.233413+00:00",
   "national": [
+    {
+      "title": "Kebakaran Hebat di Permukiman Karet Tengsin Jakpus",
+      "summary": "Kebakaran melanda permukiman di Jalan Karet Pasar Baru Barat, Jakarta Pusat.",
+      "url": "https://www.cnnindonesia.com/nasional/20261228182545-20-1443802/kebakaran-hebat-di-permukiman-karet-tengsin-jakpus",
+      "source": "CNN Indonesia",
+      "published": "2026-12-28T11:40:50+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2024/03/30/ilustrasi-ledakan-3_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Palak Sopir Truk Mau Bongkar Muat, 3 Jukir Liar di Jakbar Diciduk",
       "summary": "Seorang sopir truk di Pasar Buah Angke jadi korban pemalakan oleh jukir liar. Polisi amankan satu pelaku dan lakukan penyelidikan lebih lanjut.",
@@ -10,23 +18,31 @@
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/kapolsek-tambora-akp-wahyu-hidayat-1798456775011_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Kata-kata Dasco Usai Hadiri Sidang Kasus Silva",
-      "summary": "Wakil Ketua DPR Sufmi Dasco Ahmad hadir dalam sidang kasus pembunuhan siswi SMAN 7 Malang. Dia menekankan pentingnya keadilan dan perlindungan anak.",
-      "url": "https://www.cnnindonesia.com/nasional/20261228173720-12-1443778/kata-kata-dasco-usai-hadiri-sidang-kasus-silva",
-      "source": "CNN Indonesia",
-      "published": "2026-12-28T11:19:17+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/28/pimpinan-dpr-dasco-hadiri-sidang-silva-di-pn-surabaya-1798439670494_169.jpeg?w=360&q=90"
-    },
-    {
       "title": "Prabowo bertekad bangun besar-besaran di Papua dalam 2 hingga 3 tahun",
       "summary": "Presiden Prabowo Subianto bertekad mempercepat pembangunan di seluruh wilayah Papua secara besar-besaran dalam kurun ...",
       "url": "https://www.antaranews.com/berita/5939981/prabowo-bertekad-bangun-besar-besaran-di-papua-dalam-2-hingga-3-tahun",
       "source": "ANTARA",
       "published": "2026-12-28T10:00:19+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/28/1000048724.jpg"
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/28/14501.jpg"
     }
   ],
   "international": [
+    {
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-28T11:41:32+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/472e/live/0e9d24c0-029c-11f2-857b-116d6e26972c.jpg"
+    },
+    {
+      "title": "Bernie Sanders calls for urgent guardrails on AI",
+      "summary": "Senator Bernie Sanders has renewed his calls for the US Congress to pass an immediate AI ‘guardrail regulation’ bill.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/bernie-sanders-calls-for-urgent-guardrails-on-ai?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-28T11:24:12+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798456908.jpg?resize=1620%2C1080&quality=80"
+    },
     {
       "title": "Bing Crosby has US No 1 album for first time in 69 years, breaking chart record",
       "summary": "Crosby’s compilation Ultimate Christmas, packaging up 28 of his festive classics, takes him to the top Bing Crosby has topped the US album chart for the first time since January 1958, thanks to the evergreen popularity of festive hits such as White Christmas. Crosby, who died aged 74 in 1977, was last at the top with Merry Christmas, an oft-reissued compilation which was first released in 1945. He’s now back at No 1 with another festive compilation, Ultimate Christmas, which was released in 2024 and features 28 of Crosby’s Christmas numbers. Continue reading...",
@@ -34,23 +50,11 @@
       "source": "The Guardian",
       "published": "2026-12-28T11:15:24+00:00",
       "image": "https://i.guim.co.uk/img/media/e74dbecbaf97806625037578a566aeca30d69984/0_309_2782_2226/master/2782.jpg?width=140&quality=85&auto=format&fit=max&s=96d62b8143c6dd49ac5c42de39928c67"
-    },
-    {
-      "title": "Kremlin condemns US strike on Cuba, calling it ‘unprovoked’",
-      "summary": "Kremlin aide Yuri Ushakov has called the US strikes on Cuba ‘unprecedented’.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/kremlin-condemns-us-strike-on-cuba-calling-it?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-28T11:00:17+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798455611.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-      "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-      "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-28T10:58:53+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c338/live/5db2aeb0-02a4-11f2-842d-97e6dbca8917.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
