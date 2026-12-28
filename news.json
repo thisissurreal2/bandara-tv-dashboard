@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-28T12:15:49.690142+00:00",
+  "updated_at": "2026-12-28T12:30:43.878415+00:00",
   "national": [
     {
-      "title": "PN Surabaya: Dasco Masuk Sidang Silva Izin DPR, Raffi Tak Konfirmasi",
-      "summary": "PN Surabaya menjelaskan kehadiran alasan Sufmi Dasco dan Raffi Ahmad dalam sidang kasus pembunuhan siswi SMAN 7 Malang.",
-      "url": "https://www.cnnindonesia.com/nasional/20261228190054-12-1443814/pn-surabaya-dasco-masuk-sidang-silva-izin-dpr-raffi-tak-konfirmasi",
+      "title": "Wacana Perubahan Nomenklatur Kepala Staf TNI Belum Dibahas di DPR",
+      "summary": "Komisi I DPR belum menerima usulan perubahan nomenklatur kepala staf menjadi panglima angkatan.",
+      "url": "https://www.cnnindonesia.com/nasional/20261228174834-32-1443790/wacana-perubahan-nomenklatur-kepala-staf-tni-belum-dibahas-di-dpr",
       "source": "CNN Indonesia",
-      "published": "2026-12-28T12:14:31+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/28/kawal-sidang-silva-di-pn-surabaya-raffi-ahmad-tegaskan-tak-intervensi-hukum-1798427907776_169.jpeg?w=360&q=90"
+      "published": "2026-12-28T12:27:05+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2025/09/01/tni-gelar-patroli-untuk-cegah-aksi-anarkis-1756693788923_169.jpeg?w=360&q=90"
     },
     {
       "title": "Mardiono Serahkan Bantuan Alsintan untuk Kelompok Tani di Cilegon",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
-      "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
-      "summary": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
-      "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-28T12:07:00+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f8c/live/9d60c3c0-02b4-11f2-857b-116d6e26972c.jpg"
+      "published": "2026-12-28T12:28:29+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/472e/live/0e9d24c0-029c-11f2-857b-116d6e26972c.jpg"
     },
     {
       "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
       "summary": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth Get our breaking news email , free app or daily news podcast Rallies in support of Cuba are planned in several Australian cities after US president Donald Trump celebrated “precision strikes” on Havana to “eliminate” the country’s drone and missile program. Federal politicians warned about the dangers of Australia’s US alliance with Greens leader, David Shoebridge, describing the strikes as “another criminal act” by the US military following its protracted campaign with Iran. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
       "source": "The Guardian",
-      "published": "2026-12-28T12:02:10+00:00",
+      "published": "2026-12-28T12:18:18+00:00",
       "image": "https://i.guim.co.uk/img/media/6d11671ecd87f4852f94051f0d8b063d1e84039f/134_0_526_421/master/526.jpg?width=140&quality=85&auto=format&fit=max&s=4b22ed55b4fc35aebb3d566769839012"
     },
     {
-      "title": "World reacts to US military attack on Cuba",
-      "summary": "US strikes condemned as a violation of international law and an attack on Cuba's sovereignty.",
-      "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba?traffic_source=rss",
+      "title": "Israeli attacks on Gaza kill one person as hospital generators fail",
+      "summary": "Lack of fuel shuts off generators at two of enclave's main hospitals, putting patients at risk.",
+      "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-28T11:43:04+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-28T094628Z_886674171_RC2RGPA7MHS1_RTRMADP_3_CUBA-CRISIS-USA-1798452177.jpg?resize=1920%2C1440"
+      "published": "2026-12-28T11:53:44+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2faf9b0cc8-1798287259.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
