@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T17:30:43.701522+00:00",
+  "updated_at": "2026-12-28T17:45:33.452310+00:00",
   "national": [
     {
       "title": "70 Polisi di Riau Dipecat Sepanjang 2026, Mayoritas Kasus Narkoba",
@@ -10,12 +10,12 @@
       "image": "https://akcdn.detik.net.id/visual/2026/11/10/ilustrasi-polisi-1794309378280_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Istana Gelar Berkat Natal untuk Rakyat di Berbagai Wilayah RI",
-      "summary": "Istana menggelar 'Natal Istana untuk Rakyat' di Monas dan empat provinsi lainnya. Ribuan masyarakat merayakan dengan hiburan, sembako, dan kebersamaan.",
-      "url": "https://news.detik.com/berita/d-8817622/istana-gelar-berkat-natal-untuk-rakyat-di-berbagai-wilayah-ri",
+      "title": "Delman Lawan Arah Tabrak Pemotor di Bogor, Korban Luka Terinjak Kuda",
+      "summary": "Seorang pemotor di Bogor Tengah mengalami kecelakaan setelah ditabrak delman yang melawan arah. Korban dirawat di RS PMI, sementara kasus ditangani polisi.",
+      "url": "https://news.detik.com/berita/d-8817630/delman-lawan-arah-tabrak-pemotor-di-bogor-korban-luka-terinjak-kuda",
       "source": "Detik",
-      "published": "2026-12-28T16:09:18+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/istana-gelar-berkat-natal-untuk-rakyat-1798474129656_169.jpeg?w=360&q=90"
+      "published": "2026-12-28T17:00:11+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2019/12/11/08c7009d-1ad8-4563-94d9-3987c466da6f_169.jpeg?w=360&q=90"
     },
     {
       "title": "Jalan Tol Cipali dilintasi 871 ribu kendaraan selama libur Natal 2026",
@@ -28,7 +28,7 @@
   ],
   "international": [
     {
-      "title": "Iran dismisses US proposal of direct talks as propaganda to ‘prepare ground for another attack’",
+      "title": "Iran dismisses leaked US talks proposal as spin before ‘another attack’",
       "summary": "Tehran says US attack on Cuba another example of Trump’s disregard for international law over use of force US attacks Cuba – live updates The leak to US media of a three-week-old letter from the US vice-president, JD Vance, and the treasury secretary, Scott Bessent, to the Iranian leadership seeking direct talks was a “piece of propaganda designed to prepare the ground for another attack on Iran”, the Iranian leadership said on Monday. The briefing to US media claimed Vance and Bessent had on 5 December written a letter to the Iranian leadership, delivered through what the US described as multiple channels, seeking talks within days, but there had been no positive response from Iran. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
       "source": "The Guardian",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
