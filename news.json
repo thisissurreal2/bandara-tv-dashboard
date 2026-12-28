@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-28T03:15:32.475762+00:00",
+  "updated_at": "2026-12-28T03:30:44.183128+00:00",
   "national": [
     {
-      "title": "Jaksa Hadirkan 6 Korban CAN di Sidang Kasus Kematian Silva",
-      "summary": "Jaksa menghadirkan 10 orang saksi dalam persidangan kasus kematian Silva di PN Surabaya. Enam di antaranya disebut merupakan korban perundungan Terdakwa.",
-      "url": "https://www.cnnindonesia.com/nasional/20261228092204-12-1443497/jaksa-hadirkan-6-korban-can-di-sidang-kasus-kematian-silva",
+      "title": "Raffi Ahmad Mendadak Nimbrung Kawal Sidang Kasus Pembunuhan Silva",
+      "summary": "Utusan Khusus Presiden Raffi Ahmad menghadiri sidang ketiga kasus pembunuhan siswi SMAN 7 Malang di PN Surabaya dan menegaskan tidak mengintervensi proses hukum",
+      "url": "https://www.cnnindonesia.com/nasional/20261228101632-12-1443517/raffi-ahmad-mendadak-ikut-kawal-sidang-kasus-pembunuhan-silva",
       "source": "CNN Indonesia",
-      "published": "2026-12-28T02:58:14+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/28/persidangan-ketiga-silva-6-korban-lain-can-dkk-bakal-beri-kesaksian-1798424765265_169.jpeg?w=360&q=90"
+      "published": "2026-12-28T03:26:52+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/28/kawal-sidang-silva-di-pn-surabaya-raffi-ahmad-tegaskan-tak-intervensi-hukum-1798427907776_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Jatuh dari Pohon 25 Meter, Buruh Pemetik Durian di Bogor Tewas",
-      "summary": "Seorang pemuda berinisial MF (20) tak bernyawa usai jatuh dari pohon durian setinggi 25 meter di Desa Cikutahami, Kecamatan Cariu, Bogor, Jawa Barat (Jabar).",
-      "url": "https://news.detik.com/berita/d-8816246/jatuh-dari-pohon-25-meter-buruh-pemetik-durian-di-bogor-tewas",
+      "title": "Stasiun LRT Matraman dan Proklamasi Dibuka, Operasional Jam 05.00-00.20 WIB",
+      "summary": "Menteri Perhubungan Dudy Purwagandhi meresmikan operasional Stasiun LRT Jakarta Matraman dan Proklamasi.",
+      "url": "https://news.detik.com/berita/d-8816320/stasiun-lrt-matraman-dan-proklamasi-dibuka-operasional-jam-05-00-00-20-wib",
       "source": "Detik",
-      "published": "2026-12-28T02:32:25+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2024/10/28/ilustrasi-orang-meninggal_169.jpeg?w=360&q=90"
+      "published": "2026-12-28T03:22:31+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/menhub-dudy-purwagandhi-dan-gubernur-dki-jakarta-pramono-anung-1798428110484_169.jpeg?w=360&q=90"
     },
     {
       "title": "Wapres Amran pimpin rapat percepatan investasi, bahas regulasi",
@@ -52,9 +52,5 @@
       "image": "https://i.guim.co.uk/img/media/cb27ea99842e27ef6f0a5d8df3b59ae697482156/444_0_4438_3550/master/4438.jpg?width=140&quality=85&auto=format&fit=max&s=16f4d76d488b60e38d41a86524c78b2f"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
