@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-28T03:45:47.670871+00:00",
+  "updated_at": "2026-12-28T04:00:51.811791+00:00",
   "national": [
     {
-      "title": "ICW Kritik Keras Johanis Tanak soal Koruptor Cukup Didenda Berlipat",
-      "summary": "Usul yang disampaikan Wakil Ketua KPK Johanis Tanak perihal koruptor hanya perlu mengembalikan uang tanpa perlu pidana penjara menuai kritik.",
-      "url": "https://www.cnnindonesia.com/nasional/20261228102504-12-1443523/icw-kritik-keras-johanis-tanak-soal-koruptor-cukup-didenda-berlipat",
+      "title": "Stasiun LRT Jakarta Proklamasi dan Matraman Resmi Beroperasi",
+      "summary": "Stasiun LRT Jakarta Proklamasi dan Matraman resmi beroperasi mulai Senin (28/12) usai diresmikan Menhub Dudy Purwagandhi dan Gubernur DKI Pramono Anung.",
+      "url": "https://www.cnnindonesia.com/nasional/20261228105124-20-1443537/stasiun-lrt-jakarta-proklamasi-dan-matraman-resmi-beroperasi",
       "source": "CNN Indonesia",
-      "published": "2026-12-28T03:39:33+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2019/05/12/0c95eceb-899d-4fec-b53c-3bb995efda8c_169.jpeg?w=360&q=90"
+      "published": "2026-12-28T03:55:43+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/28/stasiun-lrt-jakarta-proklamasi-dan-matraman-mulai-beroperasi-usai-diresmikan-menhub-dan-gubernur-dki-1798430046650_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Ramai Kabar Jasad Steven Dibawa ke Singapura, Polda Metro Tegaskan Hoax",
-      "summary": "Polda Metro Jaya menegaskan kabar hoaks tentang jasad Steven Stefanus dibawa ke Singapura. Penyelidikan kematian Steven masih berlanjut.",
-      "url": "https://news.detik.com/berita/d-8816345/ramai-kabar-jasad-steven-dibawa-ke-singapura-polda-metro-tegaskan-hoax",
+      "title": "Pramono: BTS Tak Ada Rencana ke Balai Kota, Mereka Sudah ke Monas",
+      "summary": "Gubernur DKI Jakarta Pramono Anung mengatakan BTS tak memiliki agenda berkunjung ke Balai Kota DKI Jakarta. Dia menyebut personel BTS telah berkunjung ke Monas.",
+      "url": "https://news.detik.com/berita/d-8816364/pramono-bts-tak-ada-rencana-ke-balai-kota-mereka-sudah-ke-monas",
       "source": "Detik",
-      "published": "2026-12-28T03:38:50+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/26/kabid-humas-polda-metro-jaya-kombes-budi-hermanto-1798281647868_169.jpeg?w=360&q=90"
+      "published": "2026-12-28T03:54:47+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/03/23/monas-jadi-magnet-wisata-keluarga-di-ibu-kota-1774249652507_169.jpeg?w=360&q=90"
     },
     {
       "title": "Wapres Amran pimpin rapat percepatan investasi, bahas regulasi",
@@ -27,6 +27,14 @@
     }
   ],
   "international": [
+    {
+      "title": "Japan executes two death-row inmates, local media report",
+      "summary": "Satoshi Uematsu, one of the two executed prisoners, killed 19 people in a 2016 stabbing rampage at a care home.",
+      "url": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-28T03:41:31+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2016-07-26T120000Z_653325680_S1AETRWSMAAA_RTRMADP_3_JAPAN-ATTACK-1798425101.jpg?resize=1920%2C1424"
+    },
     {
       "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
       "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
@@ -42,14 +50,6 @@
       "source": "The Guardian",
       "published": "2026-12-28T03:20:17+00:00",
       "image": "https://i.guim.co.uk/img/media/6c96c44b5f5b60a7befa98a5def2c63ebdd7ba55/760_0_4037_3230/master/4037.jpg?width=140&quality=85&auto=format&fit=max&s=39085f0161da501d3b42f69b08a2a440"
-    },
-    {
-      "title": "Three explosions in Beirut’s southern suburbs",
-      "summary": "Three reported explosions have been reported in Beirut’s southern suburbs, a Hezbollah stronghold.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-28T02:16:37+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798424150.jpg?resize=1920%2C1073&quality=80"
     }
   ],
   "feed_warnings": []
