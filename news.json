@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T22:00:54.518253+00:00",
+  "updated_at": "2026-12-28T22:15:32.714645+00:00",
   "national": [
     {
       "title": "Presiden Diaz-Canel Sebut Trump Kejam: AS Ingin Musnahkan Rakyat Kuba!",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
+      "summary": "The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians since October 2023.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-28T21:59:32+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798495120.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
       "title": "US family killed in crash while driving wrongfully accused son home from jail",
       "summary": "New York officials reveal man’s brother, also killed alongside their parents, had reportedly impersonated him in rape case A community in Brooklyn, New York , is mourning after a car crash killed a man who had been wrongfully accused of rape and arrested, before being cleared and released from an upstate New York detention center. The man killed was Jordy Lopez, 26 – and he died in the crash alongside his parents and older brother. It later emerged that the late older brother, Roberto Lopez, was the suspect in the reported rape preceding the crash, authorities later said. Continue reading...",
       "url": "https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail",
       "source": "The Guardian",
       "published": "2026-12-28T21:47:30+00:00",
       "image": "https://i.guim.co.uk/img/media/a1225d03b7216b578338afc7e58024247d885c2f/244_0_1830_1465/master/1830.jpg?width=140&quality=85&auto=format&fit=max&s=d5233ee37b206e6ebd64f91647dae54f"
-    },
-    {
-      "title": "Who are January’s top 10 transfer window targets? Vinicius, Nusa, Rashford?",
-      "summary": "Manchester United expected to dominate the transfer window, but Real Madrid, Barcelona and Arsenal are also on the move.",
-      "url": "https://www.aljazeera.com/sports/2026/12/28/who-are-the-top-ten-transfer-targets-in-the-january-transfer-window?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-28T20:42:01+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-05-14T212848Z_1549311046_UP1EM5E1NNY96_RTRMADP_3_SOCCER-SPAIN-RMA-OVI-1798473013.jpg?resize=1920%2C1440"
     },
     {
       "title": "Why has the US struck Cuba and what do we know so far?",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
