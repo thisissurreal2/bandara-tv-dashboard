@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T16:30:46.099101+00:00",
+  "updated_at": "2026-12-28T16:45:38.597066+00:00",
   "national": [
     {
       "title": "Istana Gelar Berkat Natal untuk Rakyat di Berbagai Wilayah RI",
@@ -28,33 +28,29 @@
   ],
   "international": [
     {
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-28T16:36:02+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg"
+    },
+    {
+      "title": "US markets dip amid geopolitical tensions and Cuba military strike",
+      "summary": "Defence stocks outperform as broader market drops; Lockheed Martin, Northrop Grumman, and RTX see slight gains.",
+      "url": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-28T16:35:06+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b327f61a813-1798471521.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "Two arrested after man and teenage girl die in jetski incident at Melbourne beach",
       "summary": "Premier Jess Wilson says deaths are ‘devastating’ and promises to look at restrictions on the use of jetskis Get our breaking news email , free app or daily news podcast Police are investigating the deaths of two swimmers after they were struck by a jetski at a beach in a Melbourne suburb as Victoria’s premier hinted at a crackdown on the use of the powerful leisure vessels. A group of people were in the ocean near Altona pier when two of them were struck at about 5.30pm on Monday, Victoria police said in a statement. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
       "source": "The Guardian",
       "published": "2026-12-28T16:16:31+00:00",
       "image": "https://i.guim.co.uk/img/media/7cc8a2e9bd490ff53ad5ca5243c8e75edbf0d979/0_0_3468_2777/master/3468.jpg?width=140&quality=85&auto=format&fit=max&s=b6bf7db2d2ed7b60b568c69b60c61920"
-    },
-    {
-      "title": "Did Cuba’s missiles, drones really pose a threat to the US?",
-      "summary": "Experts note no evidence has been presented to back up US claims that Havana possesses offensive drone capabilities.",
-      "url": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-28T16:06:56+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b327ea9-1798471337.jpg?resize=1200%2C675"
-    },
-    {
-      "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
-      "summary": "The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared.",
-      "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-28T14:47:15+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b108/live/aa94a1e0-02cf-11f2-857b-116d6e26972c.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
