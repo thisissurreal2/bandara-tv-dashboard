@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-28T12:45:32.718939+00:00",
+  "updated_at": "2026-12-28T13:00:49.383988+00:00",
   "national": [
+    {
+      "title": "Polda Aceh Pecat 60 Polisi di 2026: Terlibat Narkoba hingga Perampokan",
+      "summary": "Polda Aceh pecat 60 anggota karena pelanggaran berat. Kapolda Ruddi Setiawan menekankan pentingnya menjaga kehormatan Polri dan kepercayaan publik.",
+      "url": "https://www.cnnindonesia.com/nasional/20261228191050-12-1443817/polda-aceh-pecat-60-polisi-di-2026-terlibat-narkoba-hingga-perampokan",
+      "source": "CNN Indonesia",
+      "published": "2026-12-28T12:51:49+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/10/ilustrasi-polisi-1794309378459_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Prabowo: 2 Tahun Ini Komunikasi Pemerintah Kurang, karena Kita Sedang Kerja",
       "summary": "Presiden Prabowo mengakui komunikasi pemerintah kurang selama dua tahun. Ia fokus mengejar ketertinggalan, terutama di sektor pendidikan dan infrastruktur.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-28T12:40:56+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/presiden-prabowo-1798461608533_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "KPK Masih Ogah Bocorkan LHKPN 27 Pejabat Negara Terindikasi Korupsi",
-      "summary": "KPK belum mau mengungkap daftar LHKPN pejabat negara terindikasi korupsi.",
-      "url": "https://www.cnnindonesia.com/nasional/20261228140206-12-1443640/kpk-masih-ogah-bocorkan-lhkpn-27-pejabat-negara-terindikasi-korupsi",
-      "source": "CNN Indonesia",
-      "published": "2026-12-28T12:34:19+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2024/03/05/ilustrasi-gedung-kpk-8_169.jpeg?w=360&q=90"
     },
     {
       "title": "Prabowo bertekad bangun besar-besaran di Papua dalam 2 hingga 3 tahun",
@@ -37,7 +37,7 @@
     },
     {
       "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
-      "summary": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth Get our breaking news email , free app or daily news podcast Rallies in support of Cuba are planned in several Australian cities after US president Donald Trump celebrated “precision strikes” on Havana to “eliminate” the country’s drone and missile program. Federal politicians warned about the dangers of Australia’s US alliance with Greens leader, David Shoebridge, describing the strikes as “another criminal act” by the US military following its protracted campaign with Iran. Continue reading...",
+      "summary": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth Get our breaking news email , free app or daily news podcast Rallies in support of Cuba are planned in several Australian cities after US president Donald Trump celebrated “precision strikes” on Havana to “eliminate” the country’s drone and missile program. Federal politicians warned about the dangers of Australia’s US alliance, with the Greens leader, David Shoebridge, describing the strikes as “another criminal act” by the US military following its protracted campaign with Iran. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
       "source": "The Guardian",
       "published": "2026-12-28T12:18:18+00:00",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2faf9b0cc8-1798287259.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
