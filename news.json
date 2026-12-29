@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-29T10:15:34.478740+00:00",
+  "updated_at": "2026-12-29T10:30:43.740802+00:00",
   "national": [
+    {
+      "title": "Legislator Ungkap Usulan Penambahan Jumlah Anggota KPU dan Bawaslu",
+      "summary": "Anggota Komisi II DPR mengungkap usulan penambahan anggota KPU dari 7 menjadi 9 orang. Usulan ini mempertimbangkan beban kerja KPU dalam Pemilu.",
+      "url": "https://news.detik.com/berita/d-8818781/legislator-ungkap-usulan-penambahan-jumlah-anggota-kpu-dan-bawaslu",
+      "source": "Detik",
+      "published": "2026-12-29T10:19:48+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2024/08/12/pkb-siap-gelar-muktamar-3_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Megawati Kecam Serangan AS ke Kuba, Minta Pemerintah Bersikap",
       "summary": "Megawati mengecam agresi militer AS ke Kuba, menegaskan pelanggaran kedaulatan dan mendesak penyelesaian diplomatik. PDIP dukung solidaritas untuk Kuba.",
@@ -16,24 +24,16 @@
       "source": "ANTARA",
       "published": "2026-12-29T09:55:20+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/29/653c7d77-bbd8-415c-a062-54ced7923bf3.jpeg"
-    },
-    {
-      "title": "Rafael Alun Minta Aset Dibalikin, KPK Tegaskan Tak Semudah Itu",
-      "summary": "KPK mengajukan kontra memori PK ke MA terkait Rafael Alun Trisambodo. KPK menilai permohonan pengembalian aset harus ditolak.",
-      "url": "https://news.detik.com/berita/d-8818680/rafael-alun-minta-aset-dibalikin-kpk-tegaskan-tak-semudah-itu",
-      "source": "Detik",
-      "published": "2026-12-29T09:37:58+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2023/09/18/eksepsi-ditolak-begini-ekspresi-rafael-alun-1_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
     {
-      "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
-      "summary": "Company reports near 80% drop in number of graduate jobs advertised on its website over past four years Jobs in the UK are being “devoured” by artificial intelligence as the technology upends the labour market, the boss of Britain’s biggest recruitment company has said. James Reed , the chief executive and chair of Reed, warned of a “massive adjustment”, as the London-based company reported a near 80% drop in the number of graduate jobs advertised on its website over the past four years, from 180,000 to 40,000. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+      "title": "UK ‘can’t support’ US attack on Cuba as Trump threatens further strikes – live",
+      "summary": "British foreign secretary says he has seen no evidence to ‘justify this military action in terms of international law’ Explainer: what next for Cuba’s government? Podcast: how far will Trump go? Are you Cuban? Tell us about the impact of the attacks Within hours of Monday’s attack on the naval shipyard in Havana, members of the Cuban military were seen protesting against the US military strikes as a demonstration was held near the US embassy in the Cuban capital. Addressing the pro-government protesters, Cuba’s President, Miguel Díaz-Canel, said maintaining relations with Washington would be “intolerable”, adding: “Nobody here surrenders, damn it!” Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
       "source": "The Guardian",
-      "published": "2026-12-29T10:09:46+00:00",
-      "image": "https://i.guim.co.uk/img/media/7b8001ab28eca8ff15610743007f8390c37a725f/1005_287_1985_1588/master/1985.jpg?width=140&quality=85&auto=format&fit=max&s=6dcb2ad861dd6a60f43b2fb051adc9e8"
+      "published": "2026-12-29T10:18:32+00:00",
+      "image": "https://i.guim.co.uk/img/media/bad6f28589244a189b660982e08d85a3ec905d1b/0_0_2876_2301/master/2876.jpg?width=140&quality=85&auto=format&fit=max&s=0386e7d70daf8bbf151c0676c6e6abf5"
     },
     {
       "title": "Africa’s cocoa farmers should not foot Europe’s green bill",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9172/live/409a7130-035a-11f2-b101-2b2b0c7800fe.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
