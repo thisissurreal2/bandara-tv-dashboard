@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-29T00:00:50.149243+00:00",
+  "updated_at": "2026-12-29T00:15:33.731795+00:00",
   "national": [
     {
-      "title": "Kapolda Sumsel Perintahkan Propam Usut Polisi Jadi Beking Bandar Ledi",
-      "summary": "Kapolda Sumsel Irjen Rony Samtana memerintahkan Propam mengusut dugaan keterlibatan anggota dalam jaringan narkoba Ledi di Kabupaten PALI.",
-      "url": "https://www.cnnindonesia.com/nasional/20261229062304-12-1443887/kapolda-sumsel-perintahkan-propam-usut-polisi-jadi-beking-bandar-ledi",
-      "source": "CNN Indonesia",
-      "published": "2026-12-28T23:49:15+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/27/rilis-kasus-jaringan-narkotika-provinsi-sumsel-dan-aceh-1798361626551_169.jpeg?w=360&q=90"
+      "title": "Penegasan Polisi soal Penyelidikan Steven Tewas di Rumah Enji Belum Diakhiri",
+      "summary": "Polisi memastikan penyelidikan kematian Steven belum ditutup. Polisi terbuka menerima tiap informasi atau bukti baru dari masyarakat terkait kasus tersebut.",
+      "url": "https://news.detik.com/berita/d-8817704/penegasan-polisi-soal-penyelidikan-steven-tewas-di-rumah-enji-belum-diakhiri",
+      "source": "Detik",
+      "published": "2026-12-29T00:12:57+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2021/03/02/gedung-polda-metro-jaya-3_169.jpeg?w=360&q=90"
     },
     {
-      "title": "⁠Panas Filipina vs Malaysia soal Klaim Wilayah Sabah",
-      "summary": "Filipina mengulangi klaim atas Sabah, Malaysia tegas menolak. Kemenlu Filipina menegaskan hak historisnya, sementara Malaysia menyebut klaim tak berdasar.",
-      "url": "https://news.detik.com/internasional/d-8817683/panas-filipina-vs-malaysia-soal-klaim-wilayah-sabah",
-      "source": "Detik",
-      "published": "2026-12-28T22:53:17+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/02/27/masjid-sabah-di-sembulan-kinabalu-sabah-malaysia-1772194975938_169.jpeg?w=360&q=90"
+      "title": "75 Rumah Ludes Terbakar di Karet Tengsin Jakarta",
+      "summary": "Sebanyak 75 rumah ludes terbakar akibat kebakaran di Jalan Karet Pasar Baru Barat, Karet Tengsin, Tanah Abang, Jakarta Pusat, pada Senin (28/10).",
+      "url": "https://www.cnnindonesia.com/nasional/20261229065522-20-1443895/75-rumah-ludes-terbakar-di-karet-tengsin-jakarta",
+      "source": "CNN Indonesia",
+      "published": "2026-12-29T00:11:18+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/28/thumbnail-video-1798461768791_169.jpeg?w=360&q=90"
     },
     {
       "title": "Daftar peraih Globe Soccer Awards 2026: Mbappe borong tiga penghargaan",
@@ -27,6 +27,14 @@
     }
   ],
   "international": [
+    {
+      "title": "How Canada is turning its cultural hits into a soft power play",
+      "summary": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
+      "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-29T00:08:40+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df7d/live/0e3efce0-fa51-11f1-8842-a7f17367fb32.jpg"
+    },
     {
       "title": "British couple imprisoned in Iran plead for international help",
       "summary": "Craig and Lindsay Foreman, on hunger strike in Evin Prison, urge governments and global bodies to help free them.",
@@ -42,19 +50,7 @@
       "source": "The Guardian",
       "published": "2026-12-28T23:14:29+00:00",
       "image": "https://i.guim.co.uk/img/media/a7d4fa91fafaa251142ba0889e4ef243d1f610a5/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=97a5a899f5ea7f1a08f4f4375287e86b"
-    },
-    {
-      "title": "Why has the US struck Cuba and what do we know so far?",
-      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-28T20:28:25+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
