@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T19:00:49.896669+00:00",
+  "updated_at": "2026-12-29T19:15:33.381320+00:00",
   "national": [
     {
       "title": "Bandung Siapkan Pengamanan Tahun Baru, Antisipasi Kelompok Motor",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
-      "summary": "Cuba responds furiously to US envoy at emergency meeting where US use of military force is condemned as violation of international law Divided and evasive: allies’ response fails credibility test again Are you Cuban? Tell us about the impact of the attacks Within hours of Monday’s attack on the naval shipyard in Havana, members of the Cuban military were seen protesting against the US military strikes as a demonstration was held near the US embassy in the Cuban capital. Addressing the pro-government protesters, Cuba’s President, Miguel Díaz-Canel, said maintaining relations with Washington would be “intolerable”, adding: “Nobody here surrenders, damn it!” Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+      "title": "US isolated as UN security council members condemn attack on Cuba",
+      "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of international law and demanded to see evidence to justify the bombing. An emergency meeting of the UN security council turned into a series of denunciations and expressions of concern about the Trump administration’s military strike against Havana, while around the world protesters condemned Washington and burned American flags. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
       "source": "The Guardian",
-      "published": "2026-12-29T18:51:19+00:00",
-      "image": "https://i.guim.co.uk/img/media/6a21e5a51ddb990e1e58e55c0ba5b2e359e80aca/566_130_4613_3690/master/4613.jpg?width=140&quality=85&auto=format&fit=max&s=054229a673cf148a2f04729b59214a0b"
+      "published": "2026-12-29T19:06:27+00:00",
+      "image": "https://i.guim.co.uk/img/media/00975ea721dd2abb05630c01148a683f76d5c8c3/237_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=eb557a00144c20ed8ec1886c79a8361b"
+    },
+    {
+      "title": "US envoy likens Cuba to Houthis at emergency UN meeting",
+      "summary": "US envoy Mike Waltz defended President Donald Trump’s order for strikes on Cuba at the UN Security Council.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-29T18:52:52+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798570307.jpg?resize=1620%2C1080&quality=80"
     },
     {
       "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
@@ -42,15 +50,11 @@
       "source": "BBC",
       "published": "2026-12-29T18:33:55+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
-      "summary": "The statement, signed by each country's top diplomat, signals deepening ties amid growing global uncertainty.",
-      "url": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-29T18:01:22+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b33d09f-1798557855.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
