@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T15:59:09.923111+00:00",
+  "updated_at": "2026-12-29T16:00:47.945065+00:00",
   "national": [
     {
       "title": "Pramono: Pesohor Dunia Ingin Tampil di Jakarta, Rebutan Pakai GBK-JIS",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79ba/live/c453a850-0384-11f2-9b86-01c10af872fa.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
