@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T20:45:33.384062+00:00",
+  "updated_at": "2026-12-29T21:00:51.465363+00:00",
   "national": [
     {
       "title": "Serangan Udara Saudi di Yaman, 37 Orang Tewas",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "US isolated as UN security council members condemn attack on Cuba",
+      "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law US attack on Cuba – latest updates The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of international law and demanded to see evidence to justify the bombing. An emergency meeting of the UN security council turned into a series of denunciations and expressions of concern about the Trump administration’s military strike against Havana, while around the world protesters condemned Washington and burned American flags. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+      "source": "The Guardian",
+      "published": "2026-12-29T20:52:58+00:00",
+      "image": "https://i.guim.co.uk/img/media/00975ea721dd2abb05630c01148a683f76d5c8c3/237_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=eb557a00144c20ed8ec1886c79a8361b"
+    },
+    {
       "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
       "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
       "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-29T20:40:58+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
-      "summary": "Cuba responds furiously to US envoy at emergency meeting where US use of military force is condemned as violation of international law Full report: US isolated as UN security council members condemn attack on Cuba Are you Cuban? Tell us about the impact of the attacks Within hours of Monday’s attack on the naval shipyard in Havana, members of the Cuban military were seen protesting against the US military strikes as a demonstration was held near the US embassy in the Cuban capital. Addressing the pro-government protesters, Cuba’s President, Miguel Díaz-Canel, said maintaining relations with Washington would be “intolerable”, adding: “Nobody here surrenders, damn it!” Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-      "source": "The Guardian",
-      "published": "2026-12-29T20:20:29+00:00",
-      "image": "https://i.guim.co.uk/img/media/8ee546903a85a7ffa72b3ab23af35d2d6ef6eaff/1442_65_6748_5399/master/6748.jpg?width=140&quality=85&auto=format&fit=max&s=a1d74d8504a8afdb96b09594585d114f"
     },
     {
       "title": "Argentina raises price of ‘golden passport’ offering investors citizenship",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b340f9d-1798573981.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
