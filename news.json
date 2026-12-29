@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-29T00:57:06.587419+00:00",
+  "updated_at": "2026-12-29T01:00:45.443839+00:00",
   "national": [
     {
-      "title": "Prabowo Dijadwalkan Kunjungi Maluku Tenggara dan Tual Hari Ini",
-      "summary": "Presiden Prabowo Subianto dikabarkan telah tiba di Ambon, Maluku pada Senin malam (28/12) dan direncanakan mengunjungi Maluku Tengara dan Kota Tual hari ini.",
-      "url": "https://www.cnnindonesia.com/nasional/20261229073038-20-1443898/prabowo-dijadwalkan-kunjungi-maluku-tenggara-dan-tual-hari-ini",
+      "title": "Hari Terakhir Konser BTS, Masyarakat Diimbau Hindari Kawasan GBK",
+      "summary": "Polisi mengimbau masyarakat menghindari kawasan GBK di hari terakhir konser BTS Selasa ini. Hal itu dilakukan demi mengantisipasi kepadatan lalu lintas.",
+      "url": "https://www.cnnindonesia.com/nasional/20261229074119-20-1443902/hari-terakhir-konser-bts-masyarakat-diimbau-hindari-kawasan-gbk",
       "source": "CNN Indonesia",
-      "published": "2026-12-29T00:39:06+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/28/presiden-prabowo-resmikan-rumah-sakit-umum-pusat-jayapura-1798441897079_169.png?w=360&q=90"
+      "published": "2026-12-29T00:59:30+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/01/09/kabid-humas-polda-metro-jaya-kombes-pol-budi-hermanto-1767929559679_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Analisis Pakar soal AS Serang Kuba Bikin Banyak Negara Ketakutan",
-      "summary": "Pakar internasional Teuku Rezasyah menilai serangan AS ke Kuba merusak hubungan antarnegara. Ia menyebut menimbulkan ketakutan di benua Amerika.",
-      "url": "https://news.detik.com/berita/d-8817711/analisis-pakar-soal-as-serang-kuba-bikin-banyak-negara-ketakutan",
+      "title": "Filipina-Malaysia Panas Lagi Gegara Sabah",
+      "summary": "Filipina mengklaim sebagian wilayah Sabah usai vonis 15 tahun penjara terhadap tujuh warga negaranya, termasuk dua polisi, oleh pengadilan Malaysia.",
+      "url": "https://news.detik.com/berita/d-8817575/filipina-malaysia-panas-lagi-gegara-sabah",
       "source": "Detik",
-      "published": "2026-12-29T00:23:00+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2021/02/15/ilustrasi-rudal-iran_169.jpeg?w=360&q=90"
+      "published": "2026-12-29T00:56:03+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/detik-pagi-filipina-malaysia-panas-lagi-gegara-sabah-1798470485925_169.jpeg?w=360&q=90"
     },
     {
       "title": "Daftar peraih Globe Soccer Awards 2026: Mbappe borong tiga penghargaan",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df7d/live/0e3efce0-fa51-11f1-8842-a7f17367fb32.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
