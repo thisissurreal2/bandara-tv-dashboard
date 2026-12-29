@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T22:45:46.568613+00:00",
+  "updated_at": "2026-12-29T23:00:50.046307+00:00",
   "national": [
     {
       "title": "ICW Ungkap Fenomena Kasus Korupsi Anjlok di Tahun Pemilu",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Three killed as nor’easter hits US east coast while powerful storms threaten west",
-      "summary": "Fallen trees cause deaths in storm-hit Virginia and New York, as California braces for ‘significant’ flooding States along both coasts of the US are dealing with more severe weather as a nor’easter hit the east and powerful storms target the west, bringing intense flooding and power outages. On Monday, the nor’easter brought heavy rain, strong winds and snowfall across the Appalachian mountains and parts of New England. In Virginia’s Rockbridge county, two people clearing fallen trees from a roadway were killed when another tree fell on them. A man in a New York suburb died after a tree fell on to his vehicle as he was driving. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths",
+      "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
+      "summary": "Cuba responds furiously to US envoy at emergency meeting where US use of military force is condemned as violation of international law Full report: US isolated as UN security council members condemn attack on Cuba Are you Cuban? Tell us about the impact of the attacks Within hours of Monday’s attack on the naval shipyard in Havana, members of the Cuban military were seen protesting against the US military strikes as a demonstration was held near the US embassy in the Cuban capital. Addressing the pro-government protesters, Cuba’s President, Miguel Díaz-Canel, said maintaining relations with Washington would be “intolerable”, adding: “Nobody here surrenders, damn it!” Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
       "source": "The Guardian",
-      "published": "2026-12-29T22:34:50+00:00",
-      "image": "https://i.guim.co.uk/img/media/3d9b3b4800f0ba05aba1a7c8078b3b4f83558bad/297_0_1406_1125/master/1406.jpg?width=140&quality=85&auto=format&fit=max&s=5f378b0781f97b2bb8364d6ce57ec181"
+      "published": "2026-12-29T22:45:21+00:00",
+      "image": "https://i.guim.co.uk/img/media/8ee546903a85a7ffa72b3ab23af35d2d6ef6eaff/1442_65_6748_5399/master/6748.jpg?width=140&quality=85&auto=format&fit=max&s=a1d74d8504a8afdb96b09594585d114f"
     },
     {
       "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b33d4fea986-1798558974.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
