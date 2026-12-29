@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T02:01:11.086026+00:00",
+  "updated_at": "2026-12-29T02:15:35.312810+00:00",
   "national": [
     {
       "title": "Status AF di HIPMI PT UNS Usai Viral Percakapan Bernuansa Seksual",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Eastern Libya’s new military commander Saddam Haftar takes oath",
+      "summary": "Eastern Libya’s new military commander Saddam Haftar takes oath",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-29T01:57:06+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Haftar-horizontal-thumb-1798509329.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
       "title": "Body found in search for missing Hawthorn AFL player Jarman Impey after boat capsizes",
       "summary": "NSW police locate body of man believed to be 31-year-old player AFL working with club and relevant authorities to support family Warning: This article contains references to an Indigenous Australian who has died A man’s body has been found in the search for AFL player Jarman Impey, who had been missing following a boating accident on the Murray River. Emergency services were called to the river at Torrumbarry, in Victoria’s far north, at about 6.15pm on Monday after reports four men had fallen into the water after a boating incident, with one failing to resurface. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
       "source": "The Guardian",
       "published": "2026-12-29T01:35:27+00:00",
       "image": "https://i.guim.co.uk/img/media/93d708fee27cd65db11ca6642566fee0a27c4295/550_0_2784_2228/master/2784.jpg?width=140&quality=85&auto=format&fit=max&s=1a6fab5e45340022cf39a2ea4be4c9e0"
-    },
-    {
-      "title": "Southern Australia warned of ‘catastrophic’ bushfire risk",
-      "summary": "Total fire bans are in force across parts of Victoria and South Australia as heat and strong winds raise fire risk.",
-      "url": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-29T00:56:13+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-02-14T024002Z_1201556981_RC2KFJAGATEU_RTRMADP_3_TRAVEL-CM-MELBOURNE-1798503116.jpg?resize=1920%2C1440"
     },
     {
       "title": "How Canada is turning its cultural hits into a soft power play",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df7d/live/0e3efce0-fa51-11f1-8842-a7f17367fb32.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: TimeoutError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
