@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-29T20:00:49.981004+00:00",
+  "updated_at": "2026-12-29T20:15:33.577779+00:00",
   "national": [
+    {
+      "title": "Serangan Udara Saudi di Yaman, 37 Orang Tewas",
+      "summary": "Serangan udara Arab Saudi di Mocha, Yaman, menewaskan 37 orang dan melukai 12 lainnya. Tim penyelamat masih mencari korban hilang di lokasi serangan.",
+      "url": "https://news.detik.com/internasional/d-8819250/serangan-udara-saudi-di-yaman-37-orang-tewas",
+      "source": "Detik",
+      "published": "2026-12-29T20:03:53+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2018/08/24/d387f18b-3dde-4bb3-8a02-eaee00ef5800_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Komisi III Ngotot Sidang Silva Terbuka, Ungkit Kasus Anak di Kaltim",
       "summary": "Komisi III DPR mendesak persidangan kasus perundungan maut siswi SMAN 7 Malang digelar terbuka. Penegasan ini terkait keadilan bagi korban dan pelaku.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-29T19:30:08+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/29/tak-lagi-pakai-seragam-hoodie-4-terdakwa-pembunuhan-silva-kini-berhijab-1798512775455_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "MUI Nyatakan LDII Sesat, Menko PM: Tak Boleh Ada Diskriminasi dan Saling Hujat",
-      "summary": "Menko PM Muhaimin Iskandar minta tidak ada persekusi terhadap LDII yang dinyatakan sesat oleh MUI. Dia menekankan pentingnya saling menghormati.",
-      "url": "https://news.detik.com/berita/d-8819245/mui-nyatakan-ldii-sesat-menko-pm-tak-boleh-ada-diskriminasi-dan-saling-hujat",
-      "source": "Detik",
-      "published": "2026-12-29T19:07:53+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/05/18/temu-nasional-pesantren-soroti-pencegahan-kekerasan-seksual-1779118549193_169.jpeg?w=360&q=90"
     },
     {
       "title": "Di Istana Merdeka, Prabowo kumpulkan pimpinan TNI dan Polri",
@@ -28,33 +28,29 @@
   ],
   "international": [
     {
-      "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
-      "summary": "Cuba responds furiously to US envoy at emergency meeting where US use of military force is condemned as violation of international law Divided and evasive: allies’ response fails credibility test again Are you Cuban? Tell us about the impact of the attacks Within hours of Monday’s attack on the naval shipyard in Havana, members of the Cuban military were seen protesting against the US military strikes as a demonstration was held near the US embassy in the Cuban capital. Addressing the pro-government protesters, Cuba’s President, Miguel Díaz-Canel, said maintaining relations with Washington would be “intolerable”, adding: “Nobody here surrenders, damn it!” Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+      "title": "Heavy snow and ice across Scotland forecast to cause travel disruption",
+      "summary": "High pressure building in Canada and Greenland expected to push polar air mass south across the UK by Thursday Heavy snow and ice are expected to trigger travel disruption across much of Scotland on Wednesday as chillier and windier conditions return to the UK for the final days of 2026. A weather warning for “frequent heavy snow showers and ice” that could cause disruption across much of the Scottish Highlands and part of central Scotland has been issued. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/29/heavy-snow-ice-scotland-forecast-travel-disruption-uk-weather",
       "source": "The Guardian",
-      "published": "2026-12-29T19:42:25+00:00",
-      "image": "https://i.guim.co.uk/img/media/8ee546903a85a7ffa72b3ab23af35d2d6ef6eaff/1442_65_6748_5399/master/6748.jpg?width=140&quality=85&auto=format&fit=max&s=a1d74d8504a8afdb96b09594585d114f"
+      "published": "2026-12-29T20:07:37+00:00",
+      "image": "https://i.guim.co.uk/img/media/c11456ea075b30f51805b1b3c57331c1926a4e02/493_0_4925_3940/master/4925.jpg?width=140&quality=85&auto=format&fit=max&s=50299cd5e6cd358157c1a9cb00ee9a28"
     },
     {
-      "title": "Why has the US struck Cuba and what do we know so far?",
-      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-29T19:26:38+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg"
-    },
-    {
-      "title": "UN Security Council members spar over US strike on Cuba, international law",
-      "summary": "China and Russia were among the members warning that the US was destabilising the international order with Cuba attack.",
-      "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
+      "title": "‘Hands off Cuba’: Protests continue over US air strikes",
+      "summary": "From Japan to Canada, protesters have rallied against US air strikes on Cuba.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-29T19:15:05+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b33fad1148d-1798568657.jpg?resize=1920%2C1440"
+      "published": "2026-12-29T20:01:36+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798574437.jpg?resize=1620%2C1080&quality=80"
+    },
+    {
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-29T19:53:33+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
