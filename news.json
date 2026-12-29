@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-12-29T03:00:50.603542+00:00",
+  "updated_at": "2026-12-29T03:15:53.964216+00:00",
   "national": [
     {
-      "title": "Pro Kontra Warga Respons Kenaikan Tarif TransJakarta Mulai 2027",
-      "summary": "Sejumlah warga mempunyai respons berbeda dalam menyikapi kenaikan tarif Transjakarta yang mulai berlaku pada 2 Januari 2027. Berikut di antaranya.",
-      "url": "https://www.cnnindonesia.com/nasional/20261229092326-20-1443921/pro-kontra-warga-respons-kenaikan-tarif-transjakarta-mulai-2027",
+      "title": "Tak Lagi Pakai Hoodie, 4 Terdakwa Pembunuhan Silva Kini Berhijab",
+      "summary": "Penampilan empat terdakwa anak dalam perkara dugaan pembunuhan berencana siswi SMAN 7 Malang Silva Nur Intania Putri berubah saat tiba di PN Surabaya.",
+      "url": "https://www.cnnindonesia.com/nasional/20261229094901-12-1443927/4-terdakwa-pembunuhan-silva-kini-berhijab-tak-lagi-pakai-hoodie",
       "source": "CNN Indonesia",
-      "published": "2026-12-29T02:54:07+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/28/tarif-transjakarta-disesuaikan-setelah-22-tahun-bertahan-1798448373577_169.jpeg?w=360&q=90"
+      "published": "2026-12-29T03:05:29+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/29/tak-lagi-pakai-seragam-hoodie-4-terdakwa-pembunuhan-silva-kini-berhijab-1798512775455_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Brimob Tangani Kebocoran Gas Amonia di Bekasi, Area Dikosongkan 2x24 Jam",
+      "summary": "Unit KBR Brimob tangani kebocoran gas amonia di PT PBN, Bekasi. 96 pekerja terdampak, tim lakukan dekontaminasi dan pastikan lokasi aman.",
+      "url": "https://news.detik.com/berita/d-8817842/brimob-tangani-kebocoran-gas-amonia-di-bekasi-area-dikosongkan-2x24-jam",
+      "source": "Detik",
+      "published": "2026-12-29T03:02:39+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/29/unit-khusus-brimob-polda-metro-jaya-turun-menangani-kebocoran-gas-amonia-di-pabrik-ikan-beku-di-bekasi-1798513307447_169.jpeg?w=360&q=90"
     },
     {
       "title": "AS serang Kuba, Indonesia tegaskan kedaulatan negara harus dihormati",
@@ -15,15 +23,7 @@
       "url": "https://www.antaranews.com/berita/5940749/as-serang-kuba-indonesia-tegaskan-kedaulatan-negara-harus-dihormati",
       "source": "ANTARA",
       "published": "2026-12-29T02:40:13+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2021/08/19/Screenshot_20210819-213325_Samsung-Internet.jpg"
-    },
-    {
-      "title": "Tak Puas Hasil Servis Motornya, Pria di Aceh Bunuh Istri Pemilik Bengkel",
-      "summary": "Pria di Aceh Utara, RI (48) ditangkap polisi karena membunuh istri pemilik Bengkel Alam Raya di Kecamatan Lhoksukon.",
-      "url": "https://news.detik.com/berita/d-8817790/tak-puas-hasil-servis-motornya-pria-di-aceh-bunuh-istri-pemilik-bengkel",
-      "source": "Detik",
-      "published": "2026-12-29T02:08:58+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2017/07/07/02ceb986-21b4-48c8-af78-08eaa293044f_169.jpg?w=360&q=90"
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/29/thumbs_b_c_86fcec775ddf76e5f1d84768637c9ac5.jpg"
     }
   ],
   "international": [
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-25T040836Z_404797083_RC2QUOAVE54V_RTRMADP_3_SOUTHKOREA-MARKETS-1798505383.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
