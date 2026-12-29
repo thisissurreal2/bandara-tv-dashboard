@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-29T12:15:53.278859+00:00",
+  "updated_at": "2026-12-29T12:30:42.172000+00:00",
   "national": [
+    {
+      "title": "Satpol PP Copot Banner Iklan Film Kelas Bintang di Pancoran",
+      "summary": "Satpol PP DKI Jakarta mencopot spanduk iklan film dewasa di Pancoran. Iklan tersebut menawarkan layanan streaming dengan tarif Rp50.000 per bulan.",
+      "url": "https://www.cnnindonesia.com/nasional/20261229190641-20-1444193/satpol-pp-copot-banner-iklan-film-kelas-bintang-di-pancoran",
+      "source": "CNN Indonesia",
+      "published": "2026-12-29T12:28:01+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2024/07/02/satpol-pp-tertibkan-tenda-pengungsi-wna-di-jakarta-1_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Dijadikan tempat narkoba, 25 bangunan liar di Kampung Ambon dibongkar",
       "summary": "Petugas gabungan membongkar 25 bangunan liar berupa warung di kawasan Tanggul Barat Komplek (Kampung) Ambon, Kelurahan ...",
@@ -8,14 +16,6 @@
       "source": "ANTARA",
       "published": "2026-12-29T11:58:42+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/29/IMG_20261229_183807.v1_1.jpg"
-    },
-    {
-      "title": "91 Rumah Hangus dalam Kebakaran Karet Tengsin Jakpus, 144 KK Mengungsi",
-      "summary": "Kebakaran di Karet Tengsin, Jakarta Pusat, menghanguskan 91 bangunan. 144 KK mengungsi, Pemprov DKI siapkan bantuan dan layanan kesehatan untuk korban.",
-      "url": "https://www.cnnindonesia.com/nasional/20261229182639-12-1444176/91-rumah-hangus-dalam-kebakaran-karet-tengsin-jakpus-144-kk-mengungsi",
-      "source": "CNN Indonesia",
-      "published": "2026-12-29T11:55:10+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/29/pasca-kebakaran-di-benhil-1798514538267_169.jpeg?w=360&q=90"
     },
     {
       "title": "Menteri PU Pastikan Kesiapan Alat Berat & Personel untuk Nataru di Balige",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
-      "summary": "Russian leader blamed malfunction for missile entering Finnish airspace but there are other possible explanations Vladimir Putin did something on Monday that was incredibly rare. He came about as close as he ever does to saying sorry to a leader of a Nato country. The Russian president picked up the phone to his Finnish counterpart, Alexander Stubb, acknowledged that a Russian cruise missile had entered Finnish airspace and expressed regret over the incident, blaming a technical malfunction. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
+      "title": "Andy Burnham says UK cannot support US strikes against Cuba",
+      "summary": "Prime minister says Britain is focusing on de-escalation and diplomacy and is in touch with the US and partners US attack on Cuba – live updates Andy Burnham has said the UK “can’t support” Donald Trump’s military strikes on Cuba and has seen no evidence to justify the US president’s actions. A day after the American operation on Havana began, the prime minister said Britain did not back the US intervention, posting on social media: “We are focusing on de-escalation and diplomacy and are in touch with the US and partners.” Continue reading...",
+      "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
       "source": "The Guardian",
-      "published": "2026-12-29T12:08:45+00:00",
-      "image": "https://i.guim.co.uk/img/media/680ac02a363b1eac77ce47bc2f1f96e0ff7e7afc/89_0_4804_3846/master/4804.jpg?width=140&quality=85&auto=format&fit=max&s=90916d45a23375ae82e20ec061df8c63"
+      "published": "2026-12-29T12:12:57+00:00",
+      "image": "https://i.guim.co.uk/img/media/60c8dc500c0cec892cd0b10d4ce7eea517d8ee1a/314_0_4007_3205/master/4007.jpg?width=140&quality=85&auto=format&fit=max&s=448bdb703b023f0f2c61d8d30aa608e9"
     },
     {
       "title": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
@@ -53,7 +53,7 @@
     }
   ],
   "feed_warnings": [
-    "Detik: TimeoutError",
+    "Detik: URLError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
