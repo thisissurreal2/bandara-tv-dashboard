@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-29T17:30:46.405035+00:00",
+  "updated_at": "2026-12-29T17:45:37.498805+00:00",
   "national": [
     {
-      "title": "Polisi Ekshumasi Jenazah Siswa SDN Tajem Diduga Korban Bullying",
-      "summary": "Polresta Sleman naikkan status kasus dugaan perundungan siswa SDN Tajem ke penyidikan. Ekshumasi dilakukan untuk mengungkap penyebab kematian.",
-      "url": "https://www.cnnindonesia.com/nasional/20261229185229-12-1444189/polisi-ekshumasi-jenazah-siswa-sdn-tajem-diduga-korban-bullying",
+      "title": "Menkes Dorong Registri Kasus Gigitan Ular di Indonesia",
+      "summary": "Menkes Budi Gunadi Sadikin dorong registri kasus gigitan ular dan produksi antivenom lokal. Edukasi pencegahan juga penting untuk masyarakat.",
+      "url": "https://www.cnnindonesia.com/nasional/20261229160144-20-1444112/menkes-dorong-registri-kasus-gigitan-ular-di-indonesia",
       "source": "CNN Indonesia",
-      "published": "2026-12-29T17:15:31+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/21/dugaan-kasus-perundungan-terhadap-siswa-kelas-1-sdn-tajem-sleman-1797845729119_169.jpeg?w=360&q=90"
+      "published": "2026-12-29T17:30:02+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2021/09/17/ilustrasi-usir-ular-dari-rumah_169.jpeg?w=360&q=90"
     },
     {
       "title": "Remaja di Labusel Diduga Jadi Korban Bullying, Dirawat di RS Selama 8 Bulan",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
-      "summary": "An analytics firm said 61 new accounts placed bets worth $17,000 on US strike, raising concerns about insider trading Dozens of newly created accounts placed bets on the prediction market platform Polymarket ahead of the US strike on Cuba early on Monday, raising concerns about insider trading, according to a report from analytics firm BetInt. The report says 61 newly created Polymarket accounts ‌placed bets worth a total of about $17,000 on a ‌US strike against Cuba, with many making their first and only wagers within an hour ‌of creating their accounts. The accounts stood to collect roughly $143,000 ​as of early Monday, the company said. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
+      "title": "US doubles down on claim Cuba attack was ‘to protect American homeland’ as UN chief, Russia and China condemn strikes – live",
+      "summary": "US envoy to the UN claims Cuba presented ‘growing offensive military threat’ as UN chief says Trump’s use of military force violates international law Divided and evasive: allies’ response fails credibility test again Are you Cuban? Tell us about the impact of the attacks Within hours of Monday’s attack on the naval shipyard in Havana, members of the Cuban military were seen protesting against the US military strikes as a demonstration was held near the US embassy in the Cuban capital. Addressing the pro-government protesters, Cuba’s President, Miguel Díaz-Canel, said maintaining relations with Washington would be “intolerable”, adding: “Nobody here surrenders, damn it!” Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
       "source": "The Guardian",
-      "published": "2026-12-29T17:22:00+00:00",
-      "image": "https://i.guim.co.uk/img/media/ce270d27341cd4286aaad1c26af16e1b99eaf892/307_0_3154_2524/master/3154.jpg?width=140&quality=85&auto=format&fit=max&s=62de77bf146d00a5e3689d1f13f6b2ba"
+      "published": "2026-12-29T17:35:39+00:00",
+      "image": "https://i.guim.co.uk/img/media/6a21e5a51ddb990e1e58e55c0ba5b2e359e80aca/566_130_4613_3690/master/4613.jpg?width=140&quality=85&auto=format&fit=max&s=054229a673cf148a2f04729b59214a0b"
     },
     {
       "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2021/06/AP21032714805727.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
