@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T18:00:50.107124+00:00",
+  "updated_at": "2026-12-29T18:15:35.799991+00:00",
   "national": [
     {
       "title": "800 Ribu Rumah Tak Layak Huni di Jakarta Akan Diperbaiki",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
+      "title": "US doubles down on claim Cuba attack was ‘to protect American homeland’ as UN chief, Russia and China condemn strikes – live",
+      "summary": "US envoy to the UN claims Cuba presented ‘growing offensive military threat’ as UN chief says Trump’s use of military force violates international law Divided and evasive: allies’ response fails credibility test again Are you Cuban? Tell us about the impact of the attacks Within hours of Monday’s attack on the naval shipyard in Havana, members of the Cuban military were seen protesting against the US military strikes as a demonstration was held near the US embassy in the Cuban capital. Addressing the pro-government protesters, Cuba’s President, Miguel Díaz-Canel, said maintaining relations with Washington would be “intolerable”, adding: “Nobody here surrenders, damn it!” Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+      "source": "The Guardian",
+      "published": "2026-12-29T18:05:49+00:00",
+      "image": "https://i.guim.co.uk/img/media/6a21e5a51ddb990e1e58e55c0ba5b2e359e80aca/566_130_4613_3690/master/4613.jpg?width=140&quality=85&auto=format&fit=max&s=054229a673cf148a2f04729b59214a0b"
+    },
+    {
+      "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
+      "summary": "The statement, signed by each country's top diplomat, signals deepening ties amid growing global uncertainty.",
+      "url": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-29T18:01:22+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b33d09f-1798557855.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
       "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
       "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-29T17:54:00+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg"
-    },
-    {
-      "title": "US doubles down on claim Cuba attack was ‘to protect American homeland’ as UN chief, Russia and China condemn strikes – live",
-      "summary": "US envoy to the UN claims Cuba presented ‘growing offensive military threat’ as UN chief says Trump’s use of military force violates international law Divided and evasive: allies’ response fails credibility test again Are you Cuban? Tell us about the impact of the attacks Within hours of Monday’s attack on the naval shipyard in Havana, members of the Cuban military were seen protesting against the US military strikes as a demonstration was held near the US embassy in the Cuban capital. Addressing the pro-government protesters, Cuba’s President, Miguel Díaz-Canel, said maintaining relations with Washington would be “intolerable”, adding: “Nobody here surrenders, damn it!” Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-      "source": "The Guardian",
-      "published": "2026-12-29T17:50:37+00:00",
-      "image": "https://i.guim.co.uk/img/media/6a21e5a51ddb990e1e58e55c0ba5b2e359e80aca/566_130_4613_3690/master/4613.jpg?width=140&quality=85&auto=format&fit=max&s=054229a673cf148a2f04729b59214a0b"
-    },
-    {
-      "title": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
-      "summary": "Burnham questions evidence to justify US strike as Russia and China stand firmly with their ally in Havana.",
-      "url": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-29T17:43:02+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b33d71708-1798559511.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
