@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T13:01:09.474959+00:00",
+  "updated_at": "2026-12-29T13:15:33.484217+00:00",
   "national": [
     {
       "title": "Penumpukan Penumpang Stasiun Tanah Abang Selasa Sore, KAI Buka Suara",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Pensioners projected to outnumber children in UK next year for first time",
+      "summary": "PwC predicts there will be more people aged 65 and over than under 18, adding to concerns about falling ratio of workers to pensioners Britain could have more pensioners than children next year, with people aged 65 and over set to outnumber the under-18s for the first time in 2027, according to population projections. According to analysis by the accountancy firm PwC, the overall UK population is on track to rise by 47,000 in the year to June 2027, the smallest annual increase this century. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
+      "source": "The Guardian",
+      "published": "2026-12-29T13:01:56+00:00",
+      "image": "https://i.guim.co.uk/img/media/d2843b06cba545e58ba438414969502856a44ed9/1192_84_6648_5319/master/6648.jpg?width=140&quality=85&auto=format&fit=max&s=aff24c2eb7f1e1b42d9dadf6680aa487"
+    },
+    {
       "title": "What ties does Cuba have to Russia and China, and could they act?",
       "summary": "Moscow and Beijing have requested emergency UN Security Council session to discuss US attacks on their longtime ally.",
       "url": "https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-29T12:46:45+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261228__E3JY774__v2__HighRes__CubaUsConflictAttackProtest-1798523200.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "UK ‘can’t support’ US attack on Cuba as Trump threatens further strikes – live",
-      "summary": "British foreign secretary says he has seen no evidence to ‘justify this military action in terms of international law’ Explainer: what next for Cuba’s government? Podcast: how far will Trump go? Are you Cuban? Tell us about the impact of the attacks Within hours of Monday’s attack on the naval shipyard in Havana, members of the Cuban military were seen protesting against the US military strikes as a demonstration was held near the US embassy in the Cuban capital. Addressing the pro-government protesters, Cuba’s President, Miguel Díaz-Canel, said maintaining relations with Washington would be “intolerable”, adding: “Nobody here surrenders, damn it!” Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-      "source": "The Guardian",
-      "published": "2026-12-29T12:46:33+00:00",
-      "image": "https://i.guim.co.uk/img/media/bad6f28589244a189b660982e08d85a3ec905d1b/0_0_2876_2301/master/2876.jpg?width=140&quality=85&auto=format&fit=max&s=0386e7d70daf8bbf151c0676c6e6abf5"
     },
     {
       "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/57cc/live/e36e0c40-036f-11f2-b462-6bbda1ac84cb.png"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
