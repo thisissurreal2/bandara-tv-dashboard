@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-29T21:30:42.057660+00:00",
+  "updated_at": "2026-12-29T21:45:35.328496+00:00",
   "national": [
+    {
+      "title": "Pemerintah Target Revitalisasi 100 Ribu Sekolah pada 2027",
+      "summary": "Pemerintah targetkan revitalisasi 100 ribu satuan pendidikan hingga 2027 dengan anggaran Rp11 triliun.",
+      "url": "https://www.cnnindonesia.com/nasional/20261229204209-20-1444239/pemerintah-target-revitalisasi-100-ribu-sekolah-pada-2027",
+      "source": "CNN Indonesia",
+      "published": "2026-12-29T21:30:53+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/07/27/pemerintah-revitalisasi-sdn-tanggirejo-grobogan-1785155614406_169.jpeg?w=360&q=90"
+    },
     {
       "title": "2 Pria Disekap dalam Garasi di Jakut Berhari-hari, 10 Orang Tersangka",
       "summary": "Polres Metro Jakarta Utara ungkap kasus penyanderaan dan penganiayaan terhadap SH dan JN. Sepuluh tersangka ditangkap, korban telah mendapatkan perawatan medis.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-29T21:06:41+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2020/05/01/d2a01ba7-8a31-4376-ad70-b2158d2f4413_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Komisi III Ngotot Sidang Silva Terbuka, Ungkit Kasus Anak di Kaltim",
-      "summary": "Komisi III DPR mendesak persidangan kasus perundungan maut siswi SMAN 7 Malang digelar terbuka. Penegasan ini terkait keadilan bagi korban dan pelaku.",
-      "url": "https://www.cnnindonesia.com/nasional/20261229202517-12-1444235/komisi-iii-ngotot-sidang-silva-terbuka-ungkit-kasus-anak-di-kaltim",
-      "source": "CNN Indonesia",
-      "published": "2026-12-29T19:30:08+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/29/tak-lagi-pakai-seragam-hoodie-4-terdakwa-pembunuhan-silva-kini-berhijab-1798512775455_169.jpeg?w=360&q=90"
     },
     {
       "title": "Di Istana Merdeka, Prabowo kumpulkan pimpinan TNI dan Polri",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
-      "summary": "Death toll still rising since Gadi Eisenkot took power, with about 85 killed in airstrikes and shootings since 10 December More than 75,000 Palestinians have been killed in Gaza since 2023, with about 85 people dying in airstrikes, bombardments and shootings since Israel’s new prime minister, Gadi Eisenkot, took power on 10 December. The latest victim was a 10-year-old girl killed by gunfire in northern Gaza, health officials said on Tuesday. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+      "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-29T21:34:32+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba75/live/733db380-03c9-11f2-9789-d34d7df2383c.jpg"
+    },
+    {
+      "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
+      "summary": "Cuba responds furiously to US envoy at emergency meeting where US use of military force is condemned as violation of international law Full report: US isolated as UN security council members condemn attack on Cuba Are you Cuban? Tell us about the impact of the attacks Within hours of Monday’s attack on the naval shipyard in Havana, members of the Cuban military were seen protesting against the US military strikes as a demonstration was held near the US embassy in the Cuban capital. Addressing the pro-government protesters, Cuba’s President, Miguel Díaz-Canel, said maintaining relations with Washington would be “intolerable”, adding: “Nobody here surrenders, damn it!” Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
       "source": "The Guardian",
-      "published": "2026-12-29T21:16:47+00:00",
-      "image": "https://i.guim.co.uk/img/media/59d950df6de16ea1d95151d808a5f653b4586da4/1336_385_5500_4402/master/5500.jpg?width=140&quality=85&auto=format&fit=max&s=9de1ee59769fb26328c27770f9526193"
+      "published": "2026-12-29T21:28:16+00:00",
+      "image": "https://i.guim.co.uk/img/media/8ee546903a85a7ffa72b3ab23af35d2d6ef6eaff/1442_65_6748_5399/master/6748.jpg?width=140&quality=85&auto=format&fit=max&s=a1d74d8504a8afdb96b09594585d114f"
     },
     {
       "title": "Over 5,700 people died trying to reach Spain this year, aid group says",
@@ -42,15 +50,11 @@
       "source": "Al Jazeera",
       "published": "2026-12-29T21:06:31+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/09/2026-09-03T061549Z_1401354305_RC2GBNAX4G4Z_RTRMADP_3_MIGRATION-SPAIN-CANARY-ISLANDS-1788445118.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-      "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-29T20:40:58+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
