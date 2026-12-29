@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-29T08:00:45.684184+00:00",
+  "updated_at": "2026-12-29T08:15:36.182026+00:00",
   "national": [
     {
-      "title": "Tersangka Penipuan Meninggal di Rutan Polres Jaksel",
-      "summary": "Seorang tahanan berinisial S (61) ditemukan meninggal di Rutan Polres Metro Jakarta Selatan. Dugaan sementara penyebabnya adalah serangan jantung.",
-      "url": "https://www.cnnindonesia.com/nasional/20261229143709-12-1444069/tersangka-penipuan-meninggal-di-rutan-polres-jaksel",
+      "title": "Gubernur Kaltim Mangkir Lagi dari Panggilan Kejagung, Alasan Sakit",
+      "summary": "Kejaksaan Agung memastikan Gubernur Kaltim Rudy Mas'ud kembali tidak hadir pemeriksaan karena sakit. Kasus dugaan korupsi alkes terus berlanjut.",
+      "url": "https://www.cnnindonesia.com/nasional/20261229150618-12-1444078/gubernur-kaltim-mangkir-lagi-dari-panggilan-kejagung-alasan-sakit",
       "source": "CNN Indonesia",
-      "published": "2026-12-29T07:50:23+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2024/02/04/ilustrasi-korban-tewas_169.jpeg?w=360&q=90"
+      "published": "2026-12-29T08:12:42+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2024/08/29/rudy-masud-seno-aji-mendaftar-pilkada-kaltim-2024-1_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Kejagung Terapkan Pengakuan Bersalah 57 Perkara pada 2026, 7 Kerja Sosial",
-      "summary": "Kejaksaan Agung menerapkan plea bargain dan kerja sosial dalam 57 dan 7 perkara di 2026.",
-      "url": "https://news.detik.com/berita/d-8818415/kejagung-terapkan-pengakuan-bersalah-57-perkara-pada-2026-7-kerja-sosial",
+      "title": "AS Serang Kuba, Anggota DPR Minta Pemerintah Hitung Dampak ke Dalam Negeri",
+      "summary": "Iman Sukri soroti serangan AS ke Kuba, minta pemerintah pastikan WNI aman. Dia dorong diplomasi dan antisipasi dampak konflik terhadap Indonesia.",
+      "url": "https://news.detik.com/berita/d-8818474/as-serang-kuba-anggota-dpr-minta-pemerintah-hitung-dampak-ke-dalam-negeri",
       "source": "Detik",
-      "published": "2026-12-29T07:39:14+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/29/kapuspenkum-kejagung-anang-supriatna-1798529884767_169.jpeg?w=360&q=90"
+      "published": "2026-12-29T08:07:36+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2022/11/12/ahmad-iman-sukri_169.jpeg?w=360&q=90"
     },
     {
       "title": "PN Surabaya tak izinkan ormas ikuti sidang perkara perundungan Silva",
@@ -23,7 +23,7 @@
       "url": "https://www.antaranews.com/berita/5941118/pn-surabaya-tak-izinkan-ormas-ikuti-sidang-perkara-perundungan-silva",
       "source": "ANTARA",
       "published": "2026-12-29T07:28:09+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/29/1823508.jpg"
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/29/1823508-2.jpg"
     }
   ],
   "international": [
@@ -36,12 +36,12 @@
       "image": "https://i.guim.co.uk/img/media/bad6f28589244a189b660982e08d85a3ec905d1b/0_0_2876_2301/master/2876.jpg?width=140&quality=85&auto=format&fit=max&s=0386e7d70daf8bbf151c0676c6e6abf5"
     },
     {
-      "title": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
-      "summary": "On the ground in the West Bank and Gaza, reality is already diverging from the new Israeli government’s rhetoric.",
-      "url": "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt?traffic_source=rss",
+      "title": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
+      "summary": "Leader of the Barisan Nasional coalition offered role as minister in the Prime Minister's Department, Anwar says.",
+      "url": "https://www.aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-29T07:39:20+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b32c170-1798488433.jpg?resize=1920%2C1440"
+      "published": "2026-12-29T07:52:57+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1e57d52305-1797150677.jpg?resize=1920%2C1440"
     },
     {
       "title": "Why has the US struck Cuba and what do we know so far?",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
