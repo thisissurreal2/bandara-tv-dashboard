@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T19:45:33.880425+00:00",
+  "updated_at": "2026-12-29T20:00:49.981004+00:00",
   "national": [
     {
       "title": "Komisi III Ngotot Sidang Silva Terbuka, Ungkit Kasus Anak di Kaltim",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "San Francisco officials release autopsy of educator fatally shot by off-duty CBP officer",
-      "summary": "Autopsy reveals the officer fired a single deadly shot that hit Olivia Kim Quinn, 50, in the shoulder and chest San Francisco officials have released the autopsy of Olivia Kim Quinn, the educator killed by an off-duty federal officer earlier this month, revealing the officer fired a single deadly shot that hit her in the shoulder and chest. Quinn, a 50-year-old mother of two who worked as a paraeducator at a local high school, was fatally shot on the early evening of 11 December after she got in a conflict on the road with an off-duty Customs and Border Protection (CBP) officer, identified by local media as Christopher Woo . Dashcam video showed that Quinn followed the officer’s car for several minutes, shouted threats and then got out of her car and hit Woo’s vehicle with an umbrella. The officer, who was driving with his young daughter, then quickly fired the shot that caused Quinn to immediately slump over. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/29/san-francisco-autopsy-educator-fatally-shot-by-officer",
+      "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
+      "summary": "Cuba responds furiously to US envoy at emergency meeting where US use of military force is condemned as violation of international law Divided and evasive: allies’ response fails credibility test again Are you Cuban? Tell us about the impact of the attacks Within hours of Monday’s attack on the naval shipyard in Havana, members of the Cuban military were seen protesting against the US military strikes as a demonstration was held near the US embassy in the Cuban capital. Addressing the pro-government protesters, Cuba’s President, Miguel Díaz-Canel, said maintaining relations with Washington would be “intolerable”, adding: “Nobody here surrenders, damn it!” Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
       "source": "The Guardian",
-      "published": "2026-12-29T19:33:41+00:00",
-      "image": "https://i.guim.co.uk/img/media/890625385e381fdcd3e4c5341ab9e45bc79fec86/336_0_3130_2504/master/3130.jpg?width=140&quality=85&auto=format&fit=max&s=39fe083b936f41ab7f49db5ae41d103c"
+      "published": "2026-12-29T19:42:25+00:00",
+      "image": "https://i.guim.co.uk/img/media/8ee546903a85a7ffa72b3ab23af35d2d6ef6eaff/1442_65_6748_5399/master/6748.jpg?width=140&quality=85&auto=format&fit=max&s=a1d74d8504a8afdb96b09594585d114f"
     },
     {
       "title": "Why has the US struck Cuba and what do we know so far?",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b33fad1148d-1798568657.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
