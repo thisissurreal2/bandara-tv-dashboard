@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-29T06:15:31.440451+00:00",
+  "updated_at": "2026-12-29T06:30:43.440123+00:00",
   "national": [
     {
-      "title": "MUI soal LDII Protes Dicap Sesat: Kami Nilai Faktual, Bukan Masa Lalu",
-      "summary": "MUI merespons keberatan LDII terkait keputusan yang menyatakan organisasi tersebut sesat.",
-      "url": "https://www.cnnindonesia.com/nasional/20261229125903-20-1444011/ldii-protes-dicap-sesat-mui-buka-suara",
+      "title": "FOTO: Puing-puing Gosong Pascakebakaran di Benhil Jakpus",
+      "summary": "Warga mencari barang-barang yang masih bisa diselamatkan di lokasi kebakaran kawasan Bendungan Hilir (Benhil), Kecamatan Tanah Abang, Jakarta Pusat.",
+      "url": "https://www.cnnindonesia.com/nasional/20261229104721-22-1443945/foto-puing-puing-gosong-pascakebakaran-di-benhil-jakpus",
       "source": "CNN Indonesia",
-      "published": "2026-12-29T06:12:54+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2019/11/30/9a75a055-6779-4cf8-b6ea-ca9401539206_169.jpeg?w=360&q=90"
+      "published": "2026-12-29T06:22:18+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/29/pasca-kebakaran-di-benhil-1798514538267_169.jpeg?w=360&q=90"
     },
     {
-      "title": "110 Buronan Ditangkap Kejagung Sepanjang 2026",
-      "summary": "Selama tahun ini, Kejaksaan mengungkap telah menangkap sebanyak 110 buronan.",
-      "url": "https://news.detik.com/berita/d-8818165/110-buronan-ditangkap-kejagung-sepanjang-2026",
+      "title": "Polda Metro Tahan Tersangka Baru Penipuan Tiket BTS, 60 ARMY Jadi Korban",
+      "summary": "Polda Metro Jaya menahan Nadhira Putri Maulida terkait penipuan jasa titip tiket konser BTS. 60 ARMY jadi korban dengan kerugian hampir Rp 1 miliar.",
+      "url": "https://news.detik.com/berita/d-8818218/polda-metro-tahan-tersangka-baru-penipuan-tiket-bts-60-army-jadi-korban",
       "source": "Detik",
-      "published": "2026-12-29T05:56:12+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/29/konferensi-di-kejagung-ondangdetikcom-1798523678826_169.jpeg?w=360&q=90"
+      "published": "2026-12-29T06:20:14+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/29/wanita-insiial-npm-ditahan-polda-metro-jaya-atas-dugaan-penipuan-jastip-tiket-konser-bts-1798525155095_169.jpeg?w=360&q=90"
     },
     {
       "title": "Serangan \"mendadak\" Amerika Serikat ke Kuba di penghujung tahun",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
