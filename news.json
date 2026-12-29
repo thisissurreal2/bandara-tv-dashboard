@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-29T17:15:32.400703+00:00",
+  "updated_at": "2026-12-29T17:30:46.405035+00:00",
   "national": [
+    {
+      "title": "Polisi Ekshumasi Jenazah Siswa SDN Tajem Diduga Korban Bullying",
+      "summary": "Polresta Sleman naikkan status kasus dugaan perundungan siswa SDN Tajem ke penyidikan. Ekshumasi dilakukan untuk mengungkap penyebab kematian.",
+      "url": "https://www.cnnindonesia.com/nasional/20261229185229-12-1444189/polisi-ekshumasi-jenazah-siswa-sdn-tajem-diduga-korban-bullying",
+      "source": "CNN Indonesia",
+      "published": "2026-12-29T17:15:31+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/21/dugaan-kasus-perundungan-terhadap-siswa-kelas-1-sdn-tajem-sleman-1797845729119_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Remaja di Labusel Diduga Jadi Korban Bullying, Dirawat di RS Selama 8 Bulan",
       "summary": "Remaja 12 tahun di Labusel dirawat di RS selama 8 bulan akibat bullying. Ia didiagnosis ensefalitis autoimun setelah mengalami kekerasan dari teman sebaya.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-29T17:13:31+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/29/fa-dirawat-ibunya-di-rumah-singgah-tidak-jauh-dari-rumah-sakit-adam-malik-medan-senin-28122026-juita-sinuhajidetiksumut-1798547672815_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Sidang Silmy Karim Ungkap Ada Setoran Rp4 Miliar Urus Izin Tinggal WNA",
-      "summary": "Saksi Rusli Pemi mengaku menyetorkan Rp3-4 miliar kepada Juniadi untuk pengurusan dokumen keimigrasian. Kasus ini melibatkan dugaan pemerasan dan gratifikasi.",
-      "url": "https://www.cnnindonesia.com/nasional/20261229194243-12-1444210/sidang-silmy-karim-ungkap-ada-setoran-rp4-miliar-urus-izin-tinggal-wna",
-      "source": "CNN Indonesia",
-      "published": "2026-12-29T16:55:49+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/10/29/sidang-perdana-silmy-karim-1793258929361_169.png?w=360&q=90"
     },
     {
       "title": "Di Istana Merdeka, Prabowo kumpulkan pimpinan TNI dan Polri",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
+      "summary": "An analytics firm said 61 new accounts placed bets worth $17,000 on US strike, raising concerns about insider trading Dozens of newly created accounts placed bets on the prediction market platform Polymarket ahead of the US strike on Cuba early on Monday, raising concerns about insider trading, according to a report from analytics firm BetInt. The report says 61 newly created Polymarket accounts ‌placed bets worth a total of about $17,000 on a ‌US strike against Cuba, with many making their first and only wagers within an hour ‌of creating their accounts. The accounts stood to collect roughly $143,000 ​as of early Monday, the company said. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
+      "source": "The Guardian",
+      "published": "2026-12-29T17:22:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/ce270d27341cd4286aaad1c26af16e1b99eaf892/307_0_3154_2524/master/3154.jpg?width=140&quality=85&auto=format&fit=max&s=62de77bf146d00a5e3689d1f13f6b2ba"
+    },
+    {
       "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
       "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
       "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
@@ -36,20 +44,12 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b2e2/live/d4828c10-03a1-11f2-9391-51c9875fea60.jpg"
     },
     {
-      "title": "New AI tool spots heart inflammation years before it can cause heart attack",
-      "summary": "Exclusive: Breakthrough technology using low-radiation CT heart scans used to measure calcium score could be ‘game-changer’ Scientists have developed a simple AI tool that spots hidden heart inflammation in routine scans years before it can cause a heart attack. Inflammation damages the heart by destabilising blood vessel walls, stiffening cardiac muscle and disrupting normal blood flow. But it currently goes undetected in millions of people worldwide. Continue reading...",
-      "url": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
-      "source": "The Guardian",
-      "published": "2026-12-29T17:00:03+00:00",
-      "image": "https://i.guim.co.uk/img/media/0c20456ee5a1003997702736244263af745416d5/405_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=7c8d66cb4de3a630aa9da826401efa7f"
-    },
-    {
-      "title": "Why is Trump doubling down on the Monroe Doctrine now?",
-      "summary": "Trump imposed the presidential policy in justifying US strikes on Cuba.",
-      "url": "https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now?traffic_source=rss",
+      "title": "Why has Trump accused Cuba of funding Black Lives Matter?",
+      "summary": "The allegations hark back to Cold War-era accusations linking civil rights groups to communist influence, analysts say.",
+      "url": "https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-29T16:47:17+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261229__E3K98PK__v1__HighRes__UsCubaPoliticsConflictProtest-1798523237.jpg?resize=1920%2C1440"
+      "published": "2026-12-29T17:04:51+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2021/06/AP21032714805727.jpg?resize=1920%2C1440"
     }
   ],
   "feed_warnings": []
