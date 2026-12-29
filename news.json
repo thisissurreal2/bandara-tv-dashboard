@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-29T10:30:43.740802+00:00",
+  "updated_at": "2026-12-29T10:45:41.109602+00:00",
   "national": [
+    {
+      "title": "Lima Taruna Diperiksa Terkait Narkoba Etomidate di Lingkungan Akpol",
+      "summary": "Divisi Propam Polri dan Propam Polda Jateng menyelidiki dugaan penyalahgunaan narkoba etomidate atau pod getar di lingkungan Akpol.",
+      "url": "https://www.cnnindonesia.com/nasional/20261229163314-12-1444148/lima-taruna-diperiksa-terkait-narkoba-etomidate-di-lingkungan-akpol",
+      "source": "CNN Indonesia",
+      "published": "2026-12-29T10:38:38+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2020/04/21/7c0e582e-a703-43cb-a572-13055f046d5f_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Legislator Ungkap Usulan Penambahan Jumlah Anggota KPU dan Bawaslu",
       "summary": "Anggota Komisi II DPR mengungkap usulan penambahan anggota KPU dari 7 menjadi 9 orang. Usulan ini mempertimbangkan beban kerja KPU dalam Pemilu.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-29T10:19:48+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2024/08/12/pkb-siap-gelar-muktamar-3_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Megawati Kecam Serangan AS ke Kuba, Minta Pemerintah Bersikap",
-      "summary": "Megawati mengecam agresi militer AS ke Kuba, menegaskan pelanggaran kedaulatan dan mendesak penyelesaian diplomatik. PDIP dukung solidaritas untuk Kuba.",
-      "url": "https://www.cnnindonesia.com/nasional/20261229162933-32-1444130/megawati-kecam-serangan-as-ke-kuba-minta-pemerintah-bersikap",
-      "source": "CNN Indonesia",
-      "published": "2026-12-29T10:01:57+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/02/10/megawati-soekarnoputri-terima-gelar-doktor-kehormatan-di-riyadh-1770696260026_169.jpeg?w=360&q=90"
     },
     {
       "title": "Pemerintah resmi bentuk Tim Seleksi Calon Anggota KPU dan Bawaslu",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "UK ‘can’t support’ US attack on Cuba as Trump threatens further strikes – live",
-      "summary": "British foreign secretary says he has seen no evidence to ‘justify this military action in terms of international law’ Explainer: what next for Cuba’s government? Podcast: how far will Trump go? Are you Cuban? Tell us about the impact of the attacks Within hours of Monday’s attack on the naval shipyard in Havana, members of the Cuban military were seen protesting against the US military strikes as a demonstration was held near the US embassy in the Cuban capital. Addressing the pro-government protesters, Cuba’s President, Miguel Díaz-Canel, said maintaining relations with Washington would be “intolerable”, adding: “Nobody here surrenders, damn it!” Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+      "title": "Great Britain’s grid operator to spend almost £5bn to keep lights on in 2026",
+      "summary": "Households face record annual bill to cover firing up gas plants and turning off windfarms to rebalance network The government’s crisis-hit grid operator is poised to spend almost £5bn to keep the lights on this year after paying high-cost gas plants to take the place of renewable energy generation. Households are likely to foot a record £4.7bn bill this year to cover the cost of balancing the grid, which includes firing up idle gas generators when windfarms are paid to turn off to avoid overloading gridlocked areas of the electricity network. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/29/great-britain-energy-operator-neso-spend-5bn-rebalance-grid",
       "source": "The Guardian",
-      "published": "2026-12-29T10:18:32+00:00",
-      "image": "https://i.guim.co.uk/img/media/bad6f28589244a189b660982e08d85a3ec905d1b/0_0_2876_2301/master/2876.jpg?width=140&quality=85&auto=format&fit=max&s=0386e7d70daf8bbf151c0676c6e6abf5"
+      "published": "2026-12-29T10:36:47+00:00",
+      "image": "https://i.guim.co.uk/img/media/f273764fc8fe5f614f905183169177de7997ef5c/462_0_2973_2378/master/2973.jpg?width=140&quality=85&auto=format&fit=max&s=2e6193a3421cc94ed9071941adcbc1c6"
     },
     {
-      "title": "Africa’s cocoa farmers should not foot Europe’s green bill",
-      "summary": "New EU rules demand proof of where cocoa was grown but do not require farmers to be paid for providing it.",
-      "url": "https://www.aljazeera.com/opinions/2026/12/29/africas-cocoa-farmers-should-not-foot-europes-green-bill?traffic_source=rss",
+      "title": "Cubans describe shrapnel falling on homes during US attack",
+      "summary": "Cubans describe shrapnel falling on homes during US attack",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/cubans-describe-shrapnel-falling-on-homes-during-us-attack?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-29T10:03:12+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b324d95-1798458773.jpg?resize=1920%2C1440"
+      "published": "2026-12-29T10:18:34+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/cuba-1798539499.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
