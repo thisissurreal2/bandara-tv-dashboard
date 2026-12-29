@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-29T05:00:55.850040+00:00",
+  "updated_at": "2026-12-29T05:15:35.017205+00:00",
   "national": [
+    {
+      "title": "Prabowo: Puluhan Ribu Kapal Asing Masuk Perairan Indonesia",
+      "summary": "Presiden RI Prabowo Subianto bertekad memperkuat perairan Indonesia dengan memperkuat kampung nelayan dan kapal ikan.",
+      "url": "https://www.cnnindonesia.com/nasional/20261229114837-20-1443970/prabowo-puluhan-ribu-kapal-asing-masuk-perairan-indonesia",
+      "source": "CNN Indonesia",
+      "published": "2026-12-29T05:01:04+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/29/presiden-prabowo-resmikan-sekolah-rakyat-kampus-tual-kota-tual-29-desember-202-1798517542809_169.png?w=360&q=90"
+    },
     {
       "title": "Prabowo Tinjau Ruang Pendingin KNMP Tual: Ikannya Dieskpor",
       "summary": "Presiden Prabowo meninjau Kampung Nelayan Merah Putih di Tual Maluku Tenggara, ia memuji kualitas ikan dan fasilitas pendingin baru untuk mendukung nelayan",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-29T04:56:53+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/29/prabowo-subianto-meninjau-kampung-nelayan-merah-putih-knmp-di-maluku-tenggara-maluku-sejumlah-fasilitas-kampung-nelayan-dicek--1798514331172_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "PN Surabaya Perketat Keamanan Sidang Silva Buntut Ricuh Hotman dan Ormas",
-      "summary": "PN Surabaya mengevaluasi dan memperketat keamanan buntut insiden kericuhan saat sidang ketiga perkara kematian siswi SMAN 7 Malang, Silva Nur Intania Putri.",
-      "url": "https://www.cnnindonesia.com/nasional/20261229113653-20-1443967/pn-surabaya-perketat-keamanan-sidang-silva-buntut-ricuh-hotman-ormas",
-      "source": "CNN Indonesia",
-      "published": "2026-12-29T04:51:48+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/29/pn-surabaya-perketat-keamanan-sidang-silva-buntut-ricuh-hotman-vs-ormas-1798518839622_169.jpeg?w=360&q=90"
     },
     {
       "title": "Kemlu pastikan seluruh WNI di Kuba aman usai serangan AS",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Burnham should ensure 99% of people live within a mile of free community space, says thinktank",
+      "summary": "People in England hit by ‘double whammy’ of ‘shrinking social worlds’, particularly in deprived areas, say experts Andy Burnham’s pledge to reverse the “social vandalism” of austerity should ensure that 99% of people live within a mile of a library, youth club or green space, a leading thinktank has said. The prime minister promised as part of his 10-year plan that England’s most deprived areas would have access to all three facilities by 2030, with every community getting them by 2036. Continue reading...",
+      "url": "https://www.theguardian.com/society/2026/dec/29/andy-burnham-10-year-plan-free-community-space",
+      "source": "The Guardian",
+      "published": "2026-12-29T05:00:42+00:00",
+      "image": "https://i.guim.co.uk/img/media/b81ee230bc510db32a0f1e55664bc2ac31a0cce0/560_0_5600_4480/master/5600.jpg?width=140&quality=85&auto=format&fit=max&s=37ee35225d3a729db5717de65f83a3aa"
+    },
+    {
       "title": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
       "summary": "A storm knocked down trees and power lines, with falling trees killing two people in Virginia and one in New York.",
       "url": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-29T04:38:17+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26362739721036-1798516207.jpg?resize=1920%2C1125"
-    },
-    {
-      "title": "Temperatures soar past 40C as Victoria and SA face catastrophic fire conditions ahead of cool change",
-      "summary": "BoM issues severe weather warnings in both states as Melbourne waits for intense heat to ease later on Tuesday Follow our Australia politics live blog for latest updates Temperatures have climbed above 40C, with damaging winds over 100km/h, as Victoria and South Australia face catastrophic fire conditions. The Bureau of Meteorology issued severe weather warnings for both states on Tuesday as strong and gusty winds sweep across south-east SA and western and southern Victoria, with the cool change expected to arrive in Melbourne by late afternoon. Continue reading...",
-      "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
-      "source": "The Guardian",
-      "published": "2026-12-29T04:09:26+00:00",
-      "image": "https://i.guim.co.uk/img/media/26b7c32483f8d0bd8e2e12ab518e289469ab0907/824_74_3946_3159/master/3946.jpg?width=140&quality=85&auto=format&fit=max&s=53d54177472a31c0ff8bdfb69afbb38d"
     },
     {
       "title": "Why has the US struck Cuba and what do we know so far?",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
