@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T20:15:33.577779+00:00",
+  "updated_at": "2026-12-29T20:30:41.283386+00:00",
   "national": [
     {
       "title": "Serangan Udara Saudi di Yaman, 37 Orang Tewas",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Heavy snow and ice across Scotland forecast to cause travel disruption",
-      "summary": "High pressure building in Canada and Greenland expected to push polar air mass south across the UK by Thursday Heavy snow and ice are expected to trigger travel disruption across much of Scotland on Wednesday as chillier and windier conditions return to the UK for the final days of 2026. A weather warning for “frequent heavy snow showers and ice” that could cause disruption across much of the Scottish Highlands and part of central Scotland has been issued. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/29/heavy-snow-ice-scotland-forecast-travel-disruption-uk-weather",
+      "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
+      "summary": "Cuba responds furiously to US envoy at emergency meeting where US use of military force is condemned as violation of international law Full report: US isolated as UN security council members condemn attack on Cuba Are you Cuban? Tell us about the impact of the attacks Within hours of Monday’s attack on the naval shipyard in Havana, members of the Cuban military were seen protesting against the US military strikes as a demonstration was held near the US embassy in the Cuban capital. Addressing the pro-government protesters, Cuba’s President, Miguel Díaz-Canel, said maintaining relations with Washington would be “intolerable”, adding: “Nobody here surrenders, damn it!” Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
       "source": "The Guardian",
-      "published": "2026-12-29T20:07:37+00:00",
-      "image": "https://i.guim.co.uk/img/media/c11456ea075b30f51805b1b3c57331c1926a4e02/493_0_4925_3940/master/4925.jpg?width=140&quality=85&auto=format&fit=max&s=50299cd5e6cd358157c1a9cb00ee9a28"
+      "published": "2026-12-29T20:20:29+00:00",
+      "image": "https://i.guim.co.uk/img/media/8ee546903a85a7ffa72b3ab23af35d2d6ef6eaff/1442_65_6748_5399/master/6748.jpg?width=140&quality=85&auto=format&fit=max&s=a1d74d8504a8afdb96b09594585d114f"
     },
     {
-      "title": "‘Hands off Cuba’: Protests continue over US air strikes",
-      "summary": "From Japan to Canada, protesters have rallied against US air strikes on Cuba.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss",
+      "title": "Argentina raises price of ‘golden passport’ offering investors citizenship",
+      "summary": "Programme increases price from $350,000 to $500,000 and adds new requirements around residency in the country.",
+      "url": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-29T20:01:36+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798574437.jpg?resize=1620%2C1080&quality=80"
+      "published": "2026-12-29T20:10:37+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b340f9d-1798573981.jpg?resize=1920%2C1440"
     },
     {
       "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
