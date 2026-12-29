@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-29T22:15:35.774668+00:00",
+  "updated_at": "2026-12-29T22:30:41.936630+00:00",
   "national": [
     {
-      "title": "Pemerintah Target Revitalisasi 100 Ribu Sekolah pada 2027",
-      "summary": "Pemerintah targetkan revitalisasi 100 ribu satuan pendidikan hingga 2027 dengan anggaran Rp11 triliun.",
-      "url": "https://www.cnnindonesia.com/nasional/20261229204209-20-1444239/pemerintah-target-revitalisasi-100-ribu-sekolah-pada-2027",
+      "title": "ICW Ungkap Fenomena Kasus Korupsi Anjlok di Tahun Pemilu",
+      "summary": "Indonesia Corruption Watch (ICW) mencatat penurunan kasus korupsi saat pemilu, namun meningkat setelahnya. Azhim mendesak penegakan hukum yang lebih transparan.",
+      "url": "https://www.cnnindonesia.com/nasional/20261229204122-12-1444238/icw-ungkap-fenomena-kasus-korupsi-anjlok-di-tahun-pemilu",
       "source": "CNN Indonesia",
-      "published": "2026-12-29T21:30:53+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/07/27/pemerintah-revitalisasi-sdn-tanggirejo-grobogan-1785155614406_169.jpeg?w=360&q=90"
+      "published": "2026-12-29T22:15:48+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2022/02/21/ilustrasi-korupsi_169.jpeg?w=360&q=90"
     },
     {
       "title": "2 Pria Disekap dalam Garasi di Jakut Berhari-hari, 10 Orang Tersangka",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
-      "summary": "Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns An Australian writer has been accused of winning a swathe of local and international literary prizes with AI-generated poetry and prose, including one worth $15,000 and another run by descendants of Jane Austen. Kailum Graves, an artist and writer based in Brisbane, had not published a single literary work before 2026, according to his extensive online CV. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+      "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
+      "summary": "Cuba responds furiously to US envoy at emergency meeting where US use of military force is condemned as violation of international law Full report: US isolated as UN security council members condemn attack on Cuba Are you Cuban? Tell us about the impact of the attacks Within hours of Monday’s attack on the naval shipyard in Havana, members of the Cuban military were seen protesting against the US military strikes as a demonstration was held near the US embassy in the Cuban capital. Addressing the pro-government protesters, Cuba’s President, Miguel Díaz-Canel, said maintaining relations with Washington would be “intolerable”, adding: “Nobody here surrenders, damn it!” Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
       "source": "The Guardian",
-      "published": "2026-12-29T22:09:49+00:00",
-      "image": "https://i.guim.co.uk/img/media/ff19ecc64529708c89d8626584ccb47a0328fefc/0_0_3000_2401/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=edbfce050b9f091c1635e4e24cc111ee"
+      "published": "2026-12-29T22:17:46+00:00",
+      "image": "https://i.guim.co.uk/img/media/8ee546903a85a7ffa72b3ab23af35d2d6ef6eaff/1442_65_6748_5399/master/6748.jpg?width=140&quality=85&auto=format&fit=max&s=a1d74d8504a8afdb96b09594585d114f"
     },
     {
       "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b33d4fea986-1798558974.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
