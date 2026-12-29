@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-29T03:30:44.322387+00:00",
+  "updated_at": "2026-12-29T03:45:36.058621+00:00",
   "national": [
+    {
+      "title": "Prabowo Target Ada 5.000 Kampung Nelayan di 2028-2029",
+      "summary": "Presiden Prabowo Subianto menargetkan 5.000 kampung nelayan beroperasi pada 2028-2029, mendukung peningkatan hasil tangkapan dan pendidikan anak nelayan.",
+      "url": "https://www.cnnindonesia.com/nasional/20261229103806-20-1443939/prabowo-target-ada-5000-kampung-nelayan-di-2028-2029",
+      "source": "CNN Indonesia",
+      "published": "2026-12-29T03:43:54+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/29/presiden-prabowo-tinjau-kampung-nelayan-merah-putih-ohoi-labetawi-kota-tual-29-desember-2026-1798515075981_169.png?w=360&q=90"
+    },
     {
       "title": "Rhenald Kasali, Rumah Perubahan, dan Masa Depan Indonesia",
       "summary": "Di mata saya, Rhenald Kasali adalah salah satu figur yang menarik dibaca melalui kedua perspektif tersebut.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-29T03:27:15+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2023/04/26/rhenald-kasali_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Tak Lagi Pakai Hoodie, 4 Terdakwa Pembunuhan Silva Kini Berhijab",
-      "summary": "Penampilan empat terdakwa anak dalam perkara dugaan pembunuhan berencana siswi SMAN 7 Malang Silva Nur Intania Putri berubah saat tiba di PN Surabaya.",
-      "url": "https://www.cnnindonesia.com/nasional/20261229094901-12-1443927/4-terdakwa-pembunuhan-silva-kini-berhijab-tak-lagi-pakai-hoodie",
-      "source": "CNN Indonesia",
-      "published": "2026-12-29T03:05:29+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/29/tak-lagi-pakai-seragam-hoodie-4-terdakwa-pembunuhan-silva-kini-berhijab-1798512775455_169.jpeg?w=360&q=90"
     },
     {
       "title": "Kemlu pastikan seluruh WNI di Kuba aman usai serangan AS",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
+      "title": "At least three killed as powerful storm batters US east coast",
+      "summary": "Three people died when trees fell amid the storm, which also disrupted travel and knocked out power to hundreds of thousands of homes and businesses At least three people were killed on Monday in a powerful storm that hit the eastern seaboard, knocking down trees and power lines and pummeling the region with heavy snow, rain and winds that disrupted travel after the Christmas holiday. Two people were killed by a falling tree in rural Virginia early Monday, while a man was killed in a New York City suburb later in the day when a tree fell on his car and caused it to crash, authorities said. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow",
+      "source": "The Guardian",
+      "published": "2026-12-29T03:38:53+00:00",
+      "image": "https://i.guim.co.uk/img/media/a309ea23e09424b288107208ad143152f8b154fe/270_0_2700_2160/master/2700.jpg?width=140&quality=85&auto=format&fit=max&s=69d44a686c5bd8b7af14987237057dfa"
+    },
+    {
+      "title": "At least two dead, several missing in western Germany building collapse",
+      "summary": "Leverkusen fire department believes 16 people were in the building when it collapsed early on Monday.",
+      "url": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-29T03:20:50+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b33193575d2-1798510901.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "Why has the US struck Cuba and what do we know so far?",
       "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
       "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-29T02:58:07+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg"
-    },
-    {
-      "title": "Man charged with murder after body found in freezer in NSW Snowy Mountains",
-      "summary": "Police forced entry into Cooma home where body of a 92-year-old man was discovered on Sunday Get our breaking news email , free app or daily news podcast A New South Wales man has been charged with domestic violence murder after the body of a 92-year-old man was allegedly found in a freezer in the state’s south. NSW police said they were called to a home in Cooma at about 6.30pm on Sunday for a welfare check. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb",
-      "source": "The Guardian",
-      "published": "2026-12-29T02:40:24+00:00",
-      "image": "https://i.guim.co.uk/img/media/b3cfbc8850353cd6bf4cb839a88c2a9c2fd9c241/642_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=7184d171b1466168c1effee31f3f14c2"
-    },
-    {
-      "title": "Asia’s stock markets climb, shrugging off US strikes on Cuba",
-      "summary": "Stocks rise in Japan, South Korea, Taiwan and Hong Kong as investors brush off fallout from the attacks.",
-      "url": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-29T02:30:44+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-25T040836Z_404797083_RC2QUOAVE54V_RTRMADP_3_SOUTHKOREA-MARKETS-1798505383.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
