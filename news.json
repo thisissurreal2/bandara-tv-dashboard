@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-29T09:45:32.044160+00:00",
+  "updated_at": "2026-12-29T10:00:51.182285+00:00",
   "national": [
+    {
+      "title": "Daftar Identitas Anggota Polri Terlibat Narkoba Etimodate di Akpol",
+      "summary": "Divisi Propam Polri menangani kasus dugaan pelanggaran kode etik narkoba jenis etomidate di lingkungan Akpol. Terungkap ada tiga anggota di Akpol terlibat.",
+      "url": "https://www.cnnindonesia.com/nasional/20261229161846-12-1444124/daftar-identitas-anggota-polri-terlibat-narkoba-etimodate-di-akpol",
+      "source": "CNN Indonesia",
+      "published": "2026-12-29T09:56:14+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2023/08/09/ilustrasi-anggota-polisi-berseragam-dinas-2_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Rafael Alun Minta Aset Dibalikin, KPK Tegaskan Tak Semudah Itu",
       "summary": "KPK mengajukan kontra memori PK ke MA terkait Rafael Alun Trisambodo. KPK menilai permohonan pengembalian aset harus ditolak.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-29T09:37:58+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2023/09/18/eksepsi-ditolak-begini-ekspresi-rafael-alun-1_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Prabowo Bentuk Tim Pansel KPU dan Bawaslu 2027-2032, Berikut Daftarnya",
-      "summary": "Presiden Prabowo Subianto membentuk tim Pansel untuk seleksi KPU dan Bawaslu periode 2027-2032, berikut daftarnya.",
-      "url": "https://www.cnnindonesia.com/nasional/20261229161156-32-1444121/prabowo-bentuk-tim-pansel-kpu-dan-bawaslu-2027-2032-berikut-daftarnya",
-      "source": "CNN Indonesia",
-      "published": "2026-12-29T09:34:57+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2016/12/27/cc703be0-ad27-4cfb-8224-55aaf9f1ac88_169.jpg?w=360&q=90"
     },
     {
       "title": "Presiden Prabowo ajak siswa Sekolah Rakyat Tual nyanyi lagu daerah",
@@ -32,16 +32,16 @@
       "summary": "British foreign secretary says he has seen no evidence to ‘justify this military action in terms of international law’ Full report: Cuba’s leader says country will not surrender Explainer: what next for Cuba’s government? Podcast: how far will Trump go? Within hours of Monday’s attack on the naval shipyard in Havana, members of the Cuban military were seen protesting against the US military strikes as a demonstration was held near the US embassy in the Cuban capital. Addressing the pro-government protesters, Cuba’s President, Miguel Díaz-Canel, said maintaining relations with Washington would be “intolerable”, adding: “Nobody here surrenders, damn it!” Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
       "source": "The Guardian",
-      "published": "2026-12-29T09:36:58+00:00",
+      "published": "2026-12-29T09:54:50+00:00",
       "image": "https://i.guim.co.uk/img/media/bad6f28589244a189b660982e08d85a3ec905d1b/0_0_2876_2301/master/2876.jpg?width=140&quality=85&auto=format&fit=max&s=0386e7d70daf8bbf151c0676c6e6abf5"
     },
     {
-      "title": "Seven killed as ethnic violence flares in India’s Manipur",
-      "summary": "Former Manipur chief minister demands action after deadly ambush amid ongoing ethnic strife in the state.",
-      "url": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur?traffic_source=rss",
+      "title": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
+      "summary": "Top officials accuse Washington of flouting international law and declare solidarity with Cuba after Havana strikes.",
+      "url": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-29T09:17:09+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-05-03T130613Z_775110828_RC2P1LA0CNZW_RTRMADP_3_INDIA-MANIPUR-1798525189.jpg?resize=1920%2C1440"
+      "published": "2026-12-29T09:43:25+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261209__D9XD77H__v1__HighRes__IraqIranDiplomacyUsIsraelWar-1796871907.jpg?resize=1920%2C1440"
     },
     {
       "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9172/live/409a7130-035a-11f2-b101-2b2b0c7800fe.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: TimeoutError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
