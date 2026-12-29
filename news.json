@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-29T10:45:41.109602+00:00",
+  "updated_at": "2026-12-29T11:00:50.208268+00:00",
   "national": [
     {
-      "title": "Lima Taruna Diperiksa Terkait Narkoba Etomidate di Lingkungan Akpol",
-      "summary": "Divisi Propam Polri dan Propam Polda Jateng menyelidiki dugaan penyalahgunaan narkoba etomidate atau pod getar di lingkungan Akpol.",
-      "url": "https://www.cnnindonesia.com/nasional/20261229163314-12-1444148/lima-taruna-diperiksa-terkait-narkoba-etomidate-di-lingkungan-akpol",
+      "title": "Jakarta Lanjutkan Modifikasi Cuaca untuk Antisipasi Hujan Tahun Baru",
+      "summary": "Pemerintah DKI Jakarta melaksanakan operasi modifikasi cuaca untuk mengurangi hujan dan potensi banjir saat perayaan Tahun Baru 2027 dan konser BTS.",
+      "url": "https://www.cnnindonesia.com/nasional/20261229173719-20-1444163/jakarta-lanjutkan-modifikasi-cuaca-untuk-antisipasi-hujan-tahun-baru",
       "source": "CNN Indonesia",
-      "published": "2026-12-29T10:38:38+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2020/04/21/7c0e582e-a703-43cb-a572-13055f046d5f_169.jpeg?w=360&q=90"
+      "published": "2026-12-29T10:52:01+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/29/kpk-sampaikan-kontra-memori-pk-rafael-alun-1798540527305_169.jpeg?w=360&q=90"
     },
     {
       "title": "Legislator Ungkap Usulan Penambahan Jumlah Anggota KPU dan Bawaslu",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Great Britain’s grid operator to spend almost £5bn to keep lights on in 2026",
-      "summary": "Households face record annual bill to cover firing up gas plants and turning off windfarms to rebalance network The government’s crisis-hit grid operator is poised to spend almost £5bn to keep the lights on this year after paying high-cost gas plants to take the place of renewable energy generation. Households are likely to foot a record £4.7bn bill this year to cover the cost of balancing the grid, which includes firing up idle gas generators when windfarms are paid to turn off to avoid overloading gridlocked areas of the electricity network. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/29/great-britain-energy-operator-neso-spend-5bn-rebalance-grid",
+      "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
+      "summary": "Russian leader blamed malfunction for missile entering Finnish airspace but there are other possible explanations Vladimir Putin did something on Monday that was incredibly rare. He came about as close as he ever does to saying sorry to a leader of a Nato country. The Russian president picked up the phone to his Finnish counterpart, Alexander Stubb, acknowledged that a Russian cruise missile had entered Finnish airspace and expressed regret over the incident, blaming a technical malfunction. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
       "source": "The Guardian",
-      "published": "2026-12-29T10:36:47+00:00",
-      "image": "https://i.guim.co.uk/img/media/f273764fc8fe5f614f905183169177de7997ef5c/462_0_2973_2378/master/2973.jpg?width=140&quality=85&auto=format&fit=max&s=2e6193a3421cc94ed9071941adcbc1c6"
+      "published": "2026-12-29T10:51:44+00:00",
+      "image": "https://i.guim.co.uk/img/media/680ac02a363b1eac77ce47bc2f1f96e0ff7e7afc/89_0_4804_3846/master/4804.jpg?width=140&quality=85&auto=format&fit=max&s=90916d45a23375ae82e20ec061df8c63"
     },
     {
       "title": "Cubans describe shrapnel falling on homes during US attack",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9172/live/409a7130-035a-11f2-b101-2b2b0c7800fe.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
