@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-29T02:15:35.312810+00:00",
+  "updated_at": "2026-12-29T02:30:43.148585+00:00",
   "national": [
     {
-      "title": "Status AF di HIPMI PT UNS Usai Viral Percakapan Bernuansa Seksual",
-      "summary": "HIPMI PT UNS Solo menegaskan mandat mahasiswa FH berinisial AF sebagai Ketua Formatur terpilih telah gugur sebelum viral video percakapan bernuansa seksual.",
-      "url": "https://www.cnnindonesia.com/nasional/20261229082636-20-1443911/hipmi-pt-uns-gugurkan-jabatan-ketua-yang-bercanda-kekerasan-seks-anak",
+      "title": "Sidang Keempat Kasus Silva, Jaksa Hadirkan 2 Saksi dan 3 Ahli",
+      "summary": "Sidang keempat kasus dugaan pembunuhan berencana siswi SMAN 7 Malang, Silva Nur Intania Putri (17) kembali digelar di PN Surabaya, Selasa (29/12).",
+      "url": "https://www.cnnindonesia.com/nasional/20261229091111-12-1443917/sidang-keempat-kasus-silva-jaksa-hadirkan-2-saksi-dan-3-ahli",
       "source": "CNN Indonesia",
-      "published": "2026-12-29T01:44:51+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2015/07/24/0676200f-0af8-4c87-a754-bff6467e55d7_169.jpg?w=360&q=90"
+      "published": "2026-12-29T02:18:03+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/18/sidang-perdana-4-terdakwa-pembunuh-silva-digelar-22-desember-2026-di-surabaya-1797582453235_169.jpeg?w=360&q=90"
     },
     {
       "title": "Presiden Brasil Desak Dewan Keamanan PBB Bertindak Usai AS Serang Kuba",
@@ -53,7 +53,7 @@
     }
   ],
   "feed_warnings": [
-    "Detik: TimeoutError",
+    "Detik: URLError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
