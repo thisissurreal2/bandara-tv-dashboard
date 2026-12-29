@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-29T18:30:42.341710+00:00",
+  "updated_at": "2026-12-29T18:45:33.738687+00:00",
   "national": [
+    {
+      "title": "Polisi Batasi Kendaraan di Puncak Bogor saat Malam Tahun Baru",
+      "summary": "Polisi akan batasi kendaraan di Puncak Bogor saat malam Tahun Baru 2027 jika arus mencapai 50-60 ribu. Tidak ada sistem one way pada malam tersebut.",
+      "url": "https://www.cnnindonesia.com/nasional/20261229192526-20-1444202/polisi-batasi-kendaraan-di-puncak-bogor-saat-malam-tahun-baru",
+      "source": "CNN Indonesia",
+      "published": "2026-12-29T18:30:23+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2022/12/31/jalur-wisata-puncak-bogor-mulai-dipadati-kendaaraan-1_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Putin Telepon Presiden Kuba, Kecam Serangan AS ke Havana",
       "summary": "Putin menelepon Presiden Kuba dan menyebut Rusia tegaskan solidaritas serta mengkritik tindakan militer AS yang melanggar hukum internasional.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-29T17:50:11+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/05/09/presiden-rusia-vladimir-putin-saat-menghadiri-seremoni-peringatan-hari-kemenangan-dalam-perang-dunia-ii-di-moskow-1778318332245_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Menkes Dorong Registri Kasus Gigitan Ular di Indonesia",
-      "summary": "Menkes Budi Gunadi Sadikin dorong registri kasus gigitan ular dan produksi antivenom lokal. Edukasi pencegahan juga penting untuk masyarakat.",
-      "url": "https://www.cnnindonesia.com/nasional/20261229160144-20-1444112/menkes-dorong-registri-kasus-gigitan-ular-di-indonesia",
-      "source": "CNN Indonesia",
-      "published": "2026-12-29T17:30:02+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2021/09/17/ilustrasi-usir-ular-dari-rumah_169.jpeg?w=360&q=90"
     },
     {
       "title": "Di Istana Merdeka, Prabowo kumpulkan pimpinan TNI dan Polri",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
-      "summary": "Cuba responds furiously to US envoy at emergency meeting where US use of military force is condemned as violation of international law Divided and evasive: allies’ response fails credibility test again Are you Cuban? Tell us about the impact of the attacks Within hours of Monday’s attack on the naval shipyard in Havana, members of the Cuban military were seen protesting against the US military strikes as a demonstration was held near the US embassy in the Cuban capital. Addressing the pro-government protesters, Cuba’s President, Miguel Díaz-Canel, said maintaining relations with Washington would be “intolerable”, adding: “Nobody here surrenders, damn it!” Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+      "title": "Man arrested on suspicion of murder of London tennis club chair",
+      "summary": "Melanie Carew, who was found dead in Dulwich Village on Monday, understood to have known suspect A man has been arrested in connection with the murder of the chair of a south-east London tennis club, police have said. Melanie Carew was found dead in Dulwich Village after police were called on Monday afternoon. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/29/man-arrested-on-suspicion-of-of-london-tennis-club-chair",
       "source": "The Guardian",
-      "published": "2026-12-29T18:24:37+00:00",
-      "image": "https://i.guim.co.uk/img/media/6a21e5a51ddb990e1e58e55c0ba5b2e359e80aca/566_130_4613_3690/master/4613.jpg?width=140&quality=85&auto=format&fit=max&s=054229a673cf148a2f04729b59214a0b"
+      "published": "2026-12-29T18:35:34+00:00",
+      "image": "https://i.guim.co.uk/img/media/38a3c373dc9888453b3f6208c87e2fa613c11cca/217_171_4943_3955/master/4943.jpg?width=140&quality=85&auto=format&fit=max&s=041ef83ef831741086e23e6c27048c3c"
+    },
+    {
+      "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-29T18:33:55+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b2e2/live/d4828c10-03a1-11f2-9391-51c9875fea60.jpg"
     },
     {
       "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
@@ -42,15 +50,14 @@
       "source": "Al Jazeera",
       "published": "2026-12-29T18:01:22+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b33d09f-1798557855.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-      "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-29T17:54:00+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "ANTARA: URLError",
+    "ANTARA: no fresh stories",
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "ANTARA: keeping previous story",
+    "Detik: keeping previous story"
+  ]
 }
