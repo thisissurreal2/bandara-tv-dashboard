@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-29T12:00:49.157649+00:00",
+  "updated_at": "2026-12-29T12:15:53.278859+00:00",
   "national": [
+    {
+      "title": "Dijadikan tempat narkoba, 25 bangunan liar di Kampung Ambon dibongkar",
+      "summary": "Petugas gabungan membongkar 25 bangunan liar berupa warung di kawasan Tanggul Barat Komplek (Kampung) Ambon, Kelurahan ...",
+      "url": "https://www.antaranews.com/berita/5941640/dijadikan-tempat-narkoba-25-bangunan-liar-di-kampung-ambon-dibongkar",
+      "source": "ANTARA",
+      "published": "2026-12-29T11:58:42+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/29/IMG_20261229_183807.v1_1.jpg"
+    },
     {
       "title": "91 Rumah Hangus dalam Kebakaran Karet Tengsin Jakpus, 144 KK Mengungsi",
       "summary": "Kebakaran di Karet Tengsin, Jakarta Pusat, menghanguskan 91 bangunan. 144 KK mengungsi, Pemprov DKI siapkan bantuan dan layanan kesehatan untuk korban.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-29T11:55:10+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/29/pasca-kebakaran-di-benhil-1798514538267_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Akomodasi fatwa MUI, OJK siapkan aturan aset kripto berbasis syariah",
-      "summary": "MUI menerbitkan fatwa mengenai aset kripto terdukung sebagai pedoman bagi regulator dan pelaku industri dalam ...",
-      "url": "https://www.antaranews.com/berita/5941601/akomodasi-fatwa-mui-ojk-siapkan-aturan-aset-kripto-berbasis-syariah",
-      "source": "ANTARA",
-      "published": "2026-12-29T11:34:56+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/29/IMG_1845_1.jpeg"
     },
     {
       "title": "Menteri PU Pastikan Kesiapan Alat Berat & Personel untuk Nataru di Balige",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "UK ‘can’t support’ US attack on Cuba as Trump threatens further strikes – live",
-      "summary": "British foreign secretary says he has seen no evidence to ‘justify this military action in terms of international law’ Explainer: what next for Cuba’s government? Podcast: how far will Trump go? Are you Cuban? Tell us about the impact of the attacks Within hours of Monday’s attack on the naval shipyard in Havana, members of the Cuban military were seen protesting against the US military strikes as a demonstration was held near the US embassy in the Cuban capital. Addressing the pro-government protesters, Cuba’s President, Miguel Díaz-Canel, said maintaining relations with Washington would be “intolerable”, adding: “Nobody here surrenders, damn it!” Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+      "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
+      "summary": "Russian leader blamed malfunction for missile entering Finnish airspace but there are other possible explanations Vladimir Putin did something on Monday that was incredibly rare. He came about as close as he ever does to saying sorry to a leader of a Nato country. The Russian president picked up the phone to his Finnish counterpart, Alexander Stubb, acknowledged that a Russian cruise missile had entered Finnish airspace and expressed regret over the incident, blaming a technical malfunction. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
       "source": "The Guardian",
-      "published": "2026-12-29T11:50:52+00:00",
-      "image": "https://i.guim.co.uk/img/media/bad6f28589244a189b660982e08d85a3ec905d1b/0_0_2876_2301/master/2876.jpg?width=140&quality=85&auto=format&fit=max&s=0386e7d70daf8bbf151c0676c6e6abf5"
+      "published": "2026-12-29T12:08:45+00:00",
+      "image": "https://i.guim.co.uk/img/media/680ac02a363b1eac77ce47bc2f1f96e0ff7e7afc/89_0_4804_3846/master/4804.jpg?width=140&quality=85&auto=format&fit=max&s=90916d45a23375ae82e20ec061df8c63"
     },
     {
-      "title": "Britain cannot support US strike on Cuba, Foreign Secretary says",
-      "summary": "Britain cannot support US strike on Cuba, Foreign Secretary says",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/britain-cannot-support-us-strike-on-cuba-foreign-secretary-says?traffic_source=rss",
+      "title": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
+      "summary": "Questions being raised on whether her aborted homecoming was calculated gamble, and if it has deepened Delhi-Dhaka rift.",
+      "url": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-29T11:23:03+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/miliband-1798543358.jpg?resize=1920%2C1080&quality=80"
+      "published": "2026-12-29T12:07:57+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-28T055408Z_834392359_RC2TGPA5XNA4_RTRMADP_3_BANGLADESH-POLITICS-HASINA-1798439091.jpg?resize=1920%2C1440"
     },
     {
       "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
@@ -53,7 +53,7 @@
     }
   ],
   "feed_warnings": [
-    "Detik: URLError",
+    "Detik: TimeoutError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
