@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-29T03:45:36.058621+00:00",
+  "updated_at": "2026-12-29T04:00:45.816959+00:00",
   "national": [
     {
-      "title": "Prabowo Target Ada 5.000 Kampung Nelayan di 2028-2029",
-      "summary": "Presiden Prabowo Subianto menargetkan 5.000 kampung nelayan beroperasi pada 2028-2029, mendukung peningkatan hasil tangkapan dan pendidikan anak nelayan.",
-      "url": "https://www.cnnindonesia.com/nasional/20261229103806-20-1443939/prabowo-target-ada-5000-kampung-nelayan-di-2028-2029",
-      "source": "CNN Indonesia",
-      "published": "2026-12-29T03:43:54+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/29/presiden-prabowo-tinjau-kampung-nelayan-merah-putih-ohoi-labetawi-kota-tual-29-desember-2026-1798515075981_169.png?w=360&q=90"
+      "title": "Polda Metro Terima 27 Laporan Penipuan Tiket BTS, Korban Rugi Rp 3,31 M",
+      "summary": "Polda Metro Jaya mendalami 27 laporan penipuan tiket konser BTS dengan kerugian Rp 3,31 miliar. Empat tersangka telah ditangkap. Laporkan ke posko pengaduan!",
+      "url": "https://news.detik.com/berita/d-8817936/polda-metro-terima-27-laporan-penipuan-tiket-bts-korban-rugi-rp-3-31-m",
+      "source": "Detik",
+      "published": "2026-12-29T03:56:49+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/29/kabid-humas-polda-metro-jaya-kombes-budi-hermanto-1798516576469_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Rhenald Kasali, Rumah Perubahan, dan Masa Depan Indonesia",
-      "summary": "Di mata saya, Rhenald Kasali adalah salah satu figur yang menarik dibaca melalui kedua perspektif tersebut.",
-      "url": "https://news.detik.com/kolom/d-8817871/rhenald-kasali-rumah-perubahan-dan-masa-depan-indonesia",
-      "source": "Detik",
-      "published": "2026-12-29T03:27:15+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2023/04/26/rhenald-kasali_169.jpeg?w=360&q=90"
+      "title": "Dokter dan Ahli Digital Forensik Bersaksi di Sidang Kasus Silva",
+      "summary": "Persidangan keempat kasus dugaan pembunuhan berencana siswi SMA di Malang, Silva Nur Intania Putri, akan menghadirkan dokter dan ahli digital forensik.",
+      "url": "https://www.cnnindonesia.com/nasional/20261229104034-12-1443940/dokter-dan-ahli-digital-forensik-bersaksi-di-sidang-kasus-silva",
+      "source": "CNN Indonesia",
+      "published": "2026-12-29T03:53:54+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/29/dokter-dan-ahli-digital-forensik-bersaksi-di-sidang-keempat-silva-1798515791344_169.png?w=360&q=90"
     },
     {
       "title": "Kemlu pastikan seluruh WNI di Kuba aman usai serangan AS",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
