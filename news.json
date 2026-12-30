@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T13:15:34.492754+00:00",
+  "updated_at": "2026-12-30T13:30:44.006092+00:00",
   "national": [
     {
       "title": "Bisa-bisanya Musala di Cakung Malah Jadi Lokasi COD Narkoba",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-      "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+      "title": "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
+      "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-30T13:14:06+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a5e/live/7e0d7a90-043f-11f2-867a-3f6d23f2a099.jpg"
+      "published": "2026-12-30T13:27:36+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad76/live/e21e95e0-0440-11f2-867a-3f6d23f2a099.jpg"
     },
     {
-      "title": "Pope raises concern over welfare of Cuban people after US attack",
-      "summary": "Leo urges Washington and Havana to peacefully resolve confrontation in first public response to strike on naval shipyard US attack on Cuba – latest updates Pope Leo has expressed concern at the welfare of Cuban people in the aftermath of the US attack on the island and called for urgent diplomacy between the two countries. Speaking on Wednesday at the Vatican, Leo urged Washington and Havana to peacefully resolve the confrontation and to prioritise the wellbeing of Cubans. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/30/pope-concern-welfare-cuba-us-attack",
+      "title": "First Thing: UN security council members denounce US attack on Cuba",
+      "summary": "US diplomatically isolated as world powers unite in calling attack on Cuba a breach of international law. Plus, the recruits who say they were tricked into enlisting in Russian military • Don’t already get First Thing in your inbox? Sign up here Good morning. The UN security council held an emergency meeting on Tuesday where US allies joined other world leaders to condemn the US attack on Cuba as a breach of international law. How did the US respond? In a combative rebuttal, Mike Waltz, the US ambassador to the UN, maintained the claim that Cuba was stockpiling dangerous technology and said Donald Trump was “damn right to give that order”. Cuba has denied possessing weapons that threaten the US. What is Trump saying? At a meeting with Latin American leaders later on Tuesday at his Mar-a-Lago estate in Florida, Trump again insisted Cuba was producing “very powerful” weapons. He said ​the secretary of state, Marco ‌Rubio, was speaking to Cuban ​officials on a “daily ⁠and hourly ​basis” to deliver Washington’s ​terms. Trump did not say whom Rubio had spoken with or what the terms were. How valid are the US claims about Cuba’s arsenal? Experts expressed skepticism over the satellite and photographic evidence the US provided as proof, saying the drones in the images appeared to be commercial drones that were unlikely to reach the outermost part of the US. This is a developing story. Follow our live coverage here . A cyber-attack linked to Google’s Gemini AI models : Google said on Tuesday that hackers had obtained copies of code behind two of its Gemini AI models after a cyber-attack. Anthropic turns off fraud prevention test: Anthropic announced this week that it had turned off a fraud prevention test from its Claude Desktop product that had scanned data on some users’ computers. Independent researchers had discovered that this tool, called Umber Finch, was quietly collecting information from some Claude accounts. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/30/first-thing-un-security-council-members-denounce-us-attack-on-cuba",
       "source": "The Guardian",
-      "published": "2026-12-30T13:02:45+00:00",
-      "image": "https://i.guim.co.uk/img/media/673f1c87c616607adfc3c3fcfacc9fb7f73e1acc/83_0_1847_1477/master/1847.jpg?width=140&quality=85&auto=format&fit=max&s=f2ad8a372e9663fb3a9215cc7b16d387"
+      "published": "2026-12-30T13:16:09+00:00",
+      "image": "https://i.guim.co.uk/img/media/27a8326ebf2a702d4900629b3072926e65098606/474_0_4723_3781/master/4723.jpg?width=140&quality=85&auto=format&fit=max&s=854eeff4b06e495d3a0b0d80c3058ff6"
     },
     {
       "title": "How 2027 will be ‘year of the machines’ with fewer jobs for Brits: Report",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b2d0f340f-1798115124.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
