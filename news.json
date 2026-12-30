@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T08:45:32.038257+00:00",
+  "updated_at": "2026-12-30T09:00:48.158657+00:00",
   "national": [
     {
       "title": "Warga DKI Diminta Naik Transum Malam Tahun Baru: Rp1 Sampai Jam 2 Pagi",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "UK house price growth ground to a halt in 2026 as Iran war drove up inflation – business live",
-      "summary": "Average house price fell in December for fourth month running Some major Asia-Pacific stock markets have posted strong gains this year, thanks to the AI boom. On the final trading day of the year in Tokyo, Japan’s Nikkei has recorded a 21% rise for 2026. “There is a sense of caution among investors about whether AI development and infrastructure expansion will continue at the same pace as before.” “We will all recognise that obviously the A.I. is going to be better at making money than us,” he told the gathered entrepreneurs. “We’re such retards. Humans are so stupid. As Meta’s Chief AI Officer, I take seriously the risks associated with AI and believe it is important to discuss and debate them, but I firmly believe those risks can be mitigated which is the work we’re doing every day in our lab. Continue reading...",
+      "title": "Photos: Freezing rains, sewage worsen Gaza’s displacement camp crisis",
+      "summary": "Over 1.4 million displaced in Gaza endure freezing winter storms, as makeshift shelters fail and diseases threaten them.",
+      "url": "https://www.aljazeera.com/gallery/2026/12/30/photos-freezing-rains-and-sewage-worsen-gazas-displacement-camp-crisis?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-30T08:56:02+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261226__E3F46WJ__v2__HighRes__TopshotPalestinianIsraelConflictGaza-1798614525.jpg?resize=1920%2C1440"
+    },
+    {
+      "title": "Japan and South Korea’s stock markets surged in 2026 thanks to AI boom – business live",
+      "summary": "Nikkei and Kospi indices both post double-digit gains, after their final trading day of 2026 China’s stock market has had a much weaker year, though. The CSI300 index has fallen by almost 15% this year, which will be its worst year since 2022. “The Chinese tech sell-off has been absolutely brutal.” “There is a sense of caution among investors about whether AI development and infrastructure expansion will continue at the same pace as before.” Continue reading...",
       "url": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-30T08:39:36+00:00",
-      "image": "https://i.guim.co.uk/img/media/da8214c91059c188462422f5d2d81109a5837860/189_0_4858_3886/master/4858.jpg?width=140&quality=85&auto=format&fit=max&s=d63021c41ae9a2181dc6c8cec66e0ea9"
+      "published": "2026-12-30T08:52:07+00:00",
+      "image": "https://i.guim.co.uk/img/media/4cf253d535975639f7600f86948699d93b532733/0_0_3220_2576/master/3220.jpg?width=140&quality=85&auto=format&fit=max&s=846e0ae4c3d4b926944da87f90210cf7"
     },
     {
       "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
@@ -42,15 +50,11 @@
       "source": "BBC",
       "published": "2026-12-30T08:25:19+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b04/live/9dfce2c0-041f-11f2-a84e-25f0ef83c790.jpg"
-    },
-    {
-      "title": "Andreeva wins in South Korea as tennis stars balance burnout and big money",
-      "summary": "Top women's players talk to Al Jazeera about the pressures and rivalries that will shape the 2027 season",
-      "url": "https://www.aljazeera.com/sports/2026/12/30/andreeva-wins-in-south-korea-as-tennis-stars-balance-burnout-and-big-money?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-30T08:23:15+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26361256188995-1798549486.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
