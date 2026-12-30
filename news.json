@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-30T06:30:40.225670+00:00",
+  "updated_at": "2026-12-30T06:45:30.810282+00:00",
   "national": [
     {
-      "title": "DPR Minta Prabowo Segera Tunjuk Mentan Pengganti Amran",
-      "summary": "Wakil Ketua Komisi IV DPR, Abdul Kharis, mendesak Presiden Prabowo segera menunjuk menteri pertanian baru untuk memastikan kelancaran masa tanam pertama.",
-      "url": "https://www.cnnindonesia.com/nasional/20261230130848-32-1444400/dpr-minta-prabowo-segera-tunjuk-mentan-pengganti-amran",
-      "source": "CNN Indonesia",
-      "published": "2026-12-30T06:16:48+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/15/andi-amran-sulaiman-pamit-dari-kementan-1797303191102_169.jpeg?w=360&q=90"
+      "title": "Daftar Lokasi Parkir Saat Car Free Night Tahun Baru 2027 di Jakarta",
+      "summary": "Pemprov DKI akan menggelar car free night saat perayaan malam pergantian Tahun Baru 2027. Ada sejumlah lokasi parkir yang disiapkan untuk para pengunjung.",
+      "url": "https://news.detik.com/berita/d-8819871/daftar-lokasi-parkir-saat-car-free-night-tahun-baru-2027-di-jakarta",
+      "source": "Detik",
+      "published": "2026-12-30T06:39:21+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/30/daftar-lokasi-parkir-untuk-car-free-night-jakarta-dok-threads-polda-metro-jaya-1798612746955.jpeg?w=360&q=90"
     },
     {
-      "title": "Hujan dan Angin Kencang di Serang, Pohon Kelapa Tumbang Timpa Rumah",
-      "summary": "Hujan deras dan angin kencang tumbangkan pohon kelapa di Serang, merusak rumah Asti Asmawati. Wali Kota salurkan bantuan renovasi Rp 10 juta.",
-      "url": "https://news.detik.com/berita/d-8819794/hujan-dan-angin-kencang-di-serang-pohon-kelapa-tumbang-timpa-rumah",
-      "source": "Detik",
-      "published": "2026-12-30T05:50:12+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/10/14/ilustrasi-hujan-1791967214313_169.jpeg?w=360&q=90"
+      "title": "DPR Kebut RUU Pemilu Usai Pemerintah Umumkan Pansel KPU",
+      "summary": "Komisi II DPR membuka peluang untuk mempercepat pembahasan RUU Pemilu menyusul keputusan pemerintah mengumumkan panitia seleksi (pansel) anggota KPU.",
+      "url": "https://www.cnnindonesia.com/nasional/20261230102320-32-1444318/dpr-kebut-ruu-pemilu-usai-pemerintah-umumkan-pansel-kpu",
+      "source": "CNN Indonesia",
+      "published": "2026-12-30T06:34:54+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/03/10/jimly-mahfud-hingga-refly-rapat-di-dpr-bahas-ruu-pemilu-1773131698237_169.jpeg?w=360&q=90"
     },
     {
       "title": "Wamendes ajak taruna Akpol bangun desa lewat pemberdayaan humanis",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Bryson DeChambeau forfeits bankruptcy claims against troubled LIV Golf",
+      "summary": "LIV Golf, launched with the financial muscle of PIF, filed for bankruptcy protection in New Jersey in September.",
+      "url": "https://www.aljazeera.com/sports/2026/12/30/bryson-dechambeau-forfeiting-bankruptcy-claims-liv-golf-saudi-arabia?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-30T06:28:42+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2287605115-1798610021.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
       "summary": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
       "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-30T06:20:15+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d445/live/d4d50450-040e-11f2-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "title": "Residents in India’s Lakshadweep protest as cargo curbs empty shop shelves",
-      "summary": "BJP-appointed administrator imposes regulations mandating additional clearance for boats carrying goods to the islands.",
-      "url": "https://www.aljazeera.com/news/2026/12/30/residents-in-indias-lakshadweep-protest-as-cargo-curbs-empty-shop-shelves?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-30T06:05:55+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/4-women-of-Island-protest-with-black-dress-1798574892.jpg?resize=1200%2C630"
     },
     {
       "title": "US isolated as UN security council members condemn attack on Cuba",
@@ -52,9 +52,5 @@
       "image": "https://i.guim.co.uk/img/media/00975ea721dd2abb05630c01148a683f76d5c8c3/237_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=eb557a00144c20ed8ec1886c79a8361b"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
