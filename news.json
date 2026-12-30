@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-30T09:30:52.201234+00:00",
+  "updated_at": "2026-12-30T09:45:34.705150+00:00",
   "national": [
     {
-      "title": "Usai Pasal Gibran, DPR Sebut Tak Ada Larangan Anggota KPU Ikut Seleksi",
-      "summary": "Salah satu pelapor desak tak rekrut lagi komisioner KPU saat ini pascaputusan DKPP soal Pasal Gibran. Namun, Komisi II DPR tegaskan tak ada larangan ikut tes.",
-      "url": "https://www.cnnindonesia.com/nasional/20261222093939-12-1441690/usai-pasal-gibran-dpr-sebut-tak-ada-larangan-anggota-kpu-ikut-seleksi",
+      "title": "Pramono Lantik 747 Pejabat, Dorong Pendidikan Bermutu dan Aman",
+      "summary": "Gubernur DKI Jakarta Pramono Anung melantik 747 pejabat dan kepala sekolah, Ia menekankan pentingnya pelayanan publik dan pencegahan perundungan di sekolah.",
+      "url": "https://www.cnnindonesia.com/nasional/20261230161038-25-1444520/pramono-lantik-747-pejabat-dorong-pendidikan-bermutu-dan-aman",
       "source": "CNN Indonesia",
-      "published": "2026-12-30T09:29:16+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/11/23/sidang-dugaan-pelanggaran-kode-etik-kpu-dan-bawaslu-1795414426377_169.jpeg?w=360&q=90"
+      "published": "2026-12-30T09:40:05+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/30/pemprov-dki-jakarta-1798621517988_169.jpeg?w=360&q=90"
     },
     {
       "title": "KBRI Tetapkan Status Siaga 1 di Kuba",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Japan and South Korea’s stock markets surged in 2026 thanks to AI boom – business live",
-      "summary": "Nikkei and Kospi indices both post double-digit gains, after their final trading day of 2026 In London, the stock market is ending the year on the front foot. The FTSE 100 index of blue-chip shares is up 29 points, or 0.26%, at 10,974 points this morning. A big part of the story is what the index doesn’t have - namely any meaningful exposure to the technology giants that have dominated global markets. While investors continue to fret about stretched AI valuations and the sustainability of the tech rally, the FTSE’s more traditional mix of banks, energy companies, miners and consumer stocks has proved something of a safe haven. It is a reminder that you don’t need to own the latest AI darling to enjoy a decent run in equities. “The Chinese tech sell-off has been absolutely brutal.” Continue reading...",
-      "url": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
+      "title": "‘You’re risking your life’: experts give New Year warning against buying weight-loss drugs from unregulated sellers",
+      "summary": "Britons with goal of slimming down are urged to resist temptation to go for potentially dangerous, cut-price options While many Britons will start the new year with plans to lose weight, they could be putting their life at risk by sourcing slimming medications through unregulated online sellers, experts have warned. Medications such as Wegovy and Mounjaro are known as GLP-1s and are widely used for weight loss – but require a prescription. Continue reading...",
+      "url": "https://www.theguardian.com/science/2026/dec/30/experts-warning-weight-loss-drugs-unregulated-online-sellers",
       "source": "The Guardian",
-      "published": "2026-12-30T09:19:03+00:00",
-      "image": "https://i.guim.co.uk/img/media/4cf253d535975639f7600f86948699d93b532733/0_0_3220_2576/master/3220.jpg?width=140&quality=85&auto=format&fit=max&s=846e0ae4c3d4b926944da87f90210cf7"
+      "published": "2026-12-30T09:33:30+00:00",
+      "image": "https://i.guim.co.uk/img/media/4a1e391f4d9dae1e9b4631bcbf0e59aed2cb9281/466_0_4602_3682/master/4602.jpg?width=140&quality=85&auto=format&fit=max&s=dc6d08c891776126b255b85cef0748f6"
     },
     {
       "title": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b04/live/9dfce2c0-041f-11f2-a84e-25f0ef83c790.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
