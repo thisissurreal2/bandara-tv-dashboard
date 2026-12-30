@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T01:00:59.987846+00:00",
+  "updated_at": "2026-12-30T01:15:32.981642+00:00",
   "national": [
     {
       "title": "Mobil Klinik Keliling Jakarta Layani 7.424 Hewan hingga Akhir 2026",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
-      "title": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy",
-      "summary": "As 2026 saw escalations of US military actions abroad, some groups have pursued domestic justice.",
-      "url": "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-30T00:45:12+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/05/Screenshot-2026-05-27-at-1.01.10-PM-1-1779876258.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "US and Cuba trade verbal blows in tense UN security council meeting – as it happened",
-      "summary": "This blog is now closed. See our full reports: US isolated as UN security council members condemn attack on Cuba ‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to US Experts and officials question what’s next after Trump’s strikes on Cuba Within hours of Monday’s attack on the naval shipyard in Havana, members of the Cuban military were seen protesting against the US military strikes as a demonstration was held near the US embassy in the Cuban capital. Addressing the pro-government protesters, Cuba’s President, Miguel Díaz-Canel, said maintaining relations with Washington would be “intolerable”, adding: “Nobody here surrenders, damn it!” Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-      "source": "The Guardian",
-      "published": "2026-12-30T00:19:55+00:00",
-      "image": "https://i.guim.co.uk/img/media/8ee546903a85a7ffa72b3ab23af35d2d6ef6eaff/1442_65_6748_5399/master/6748.jpg?width=140&quality=85&auto=format&fit=max&s=a1d74d8504a8afdb96b09594585d114f"
-    },
-    {
-      "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
-      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "title": "The end of the world? Why some experts are worried - and others aren't",
+      "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
+      "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-29T23:46:29+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg"
+      "published": "2026-12-30T01:03:49+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1ce4/live/97d80ec0-fe1a-11f1-857b-116d6e26972c.jpg"
+    },
+    {
+      "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
+      "summary": "Bureau of Meteorology records 35C at Sydney’s Observatory Hill weather station before 11am on Wednesday Get our breaking news email , free app or daily news podcast Temperatures were expected to soar past 40C in parts of New South Wales as firefighters prepared for high to extreme conditions, with no relief from “brutal” heat in western Sydney until later in the afternoon. It was hot in Sydney by mid-morning on Wednesday, with the Bureau of Meteorology recording 35C at the Observatory Hill weather station at 10.50am. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve",
+      "source": "The Guardian",
+      "published": "2026-12-30T00:59:01+00:00",
+      "image": "https://i.guim.co.uk/img/media/2e6e8ec43f680ea34f7c568f231db5c5cd8844e3/175_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=968fbcb410edca7b324be0ed99e7c34b"
+    },
+    {
+      "title": "Muslims in German town to lose prayer space after AfD resolution",
+      "summary": "Velten's Muslim and Christian leaders criticise the town council's decision to drop the group's prayer lease.",
+      "url": "https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-30T00:56:56+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2020/09/GettyImages-1147890133.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
