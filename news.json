@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-12-30T07:15:42.219905+00:00",
+  "updated_at": "2026-12-30T07:30:39.360604+00:00",
   "national": [
     {
-      "title": "Pramono Bakal Larang Penggunaan Vape di Kalangan Pelajar",
-      "summary": "Gubernur DKI Jakarta Pramono Anung instruksikan Dinas Pendidikan atur penggunaan vape di kalangan pelajar. Temuan BNNP menunjukkan lonjakan konsumsi vape.",
-      "url": "https://www.cnnindonesia.com/nasional/20261230135927-20-1444444/pramono-bakal-larang-penggunaan-vape-di-kalangan-pelajar",
+      "title": "Bali Diprediksi Diguyur Hujan saat Malam Tahun Baru",
+      "summary": "Sebagian wilayah di Bali diprediksi diguyur hujan dengan intensitas ringan dan sedang saat malam pergantian tahun.",
+      "url": "https://www.cnnindonesia.com/nasional/20261230141842-20-1444468/bali-diprediksi-diguyur-hujan-saat-malam-tahun-baru",
       "source": "CNN Indonesia",
-      "published": "2026-12-30T07:10:39+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/04/ilustrasi-vape-1796380136766_169.jpeg?w=360&q=90"
+      "published": "2026-12-30T07:28:40+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2021/10/27/ilustrasi-hujan_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Akpol sebut lima taruna dan dua polisi negatif etomidate",
+      "summary": "Akademi Kepolisian (Akpol) menyebut bahwa lima taruna Akpol dan dua perwira polisi yang diduga menyalahgunakan narkoba ...",
+      "url": "https://www.antaranews.com/berita/5942609/akpol-sebut-lima-taruna-dan-dua-polisi-negatif-etomidate",
+      "source": "ANTARA",
+      "published": "2026-12-30T07:09:16+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2020/07/18/Tes.jpg"
     },
     {
       "title": "Simak! Rekasaya Lalin Sudirman-Thamrin Saat Malam Tahun Baru",
@@ -16,14 +24,6 @@
       "source": "Detik",
       "published": "2026-12-30T07:05:29+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2023/12/30/ilustrasi-kembang-api-2_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Wamendes ajak taruna Akpol bangun desa lewat pemberdayaan humanis",
-      "summary": "Wakil Menteri Desa dan Pembangunan Daerah Tertinggal (Wamendes PDT), Ahmad Riza Patria mengajak para taruna ...",
-      "url": "https://www.antaranews.com/berita/5942387/wamendes-ajak-taruna-akpol-bangun-desa-lewat-pemberdayaan-humanis",
-      "source": "ANTARA",
-      "published": "2026-12-30T04:15:35+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/30/FotoGrid_20261230_083917115_1.jpg"
     }
   ],
   "international": [
@@ -44,13 +44,17 @@
       "image": "https://i.guim.co.uk/img/media/3e22fc0e0f86c9d11880f7554098060d2b0cf0cd/852_0_4800_3840/master/4800.jpg?width=140&quality=85&auto=format&fit=max&s=9c57f5a73e5a56920439f8928538f9d6"
     },
     {
-      "title": "Bryson DeChambeau forfeits bankruptcy claims against troubled LIV Golf",
-      "summary": "LIV Golf, launched with the financial muscle of PIF, filed for bankruptcy protection in New Jersey in September.",
-      "url": "https://www.aljazeera.com/sports/2026/12/30/bryson-dechambeau-forfeiting-bankruptcy-claims-liv-golf-saudi-arabia?traffic_source=rss",
+      "title": "New Zealand denied historic Test series win over Australia by rain",
+      "summary": "The Kiwis, leading the four-Test clash 1-0 after a win in Adelaide, have not won a series in Australia since 1985-86.",
+      "url": "https://www.aljazeera.com/sports/2026/12/30/new-zealand-australia-third-test-drawn-rain-melbourne-cricket?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-30T06:28:42+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2287605115-1798610021.jpg?resize=1920%2C1440"
+      "published": "2026-12-30T06:56:51+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261230__E3MC42U__v1__HighRes__CricketAustraliaVNewZealand3rdTest-1798612386.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
