@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-30T14:45:50.147395+00:00",
+  "updated_at": "2026-12-30T15:00:51.885832+00:00",
   "national": [
     {
-      "title": "Seragam Gratis dan Beasiswa Program Munafri Menjangkau Siswa di Pulau",
-      "summary": "Pemkot Makassar perluas program seragam sekolah gratis ke wilayah kepulauan, mendukung pendidikan inklusif bagi siswa SD dan SMP.",
-      "url": "https://www.cnnindonesia.com/nasional/20261230203511-25-1444650/seragam-gratis-dan-beasiswa-program-munafri-menjangkau-siswa-di-pulau",
+      "title": "Puncak Malam Tahun Baru di Bundaran HI, Jalan Sudirman-Thamrin Ditutup",
+      "summary": "Pemprov DKI Jakarta akan tutup Jalan Sudirman-MH Thamrin untuk perayaan Tahun Baru 2027. Acara pusat di Bundaran HI dan Monas dengan berbagai hiburan.",
+      "url": "https://www.cnnindonesia.com/nasional/20261230133442-20-1444435/puncak-malam-tahun-baru-di-bundaran-hi-jalan-sudirman-thamrin-ditutup",
       "source": "CNN Indonesia",
-      "published": "2026-12-30T14:30:15+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/30/pemkot-makassar-1798637353556_169.jpeg?w=360&q=90"
+      "published": "2026-12-30T14:46:02+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/01/01/puncak-perayaan-tahun-baru-2026-di-bundaran-hi-1767244127093_169.jpeg?w=360&q=90"
     },
     {
       "title": "Rano Karno Ungkap Rencana Prabowo Hadiri Perayaan Tahun Baru di HI",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
+      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
       "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
       "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-30T14:43:28+00:00",
+      "published": "2026-12-30T14:53:49+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad76/live/e21e95e0-0440-11f2-867a-3f6d23f2a099.jpg"
     },
     {
-      "title": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
-      "summary": "Joint List calls for investigation into events at match against Bnei Sakhnin and Israeli FA’s failure to act against anti-Arab incitement Israeli Arab lawmakers have formally complained to football’s international governing body, Fifa, after a match in Jerusalem was marred by racist chanting and the display of a fake pig’s head draped in a keffiyeh. The fixture on Tuesday between the Jerusalem-based club Beitar, long notorious for its history of anti-Arab abuse, and Bnei Sakhnin, the most successful Israeli Arab team, featured chants calling for the burning of Palestinian villages and invoking the death of Ahmad Tibi, a prominent Israeli Arab politician. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint",
+      "title": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
+      "summary": "Miguel Díaz-Canel claimed many of the drones in images presented by US showed commercial models Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning technician in south Florida , the 30-year-old believes that day is closer than ever, and with it, he said, could come the opportunity to make a good living in his homeland with the skills he has acquired. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-30T14:36:14+00:00",
-      "image": "https://i.guim.co.uk/img/media/092af469d50f31af22fa3c2a49e848ba186c6306/859_0_6830_5464/master/6830.jpg?width=140&quality=85&auto=format&fit=max&s=d06c5e0e158d7149dffa2c6f684dec0b"
+      "published": "2026-12-30T14:53:15+00:00",
+      "image": "https://i.guim.co.uk/img/media/e10b4fb3f333a8b7f0fe711e6f1740ce154de381/230_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=a20e8b6c8d522b82daf84adf895b1b29"
     },
     {
       "title": "Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts",
@@ -53,7 +53,7 @@
     }
   ],
   "feed_warnings": [
-    "Detik: TimeoutError",
+    "Detik: URLError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
