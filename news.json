@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-30T05:30:43.396049+00:00",
+  "updated_at": "2026-12-30T05:45:33.658184+00:00",
   "national": [
+    {
+      "title": "Hakim Tolak Praperadilan Fahd Arafiq Terkait Kasus Suap",
+      "summary": "Pengadilan Negeri Jakarta Selatan menolak permohonan praperadilan Fahd El Fouz, tersangka suap pengurusan HGB PT Summarecon Agung Tbk.",
+      "url": "https://www.cnnindonesia.com/nasional/20261230122737-12-1444381/hakim-tolak-praperadilan-fahd-arafiq-terkait-kasus-suap",
+      "source": "CNN Indonesia",
+      "published": "2026-12-30T05:40:03+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/09/14/fahd-a-rafiq-1789392797629_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Konsorsium CTK-KTI Dukung PAM JAYA Perkuat Infrastruktur Air Jakarta",
       "summary": "Konsorsium PT Chandra Tirta Karian dan PT Krakatau Tirta Industri menggelar groundbreaking proyek revitalisasi IPA Condet dan pembangunan IPA Semanan.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-30T05:25:21+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/30/mitigasi-spam-karian-serpong-pam-jaya-bangun-ipa-condet-semanan-1798605311758_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Terdakwa Pembunuhan Silva Sakit Muntah Bertambah Jadi 2 Orang",
-      "summary": "Sidang kasus pembunuhan siswi SMAN 7 Malang ditunda karena dua terdakwa sakit hingga muntah lemas dan muntah darah.",
-      "url": "https://www.cnnindonesia.com/nasional/20261230120634-12-1444361/terdakwa-pembunuhan-silva-sakit-muntah-bertambah-jadi-2-orang",
-      "source": "CNN Indonesia",
-      "published": "2026-12-30T05:21:08+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/30/sidang-kelima-kasus-silva-1-saksi-tambahan-dan-4-terdakwa-bakal-diperiksa-1798596378139_169.png?w=360&q=90"
     },
     {
       "title": "Wamendes ajak taruna Akpol bangun desa lewat pemberdayaan humanis",
@@ -27,6 +27,14 @@
     }
   ],
   "international": [
+    {
+      "title": "US strikes Cuba live: Trump says Rubio in talks with Cuban leaders",
+      "summary": "Cuba denies holding talks with US and rejects Trump's claims that it was developing offensive weapons as false.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-30T05:30:00+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b3494bae3-1798608059.jpg?resize=1920%2C1440"
+    },
     {
       "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
       "summary": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
@@ -42,15 +50,11 @@
       "source": "The Guardian",
       "published": "2026-12-30T05:00:11+00:00",
       "image": "https://i.guim.co.uk/img/media/7eeb7aa1467f942aad7368bd092809d6ba9d8491/131_0_1041_833/master/1041.jpg?width=140&quality=85&auto=format&fit=max&s=342417aa46f1d329e59f03092eea7c02"
-    },
-    {
-      "title": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
-      "summary": "The record haul includes October’s Binance heist, as South Korea's spy agency warns of AI-driven attacks next year.",
-      "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-30T04:59:25+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b34727d5b-1798599293.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
