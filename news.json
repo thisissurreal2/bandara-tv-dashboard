@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T10:31:00.063348+00:00",
+  "updated_at": "2026-12-30T10:45:33.818463+00:00",
   "national": [
     {
       "title": "Pengacara Pertanyakan Hilangnya Barang Bukti Pakaian Dalam Silva",
@@ -23,34 +23,38 @@
       "url": "https://www.antaranews.com/berita/5943002/kemenhaj-cabut-izin-16-kbihu-karena-pelayanan-kepada-calon-jemaah",
       "source": "ANTARA",
       "published": "2026-12-30T09:52:51+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/30/690901.jpg"
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/30/690901_1.jpg"
     }
   ],
   "international": [
     {
       "title": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates",
-      "summary": "US president gave no more details of talks as he hosted Latin American leaders and suggested Cuba’s weapons could have come from Iran US isolated as UN security council members condemn attack on Cuba ‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to US Experts and officials question what’s next after Trump’s strikes on Cuba Pope Leo has called for “sincere and constructive dialogue” between the US and Cuba, warning that further pressure on the island nation risks deepening the hardship already faced by Cubans. Speaking at his weekly general audience, the pope said : It is more urgent than ever that the authorities of the United States of America and Cuba engage in sincere and constructive dialogue to avert any initiative that could further worsen the difficult conditions of a people already severely affected by a grave economic crisis. The ​welfare of the Cuban ‌people must be ‌at the heart of every consideration and guide every decision. Recalling interventions in various parts of the world carried out under questionable justifications, I criticized the inaction of the UN Security Council and condemned the use of economic and military power against countries’ sovereignty.” Continue reading...",
+      "summary": "US president gave no more details of talks as he hosted Latin American leaders and suggested Cuba’s weapons could have come from Iran US isolated as UN security council members condemn attack on Cuba ‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to US Experts and officials question what’s next after Trump’s strikes on Cuba It was the pope’s first reaction since the US attack on Havana on Monday. The Vatican ⁠has maintained diplomatic relations with Cuba since before the ​1959 revolution ​and has long opposed US ​economic sanctions against the island. The pope’s predecessor, Pope Francis, ​and the Vatican played key roles in the US-Cuba thaw in 2014. It is more urgent than ever that the authorities of the United States of America and Cuba engage in sincere and constructive dialogue to avert any initiative that could further worsen the difficult conditions of a people already severely affected by a grave economic crisis. The ​welfare of the Cuban ‌people must be ‌at the heart of every consideration and guide every decision. Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-30T10:18:25+00:00",
+      "published": "2026-12-30T10:32:14+00:00",
       "image": "https://i.guim.co.uk/img/media/aa348308bf2f8cbbed9230d34d3b5d5d6256edf5/1820_777_5190_4152/master/5190.jpg?width=140&quality=85&auto=format&fit=max&s=149ce55087f8c3f9bed087e4a3480108"
     },
     {
-      "title": "Adoption rights campaigner Philomena Lee dies",
-      "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
-      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+      "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
+      "summary": "All five crew members are now dead - investigators are trying to determine the cause of the crash.",
+      "url": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-30T09:54:11+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1592/live/30b478e0-03e3-11f2-980a-3786c72e5a8a.jpg"
+      "published": "2026-12-30T10:28:38+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/927c/live/5a0121d0-0438-11f2-867a-3f6d23f2a099.jpg"
     },
     {
-      "title": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
-      "summary": "Flooding at 16 displacement sites affects more than 3,100 people as crews struggle with shortages of pumps and fuel.",
-      "url": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss",
+      "title": "Amsterdam protesters condemn US military strikes on Cuba",
+      "summary": "Amsterdam became the latest city to see protests against US military intervention in Cuba",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-30T09:16:55+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26363498152564-1798614580.jpg?resize=1920%2C1440"
+      "published": "2026-12-30T10:15:46+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798625737.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
