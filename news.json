@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T17:30:42.388412+00:00",
+  "updated_at": "2026-12-30T17:35:46.798143+00:00",
   "national": [
     {
       "title": "Polisi Pastikan Tindak Tegas Provokator di Tanah Papua",
@@ -10,12 +10,12 @@
       "image": "https://akcdn.detik.net.id/visual/2026/12/04/kapolda-papua-barat-daya-brigjen-hengki-haryadi-1796378537947_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Penumpang KMP Rishel Alami Mual-Muntah Saat Terjebak 8 Jam di Laut Lampung",
-      "summary": "Seluruh penumpang KMP Rishel yang terjebak 8 jam di perairan Lampung Selatan telah dievakuasi. Beberapa mengalami mual dan sakit kepala akibat situasi tersebut.",
-      "url": "https://news.detik.com/berita/d-8820774/penumpang-kmp-rishel-alami-mual-muntah-saat-terjebak-8-jam-di-laut-lampung",
+      "title": "Propam Polda Sumsel Periksa Anggota Diduga Terlibat Jaringan Narkoba Ledi",
+      "summary": "Sejumlah anggota Polri diduga terlibat dalam sindikat narkoba Air Itam. Mereka diperiksa Propam Polda Sumsel, sementara 31 tersangka lainnya sudah ditangkap.",
+      "url": "https://news.detik.com/berita/d-8820790/propam-polda-sumsel-periksa-anggota-diduga-terlibat-jaringan-narkoba-ledi",
       "source": "Detik",
-      "published": "2026-12-30T16:10:42+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/30/upaya-evakuasi-penumpang-kmp-rishel-di-lampung-1798632483538_169.jpeg?w=360&q=90"
+      "published": "2026-12-30T16:59:07+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/30/31-tersangka-narkoba-jaringan-ledi-tiba-di-bareskrim-1798627488679_169.jpeg?w=360&q=90"
     },
     {
       "title": "Dasco: Berbagai pihak dapat manfaat UU Perlindungan Ketenagakerjaan",
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798649325.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
