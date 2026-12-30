@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-30T22:55:50.579061+00:00",
+  "updated_at": "2026-12-30T23:00:50.767707+00:00",
   "national": [
+    {
+      "title": "Drone-drone Semenjana di Balik Serangan AS ke Kuba",
+      "summary": "AS menyerang Kuba dengan dalih menghancurkan drone-drone yang dianggap berbahaya. Namun, sejumlah pakar menilai drone-drone Kuba itu cuma drone semenjana.",
+      "url": "https://news.detik.com/internasional/d-8820845/drone-drone-semenjana-di-balik-serangan-as-ke-kuba",
+      "source": "Detik",
+      "published": "2026-12-30T22:59:49+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/30/penampakan-drone-kuba-yang-dianggap-as-jadi-ancaman-dok-truth-social-donald-trump-1798610575365_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Polda Metro Terbuka Uji Penyelidikan Kematian Bos Showroom",
       "summary": "Polda Metro Jaya membuka ruang untuk uji penyelidikan kematian Steven Stefanus. Keluarga dapat mengajukan autopsi ulang untuk klarifikasi.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-30T22:45:35+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/21/kasus-tewasnya-bos-showroom-di-rumah-enji-1797828882704_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Polda Sumut Tangkap Perwira Polres Samosir Diduga Bawa Narkoba",
-      "summary": "Ditresnarkoba Polda Sumut menangkap Ipda Mirza Dhia Ulhaq, perwira Polres Samosir, terkait dugaan narkoba antarprovinsi. Kasus masih diselidiki.",
-      "url": "https://news.detik.com/berita/d-8820820/polda-sumut-tangkap-perwira-polres-samosir-diduga-bawa-narkoba",
-      "source": "Detik",
-      "published": "2026-12-30T19:50:47+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2023/05/03/ilustrasi-pelaku-pencabulan_169.jpeg?w=360&q=90"
     },
     {
       "title": "Dasco: Berbagai pihak dapat manfaat UU Perlindungan Ketenagakerjaan",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
