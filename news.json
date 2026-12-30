@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T20:30:42.448416+00:00",
+  "updated_at": "2026-12-30T20:45:34.514172+00:00",
   "national": [
     {
       "title": "Pecatan TNI Sekap dan Rampok Mahasiswi di Makassar Ditangkap",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "In Lebanon’s capital, one crisis bleeds into the next",
-      "summary": "Ali Hashem was hoping for a quiet evening. The chaos that unfolded highlighted the country Lebanon has turned into.",
-      "url": "https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next?traffic_source=rss",
+      "title": "New Ukraine peace talks possible in January, Kremlin says",
+      "summary": "President Vladimir Putin called President Trump to tell him he wants a 'comprehensive' settlement, not just a pause.",
+      "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-30T19:59:29+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26363682897780-1798586895.jpg?resize=1920%2C1440"
+      "published": "2026-12-30T20:26:15+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b355f3c-1798659900.jpg?resize=1920%2C1440"
     },
     {
-      "title": "‘The focus on the family is intentional’: The Castros who could be key to how Cuba crisis plays out",
-      "summary": "Former president Raúl is still a powerful figure, while his grandson was phoned by Marco Rubio hours after the attack US attack on Cuba – latest updates In the hours after US fighter jets sent bombs into a Cuban military base on Monday, the secretary of state, Marco, Rubio got on the phone to Raúl Guillermo Rodríguez Castro, better known in Cuba by his family nickname of El Cangrejo – the Crab. Briefings from Washington suggested it was not a long conversation, but a sharp message was given. “Come to a deal or there will be more attacks.” The deal would be Cuba opening up economically to the US and a rearranging of the positions at the top of the Cuban government. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
+      "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’",
+      "summary": "Bruno Rodriguez says US government ‘convened meeting at Mar-a-Lago with sole aim of imposing or buying complicity of certain governments’ Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning technician in south Florida , the 30-year-old believes that day is closer than ever, and with it, he said, could come the opportunity to make a good living in his homeland with the skills he has acquired. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-30T19:58:33+00:00",
-      "image": "https://i.guim.co.uk/img/media/142025f436ec741a4e09edb4450a777416f31a29/263_0_2714_2172/master/2714.jpg?width=140&quality=85&auto=format&fit=max&s=3c590e5eb664b3a0de22336f949abdcb"
+      "published": "2026-12-30T20:25:54+00:00",
+      "image": "https://i.guim.co.uk/img/media/e10b4fb3f333a8b7f0fe711e6f1740ce154de381/230_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=a20e8b6c8d522b82daf84adf895b1b29"
     },
     {
       "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/402b/live/1b4eae00-fcd9-11f1-b462-6bbda1ac84cb.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
