@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-30T00:15:36.882599+00:00",
+  "updated_at": "2026-12-30T00:30:44.792794+00:00",
   "national": [
     {
-      "title": "Mutasi Polri, Dankor Brimob hingga Gubernur Akpol Diganti",
-      "summary": "Polri kembali melakukan penyegaran organisasi dengan pergantian 90 perwira tinggi dan menengah lewat Telegram yang baru ditandatangani Kapolri Suyudi Ario Seto.",
-      "url": "https://www.cnnindonesia.com/nasional/20261230063647-12-1444271/mutasi-polri-dankor-brimob-hingga-gubernur-akpol-diganti",
+      "title": "2 Istri Bandar Sabu yang Kabur dari Polres Majene Jadi Tersangka TPPU",
+      "summary": "Polres Majene menetapkan dua istri dari bandar narkoba Santo sebagai tersangka kasus dugaan pencucian uang. Santo juga sudah berstatus tersangka dan buron.",
+      "url": "https://www.cnnindonesia.com/nasional/20261230070541-12-1444273/2-istri-bandar-sabu-yang-kabur-dari-polres-majene-jadi-tersangka-tppu",
       "source": "CNN Indonesia",
-      "published": "2026-12-30T00:10:00+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/27/rilis-kasus-jaringan-narkotika-provinsi-sumsel-dan-aceh-1798361626488_169.jpeg?w=360&q=90"
+      "published": "2026-12-30T00:21:02+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2016/03/11/f7cd9f2f-efb3-443d-8a1c-a7309cb6cc47_169.jpg?w=360&q=90"
     },
     {
       "title": "Havana Berkobar tapi Trump Bilang Serangan Belum Kelar",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
-      "summary": "Cuba responds furiously to US envoy at emergency meeting where US use of military force is condemned as violation of international law Full report: US isolated as UN security council members condemn attack on Cuba Are you Cuban? Tell us about the impact of the attacks Within hours of Monday’s attack on the naval shipyard in Havana, members of the Cuban military were seen protesting against the US military strikes as a demonstration was held near the US embassy in the Cuban capital. Addressing the pro-government protesters, Cuba’s President, Miguel Díaz-Canel, said maintaining relations with Washington would be “intolerable”, adding: “Nobody here surrenders, damn it!” Continue reading...",
+      "title": "US and Cuba trade verbal blows in tense UN security council meeting – as it happened",
+      "summary": "This blog is now closed. See our full reports: US isolated as UN security council members condemn attack on Cuba ‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to US Experts and officials question what’s next after Trump’s strikes on Cuba Within hours of Monday’s attack on the naval shipyard in Havana, members of the Cuban military were seen protesting against the US military strikes as a demonstration was held near the US embassy in the Cuban capital. Addressing the pro-government protesters, Cuba’s President, Miguel Díaz-Canel, said maintaining relations with Washington would be “intolerable”, adding: “Nobody here surrenders, damn it!” Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
       "source": "The Guardian",
-      "published": "2026-12-30T00:05:58+00:00",
+      "published": "2026-12-30T00:19:55+00:00",
       "image": "https://i.guim.co.uk/img/media/8ee546903a85a7ffa72b3ab23af35d2d6ef6eaff/1442_65_6748_5399/master/6748.jpg?width=140&quality=85&auto=format&fit=max&s=a1d74d8504a8afdb96b09594585d114f"
     },
     {
-      "title": "Manchester City draw at Everton to stumble in Premier League title race",
-      "summary": "Gianluigi Donnarumma benched, but City fail to find a way past struggling Everton; Arsenal have chance to go six clear.",
-      "url": "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss",
+      "title": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
+      "summary": "Border residents weigh security concerns against family ties and livelihoods.",
+      "url": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-29T23:52:07+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2312174304-1798586759.jpg?resize=1200%2C675"
+      "published": "2026-12-30T00:01:08+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_3898-1798354875.jpg?resize=1920%2C1440"
     },
     {
       "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
