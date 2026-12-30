@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-12-30T00:30:44.792794+00:00",
+  "updated_at": "2026-12-30T00:45:35.553143+00:00",
   "national": [
     {
-      "title": "2 Istri Bandar Sabu yang Kabur dari Polres Majene Jadi Tersangka TPPU",
-      "summary": "Polres Majene menetapkan dua istri dari bandar narkoba Santo sebagai tersangka kasus dugaan pencucian uang. Santo juga sudah berstatus tersangka dan buron.",
-      "url": "https://www.cnnindonesia.com/nasional/20261230070541-12-1444273/2-istri-bandar-sabu-yang-kabur-dari-polres-majene-jadi-tersangka-tppu",
-      "source": "CNN Indonesia",
-      "published": "2026-12-30T00:21:02+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2016/03/11/f7cd9f2f-efb3-443d-8a1c-a7309cb6cc47_169.jpg?w=360&q=90"
-    },
-    {
-      "title": "Havana Berkobar tapi Trump Bilang Serangan Belum Kelar",
-      "summary": "Havana membara setelah serangan AS. Presiden Trump mengancam tindakan lebih lanjut, sementara Presiden Kuba, Diaz-Canel, menegaskan ketahanan negaranya.",
-      "url": "https://news.detik.com/internasional/d-8819296/havana-berkobar-tapi-trump-bilang-serangan-belum-kelar",
+      "title": "Yang Diketahui soal MUI Cap Sesat LDII",
+      "summary": "MUI menyatakan LDII sesat dalam SK terbaru. LDII menolak dan meminta penilaian objektif. MUI menegaskan penilaiannya berdasarkan fakta faktual, bukan masa lalu.",
+      "url": "https://news.detik.com/berita/d-8819317/yang-diketahui-soal-mui-cap-sesat-ldii",
       "source": "Detik",
-      "published": "2026-12-30T00:06:14+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/29/serangan-as-ke-kuba-picu-amarah-aktivis-filipina-bakar-bendera-amerika-1798523169472_169.jpeg?w=360&q=90"
+      "published": "2026-12-30T00:37:12+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2022/05/24/ilustrasi-gedung-mui_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Manchester City bermain imbang tanpa gol kontra Everton",
-      "summary": "Manchester City harus puas bermain imbang tanpa gol kontra Everton pada pekan ke-18 Liga Inggris di Stadion Hill ...",
-      "url": "https://www.antaranews.com/berita/5942126/manchester-city-bermain-imbang-tanpa-gol-kontra-everton",
+      "title": "Dua Pria Disandera dan Dianiaya 3 Hari di Garasi Rumah Cilincing Jakut",
+      "summary": "Polres Metro Jakarta Utara membongkar kasus penyanderaan dan penganiayaan dua pria di sebuah garasi di Cilincing. Sepuluh orang ditetapkan sebagai tersangka.",
+      "url": "https://www.cnnindonesia.com/nasional/20261230072752-12-1444279/dua-pria-disandera-dan-dianiaya-3-hari-di-garasi-rumah-cilincing-jakut",
+      "source": "CNN Indonesia",
+      "published": "2026-12-30T00:36:46+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2019/01/16/7f212ea7-d76a-480b-a740-cf34558cf901_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Rabu pagi, Amran rapat dengan dirut BUMN bahas percepatan investasi",
+      "summary": "Wakil Presiden Andi Amran Sulaiman menggelar rapat bersama sejumlah direktur utama badan usaha milik negara (BUMN), di ...",
+      "url": "https://www.antaranews.com/berita/5942198/rabu-pagi-amran-rapat-dengan-dirut-bumn-bahas-percepatan-investasi",
       "source": "ANTARA",
-      "published": "2026-12-29T22:28:38+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/30/2026-12-29T214130Z_856827564_UP1EMCT1O944Z_RTRMADP_3_SOCCER-ENGLAND-EVE-MCI.jpg"
+      "published": "2026-12-30T00:25:33+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/30/1000048956.jpg"
     }
   ],
   "international": [
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
