@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T09:57:20.155614+00:00",
+  "updated_at": "2026-12-30T10:00:49.959915+00:00",
   "national": [
     {
       "title": "Polisi Belum Tetapkan Tersangka Kebakaran Pabrik Permen di Banten",
@@ -10,12 +10,12 @@
       "image": "https://akcdn.detik.net.id/visual/2026/11/23/ancaman-penjara-6-tahun-intai-pabrik-permen-cikande-1795440161927_169.jpeg?w=360&q=90"
     },
     {
-      "title": "KBRI Tetapkan Status Siaga 1 di Kuba",
-      "summary": "Menteri Luar Negeri Tata mengumumkan status siaga 1 KBRI di Havana, Kuba",
-      "url": "https://news.detik.com/berita/d-8820245/kbri-tetapkan-status-siaga-1-di-kuba",
+      "title": "Modus Transaksi Semu Saham DSSA Terbongkar, Ada Jejak Grup Kapten Soju",
+      "summary": "Dittipideksus Bareskrim Polri membongkar modus manipulasi saham atau praktik goreng saham PT Dian Swastatika Sentosa (DSSA).",
+      "url": "https://news.detik.com/berita/d-8820301/modus-transaksi-semu-saham-dssa-terbongkar-ada-jejak-grup-kapten-soju",
       "source": "Detik",
-      "published": "2026-12-30T09:17:27+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/30/kondisi-fasilitas-militer-kuba-pasca-klaim-serangan-amerika-serikat-1798604687469_169.jpeg?w=360&q=90"
+      "published": "2026-12-30T09:54:30+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/30/uang-rp61-miliar-disita-polriojk-usut-pasar-modal-mpam-1798620730420_169.jpeg?w=360&q=90"
     },
     {
       "title": "Presiden rayakan Natal bersama anak-anak panti asal Papua di Istana",
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26363498152564-1798614580.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
