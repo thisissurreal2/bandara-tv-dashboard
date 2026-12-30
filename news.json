@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T17:35:46.798143+00:00",
+  "updated_at": "2026-12-30T17:45:33.570591+00:00",
   "national": [
     {
       "title": "Polisi Pastikan Tindak Tegas Provokator di Tanah Papua",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
-      "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-      "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
-      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-30T17:24:18+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1f1/live/a5541d50-0473-11f2-922a-7dfd0ce134df.jpg"
-    },
-    {
-      "title": "Man charged with murder of his mother, whose body was found at her south London home",
-      "summary": "Melanie Carew, 69, was ‘very well known and very well liked’, says coach at Dulwich tennis club where she was chair A man has appeared in court charged with the murder of his mother after she was found dead in south London. Joseph Carew, 43, is accused of killing 69-year-old Melanie Carew, whose body was found at her home in Dulwich Village, south London, on Monday. Continue reading...",
+      "title": "Man charged with murder after his mother found dead at south London home",
+      "summary": "Joseph Carew is accused of killing Melanie Carew at her home in Dulwich Village A man has appeared in court charged with the murder of his mother after she was found dead in south London. Joseph Carew, 43, is accused of killing 69-year-old Melanie Carew, whose body was found at her home in Dulwich Village, south London, on Monday. Continue reading...",
       "url": "https://www.theguardian.com/uk-news/2026/dec/30/man-charged-murder-of-mother-body-found-south-london-home",
       "source": "The Guardian",
-      "published": "2026-12-30T17:22:45+00:00",
+      "published": "2026-12-30T17:39:51+00:00",
       "image": "https://i.guim.co.uk/img/media/a03f2964d4467759ffb59adc9dec796fec5ef998/781_0_3219_2575/master/3219.jpg?width=140&quality=85&auto=format&fit=max&s=319b9920de95cafa41ebf7c2ee70c630"
     },
     {
-      "title": "Record crises, eroding rules: Is the world becoming more unstable?",
-      "summary": "After a year of record-breaking humanitarian crises, experts talk peace, politics and the laws of war.",
-      "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable?traffic_source=rss",
+      "title": "Analysis: Rubio and Vance navigate 2028 tightrope after Cuba attack",
+      "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-30T17:35:51+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/06b49130-046d-11f2-bf77-69cfcc2b6d8b.jpg"
+    },
+    {
+      "title": "Aston Villa vs Liverpool LIVE: Premier League",
+      "summary": "Follow updates from the Premier League clash, including the build-up, analysis, and live text commentary of the game.",
+      "url": "https://www.aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-30T17:00:00+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798649325.jpg?resize=1920%2C1080&quality=80"
+      "published": "2026-12-30T17:15:00+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b34023292-1798570546.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
