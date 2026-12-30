@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-12-30T04:45:33.393202+00:00",
+  "updated_at": "2026-12-30T05:01:04.113019+00:00",
   "national": [
     {
-      "title": "MUI Soroti Praktik Bayaran Uang Tebus Dosa di LDII",
-      "summary": "MUI menyoroti dugaan praktik membayar sejumlah uang untuk menebus dosa pada ajaran LDII. LDII pun membantah.",
-      "url": "https://www.cnnindonesia.com/nasional/20261230112730-20-1444349/mui-soroti-praktik-bayaran-uang-tebus-dosa-di-ldii",
+      "title": "Musala di Cakung Dipakai Jadi Lokasi Jual Sabu, 2 Orang Ditangkap",
+      "summary": "Polisi menangkap dua orang terkait dugaan penyalahgunaan narkotika jenis sabu di Sekretariat Musholla As Mania, kawasan Penggilingan, Cakung, Jakarta Timur.",
+      "url": "https://www.cnnindonesia.com/nasional/20261230112622-12-1444353/musala-di-cakung-dipakai-jadi-lokasi-jual-sabu-2-orang-ditangkap",
       "source": "CNN Indonesia",
-      "published": "2026-12-30T04:38:37+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/29/lembaga-dakwah-islam-indonesia-ldii-sulawesi-selatan-tanggapi-pernyataan-kelakar-ketua-umum-pkb-abdul-muhaimin-iskandar-alias--1798530302057_169.jpeg?w=360&q=90"
+      "published": "2026-12-30T04:55:49+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2022/02/22/ilustrasi-pengeras-suara-masjid-1_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Pabrik Pengelolaan Limbah B3 di Cikande Serang Kebakaran",
+      "summary": "Pabrik pengelolaan limbah B3 PT Bintangmas Cahaya di Cikande terbakar. Petugas damkar masih berupaya memadamkan api",
+      "url": "https://news.detik.com/berita/d-8819694/pabrik-pengelolaan-limbah-b3-di-cikande-serang-kebakaran",
+      "source": "Detik",
+      "published": "2026-12-30T04:54:32+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2022/11/08/ilustrasi-api_169.jpeg?w=360&q=90"
     },
     {
       "title": "Wamendes ajak taruna Akpol bangun desa lewat pemberdayaan humanis",
@@ -16,14 +24,6 @@
       "source": "ANTARA",
       "published": "2026-12-30T04:15:35+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/30/FotoGrid_20261230_083917115.jpg"
-    },
-    {
-      "title": "Polda Metro Intensifkan Patroli Dialogis, Cegah Kejahatan Malam Hari",
-      "summary": "Polda Metro Jaya intensifkan patroli dialogis di Jakarta Timur dan Selatan untuk mencegah kejahatan malam. Masyarakat diajak berperan aktif menjaga keamanan.",
-      "url": "https://news.detik.com/berita/d-8819546/polda-metro-intensifkan-patroli-dialogis-cegah-kejahatan-malam-hari",
-      "source": "Detik",
-      "published": "2026-12-30T03:40:19+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/30/polda-metro-jaya-mengintensifkan-patroli-dialogis-cegah-kejahatan-di-malam-hari-1798601996814_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
