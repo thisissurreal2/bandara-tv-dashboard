@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-30T01:45:34.092258+00:00",
+  "updated_at": "2026-12-30T02:00:51.863445+00:00",
   "national": [
+    {
+      "title": "Ditahan Buntut Kasus Steven Bos Showroom, Enji Ngeluh Demam di Sel",
+      "summary": "Henry Baskoro Hendarso (Enji) ditahan Polda Metro Jaya karena senjata api ilegal. Dia mengeluh demam di tahanan, namun tidak dibawa ke rumah sakit.",
+      "url": "https://news.detik.com/berita/d-8819393/ditahan-buntut-kasus-steven-bos-showroom-enji-ngeluh-demam-di-sel",
+      "source": "Detik",
+      "published": "2026-12-30T01:48:27+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/polda-metro-jaya-menggeledah-rumah-henry-baskoro-hendarso-alias-enji-38-di-perumahan-pesona-khayangan-mungil-sukmajaya-kota-de-1798465787775_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Tiga Warga Batam Cabut Permohonan Suntik Mati",
       "summary": "Tiga warga Batam menyampaikan pencabutan permohonan suntik mati dalam persidangan yang berlangsung pada 29 Desember 2026 di PN Batam.",
@@ -10,20 +18,12 @@
       "image": "https://akcdn.detik.net.id/visual/2026/12/24/walkot-batam-kunjungi-rumah-3-warga-1798072085373_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Mobil Klinik Keliling Jakarta Layani 7.424 Hewan hingga Akhir 2026",
-      "summary": "Pemprov DKI Jakarta hadirkan Mobil Klinik Hewan Keliling, melayani 6.475 klien dan 7.424 hewan. Layanan kesehatan hewan ini terjangkau.",
-      "url": "https://news.detik.com/berita/d-8819329/mobil-klinik-keliling-jakarta-layani-7-424-hewan-hingga-akhir-2026",
-      "source": "Detik",
-      "published": "2026-12-30T00:55:03+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/30/mobil-klinik-hewan-keliling-jakarta-1798592039922_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Rabu pagi, Amran rapat dengan dirut BUMN bahas percepatan investasi",
-      "summary": "Wakil Presiden Andi Amran Sulaiman menggelar rapat bersama sejumlah direktur utama badan usaha milik negara (BUMN), di ...",
-      "url": "https://www.antaranews.com/berita/5942198/rabu-pagi-amran-rapat-dengan-dirut-bumn-bahas-percepatan-investasi",
+      "title": "Prabowo perintahkan kawal khusus potensi investasi Rp17.000 triliun",
+      "summary": "Presiden Prabowo Subianto memerintahkan pengawalan khusus terhadap potensi investasi senilai Rp17.000 triliun yang ...",
+      "url": "https://www.antaranews.com/berita/5942255/prabowo-perintahkan-kawal-khusus-potensi-investasi-rp17000-triliun",
       "source": "ANTARA",
-      "published": "2026-12-30T00:25:33+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/30/1000048956.jpg"
+      "published": "2026-12-30T01:13:42+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/30/1000048960.jpg"
     }
   ],
   "international": [
@@ -52,9 +52,5 @@
       "image": "https://i.guim.co.uk/img/media/2e6e8ec43f680ea34f7c568f231db5c5cd8844e3/175_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=968fbcb410edca7b324be0ed99e7c34b"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
