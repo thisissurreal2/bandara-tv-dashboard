@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-30T01:15:32.981642+00:00",
+  "updated_at": "2026-12-30T01:30:45.042168+00:00",
   "national": [
+    {
+      "title": "Sistem Buka-Tutup Jalur Puncak Malam Tahun Baru Diterapkan Situasional",
+      "summary": "Pemkab dan Polres Bogor meniadakan car free night di kawasan Puncak pada malam Tahun Baru 2027. Sistem buka-tutup diberlakukan situasional.",
+      "url": "https://www.cnnindonesia.com/nasional/20261230082152-20-1444287/car-free-night-puncak-bogor-ditiadakan-saat-malam-tahun-baru-2027",
+      "source": "CNN Indonesia",
+      "published": "2026-12-30T01:27:54+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2018/06/13/6975ccaf-02c2-48f4-8bb0-8b3c1455c27f_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Mobil Klinik Keliling Jakarta Layani 7.424 Hewan hingga Akhir 2026",
       "summary": "Pemprov DKI Jakarta hadirkan Mobil Klinik Hewan Keliling, melayani 6.475 klien dan 7.424 hewan. Layanan kesehatan hewan ini terjangkau.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-30T00:55:03+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/30/mobil-klinik-hewan-keliling-jakarta-1798592039922_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Dua Pria Disandera dan Dianiaya 3 Hari di Garasi Rumah Cilincing Jakut",
-      "summary": "Polres Metro Jakarta Utara membongkar kasus penyanderaan dan penganiayaan dua pria di sebuah garasi di Cilincing. Sepuluh orang ditetapkan sebagai tersangka.",
-      "url": "https://www.cnnindonesia.com/nasional/20261230072752-12-1444279/dua-pria-disandera-dan-dianiaya-3-hari-di-garasi-rumah-cilincing-jakut",
-      "source": "CNN Indonesia",
-      "published": "2026-12-30T00:36:46+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2019/01/16/7f212ea7-d76a-480b-a740-cf34558cf901_169.jpeg?w=360&q=90"
     },
     {
       "title": "Rabu pagi, Amran rapat dengan dirut BUMN bahas percepatan investasi",
@@ -28,28 +28,28 @@
   ],
   "international": [
     {
-      "title": "The end of the world? Why some experts are worried - and others aren't",
-      "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
-      "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-30T01:03:49+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1ce4/live/97d80ec0-fe1a-11f1-857b-116d6e26972c.jpg"
+      "published": "2026-12-30T01:21:28+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "title": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
+      "summary": "The US Department of Justice has accused Walid Badih El Hage of bribery to acquire contracts during Maduro's tenure.",
+      "url": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-30T01:13:25+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b3432ab16-1798582955.jpg?resize=1920%2C1440"
     },
     {
       "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
-      "summary": "Bureau of Meteorology records 35C at Sydney’s Observatory Hill weather station before 11am on Wednesday Get our breaking news email , free app or daily news podcast Temperatures were expected to soar past 40C in parts of New South Wales as firefighters prepared for high to extreme conditions, with no relief from “brutal” heat in western Sydney until later in the afternoon. It was hot in Sydney by mid-morning on Wednesday, with the Bureau of Meteorology recording 35C at the Observatory Hill weather station at 10.50am. Continue reading...",
+      "summary": "Bureau of Meteorology records 35C at Sydney’s Observatory Hill weather station before 11am on Wednesday Get our breaking news email , free app or daily news podcast Temperatures are expected to soar past 40C in parts of New South Wales as firefighters prepare for high to extreme conditions, with no relief from “brutal” heat in western Sydney until later in the afternoon. It was hot in Sydney by mid-morning on Wednesday, with the Bureau of Meteorology recording 35C at the Observatory Hill weather station at 10.50am. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve",
       "source": "The Guardian",
       "published": "2026-12-30T00:59:01+00:00",
       "image": "https://i.guim.co.uk/img/media/2e6e8ec43f680ea34f7c568f231db5c5cd8844e3/175_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=968fbcb410edca7b324be0ed99e7c34b"
-    },
-    {
-      "title": "Muslims in German town to lose prayer space after AfD resolution",
-      "summary": "Velten's Muslim and Christian leaders criticise the town council's decision to drop the group's prayer lease.",
-      "url": "https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-30T00:56:56+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2020/09/GettyImages-1147890133.jpg?resize=1920%2C1440"
     }
   ],
   "feed_warnings": [
