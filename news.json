@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T16:30:47.529739+00:00",
+  "updated_at": "2026-12-30T16:45:36.331605+00:00",
   "national": [
     {
       "title": "3 Warga Batam Cabut Permohonan Suntik Mati, Perkara Disetop",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Badenoch and Farage criticised for silence over US attack on Cuba",
+      "summary": "Tory and Reform leaders accused of being ‘remarkably relaxed’ about violation of national sovereignty US attack on Cuba – latest updates Kemi Badenoch and Nigel Farage have been criticised for their silence over Donald Trump’s attack on Cuba this Christmas, with both party leaders yet to voice any view on the US president’s latest military action. Andy Burnham, the prime minister, broke his silence on the strikes on military sites in Havana on Tuesday, saying the UK could not support it and had seen no evidence to justify it, while stopping short of saying it breached international law. Continue reading...",
+      "url": "https://www.theguardian.com/politics/2026/dec/30/badenoch-farage-criticised-for-silence-us-attack-on-cuba",
+      "source": "The Guardian",
+      "published": "2026-12-30T16:34:47+00:00",
+      "image": "https://i.guim.co.uk/img/media/66d95439eb583b9dbfca50c1a75684f185a8443f/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=489c87e088e606e5c864f9a55a348a79"
+    },
+    {
       "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
       "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
       "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
@@ -36,21 +44,17 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b1c/live/21cb61b0-046d-11f2-b462-6bbda1ac84cb.jpg"
     },
     {
-      "title": "South Korean regulator blocks Naver’s $11b purchase of crypto exchange",
-      "summary": "The deal would have given Naver control over the issuance, distribution and payments of stablecoins, the regulator said.",
-      "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss",
+      "title": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
+      "summary": "Baghdad and Kataib Hezbollah advance disarmament talks, signalling progress to bring militias under state control.",
+      "url": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-30T16:23:27+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2022-05-25T054326Z_76102683_RC236U9F4AO3_RTRMADP_3_TECH-SOUTHKOREA-5G-ROBOT-1798643955.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
-      "summary": "Miguel Díaz-Canel claimed many of the drones in images presented by US showed commercial models Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning technician in south Florida , the 30-year-old believes that day is closer than ever, and with it, he said, could come the opportunity to make a good living in his homeland with the skills he has acquired. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-      "source": "The Guardian",
-      "published": "2026-12-30T16:15:11+00:00",
-      "image": "https://i.guim.co.uk/img/media/e10b4fb3f333a8b7f0fe711e6f1740ce154de381/230_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=a20e8b6c8d522b82daf84adf895b1b29"
+      "published": "2026-12-30T15:56:32+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-20T101651Z_161461879_RC2MROAY9LFL_RTRMADP_3_IRAQ-SECURITY-1798637115.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
