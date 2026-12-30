@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-30T20:15:34.413834+00:00",
+  "updated_at": "2026-12-30T20:30:42.448416+00:00",
   "national": [
+    {
+      "title": "Pecatan TNI Sekap dan Rampok Mahasiswi di Makassar Ditangkap",
+      "summary": "Seorang mahasiswi di Makassar menjadi korban perampokan kekerasan oleh mantan anggota TNI.",
+      "url": "https://www.cnnindonesia.com/nasional/20261230193536-12-1444629/pecatan-tni-sekap-dan-rampok-mahasiswi-di-makassar-ditangkap",
+      "source": "CNN Indonesia",
+      "published": "2026-12-30T20:20:58+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2015/07/24/0676200f-0af8-4c87-a754-bff6467e55d7_169.jpg?w=360&q=90"
+    },
     {
       "title": "Polda Sumut Tangkap Perwira Polres Samosir Diduga Bawa Narkoba",
       "summary": "Ditresnarkoba Polda Sumut menangkap Ipda Mirza Dhia Ulhaq, perwira Polres Samosir, terkait dugaan narkoba antarprovinsi. Kasus masih diselidiki.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-30T19:50:47+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2023/05/03/ilustrasi-pelaku-pencabulan_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "289 Titik Keramaian Malam Tahun Baru 2027 di Bali",
-      "summary": "Polda Bali memetakan 289 titik konsentrasi massa untuk pengamanan Tahun Baru 2027. 3.763 personel disiapkan untuk menjaga keamanan dan ketertiban.",
-      "url": "https://www.cnnindonesia.com/nasional/20261230202842-20-1444648/289-titik-keramaian-malam-tahun-baru-2027-di-bali",
-      "source": "CNN Indonesia",
-      "published": "2026-12-30T19:30:55+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/01/01/perayaan-tahun-baru-2026-di-bali-1767235372890_169.jpeg?w=360&q=90"
     },
     {
       "title": "Dasco: Berbagai pihak dapat manfaat UU Perlindungan Ketenagakerjaan",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "In Lebanon’s capital, one crisis bleeds into the next",
+      "summary": "Ali Hashem was hoping for a quiet evening. The chaos that unfolded highlighted the country Lebanon has turned into.",
+      "url": "https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-30T19:59:29+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26363682897780-1798586895.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "‘The focus on the family is intentional’: The Castros who could be key to how Cuba crisis plays out",
       "summary": "Former president Raúl is still a powerful figure, while his grandson was phoned by Marco Rubio hours after the attack US attack on Cuba – latest updates In the hours after US fighter jets sent bombs into a Cuban military base on Monday, the secretary of state, Marco, Rubio got on the phone to Raúl Guillermo Rodríguez Castro, better known in Cuba by his family nickname of El Cangrejo – the Crab. Briefings from Washington suggested it was not a long conversation, but a sharp message was given. “Come to a deal or there will be more attacks.” The deal would be Cuba opening up economically to the US and a rearranging of the positions at the top of the Cuban government. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
       "source": "The Guardian",
       "published": "2026-12-30T19:58:33+00:00",
       "image": "https://i.guim.co.uk/img/media/142025f436ec741a4e09edb4450a777416f31a29/263_0_2714_2172/master/2714.jpg?width=140&quality=85&auto=format&fit=max&s=3c590e5eb664b3a0de22336f949abdcb"
-    },
-    {
-      "title": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
-      "summary": "Israel is set to join UNICEF’s Executive Board despite its military killing more than 20,000 Palestinian children in Gaz",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-30T19:32:35+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798659112.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/402b/live/1b4eae00-fcd9-11f1-b462-6bbda1ac84cb.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
