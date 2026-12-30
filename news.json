@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-30T03:30:41.580691+00:00",
+  "updated_at": "2026-12-30T03:45:31.882705+00:00",
   "national": [
     {
-      "title": "Karding Kecewa Sidak Pelabuhan Padang Bai, Segera Gelar Evaluasi",
-      "summary": "Saat sidak di Pelabuhan Padang Bai, Kepala Barantin Karding memperlihatkan kekesalan menyaksikan banyak petugas yang tak menjalankan tugas sesuai fungsinya.",
-      "url": "https://www.cnnindonesia.com/nasional/20261230100633-25-1444311/karding-kecewa-sidak-pelabuhan-padang-bai-segera-gelar-evaluasi",
-      "source": "CNN Indonesia",
-      "published": "2026-12-30T03:08:36+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/30/barantin-1798597797936_169.jpeg?w=360&q=90"
+      "title": "Polda Metro Intensifkan Patroli Dialogis, Cegah Kejahatan Malam Hari",
+      "summary": "Polda Metro Jaya intensifkan patroli dialogis di Jakarta Timur dan Selatan untuk mencegah kejahatan malam. Masyarakat diajak berperan aktif menjaga keamanan.",
+      "url": "https://news.detik.com/berita/d-8819546/polda-metro-intensifkan-patroli-dialogis-cegah-kejahatan-malam-hari",
+      "source": "Detik",
+      "published": "2026-12-30T03:40:19+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/30/polda-metro-jaya-mengintensifkan-patroli-dialogis-cegah-kejahatan-di-malam-hari-1798601996814_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Kaleidoskop 2026: Erupsi Anak Krakatau Bawa Abu ke Jakarta hingga Daratan Baru",
-      "summary": "Gunung Anak Krakatau di Selat Sunda menjadi salah satu sorotan kebencanaan sepanjang 2026.",
-      "url": "https://news.detik.com/berita/d-8819495/kaleidoskop-2026-erupsi-anak-krakatau-bawa-abu-ke-jakarta-hingga-daratan-baru",
-      "source": "Detik",
-      "published": "2026-12-30T03:04:48+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/30/erupsi-menerus-gunung-anak-krakatau-yang-dimulai-pada-jumat-492026-telah-dilaporkan-oleh-bnpb-berakhir-pada-minggu-692026-namu-1798599350456_169.jpeg?w=360&q=90"
+      "title": "Terdakwa Kasus Pembunuhan Silva Sakit Muntah Darah, Sidang Diskors",
+      "summary": "Sidang kasus dugaan pembunuhan berencana Silva Nur Intania Putri ditunda sementara waktu karena satu Terdakwa mengeluhkan sakit dan muntah darah.",
+      "url": "https://www.cnnindonesia.com/nasional/20261230101701-12-1444314/terdakwa-kasus-pembunuhan-silva-sakit-muntah-darah-sidang-diskors",
+      "source": "CNN Indonesia",
+      "published": "2026-12-30T03:33:32+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/29/terdakwa-pembunuhan-silva-kini-berhijab-1798526350608_169.jpeg?w=360&q=90"
     },
     {
       "title": "Pemerintah mulai terapkan Zero ODOL secara serentak 1 Januari 2027",
@@ -32,7 +32,7 @@
       "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
       "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-30T03:24:29+00:00",
+      "published": "2026-12-30T03:43:45+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg"
     },
     {
@@ -52,9 +52,5 @@
       "image": "https://i.guim.co.uk/img/media/2e6e8ec43f680ea34f7c568f231db5c5cd8844e3/175_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=968fbcb410edca7b324be0ed99e7c34b"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
