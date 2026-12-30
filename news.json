@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T03:15:38.752296+00:00",
+  "updated_at": "2026-12-30T03:30:41.580691+00:00",
   "national": [
     {
       "title": "Karding Kecewa Sidak Pelabuhan Padang Bai, Segera Gelar Evaluasi",
@@ -32,16 +32,16 @@
       "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
       "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-30T03:05:57+00:00",
+      "published": "2026-12-30T03:24:29+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg"
     },
     {
-      "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
-      "summary": "Saudi-led coalition says it has targeted Houthi ballistic missile and drone workshops inside Yemen.",
-      "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
+      "title": "Trump says Rubio holding daily talks with Cuba after US strikes",
+      "summary": "Donald Trump said US Secretary of State Marco Rubio is holding hourly talks with Cuban officials to deliver US terms.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-30T02:30:36+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b346080d4bd-1798594688.jpg?resize=1920%2C1440"
+      "published": "2026-12-30T02:59:33+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798599535.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/2e6e8ec43f680ea34f7c568f231db5c5cd8844e3/175_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=968fbcb410edca7b324be0ed99e7c34b"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
