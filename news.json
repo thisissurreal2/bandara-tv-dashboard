@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-30T23:00:50.767707+00:00",
+  "updated_at": "2026-12-30T23:15:34.006758+00:00",
   "national": [
+    {
+      "title": "Kaleidoskop 2026: Optimisme akhir tahun pasar modal Indonesia",
+      "summary": "Dinamika pasar saham sepanjang 2026 menjadi momentum bagi Indonesia untuk memperkuat fondasi pasar modal. Otoritas ...",
+      "url": "https://www.antaranews.com/infografik/5943722/kaleidoskop-2026-optimisme-akhir-tahun-pasar-modal-indonesia",
+      "source": "ANTARA",
+      "published": "2026-12-30T23:00:00+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/31/20261231-Optimisme-akhir-tahun-pasar-modal-Indonesia.jpg"
+    },
     {
       "title": "Drone-drone Semenjana di Balik Serangan AS ke Kuba",
       "summary": "AS menyerang Kuba dengan dalih menghancurkan drone-drone yang dianggap berbahaya. Namun, sejumlah pakar menilai drone-drone Kuba itu cuma drone semenjana.",
@@ -16,17 +24,17 @@
       "source": "CNN Indonesia",
       "published": "2026-12-30T22:45:35+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/21/kasus-tewasnya-bos-showroom-di-rumah-enji-1797828882704_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Dasco: Berbagai pihak dapat manfaat UU Perlindungan Ketenagakerjaan",
-      "summary": "Wakil Ketua DPR RI Sufmi Dasco Ahmad mengatakan berbagai pihak, mulai dari pekerja perempuan, pekerja disabilitas, ...",
-      "url": "https://www.antaranews.com/berita/5943386/dasco-berbagai-pihak-dapat-manfaat-uu-perlindungan-ketenagakerjaan",
-      "source": "ANTARA",
-      "published": "2026-12-30T12:51:16+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/11/24/dpr-hormati-putusan-mk-soal-uu-polri-2913259.jpg"
     }
   ],
   "international": [
+    {
+      "title": "Liverpool come back to rout 10-man Aston Villa 5-2 in thriller",
+      "summary": "Liverpool were 2-0 down at Villa Park after 26 minutes but were revitalised by Mings' dismissal late in the first half.",
+      "url": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-30T22:46:57+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b357e63847a5-1798667875_5a7983-1798670795.jpg?resize=1200%2C630&quality=80"
+    },
     {
       "title": "Nick Park, Sarah Storey and Lando Norris recognised in new year honours",
       "summary": "Wallace and Gromit creator knighted, with awards also going to Strictly’s Shirley Ballas and musician Goldie The Paralympian Sarah Storey, the Formula One driver Lando Norris and the Oscar-winning animator Nick Park have been recognised in the new year honours, which champion changemakers and campaigners among the 1,171 recipients. Park, the creator of Wallace and Gromit, said his knighthood was “totally unexpected” and a bonus to “having that amazing privilege in life to make films and fulfil your creative vision”. Continue reading...",
@@ -34,14 +42,6 @@
       "source": "The Guardian",
       "published": "2026-12-30T22:30:32+00:00",
       "image": "https://i.guim.co.uk/img/media/845fe86d6c0de31d1c09c48967888b0c4c0608c9/679_0_5637_4509/master/5637.jpg?width=140&quality=85&auto=format&fit=max&s=60e3c358e61666882ea39e325e9edcba"
-    },
-    {
-      "title": "Sudan presents UN with evidence of drone attacks from Ethiopia",
-      "summary": "Sudan's foreign minister has accused Ethiopia of allowing its territory to be used for attacks.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-30T21:48:32+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798667268.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
