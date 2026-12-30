@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-30T03:45:31.882705+00:00",
+  "updated_at": "2026-12-30T04:00:44.439663+00:00",
   "national": [
+    {
+      "title": "Mendagri Minta Kepala Daerah Dukung Program Prioritas Rumah Layak Huni",
+      "summary": "Mendagri Tito Karnavian mendorong kepala daerah dukung program penyediaan rumah layak huni untuk masyarakat berpenghasilan rendah.",
+      "url": "https://www.cnnindonesia.com/nasional/20261230105138-633-1444331/mendagri-minta-kepala-daerah-dukung-program-prioritas-rumah-layak-huni",
+      "source": "CNN Indonesia",
+      "published": "2026-12-30T03:59:14+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/30/dukung-program-prioritas-presiden-mendagri-tito-penyediaan-rumah-layak-huni-bantu-turunkan-kemiskinan-1798601120090_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Polda Metro Intensifkan Patroli Dialogis, Cegah Kejahatan Malam Hari",
       "summary": "Polda Metro Jaya intensifkan patroli dialogis di Jakarta Timur dan Selatan untuk mencegah kejahatan malam. Masyarakat diajak berperan aktif menjaga keamanan.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-30T03:40:19+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/30/polda-metro-jaya-mengintensifkan-patroli-dialogis-cegah-kejahatan-di-malam-hari-1798601996814_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Terdakwa Kasus Pembunuhan Silva Sakit Muntah Darah, Sidang Diskors",
-      "summary": "Sidang kasus dugaan pembunuhan berencana Silva Nur Intania Putri ditunda sementara waktu karena satu Terdakwa mengeluhkan sakit dan muntah darah.",
-      "url": "https://www.cnnindonesia.com/nasional/20261230101701-12-1444314/terdakwa-kasus-pembunuhan-silva-sakit-muntah-darah-sidang-diskors",
-      "source": "CNN Indonesia",
-      "published": "2026-12-30T03:33:32+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/29/terdakwa-pembunuhan-silva-kini-berhijab-1798526350608_169.jpeg?w=360&q=90"
     },
     {
       "title": "Pemerintah mulai terapkan Zero ODOL secara serentak 1 Januari 2027",
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/2e6e8ec43f680ea34f7c568f231db5c5cd8844e3/175_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=968fbcb410edca7b324be0ed99e7c34b"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
