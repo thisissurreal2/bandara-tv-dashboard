@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-30T20:00:47.900716+00:00",
+  "updated_at": "2026-12-30T20:15:34.413834+00:00",
   "national": [
+    {
+      "title": "Polda Sumut Tangkap Perwira Polres Samosir Diduga Bawa Narkoba",
+      "summary": "Ditresnarkoba Polda Sumut menangkap Ipda Mirza Dhia Ulhaq, perwira Polres Samosir, terkait dugaan narkoba antarprovinsi. Kasus masih diselidiki.",
+      "url": "https://news.detik.com/berita/d-8820820/polda-sumut-tangkap-perwira-polres-samosir-diduga-bawa-narkoba",
+      "source": "Detik",
+      "published": "2026-12-30T19:50:47+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2023/05/03/ilustrasi-pelaku-pencabulan_169.jpeg?w=360&q=90"
+    },
     {
       "title": "289 Titik Keramaian Malam Tahun Baru 2027 di Bali",
       "summary": "Polda Bali memetakan 289 titik konsentrasi massa untuk pengamanan Tahun Baru 2027. 3.763 personel disiapkan untuk menjaga keamanan dan ketertiban.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-30T19:30:55+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/01/01/perayaan-tahun-baru-2026-di-bali-1767235372890_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Drone Ukraina Hantam Toko Ramai Pengunjung di Rusia, 15 Orang Tewas",
-      "summary": "Serangan drone di Kursk, Rusia, menewaskan 15 orang dan melukai 40 lainnya. Korban termasuk anak dan ibu yang berbelanja menjelang Tahun Baru.",
-      "url": "https://news.detik.com/internasional/d-8820819/drone-ukraina-hantam-toko-ramai-pengunjung-di-rusia-15-orang-tewas",
-      "source": "Detik",
-      "published": "2026-12-30T19:08:39+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/07/08/rusia-bombardir-kyiv-ukraina-1783489066667_169.jpeg?w=360&q=90"
     },
     {
       "title": "Dasco: Berbagai pihak dapat manfaat UU Perlindungan Ketenagakerjaan",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
-      "summary": "Alexandr Wang expressed regret for remarks in which he said AI might hollow out ‘the entirety of human society’ Alexandr Wang, Meta’s chief AI officer, apologized on Tuesday for saying that AI is superior to people and will replace human workers and damage society. The 29-year-old, who was speaking at a private event last summer, called humans “stupid” and “retards”. “I apologize for language I used at a private event last summer. It was totally dumb and wrong and that’s on me,” Wang posted on X . “I also understand people might see these statements as confirming all of their worst opinions of me and AI.” Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
+      "title": "‘The focus on the family is intentional’: The Castros who could be key to how Cuba crisis plays out",
+      "summary": "Former president Raúl is still a powerful figure, while his grandson was phoned by Marco Rubio hours after the attack US attack on Cuba – latest updates In the hours after US fighter jets sent bombs into a Cuban military base on Monday, the secretary of state, Marco, Rubio got on the phone to Raúl Guillermo Rodríguez Castro, better known in Cuba by his family nickname of El Cangrejo – the Crab. Briefings from Washington suggested it was not a long conversation, but a sharp message was given. “Come to a deal or there will be more attacks.” The deal would be Cuba opening up economically to the US and a rearranging of the positions at the top of the Cuban government. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
       "source": "The Guardian",
-      "published": "2026-12-30T19:53:28+00:00",
-      "image": "https://i.guim.co.uk/img/media/6c87a0eb83c3faa99eb0131a84931d0e79984580/503_0_5028_4023/master/5028.jpg?width=140&quality=85&auto=format&fit=max&s=de2fb723cd667afc4e4bbe0ebecd92e3"
+      "published": "2026-12-30T19:58:33+00:00",
+      "image": "https://i.guim.co.uk/img/media/142025f436ec741a4e09edb4450a777416f31a29/263_0_2714_2172/master/2714.jpg?width=140&quality=85&auto=format&fit=max&s=3c590e5eb664b3a0de22336f949abdcb"
     },
     {
       "title": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
