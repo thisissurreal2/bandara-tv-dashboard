@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-31T20:30:39.426860+00:00",
+  "updated_at": "2026-12-31T20:45:34.971190+00:00",
   "national": [
     {
-      "title": "Dugaan Rumah Pompa Disabotase di Jakbar, Satpol PP Dikerahkan Jaga",
-      "summary": "Kepala Sudin SDA Jakarta Barat buka suara soal pengerahan Satpol PP jaga rumah pompa dan dugaan upaya sabotase.",
-      "url": "https://www.cnnindonesia.com/nasional/20261231195307-20-1445041/dugaan-rumah-pompa-disabotase-di-jakbar-satpol-pp-dikerahkan-jaga",
+      "title": "Polisi: Gangguan Kamtibmas di Tangerang Kota Naik 72 Persen pada 2026",
+      "summary": "Polres Metro Tangerang Kota melaporkan peningkatan gangguan Kamtibmas 72% pada 2026, dibandingkan setahun sebelumnya. Curanmor mendominasi.",
+      "url": "https://www.cnnindonesia.com/nasional/20261231175250-12-1444998/polisi-gangguan-kamtibmas-di-tangerang-kota-naik-72-persen-pada-2026",
       "source": "CNN Indonesia",
-      "published": "2026-12-31T20:00:08+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2021/02/16/rumah-pompa-kedoya-taman-ratu-2_169.jpeg?w=360&q=90"
+      "published": "2026-12-31T20:30:45+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2022/02/02/ilustrasi-kelompok-mafia_169.jpeg?w=360&q=90"
     },
     {
       "title": "Penumpang Menumpuk di Stasiun Sudirman, KAI Batasi Akses Masuk",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "summary": "Commercial flights disrupted after US attack as state department says ‘no higher priority’ than Americans’ safety Donald Trump has said his administration is working to get Americans stranded in Cuba out of the country, after commercial flights to the island nation were disrupted following the US strike on a naval shipyard . “We’re working to get them out,” Trump told NBC News , following reports that thousands of US citizens had been stranded after the first direct US military action against Cuba since the failed Bay of Pigs invasion in 1961. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
+      "source": "The Guardian",
+      "published": "2026-12-31T20:27:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/9a06316a7fd1bd59aa65824463ca8cbda7302eae/315_0_3136_2510/master/3136.jpg?width=140&quality=85&auto=format&fit=max&s=b2cf4b4dc37e0d00386c4ebda6038fdc"
+    },
+    {
       "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
       "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
       "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
@@ -42,18 +50,10 @@
       "source": "Al Jazeera",
       "published": "2026-12-31T20:14:31+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798747912.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Potentially catastrophic New Year’s storm threatens southern California",
-      "summary": "Evacuation orders issued as forecasters expect ‘extreme and rare’ weather event to bring heavy rain and floods Forecasters are warning of a potentially catastrophic storm across southern California over the next 36 hours, with new year celebrations postponed and evacuation orders covering hundreds of properties. The National Weather Service (NWS) called the Wednesday-through-Friday storm for southern California “extreme and rare”, with thunderstorms likely from New Year’s Eve into New Year’s Day, and a possible risk of tornadoes. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
-      "source": "The Guardian",
-      "published": "2026-12-31T19:56:16+00:00",
-      "image": "https://i.guim.co.uk/img/media/96ebfc93135187c09831d41447470593efac5840/598_0_2403_1923/master/2403.jpg?width=140&quality=85&auto=format&fit=max&s=13cc21a964bc23f766903f7a71ec9101"
     }
   ],
   "feed_warnings": [
-    "Detik: TimeoutError",
+    "Detik: URLError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
