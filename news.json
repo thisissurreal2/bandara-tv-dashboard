@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-31T15:45:31.148521+00:00",
+  "updated_at": "2026-12-31T16:00:41.688958+00:00",
   "national": [
+    {
+      "title": "Kapolri: Kamtibmas Aceh hingga Papua Jelang Tahun Baru 2027 Kondusif",
+      "summary": "Kapolri Jenderal Suyudi Ario Seto memastikan situasi keamanan menjelang Tahun Baru 2027 kondusif.",
+      "url": "https://www.cnnindonesia.com/nasional/20261231210957-12-1445068/kapolri-kamtibmas-aceh-hingga-papua-jelang-tahun-baru-2027-kondusif",
+      "source": "CNN Indonesia",
+      "published": "2026-12-31T15:45:12+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/31/kapolri-dan-mensesneg-cek-pengamanan-ancol-1798718477194_169.jpeg?w=360&q=90"
+    },
     {
       "title": "One Way Puncak Bogor Arah Jakarta Akan Diterapkan Malam Ini",
       "summary": "Polres Bogor siapkan rekayasa lalu lintas one way di Jalan Raya Puncak menjelang malam tahun baru 2027",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-31T15:39:55+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2016/01/15/d26698de-d57d-42da-b1dc-c5f42fe972ee_169.jpg?w=360&q=90"
-    },
-    {
-      "title": "4 Terdakwa Pembunuhan Silva Diduga Pingsan Usai Dituntut 20 Tahun Bui",
-      "summary": "Empat terdakwa pembunuhan berencana siswi SMAN 7 Malang dituntut 20 tahun penjara. Mereka dibopong ke luar sidang usai mendengar tuntutan.",
-      "url": "https://www.cnnindonesia.com/nasional/20261231222802-12-1445076/4-terdakwa-pembunuhan-silva-diduga-pingsan-usai-dituntut-20-tahun-bui",
-      "source": "CNN Indonesia",
-      "published": "2026-12-31T15:38:02+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/31/sidang-pemeriksaan-tiga-abh-kasus-perundungan-silva-1798716603788_169.jpeg?w=360&q=90"
     },
     {
       "title": "Istana: Presiden Prabowo ajak masyarakat sambut 2027 dengan optimisme",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "US unemployment claims rise slightly as states recover from system breaches",
-      "summary": "US jobless claims rise 6,000 to 188,000 while continuing claims remain at 1.6 million.",
-      "url": "https://www.aljazeera.com/economy/2026/12/31/us-unemployment-claims-rise-slightly-as-states-recover-from-system-breaches?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-31T15:36:57+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b3669b9-1798728121.jpg?resize=1200%2C675"
+      "title": "Burnham wants ‘growth in every postcode’. So spend less in London, say researchers",
+      "summary": "Thinktank warns PM’s goal will fail as London receives four times more investment per person than West Midlands Andy Burnham will fail in his goal of achieving growth in every postcode unless Britain’s public financial institutions start spending less in London and channel more money into the rest of the country, a new report has found. Research from Demos estimated that the British Business Bank (BBB) and National Wealth Fund (NWF) collectively invest four times as much per person into the capital as the West Midlands, creating a regional gap far wider than in Germany or France. Continue reading...",
+      "url": "https://www.theguardian.com/politics/2026/dec/31/growth-in-every-postcode-demands-investment-outside-london-report",
+      "source": "The Guardian",
+      "published": "2026-12-31T15:48:17+00:00",
+      "image": "https://i.guim.co.uk/img/media/8cc2c7a251e7a979bc5f3b6af0863757c0b5c8fc/132_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=b626db11e6df25a4440b9a6953aa4cfe"
     },
     {
-      "title": "Potentially catastrophic New Year’s storm threatens southern California",
-      "summary": "Evacuation orders issued as forecasters expect ‘extreme and rare’ weather event to bring heavy rain and floods Forecasters are warning of a potentially catastrophic storm across southern California over the next 36 hours, with New Year celebrations postponed and evacuation orders covering hundreds of properties. Forecast rain totals include 3 to 8in (7.5-20cm) for the coast and valleys of southern Santa Barbara and western Ventura county, and 8 to 16in for the foothills and mountains. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
-      "source": "The Guardian",
-      "published": "2026-12-31T15:24:22+00:00",
-      "image": "https://i.guim.co.uk/img/media/96ebfc93135187c09831d41447470593efac5840/598_0_2403_1923/master/2403.jpg?width=140&quality=85&auto=format&fit=max&s=13cc21a964bc23f766903f7a71ec9101"
+      "title": "Palestinian-American detained by Israel on hunger strike, says family",
+      "summary": "Hatem Mohtaseb's family have had no contact with him since Sunday and say they have been left in the dark.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-31T15:44:30+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/9D9E81B4-1435-484B-B2A4-F49D5EFA1B89-1798725387.jpg?resize=1200%2C675"
     },
     {
       "title": "Why has the US banned Chinese cars?",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
