@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T22:00:43.505288+00:00",
+  "updated_at": "2026-12-31T22:15:30.014449+00:00",
   "national": [
     {
       "title": "Bocah Perempuan Roma Tewas Ditembak di Depan Orang Tuanya di Hungaria",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
+      "summary": "Large parts of Asia and the Middle East, including the United Arab Emirates, have welcomed 2027.",
+      "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-31T22:01:34+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc52/live/d055a950-0564-11f2-83aa-1be806eb3ef7.jpg"
+    },
+    {
       "title": "Mary Bell, who killed two boys in 1968 when she was 11, dies",
       "summary": "Killer found guilty of manslaughter of Martin Brown, four, and Brian Howe, three, in Newcastle, was given new identity Mary Bell, who was convicted of killing two small children in the 1960s, has died. Bell was 11 when she was found guilty in December 1968 of the manslaughter of Martin Brown, four, and Brian Howe , three, in Newcastle upon Tyne. Continue reading...",
       "url": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies",
@@ -42,15 +50,11 @@
       "source": "Al Jazeera",
       "published": "2026-12-31T21:17:56+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Sequence-99.00_00_15_09.Still002-1798751861.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-31T21:12:28+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0da/live/427797e0-0516-11f2-83aa-1be806eb3ef7.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: TimeoutError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
