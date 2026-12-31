@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-31T02:15:35.951775+00:00",
+  "updated_at": "2026-12-31T02:30:43.089658+00:00",
   "national": [
     {
-      "title": "Indonesia di Bayang-bayang Bencana Sepanjang 2026",
-      "summary": "BNPB mencatat 2.758 bencana alam di Indonesia sepanjang 2026, dengan kebakaran hutan sebagai yang terbanyak. 6,8 juta jiwa terdampak, 471 meninggal.",
-      "url": "https://www.cnnindonesia.com/nasional/20261230142803-20-1444492/indonesia-di-bayang-bayang-bencana-sepanjang-2026",
+      "title": "Syahganda Penuhi Nazar Gunduli Kepala Usai Gibran Mundur Wapres",
+      "summary": "Kepala Bakom RI, Syahganda Nainggolan, menggunduli rambutnya sebagai nazar setelah Gibran Rakabuming mundur dari jabatan wakil presiden.",
+      "url": "https://www.cnnindonesia.com/nasional/20261231091147-20-1444714/tunaikan-nazar-gibran-mundur-kepala-bakom-syahganda-gunduli-rambutnya",
       "source": "CNN Indonesia",
-      "published": "2026-12-31T01:59:20+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/10/19/asap-karhutla-palangka-raya-1792386939952_169.jpeg?w=360&q=90"
+      "published": "2026-12-31T02:23:44+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/31/syahganda-digunduli-1798680723143_169.jpeg?w=360&q=90"
     },
     {
       "title": "Paus Leo dorong AS-Kuba gelar dialog pascaserangan di Havana",
@@ -29,19 +29,19 @@
   "international": [
     {
       "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "summary": "It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.",
+      "summary": "It is the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.",
       "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-31T01:34:18+00:00",
+      "published": "2026-12-31T02:19:56+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg"
     },
     {
-      "title": "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
-      "summary": "Brodie Trembath, 24, did not apply for bail during brief court appearance after crash in Greta on Wednesday night Get our breaking news email , free app or daily news podcast A driver of a ute who allegedly fled the scene after hitting a motorcyclist in the New South Wales Hunter Valley has been charged with murder by police. Emergency services were called to High Street in Greta at about 11pm on Wednesday after a 28-year-old man was critically injured. The motorcyclist was treated by paramedics but died at the scene. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/31/ute-driver-charged-murder-alleged-hit-and-run-killed-motorcyclist-greta-nsw-ntwnfb",
+      "title": "Woolworths announces $1bn in lost sales from cyber-attacks",
+      "summary": "Embattled retailer David Jones pauses gift card and reward points redemption after ‘suspected fraudulent activity’ on New Year’s Eve Get our breaking news email , free app or daily news podcast Woolworths said its two recent cyber-attacks have cost the company about $1bn in sales between 8 and 30 December, announcing that figure in an ASX update on New Year’s Eve. The Woolworths announcement comes as embattled retailer David Jones confirmed on Thursday it had temporarily paused gift card and rewards points redemptions following “suspected fraudulent activity”. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
       "source": "The Guardian",
-      "published": "2026-12-31T01:31:06+00:00",
-      "image": "https://i.guim.co.uk/img/media/0dd8d500bb82d23f4f62b813daf1d506d5751ec9/335_0_2155_1724/master/2155.jpg?width=140&quality=85&auto=format&fit=max&s=452e397a0373765b1205cbc7311b9277"
+      "published": "2026-12-31T02:08:58+00:00",
+      "image": "https://i.guim.co.uk/img/media/7feb6a68604e7250d7959a890a9b280ad394cddd/429_0_6463_5173/master/6463.jpg?width=140&quality=85&auto=format&fit=max&s=810da9bf5075c2b39fcb82d45fd6dadf"
     },
     {
       "title": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b35536a6723b-1798656874.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
