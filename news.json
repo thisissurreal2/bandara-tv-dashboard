@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-12-31T08:30:40.348135+00:00",
+  "updated_at": "2026-12-31T08:45:33.562223+00:00",
   "national": [
     {
-      "title": "Haedar Nashir: Kekuasaan dan Kekayaan Harus Bermanfaat bagi Masyarakat",
-      "summary": "Ketua Umum PP Muhammadiyah Haedar Nashir mengajak seluruh elemen bangsa menjadikan 2027 sebagai momentum memperkuat kebermaknaan hidup.",
-      "url": "https://www.cnnindonesia.com/nasional/20261231151141-20-1444898/haedar-nashir-kekuasaan-dan-kekayaan-harus-bermanfaat-bagi-masyarakat",
+      "title": "Penjelasan Perusahaan Permen Cikande PHK Karyawan Usai Pabrik Kebakaran",
+      "summary": "Pabrik permen di Cikande berhenti beroperasi pascakebakaran. Perusahaan memberikan penjelasan mengenai keputusan sejumlah karyawan diputus hubungan kerja.",
+      "url": "https://news.detik.com/berita/d-8821829/penjelasan-perusahaan-permen-cikande-phk-karyawan-usai-pabrik-kebakaran",
+      "source": "Detik",
+      "published": "2026-12-31T08:42:22+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/31/perusahaan-pabrik-permen-di-cikande-saat-mengumpulkan-seluruh-karyawan-1798706446097_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Karangan Bunga dan Doa di Rumah Duka Thareq Kemal Habibie",
+      "summary": "Putra bungsu BJ Habibie, Thareq Kemal, wafat di usia 60 tahun. Karangan bunga dan doa mengalir ke rumah duka.",
+      "url": "https://www.cnnindonesia.com/nasional/20261231151640-20-1444900/karangan-bunga-dan-doa-di-rumah-duka-thareq-kemal-habibie",
       "source": "CNN Indonesia",
-      "published": "2026-12-31T08:19:59+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2024/03/21/ketum-pp-muhammadiyah-haedar-nashir_169.jpeg?w=360&q=90"
+      "published": "2026-12-31T08:34:48+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/31/rumah-duka-thareq-kemal-habibie-1798704458654_169.png?w=360&q=90"
     },
     {
       "title": "Tim Seleksi buka pendaftaran calon anggota KPU-Bawaslu 7-18 Januari",
@@ -16,28 +24,20 @@
       "source": "ANTARA",
       "published": "2026-12-31T08:07:35+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/31/1000511314.jpg"
-    },
-    {
-      "title": "Pejabat dan Karangan Bunga Berdatangan ke Rumah Duka Tareq Habibie",
-      "summary": "Putra bungsu BJ Habibie, Thareq Kemal, wafat di usia 60 tahun. Karangan bunga dan pejabat berdatangan ke rumah duka untuk melayat.",
-      "url": "https://news.detik.com/berita/d-8821696/pejabat-dan-karangan-bunga-berdatangan-ke-rumah-duka-tareq-habibie",
-      "source": "Detik",
-      "published": "2026-12-31T07:54:50+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/31/thareq-kemal-habibie-1798703542903_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
     {
-      "title": "Nigerian singer Seyi Vibez apologises to fans after concert no-show sparks deadly rampage",
-      "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+      "title": "Exhausted Cubans want lives to improve but question whether US strikes will help",
+      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-31T08:27:19+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7572/live/28a70310-0452-11f2-b858-7d969661e661.jpg"
+      "published": "2026-12-31T08:35:33+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5da/live/3dc6fd60-04f0-11f2-b114-f7f97bf34b2c.jpg"
     },
     {
       "title": "Cold health alert for all England as Storm Eric to bring snow and high winds to UK",
-      "summary": "Met Office issues yellow weather warnings for snow across large parts of England and Wales A cold health alert has come into force covering all of England, as Storm Eric is set to bring snow and wind speeds of more than 80mph to parts of the UK on New Year’s Day. The Met Office has issued yellow weather warnings for snow across large parts of England and Wales, and for gales in the south-west of England. Continue reading...",
+      "summary": "Met Office issues yellow weather warnings for snow across large parts of England, Wales and Scotland A cold health alert has come into force covering all of England, as Storm Eric is set to bring snow and wind speeds of more than 80mph to parts of the UK on New Year’s Day. The Met Office has issued yellow weather warnings for snow across large parts of England and Wales, and for gales in the south-west of England. Continue reading...",
       "url": "https://www.theguardian.com/uk-news/2026/dec/31/storm-eric-yellow-weather-warning-snow-cold-health-alert-england-met-office",
       "source": "The Guardian",
       "published": "2026-12-31T08:11:47+00:00",
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798704409.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
