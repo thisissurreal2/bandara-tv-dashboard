@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-31T00:30:43.443955+00:00",
+  "updated_at": "2026-12-31T00:45:32.720354+00:00",
   "national": [
+    {
+      "title": "BMKG: Malam Tahun Baru Boleh Freekitiew tapi Langit Belum Tentu Free Hujan",
+      "summary": "BMKG mengatakan malam pergantian tahun 2027 belum tentu free hujan. Ini daftar wilayah yang berpotensi hujan.",
+      "url": "https://news.detik.com/berita/d-8820898/bmkg-malam-tahun-baru-boleh-freekitiew-tapi-langit-belum-tentu-free-hujan",
+      "source": "Detik",
+      "published": "2026-12-31T00:33:14+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/31/unggahan-akun-instagram-bmkg-tangkapan-layar-1798675998011_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Guru SD Surabaya Pakai Data Wali Murid Buat Pinjol, Kuras Duit Rp2 M",
       "summary": "Seorang guru di Surabaya memanfaatkan data pribadi 37 orang, mulai dari wali murid hingga rekan guru untuk pinjaman online, merugikan korban hingga Rp2 miliar.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-31T00:28:23+00:00",
       "image": "https://akcdn.detik.net.id/visual/2015/07/24/0676200f-0af8-4c87-a754-bff6467e55d7_169.jpg?w=360&q=90"
-    },
-    {
-      "title": "Yang Perlu Diketahui soal Perayaan Malam Tahun Baru di Jakarta",
-      "summary": "Perayaan malam tahun baru 2027 di Jakarta akan berlangsung di Monas dan Bundaran HI. Ada 30 ruas jalan ditutup mulai 31 Desember hingga 1 Januari",
-      "url": "https://news.detik.com/berita/d-8820885/yang-perlu-diketahui-soal-perayaan-malam-tahun-baru-di-jakarta",
-      "source": "Detik",
-      "published": "2026-12-31T00:01:06+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2024/12/31/suasana-monas-jelang-pergantian-tahun-2025_169.jpeg?w=360&q=90"
     },
     {
       "title": "Kaleidoskop 2026: Optimisme akhir tahun pasar modal Indonesia",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fcde/live/24011a20-0430-11f2-867a-3f6d23f2a099.png"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
