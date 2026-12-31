@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T11:32:31.030716+00:00",
+  "updated_at": "2026-12-31T11:45:35.304408+00:00",
   "national": [
     {
       "title": "Desa di Parigi Moutong Sulteng Terisolasi Akibat 8 Jembatan Putus",
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/9217058f4fff08d13ad76fc9cbb7301c2995a054/584_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=172856db0c82e954acc1f469279e6dea"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
