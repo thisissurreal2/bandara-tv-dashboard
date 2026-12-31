@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-31T08:45:33.562223+00:00",
+  "updated_at": "2026-12-31T09:00:49.315534+00:00",
   "national": [
+    {
+      "title": "KDM: Jabar Serahkan BIJB Kertajati ke Kemenhan 9 Januari 2027",
+      "summary": "Gubernur Jabar mengumumkan pengalihan aset pengelolaan Bandara Kertajati ke Kemenhan mulai 9 Januari 2027. Kertajati bakal jadi pusat industri pertahanan.",
+      "url": "https://www.cnnindonesia.com/nasional/20261231151211-20-1444897/kdm-jabar-serahkan-bijb-kertajati-ke-kemenhan-9-januari-2027",
+      "source": "CNN Indonesia",
+      "published": "2026-12-31T08:52:33+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2018/05/24/67499fb0-1dad-4f83-a976-725aa457981e_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Penjelasan Perusahaan Permen Cikande PHK Karyawan Usai Pabrik Kebakaran",
       "summary": "Pabrik permen di Cikande berhenti beroperasi pascakebakaran. Perusahaan memberikan penjelasan mengenai keputusan sejumlah karyawan diputus hubungan kerja.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-31T08:42:22+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/31/perusahaan-pabrik-permen-di-cikande-saat-mengumpulkan-seluruh-karyawan-1798706446097_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Karangan Bunga dan Doa di Rumah Duka Thareq Kemal Habibie",
-      "summary": "Putra bungsu BJ Habibie, Thareq Kemal, wafat di usia 60 tahun. Karangan bunga dan doa mengalir ke rumah duka.",
-      "url": "https://www.cnnindonesia.com/nasional/20261231151640-20-1444900/karangan-bunga-dan-doa-di-rumah-duka-thareq-kemal-habibie",
-      "source": "CNN Indonesia",
-      "published": "2026-12-31T08:34:48+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/31/rumah-duka-thareq-kemal-habibie-1798704458654_169.png?w=360&q=90"
     },
     {
       "title": "Tim Seleksi buka pendaftaran calon anggota KPU-Bawaslu 7-18 Januari",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Exhausted Cubans want lives to improve but question whether US strikes will help",
-      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+      "title": "Dozens feared dead after avalanche buries Kashmir village",
+      "summary": "Rescue operations are still under way and the death toll has not yet been confirmed.",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-31T08:35:33+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5da/live/3dc6fd60-04f0-11f2-b114-f7f97bf34b2c.jpg"
+      "published": "2026-12-31T08:48:16+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg"
+    },
+    {
+      "title": "Oil prices spike after reports Trump considering new strikes on Iran",
+      "summary": "Brent crude rises more than 4 percent following reports the Trump administration could resume major combat operations.",
+      "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-31T08:39:21+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26341185432618-1798701695_423f88-1798703182.jpg?resize=1200%2C630&quality=80"
     },
     {
       "title": "Cold health alert for all England as Storm Eric to bring snow and high winds to UK",
@@ -42,15 +50,11 @@
       "source": "The Guardian",
       "published": "2026-12-31T08:11:47+00:00",
       "image": "https://i.guim.co.uk/img/media/bdc48326f3818dbbb9f206bae5cdb3eef870f155/149_0_3464_2772/master/3464.jpg?width=140&quality=85&auto=format&fit=max&s=985854167310923715d46352770fbff6"
-    },
-    {
-      "title": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
-      "summary": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-31T08:06:57+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798704409.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
