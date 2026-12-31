@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T18:30:50.017181+00:00",
+  "updated_at": "2026-12-31T18:45:31.096926+00:00",
   "national": [
     {
       "title": "2027 Drone Show di Bundaran HI Saat Tahun Baru, Pemprov DKI Raih Rekor MURI",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Cuban authorities release dissident arrested shortly after US attack on Havana base",
+      "summary": "Detention of Manuel Cuesta Morúa, who is now under house arrest, had raised fears of crackdown on activists Authorities in Cuba have released a prominent political activist whose arrest earlier this week sparked fears of an intensified crackdown on dissidents. Manuel Cuesta Morúa, 64, was fined and released under house arrest, the Council for a Democratic Transition in Cuba, an opposition group, said on Thursday. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
+      "source": "The Guardian",
+      "published": "2026-12-31T18:24:38+00:00",
+      "image": "https://i.guim.co.uk/img/media/f3b0428e30da9e3687658aba6202dddeee046d6c/1260_530_1908_1527/master/1908.jpg?width=140&quality=85&auto=format&fit=max&s=15f96fd38aac38fb2cd73a5dbb8c484e"
+    },
+    {
       "title": "Trump signs law targeting Chinese vehicle technology over US security fears",
       "summary": "The new legislation expands restrictions on foreign involvement in the US auto industry, drawing criticism from Beijing.",
       "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-31T18:20:35+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b367e82-1798733442.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
-      "summary": "Telecoms group pledges to upgrade and preserve its remaining kiosks as part of efforts to keep communities connected BT has announced that it will make UK mobile and landline calls free from all of its phone boxes in 2027. Calls from 90% of its 10,000 phone boxes will require no coins or call charge with immediate effect, with all phone boxes free to use from early 2027. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
-      "source": "The Guardian",
-      "published": "2026-12-31T18:09:38+00:00",
-      "image": "https://i.guim.co.uk/img/media/cdb043105dca7a58d2798dd2d6c24afd49278d39/417_0_4168_3334/master/4168.jpg?width=140&quality=85&auto=format&fit=max&s=9f641e247f46868162dff62752d578e6"
     },
     {
       "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c169/live/6f723c30-0540-11f2-857b-116d6e26972c.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
