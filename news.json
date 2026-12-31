@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T18:58:03.928912+00:00",
+  "updated_at": "2026-12-31T19:00:49.139749+00:00",
   "national": [
     {
       "title": "2027 Drone Show di Bundaran HI Saat Tahun Baru, Pemprov DKI Raih Rekor MURI",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-31T18:59:27+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg"
+    },
+    {
       "title": "Cuban authorities release dissident arrested shortly after US attack on Havana base",
       "summary": "Detention of Manuel Cuesta Morúa, who is now under house arrest, had raised fears of crackdown on activists Authorities in Cuba have released a prominent political activist whose arrest earlier this week sparked fears of an intensified crackdown on dissidents. Manuel Cuesta Morúa, 64, was fined and released under house arrest, the Council for a Democratic Transition in Cuba, an opposition group, said on Thursday. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
@@ -42,14 +50,6 @@
       "source": "Al Jazeera",
       "published": "2026-12-31T18:20:35+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b367e82-1798733442.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-31T17:53:40+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c169/live/6f723c30-0540-11f2-857b-116d6e26972c.jpg"
     }
   ],
   "feed_warnings": [
