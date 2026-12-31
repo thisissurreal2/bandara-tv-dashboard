@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T20:15:32.818570+00:00",
+  "updated_at": "2026-12-31T20:30:39.426860+00:00",
   "national": [
     {
       "title": "Dugaan Rumah Pompa Disabotase di Jakbar, Satpol PP Dikerahkan Jaga",
@@ -32,8 +32,16 @@
       "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
       "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-31T20:05:30+00:00",
+      "published": "2026-12-31T20:15:31+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg"
+    },
+    {
+      "title": "Cities across the world are welcoming 2027",
+      "summary": "From fireworks over Sydney Harbour to ringing bells in Japan, people are celebrating the arrival of 2027.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/cities-across-the-world-are-welcoming-2027?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-31T20:14:31+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798747912.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Potentially catastrophic New Year’s storm threatens southern California",
@@ -42,18 +50,10 @@
       "source": "The Guardian",
       "published": "2026-12-31T19:56:16+00:00",
       "image": "https://i.guim.co.uk/img/media/96ebfc93135187c09831d41447470593efac5840/598_0_2403_1923/master/2403.jpg?width=140&quality=85&auto=format&fit=max&s=13cc21a964bc23f766903f7a71ec9101"
-    },
-    {
-      "title": "Thai devotees embrace symbolic rebirth inside coffins for 2027",
-      "summary": "Devotees in Thailand gathered at Wat Takien temple to take part in a Buddhist New Year ritual, lying in coffins",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/thai-devotees-embrace-symbolic-rebirth-inside-coffins-for-2027?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-31T19:53:38+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798746787.jpg?resize=1920%2C1080&quality=80"
     }
   ],
   "feed_warnings": [
-    "Detik: URLError",
+    "Detik: TimeoutError",
     "Detik: no fresh stories",
     "Detik: keeping previous story"
   ]
