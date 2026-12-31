@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-31T10:15:32.601231+00:00",
+  "updated_at": "2026-12-31T10:30:57.138783+00:00",
   "national": [
     {
-      "title": "Banjir di Parigi Moutong: 9 Orang Hilang, 8 Jembatan Putus",
-      "summary": "Banjir menerjang Kabupaten Parigi Moutong, Sulteng, menyebabkan satu orang meninggal dan sembilan hilang. Delapan jembatan terputus, desa terisolir.",
-      "url": "https://www.cnnindonesia.com/nasional/20261231165623-20-1444962/banjir-di-parigi-moutong-9-orang-hilang-8-jembatan-putus",
-      "source": "CNN Indonesia",
-      "published": "2026-12-31T10:12:43+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2024/06/23/banjir-kembali-landa-parigi-moutong-tiga-orang-jadi-korban-jiwa_169.jpeg?w=360&q=90"
+      "title": "Terlibat Tambang Ilegal, Eks Wakapolda Babel dan Kapolres Belitung Didemosi",
+      "summary": "Polri menggelar sidang etik terhadap Brigjen Murry Muranda dan AKBP Satria Darma terkait tambang ilegal. Keduanya dijatuhi sanksi dan mengajukan banding.",
+      "url": "https://news.detik.com/berita/d-8822021/terlibat-tambang-ilegal-eks-wakapolda-babel-dan-kapolres-belitung-didemosi",
+      "source": "Detik",
+      "published": "2026-12-31T10:27:39+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/karo-penmas-divisi-humas-polri-brigjen-trunoyudo-wisnu-andiko-saat-jumpa-pers-ondangdetikcom-1797820433862_169.jpeg?w=360&q=90"
     },
     {
-      "title": "47++ Ucapan Tahun Baru 2027 Singkat, Bermakna, dan Penuh Doa",
-      "summary": "Siapkan ucapan Tahun Baru 2027 untuk keluarga, rekan kerja, sahabat, hingga pasangan. Temukan pesan yang tepat untuk berbagi kebahagiaan!",
-      "url": "https://news.detik.com/berita/d-8821858/47-ucapan-tahun-baru-2027-singkat-bermakna-dan-penuh-doa",
-      "source": "Detik",
-      "published": "2026-12-31T09:30:55+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/31/ucapan-tahun-baru-2027-dalam-bahasa-inggris-1798697021368_169.jpeg?w=360&q=90"
+      "title": "FOTO: Dampak Banjir Sarolangun, Digerus Luapan Sungai Batang Asai",
+      "summary": "Rumah-rumah di tepi Sungai Batang Asai, Dusun Pelayang, Desa Pasar Pelawan, Sarolangun, Jambi, rusak berat dan terancam roboh akibat abrasi saat banjir.",
+      "url": "https://www.cnnindonesia.com/nasional/20261231162644-22-1444937/foto-dampak-banjir-sarolangun-digerus-luapan-sungai-batang-asai",
+      "source": "CNN Indonesia",
+      "published": "2026-12-31T10:20:19+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/31/dampak-banjir-sarolangun-digerus-sungai-batang-asai-1798708990586_169.jpeg?w=360&q=90"
     },
     {
       "title": "BPBD Tulungagung catat 16 bangunan rusak akibat gempa",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
+      "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-31T10:26:02+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7572/live/28a70310-0452-11f2-b858-7d969661e661.jpg"
+    },
+    {
       "title": "Handala rises over Istanbul ahead of New Year’s Day Palestine march",
       "summary": "An 18-metre Handala balloon has been erected in Istanbul ahead of a New Year’s Day march for Palestine.",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/handala-rises-over-istanbul-ahead-of-new-years-day-palestine-march?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-31T09:56:24+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798710971.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Dozens feared dead after avalanche buries Kashmir village",
-      "summary": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-31T09:34:08+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg"
     },
     {
       "title": "Households warned energy bills will not drop much in April due to cost of grid upgrades",
@@ -52,9 +52,5 @@
       "image": "https://i.guim.co.uk/img/media/bf895d419b661bb8e452da929fdd018e71fffbe0/1248_526_6163_4931/master/6163.jpg?width=140&quality=85&auto=format&fit=max&s=3673141d3f64e7cd239c543c90201651"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
