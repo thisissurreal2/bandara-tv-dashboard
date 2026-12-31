@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-31T00:15:36.075816+00:00",
+  "updated_at": "2026-12-31T00:30:43.443955+00:00",
   "national": [
     {
-      "title": "Fakta-fakta Kasus Goreng Saham PT DSSA Picu Amarah Investor Asing",
-      "summary": "Bareskrim Polri menetapkan 18 orang sebagai tersangka dalam kasus manipulasi pasar dan perdagangan efek atas saham PT Dian Swastatika Sentosa",
-      "url": "https://www.cnnindonesia.com/nasional/20261231063807-12-1444678/fakta-fakta-kasus-goreng-saham-pt-dssa-picu-amarah-investor-asing",
+      "title": "Guru SD Surabaya Pakai Data Wali Murid Buat Pinjol, Kuras Duit Rp2 M",
+      "summary": "Seorang guru di Surabaya memanfaatkan data pribadi 37 orang, mulai dari wali murid hingga rekan guru untuk pinjaman online, merugikan korban hingga Rp2 miliar.",
+      "url": "https://www.cnnindonesia.com/nasional/20261231064208-12-1444680/guru-sd-surabaya-pakai-data-wali-murid-buat-pinjol-kuras-duit-rp2-m",
       "source": "CNN Indonesia",
-      "published": "2026-12-31T00:01:46+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/10/16/ihsg-ambrol-dan-dolar-tembus-rp18000-ada-apa-dengan-msci-1792133458307_169.jpeg?w=360&q=90"
+      "published": "2026-12-31T00:28:23+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2015/07/24/0676200f-0af8-4c87-a754-bff6467e55d7_169.jpg?w=360&q=90"
     },
     {
       "title": "Yang Perlu Diketahui soal Perayaan Malam Tahun Baru di Jakarta",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Millions of workers to gain stronger unfair dismissal rights from Friday",
-      "summary": "Continued implementation of Employment Rights Act grants protection to qualifying employees after six months Almost 6 million workers across Great Britain will gain stronger protections against unfair dismissal from Friday. In one of the biggest shake-ups of employment law in a generation, workers will have the right to claim unfair dismissal after six months instead of needing to wait two years. Continue reading...",
-      "url": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday",
+      "title": "Rose Parade postponed as potentially ‘life-threatening’ storm to hit southern California",
+      "summary": "Pasadena organizers say they hope famed New Year’s Day parade can go ahead a day later on Saturday California’s annual Rose Parade has been postponed as a potentially “life-threatening” storm is predicted to hit the Los Angeles area on New Year’s Day. Organizers announced on Wednesday that the famous parade would be delayed due to the expected heavy rain and dangerous winds throughout southern California. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm",
       "source": "The Guardian",
-      "published": "2026-12-31T00:01:34+00:00",
-      "image": "https://i.guim.co.uk/img/media/d70bd652d69fd7948ba84b902ad63cdf8fc9c80c/909_0_2881_2305/master/2881.jpg?width=140&quality=85&auto=format&fit=max&s=5be19f0fdd231552767b72701f9fa80a"
+      "published": "2026-12-31T00:11:28+00:00",
+      "image": "https://i.guim.co.uk/img/media/1bcbdde05d8767d68279d805391b81df4d69ba1c/85_0_2531_2025/master/2531.jpg?width=140&quality=85&auto=format&fit=max&s=4a8d0f64c343424b22cb83c81f0fe9da"
     },
     {
-      "title": "Hong Kong lights up skies with its largest-ever drone show",
-      "summary": "Hong Kong staged a record 5,000 drones over the skies at Victoria Harbour waterfront.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss",
+      "title": "Why does Gadarif matter in Sudan’s war?",
+      "summary": "Its farms, grain reserves and border location give Gadarif major economic and military importance.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-31T00:00:45+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798675227.jpg?resize=1920%2C1080&quality=80"
+      "published": "2026-12-31T00:06:23+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2020/11/AP_20329708515079.jpg?resize=1920%2C1440"
     },
     {
       "title": "The 'quiet' Indian films that made a mark in 2026",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fcde/live/24011a20-0430-11f2-867a-3f6d23f2a099.png"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
