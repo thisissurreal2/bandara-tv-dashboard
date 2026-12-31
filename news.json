@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-31T04:45:54.136391+00:00",
+  "updated_at": "2026-12-31T05:00:45.797414+00:00",
   "national": [
+    {
+      "title": "Survei BPS: Kualitas Hidup Warga RI 2026 Makin Baik, IPM DKI Tertinggi",
+      "summary": "BPS mencatat IPM Indonesia 2026 mencapai 76,59, meningkat 0,69 poin. Kualitas hidup masyarakat terus membaik, dengan DKI Jakarta sebagai provinsi tertinggi.",
+      "url": "https://news.detik.com/berita/d-8821275/survei-bps-kualitas-hidup-warga-ri-2026-makin-baik-ipm-dki-tertinggi",
+      "source": "Detik",
+      "published": "2026-12-31T04:56:26+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/31/bps-ungkap-kaleidoskop-statistik-indonesia-2026-1798692915207_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Polisi Ungkap 9 Kasus BBM Ilegal, 10.500 Liter Disita",
       "summary": "Polres Indragiri Hulu (Inhu), Polda Riau, mengungkap sembilan kasus dugaan penyalahgunaan bahan bakar minyak (BBM) selama tiga bulan terakhir.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-31T04:42:54+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/31/polisi-ungkap-9-kasus-bbm-ilegal-10500-liter-disita-1798679942171_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Polda Riau Ungkap 7 Kasus Curanmor, 9 Tersangka Diamankan",
-      "summary": "Polda Riau ungkap tujuh kasus curanmor dan penggelapan, amankan 9 tersangka. Polisi jamin keamanan pemilik kendaraan dengan penangkapan ini.",
-      "url": "https://news.detik.com/melindungi-tuah-marwah/d-8821242/polda-riau-ungkap-7-kasus-curanmor-9-tersangka-diamankan",
-      "source": "Detik",
-      "published": "2026-12-31T04:38:16+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/31/polda-riau-menangkap-9-tersangka-curanmor-dan-menyita-belasan-mpotor-selama-desember-2026-1798691816703_169.jpeg?w=360&q=90"
     },
     {
       "title": "Penguatan rupiah dipengaruhi intervensi BI di tengah suasana liburan",
@@ -27,6 +27,14 @@
     }
   ],
   "international": [
+    {
+      "title": "Cuban president vows never to surrender as US urges Americans to leave island",
+      "summary": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US The Castros who could be key to how Cuba crisis plays out Cuba’s leaders have vowed never to “kneel before the empire” and poured scorn on the Trump administration’s airstrikes as the US embassy in Cuba advised its citizens to consider leaving the island nation. The country’s president said on Wednesday that Cuba would never surrender and the bombing of a naval shipyard was “totally ridiculous” because Havana posed no security threat to the US. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+      "source": "The Guardian",
+      "published": "2026-12-31T04:49:39+00:00",
+      "image": "https://i.guim.co.uk/img/media/be63be9ac9958aa91fffdf76fff90b396aa7f42d/0_0_6319_5055/master/6319.jpg?width=140&quality=85&auto=format&fit=max&s=a1f4a24412c20f3f67910c74273a4346"
+    },
     {
       "title": "Starting from nothing: How displaced Yemenis are rebuilding their lives",
       "summary": "Displacement crisis worsens as host communities lack resources to support families fleeing Yemen's escalating conflict.",
@@ -42,14 +50,6 @@
       "source": "BBC",
       "published": "2026-12-31T04:03:45+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa00/live/deace920-04cc-11f2-9537-e3c511590280.jpg"
-    },
-    {
-      "title": "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
-      "summary": "Brodie Trembath, 24, did not apply for bail during brief court appearance after crash in Greta, with police alleging ‘there was premeditation’ Get our breaking news email , free app or daily news podcast A driver of a ute who allegedly fled the scene after hitting a motorcyclist in the New South Wales Hunter Valley has been charged with murder by police. Emergency services were called to High Street in Greta at about 11pm on Wednesday after a 28-year-old man was critically injured. The motorcyclist was treated by paramedics but died at the scene. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/31/ute-driver-charged-murder-alleged-hit-and-run-killed-motorcyclist-greta-nsw-ntwnfb",
-      "source": "The Guardian",
-      "published": "2026-12-31T03:56:28+00:00",
-      "image": "https://i.guim.co.uk/img/media/0dd8d500bb82d23f4f62b813daf1d506d5751ec9/335_0_2155_1724/master/2155.jpg?width=140&quality=85&auto=format&fit=max&s=452e397a0373765b1205cbc7311b9277"
     }
   ],
   "feed_warnings": []
