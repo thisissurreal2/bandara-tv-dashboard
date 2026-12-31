@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T23:45:32.881475+00:00",
+  "updated_at": "2026-12-31T00:00:46.865933+00:00",
   "national": [
     {
       "title": "Daftar Daerah Larang Petasan dan Kembang Api Malam Tahun Baru 2027",
@@ -28,11 +28,11 @@
   ],
   "international": [
     {
-      "title": "Black and Asian women significantly less likely to have successful IVF, study finds",
-      "summary": "Exclusive: UK researchers find disparities in live birth rates persist even after accounting for age, BMI and socioeconomic status Black and Asian women are significantly less likely to have successful IVF treatment resulting in a baby, according to the most comprehensive study of its kind. In the UK, births via IVF have increased in recent years, with about one in 32 births now the result of the treatment. Yet women from ethnic minority backgrounds still face substantially lower success rates. Continue reading...",
+      "title": "Black and Asian women in UK much less likely to have successful IVF, study finds",
+      "summary": "Exclusive: Disparities in live birth rates persist even after accounting for age, BMI and socioeconomic status Black and Asian women are significantly less likely to have successful IVF treatment resulting in a baby, according to the most comprehensive study of its kind. In the UK, births via IVF have increased in recent years, with about one in 32 births now the result of the treatment. Yet women from ethnic minority backgrounds still face substantially lower success rates. Continue reading...",
       "url": "https://www.theguardian.com/society/2026/dec/30/black-and-asian-women-ivf-study",
       "source": "The Guardian",
-      "published": "2026-12-30T23:30:34+00:00",
+      "published": "2026-12-30T23:44:12+00:00",
       "image": "https://i.guim.co.uk/img/media/171752763d9dea4a49e357b1b4cb457ab558112d/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=1db653199d07e3f040fb45ada7d6a602"
     },
     {
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fcde/live/24011a20-0430-11f2-867a-3f6d23f2a099.png"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
