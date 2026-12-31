@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-31T04:30:43.439857+00:00",
+  "updated_at": "2026-12-31T04:45:54.136391+00:00",
   "national": [
     {
-      "title": "Kesaksian Warga Trenggalek Diguncang Gempa: Kuenceng Pol Mas",
-      "summary": "Anita Dwi (28) sedang memberi makan ternak saat gempa M 6,4 mengguncang Trenggalek. Guncangan besar itu sampai membuat ia ketakutan kandang ternak ambruk.",
-      "url": "https://www.cnnindonesia.com/nasional/20261231111215-20-1444762/kesaksian-warga-trenggalek-diguncang-gempa-kuenceng-pol-mas",
+      "title": "Polisi Ungkap 9 Kasus BBM Ilegal, 10.500 Liter Disita",
+      "summary": "Polres Indragiri Hulu (Inhu), Polda Riau, mengungkap sembilan kasus dugaan penyalahgunaan bahan bakar minyak (BBM) selama tiga bulan terakhir.",
+      "url": "https://www.cnnindonesia.com/nasional/20261231082524-12-1444693/polisi-ungkap-9-kasus-bbm-ilegal-10500-liter-disita",
       "source": "CNN Indonesia",
-      "published": "2026-12-31T04:24:33+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/31/gempa-magnitudo-68-di-trenggalek-terasa-di-bali-1798685980313_169.png?w=360&q=90"
+      "published": "2026-12-31T04:42:54+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/31/polisi-ungkap-9-kasus-bbm-ilegal-10500-liter-disita-1798679942171_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Buntut Tewasnya Silva, MK Diminta Atur Pelaku Anak Dihukum Seperti Orang Dewasa",
-      "summary": "Advokat mengajukan permohonan pengujian materiil pasal-pasal dalam Sistem Peradilan Pidana Anak (UU SPPA) ke Mahkamah Konstitusi (MK).",
-      "url": "https://news.detik.com/berita/d-8821188/buntut-tewasnya-silva-mk-diminta-atur-pelaku-anak-dihukum-seperti-orang-dewasa",
+      "title": "Polda Riau Ungkap 7 Kasus Curanmor, 9 Tersangka Diamankan",
+      "summary": "Polda Riau ungkap tujuh kasus curanmor dan penggelapan, amankan 9 tersangka. Polisi jamin keamanan pemilik kendaraan dengan penangkapan ini.",
+      "url": "https://news.detik.com/melindungi-tuah-marwah/d-8821242/polda-riau-ungkap-7-kasus-curanmor-9-tersangka-diamankan",
       "source": "Detik",
-      "published": "2026-12-31T04:01:44+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2024/03/25/gedung-mahkamah-konstitusi-mk-anggi-muliawatidetikcom-5_169.jpeg?w=360&q=90"
+      "published": "2026-12-31T04:38:16+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/31/polda-riau-menangkap-9-tersangka-curanmor-dan-menyita-belasan-mpotor-selama-desember-2026-1798691816703_169.jpeg?w=360&q=90"
     },
     {
       "title": "Penguatan rupiah dipengaruhi intervensi BI di tengah suasana liburan",
@@ -27,6 +27,14 @@
     }
   ],
   "international": [
+    {
+      "title": "Starting from nothing: How displaced Yemenis are rebuilding their lives",
+      "summary": "Displacement crisis worsens as host communities lack resources to support families fleeing Yemen's escalating conflict.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/starting-from-nothing-how-displaced-yemenis-are-rebuilding-their-lives?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-31T04:28:35+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/A-fruit-and-vegetable-market-in-Mukalla-where-some-internally-displaced-Yemenis-buy-produce-to-sell-at-their-own-stalls-across-the-city-as-they-seek-to-rebuild-their-livelihoods.-Saeed-Al-BatatiAl-Jazeera1-1798648770.jpeg?resize=1920%2C1440"
+    },
     {
       "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
       "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
@@ -42,19 +50,7 @@
       "source": "The Guardian",
       "published": "2026-12-31T03:56:28+00:00",
       "image": "https://i.guim.co.uk/img/media/0dd8d500bb82d23f4f62b813daf1d506d5751ec9/335_0_2155_1724/master/2155.jpg?width=140&quality=85&auto=format&fit=max&s=452e397a0373765b1205cbc7311b9277"
-    },
-    {
-      "title": "Israeli president condemns racist attacks against Arab minority",
-      "summary": "Israeli President, Isaac Herzog, condemned racist attacks against Palestinian citizens of Israel.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-31T03:05:58+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798686335.jpg?resize=1200%2C675"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
