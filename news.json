@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T14:30:42.675828+00:00",
+  "updated_at": "2026-12-31T14:45:32.085803+00:00",
   "national": [
+    {
+      "title": "Tarif Mikrotrans Rp 2.000 Mulai Berlaku 2027, Sopir Akan Dilatih",
+      "summary": "Dishub DKI Jakarta menyesuaikan tarif Mikrotrans menjadi Rp 2.000. Sopir akan dilatih untuk meningkatkan pelayanan.",
+      "url": "https://news.detik.com/berita/d-8822377/tarif-mikrotrans-rp-2-000-mulai-berlaku-2027-sopir-akan-dilatih",
+      "source": "Detik",
+      "published": "2026-12-31T14:38:25+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/27/mulai-januari-2027-jakarta-terapkan-tarif-integrasi-transportasi-1798371807599_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Mensesneg: Selamat Tahun Baru 2027, mari pererat persaudaraan",
+      "summary": "Menteri Sekretaris Negara (Mensesneg) Prasetyo Hadi mewakili Presiden Prabowo Subianto dan Pemerintah Republik ...",
+      "url": "https://www.antaranews.com/berita/5945295/mensesneg-selamat-tahun-baru-2027-mari-pererat-persaudaraan",
+      "source": "ANTARA",
+      "published": "2026-12-31T14:17:03+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/18/IMG_5834.jpeg"
+    },
     {
       "title": "FOTO: Penjagaan di Tengah Hujan Lebat Bundaran HI Jelang 2027",
       "summary": "Warga memadati Bundaran HI Jakarta siap menyambut perayaan tahun baru 2027.",
@@ -8,22 +24,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-31T14:15:43+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/31/penjagaan-lalulintas-di-bundaran-hi-jelang-pergantian-tahun-2027-1798724315931_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Kapolri Pastikan Perayaan Tahun Baru 2027 Lancar, Aceh-Papua Jadi Perhatian",
-      "summary": "Kapolri Jenderal Suyudi memastikan perayaan malam tahun baru 2027 aman dan kondusif. Pengecekan dilakukan di berbagai lokasi untuk menjaga keamanan.",
-      "url": "https://news.detik.com/berita/d-8822252/kapolri-pastikan-perayaan-tahun-baru-2027-lancar-aceh-papua-jadi-perhatian",
-      "source": "Detik",
-      "published": "2026-12-31T13:05:48+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/31/kapolri-jenderal-suyudi-ario-seto-bersama-panglima-tni-jenderal-agus-subiyanto-dan-menteri-sekretaris-negara-mensesneg-prasety-1798716855979_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "KAI Commuter tambah 30 perjalanan Commuter Line pada malam Tahun Baru",
-      "summary": "PT Kereta Commuter Indonesia (KAI Commuter) menambah 30 perjalanan Commuter Line pada malam pergantian tahun seiring ...",
-      "url": "https://www.antaranews.com/berita/5945131/kai-commuter-tambah-30-perjalanan-commuter-line-pada-malam-tahun-baru",
-      "source": "ANTARA",
-      "published": "2026-12-31T13:04:05+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/31/1000952780.jpg"
     }
   ],
   "international": [
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
