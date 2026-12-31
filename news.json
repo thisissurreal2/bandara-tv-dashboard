@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-31T09:15:33.395966+00:00",
+  "updated_at": "2026-12-31T09:30:40.103935+00:00",
   "national": [
     {
-      "title": "Tuai Polemik, Kemenbud Bongkar Konstruksi Cungkup di Atas Candi Sukuh",
-      "summary": "Ditjen PKT Kemenbud akhirnya membongkar proyek bangunan cungkup di atap Candi Sukuh, Karanganyar. Sebelumnya ada desakan dari warga hingga kepala daerah.",
-      "url": "https://www.cnnindonesia.com/nasional/20261231153427-20-1444909/tuai-polemik-kemenbud-bongkar-konstruksi-cungkup-di-atas-candi-sukuh",
+      "title": "2 Polisi Terlibat Kasus Narkoba Bad Boy, Dapat Miliaran Demi Hapus DPO",
+      "summary": "Dua anggota polisi terlibat jaringan narkoba Faturahman alias Bad Boy. Mereka menerima uang dan membocorkan informasi.",
+      "url": "https://www.cnnindonesia.com/nasional/20261231160916-12-1444930/2-polisi-terlibat-kasus-narkoba-bad-boy-dapat-miliaran-demi-hapus-dpo",
       "source": "CNN Indonesia",
-      "published": "2026-12-31T09:13:39+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/31/pembongkaran-bangunan-cangkup-di-atas-candi-sukuh-karanganyar-1798706355099_169.jpeg?w=360&q=90"
+      "published": "2026-12-31T09:22:56+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/31/dua-polisi-terlibat-kasus-narkoba-bad-boy-terima-miliaran-untuk-hapus-dpo-1798708233114_169.jpeg?w=360&q=90"
     },
     {
       "title": "Jelang Tahun Baru, Polres Rohil Gagalkan Peredaran 20 Kg Sabu di Panipahan",
@@ -32,25 +32,29 @@
       "summary": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
       "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-31T09:06:05+00:00",
+      "published": "2026-12-31T09:29:00+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg"
     },
     {
-      "title": "Crack open a tinnie! Canned cocktail and premixed drink sales leap 28%",
-      "summary": "The market for spirits may be shrinking, but brands such Buzzballz, Au Vodka and Moth are flying off the shelves Making cocktails was once an expensive faff involving ebottles of spirits, syrups and fruit juices – but this New Year’s Eve, you are just as likely to hear the sound of cans popping as the rattle of a shaker. Sales of spirits such as vodka, gin and rum are falling, but canned cocktails and other premixed drinks are flying off supermarket shelves. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/31/canned-cocktail-tins-premixed-drinks-sales-leap-2026",
+      "title": "Households warned energy bills will not drop much in April over cost of grid upgrades",
+      "summary": "Consultancy says millions in Great Britain facing steeper rises from 1 January may only see 1% fall in spring Millions of people who are already bracing for a steep rise in energy costs from New Year’s Day have been warned not to bank on significant relief at the next price cap review in the spring because of the cost of upgrading Great Britain’s energy grid. Gas and electricity prices will rise by 26% from 1 January, after the steepest increase in wholesale prices since the winter following Russia’s invasion of Ukraine. Continue reading...",
+      "url": "https://www.theguardian.com/money/2026/dec/31/households-warned-energy-bills-will-not-drop-much-in-april-over-cost-of-grid-upgrades",
       "source": "The Guardian",
-      "published": "2026-12-31T09:00:47+00:00",
-      "image": "https://i.guim.co.uk/img/media/de0d897837a2325f1fe2157a7717310c6763ad28/1359_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=6e075330fdac1cb5753d0b1dce41ae96"
+      "published": "2026-12-31T09:14:13+00:00",
+      "image": "https://i.guim.co.uk/img/media/bf895d419b661bb8e452da929fdd018e71fffbe0/1248_526_6163_4931/master/6163.jpg?width=140&quality=85&auto=format&fit=max&s=3673141d3f64e7cd239c543c90201651"
     },
     {
-      "title": "Oil prices spike after reports Trump considering new strikes on Iran",
-      "summary": "Brent crude rises more than 4 percent following reports the Trump administration could resume major combat operations.",
-      "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
+      "title": "LIVE: About 60 feared dead as avalanche hits India-administered Kashmir",
+      "summary": "Around 60 people are feared killed by an avalanche in Gurez village of the disputed Himalayan region.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-31T08:39:21+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26341185432618-1798701695_423f88-1798703182.jpg?resize=1200%2C630&quality=80"
+      "published": "2026-12-31T09:03:59+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26363431899884-1798701267.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
