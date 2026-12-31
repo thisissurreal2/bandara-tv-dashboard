@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-31T01:30:47.103082+00:00",
+  "updated_at": "2026-12-31T01:45:36.282160+00:00",
   "national": [
     {
-      "title": "Puncak Drama Politik Gibran dan Relasi Prabowo-Jokowi",
-      "summary": "Pergantian wakil presiden dari Gibran ke Amran diyakini menandai perubahan politik signifikan, terutama terkait relasi politik Presiden Prabowo dan Joko Widodo.",
-      "url": "https://www.cnnindonesia.com/nasional/20261229185912-32-1444194/puncak-drama-politik-gibran-dan-relasi-prabowo-jokowi",
+      "title": "Penampakan Ledi dan Rombongan Kasus Narkoba Diboyong ke Jakarta",
+      "summary": "Polri membawa 31 tersangka kasus peredaran narkoba jaringan Ledi dari Sumatra Selatan dan Aceh pada Rabu (30/12).",
+      "url": "https://www.cnnindonesia.com/nasional/20261231081116-16-1444691/penampakan-ledi-dan-rombongan-kasus-narkoba-diboyong-ke-jakarta",
       "source": "CNN Indonesia",
-      "published": "2026-12-31T01:28:57+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/11/gibran-rakabuming-raka-hadiri-pelantikan-wapres-1796984387605_169.jpeg?w=360&q=90"
+      "published": "2026-12-31T01:42:42+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/31/polri-boyong-31-tersangka-jaringan-narkoba-ledi-ke-jakarta-1798679606397_169.jpeg?w=360&q=90"
     },
     {
       "title": "21 KA Berhenti di Stasiun Jatinegara Saat Malam Tahun Baru, Ini Daftarnya",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-      "summary": "The latest attacks have drawn condemnation from countries around the world.",
-      "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "summary": "It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-31T01:16:09+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c55/live/e3aab9b0-0478-11f2-b462-6bbda1ac84cb.jpg"
+      "published": "2026-12-31T01:34:18+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg"
     },
     {
-      "title": "‘A day of reckoning’: landmark report condemns failures to investigate abuse at Epstein’s New Mexico ranch",
-      "summary": "Commission delivers scathing attack on officials for not following up on reports of trafficking and sexual abuse Interviews with workers at Jeffrey Epstein’s sprawling ranch in New Mexico reveal they saw young women coming and going but did not believe they were underage or in trouble, according to a nearly year-long study by state lawmakers released on Wednesday. The depositions were among new information gathered by the New Mexico Survivors’ Truth Commission in a final report that delivered a scathing attack on law enforcement for not following up on reports of trafficking and sexual abuse at Zorro Ranch. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/30/jeffrey-epstein-report-new-mexico-ranch",
+      "title": "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
+      "summary": "Brodie Trembath, 24, did not apply for bail during brief court appearance after crash in Greta on Wednesday night Get our breaking news email , free app or daily news podcast A driver of a ute who allegedly fled the scene after hitting a motorcyclist in New South Wales has been charged with murder by police. Emergency services were called to High Street in Greta at about 11pm on Wednesday after a 28-year-old man was critically injured. The motorcyclist was treated by paramedics but died at the scene. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/31/ute-driver-charged-murder-alleged-hit-and-run-killed-motorcyclist-greta-nsw-ntwnfb",
       "source": "The Guardian",
-      "published": "2026-12-31T01:09:30+00:00",
-      "image": "https://i.guim.co.uk/img/media/107c723b9a9c8259cf36f0bff5cc7a8c1a394f2b/603_0_6666_5335/master/6666.jpg?width=140&quality=85&auto=format&fit=max&s=dd71ea1163ddbcf8665adffc2ac6627f"
+      "published": "2026-12-31T01:31:06+00:00",
+      "image": "https://i.guim.co.uk/img/media/0dd8d500bb82d23f4f62b813daf1d506d5751ec9/335_0_2155_1724/master/2155.jpg?width=140&quality=85&auto=format&fit=max&s=452e397a0373765b1205cbc7311b9277"
     },
     {
       "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798677938.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
