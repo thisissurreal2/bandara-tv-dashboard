@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-31T21:00:43.038791+00:00",
+  "updated_at": "2026-12-31T21:15:48.386400+00:00",
   "national": [
+    {
+      "title": "Padatnya Tugu Kujang Kota Bogor Saat Malam Tahun Baru",
+      "summary": "Warga Bogor merayakan malam Tahun Baru 2027 di Tugu Kujang dengan kembang api dan sorakan. Keramaian juga terlihat di Alun-alun Kota Bogor.",
+      "url": "https://news.detik.com/berita/d-8822623/padatnya-tugu-kujang-kota-bogor-saat-malam-tahun-baru",
+      "source": "Detik",
+      "published": "2026-12-31T20:55:29+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2027/01/01/padatnya-tugu-kujang-kota-bogor-saat-malam-tahun-baru-1798750489795_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Polisi: Gangguan Kamtibmas di Tangerang Kota Naik 72 Persen pada 2026",
       "summary": "Polres Metro Tangerang Kota melaporkan peningkatan gangguan Kamtibmas 72% pada 2026, dibandingkan setahun sebelumnya. Curanmor mendominasi.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-31T20:30:45+00:00",
       "image": "https://akcdn.detik.net.id/visual/2022/02/02/ilustrasi-kelompok-mafia_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Penumpang Menumpuk di Stasiun Sudirman, KAI Batasi Akses Masuk",
-      "summary": "Masyarakat memadati Stasiun Sudirman usai Tahun Baru 2027. KAI Commuter memberlakukan pembatasan akses demi keselamatan dan kenyamanan penumpang.",
-      "url": "https://news.detik.com/berita/d-8822612/penumpang-menumpuk-di-stasiun-sudirman-kai-batasi-akses-masuk",
-      "source": "Detik",
-      "published": "2026-12-31T19:37:30+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2027/01/01/kepadatan-di-stasiun-sudirman-jakarta-1798745815281_169.jpeg?w=360&q=90"
     },
     {
       "title": "Presiden Prabowo: Selamat Tahun Baru 2027",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
-      "summary": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
-      "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-31T21:12:28+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0da/live/427797e0-0516-11f2-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "title": "Lula excludes former environment minister from new cabinet",
+      "summary": "The Brazilian president said environmentalist Marina Silva was 'tired', an assessment she disputes.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-31T20:46:16+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2022/02/PAKISTAN-NOSHKI-PANJGUR-1000x562-1.jpg?resize=1200%2C675"
+      "published": "2026-12-31T20:56:00+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b36b42edfd9-1798747183.jpg?resize=1920%2C1440"
     },
     {
       "title": "Trump says US working to get stranded Americans out of Cuba",
@@ -42,19 +50,7 @@
       "source": "The Guardian",
       "published": "2026-12-31T20:27:00+00:00",
       "image": "https://i.guim.co.uk/img/media/9a06316a7fd1bd59aa65824463ca8cbda7302eae/315_0_3136_2510/master/3136.jpg?width=140&quality=85&auto=format&fit=max&s=b2cf4b4dc37e0d00386c4ebda6038fdc"
-    },
-    {
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-      "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day. The mayor of Ukraine's Kharkiv city said a drone attack had killed a 16-year-old boy and injured two other people. Ukrainian military officials said on Thursday evening that three people had been killed and 11 injured since the ceasefire went into effect.",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-31T20:15:31+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
