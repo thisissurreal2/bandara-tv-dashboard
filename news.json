@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-31T03:30:42.157862+00:00",
+  "updated_at": "2026-12-31T03:36:45.950662+00:00",
   "national": [
+    {
+      "title": "Gempa Magnitudo 6,8 di Trenggalek, BMKG Sebut Tidak Berpotensi Tsunami",
+      "summary": "Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) menyatakan gempa dengan magnitudo 6,8 yang mengguncang Trenggalek, Jawa Timur, tidak berpotensi tsunami.",
+      "url": "https://www.cnnindonesia.com/nasional/20261231101626-20-1444743/gempa-magnitudo-68-di-trenggalek-bmkg-sebut-tidak-berpotensi-tsunami",
+      "source": "CNN Indonesia",
+      "published": "2026-12-31T03:35:04+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2016/11/21/f26faae5-d7b3-4ba6-b508-e53f4ff585e4_169.jpg?w=360&q=90"
+    },
     {
       "title": "Penyebab Gempa M 6,8 M di Trenggalek: Deformasi di Lempeng Samudera",
       "summary": "Gempa bumi M 6,8 yang mengguncang Trenggalek, Jawa Timur (Jatim) akibat aktivitas deformasi batuan dalam lempeng di dasar laut atau intraslab.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-31T03:25:59+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/31/dampak-gempa-di-trenggalek-1798686504923_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Rentetan OTT KPK 2026, 14 Kepala Daerah Terseret Korupsi",
-      "summary": "KPK menangkap sejumlah kepala daerah dalam OTT sepanjang 2026, terdiri dari satu wali kota dan 13 bupati terkait dugaan korupsi dan suap.",
-      "url": "https://www.cnnindonesia.com/nasional/20261230145021-12-1444476/rentetan-ott-kpk-2026-14-kepala-daerah-terseret-korupsi",
-      "source": "CNN Indonesia",
-      "published": "2026-12-31T03:20:15+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/10/21/sidang-putusan-bupati-pati-nonaktif-sudewo-1792555217388_169.jpeg?w=360&q=90"
     },
     {
       "title": "Penguatan rupiah dipengaruhi intervensi BI di tengah suasana liburan",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Indonesia’s Papua ‘trapped in a spiral of violence’, decades after Dutch rule",
-      "summary": "Papuan leaders call for peace talks after riots kill at least 62 in a conflict that dates to the end of colonial rule.",
-      "url": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
+      "title": "Israeli president condemns racist attacks against Arab minority",
+      "summary": "Israeli President, Isaac Herzog, condemned racist attacks against Palestinian citizens of Israel.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-31T02:33:12+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26335326427116-1798683446.jpg?resize=1920%2C1440"
+      "published": "2026-12-31T03:05:58+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798686335.jpg?resize=1200%2C675"
     },
     {
       "title": "Trump reportedly mulling new attacks on Iran",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
