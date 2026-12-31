@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-31T21:45:31.317614+00:00",
+  "updated_at": "2026-12-31T22:00:43.505288+00:00",
   "national": [
     {
-      "title": "Padatnya Tugu Kujang Kota Bogor Saat Malam Tahun Baru",
-      "summary": "Warga Bogor merayakan malam Tahun Baru 2027 di Tugu Kujang dengan kembang api dan sorakan. Keramaian juga terlihat di Alun-alun Kota Bogor.",
-      "url": "https://news.detik.com/berita/d-8822623/padatnya-tugu-kujang-kota-bogor-saat-malam-tahun-baru",
+      "title": "Bocah Perempuan Roma Tewas Ditembak di Depan Orang Tuanya di Hungaria",
+      "summary": "Seorang pria menembak bocah perempuan Roma berusia 9 tahun di Hungaria, diduga terkait diskriminasi. PM Magyar desak penyelidikan mendalam atas insiden ini.",
+      "url": "https://news.detik.com/internasional/d-8822630/bocah-perempuan-roma-tewas-ditembak-di-depan-orang-tuanya-di-hungaria",
       "source": "Detik",
-      "published": "2026-12-31T20:55:29+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2027/01/01/padatnya-tugu-kujang-kota-bogor-saat-malam-tahun-baru-1798750489795_169.jpeg?w=360&q=90"
+      "published": "2026-12-31T21:54:31+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2024/12/17/ilustrasi-penembakan_169.jpeg?w=360&q=90"
     },
     {
       "title": "Polisi: Gangguan Kamtibmas di Tangerang Kota Naik 72 Persen pada 2026",
@@ -29,7 +29,7 @@
   "international": [
     {
       "title": "Mary Bell, who killed two boys in 1968 when she was 11, dies",
-      "summary": "Killer, who was given new identity, guilty of manslaughter of Martin Brown, four, and Brian Howe, three, in Newcastle Mary Bell, who was convicted of killing two small children in the 1960s, has died. Bell was 11 when she was found guilty in December 1968 of the manslaughter of Martin Brown, four, and Brian Howe , three, in Newcastle upon Tyne. Continue reading...",
+      "summary": "Killer found guilty of manslaughter of Martin Brown, four, and Brian Howe, three, in Newcastle, was given new identity Mary Bell, who was convicted of killing two small children in the 1960s, has died. Bell was 11 when she was found guilty in December 1968 of the manslaughter of Martin Brown, four, and Brian Howe , three, in Newcastle upon Tyne. Continue reading...",
       "url": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies",
       "source": "The Guardian",
       "published": "2026-12-31T21:27:09+00:00",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0da/live/427797e0-0516-11f2-83aa-1be806eb3ef7.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
