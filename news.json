@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-31T00:45:32.720354+00:00",
+  "updated_at": "2026-12-31T01:00:46.193472+00:00",
   "national": [
+    {
+      "title": "Daftar 14 Titik Perayaan Malam Tahu Baru di Jakarta",
+      "summary": "Pemerintah Provinsi (Pemprov) DKI Jakarta menyiapkan perayaan malam tahun baru di 14 lokasi, pada hari ini, Kamis (31/12).",
+      "url": "https://www.cnnindonesia.com/nasional/20261231072714-20-1444685/daftar-14-titik-perayaan-malam-tahu-baru-di-jakarta",
+      "source": "CNN Indonesia",
+      "published": "2026-12-31T00:48:47+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/29/persiapan-panggung-pergantian-tahun-1798544792688_169.jpeg?w=360&q=90"
+    },
     {
       "title": "BMKG: Malam Tahun Baru Boleh Freekitiew tapi Langit Belum Tentu Free Hujan",
       "summary": "BMKG mengatakan malam pergantian tahun 2027 belum tentu free hujan. Ini daftar wilayah yang berpotensi hujan.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-31T00:33:14+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/31/unggahan-akun-instagram-bmkg-tangkapan-layar-1798675998011_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Guru SD Surabaya Pakai Data Wali Murid Buat Pinjol, Kuras Duit Rp2 M",
-      "summary": "Seorang guru di Surabaya memanfaatkan data pribadi 37 orang, mulai dari wali murid hingga rekan guru untuk pinjaman online, merugikan korban hingga Rp2 miliar.",
-      "url": "https://www.cnnindonesia.com/nasional/20261231064208-12-1444680/guru-sd-surabaya-pakai-data-wali-murid-buat-pinjol-kuras-duit-rp2-m",
-      "source": "CNN Indonesia",
-      "published": "2026-12-31T00:28:23+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2015/07/24/0676200f-0af8-4c87-a754-bff6467e55d7_169.jpg?w=360&q=90"
     },
     {
       "title": "Kaleidoskop 2026: Optimisme akhir tahun pasar modal Indonesia",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
+      "title": "Organisers halt Rose Parade as California pummelled by relentless storm",
+      "summary": "It marked the first time the parade, a popular New Year's Day event with flower-covered floats, was cancelled due to weather in it's 137-year history.",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-31T01:00:16+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg"
+    },
+    {
+      "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
+      "summary": "An Israeli drone struck a Syrian passenger bus in northern Lebanon, allegedly carrying weapons destined for Hezbollah.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-31T00:45:45+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798677938.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
       "title": "Rose Parade postponed as potentially ‘life-threatening’ storm to hit southern California",
       "summary": "Pasadena organizers say they hope famed New Year’s Day parade can go ahead a day later on Saturday California’s annual Rose Parade has been postponed as a potentially “life-threatening” storm is predicted to hit the Los Angeles area on New Year’s Day. Organizers announced on Wednesday that the famous parade would be delayed due to the expected heavy rain and dangerous winds throughout southern California. Continue reading...",
       "url": "https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm",
       "source": "The Guardian",
       "published": "2026-12-31T00:11:28+00:00",
       "image": "https://i.guim.co.uk/img/media/1bcbdde05d8767d68279d805391b81df4d69ba1c/85_0_2531_2025/master/2531.jpg?width=140&quality=85&auto=format&fit=max&s=4a8d0f64c343424b22cb83c81f0fe9da"
-    },
-    {
-      "title": "Why does Gadarif matter in Sudan’s war?",
-      "summary": "Its farms, grain reserves and border location give Gadarif major economic and military importance.",
-      "url": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-31T00:06:23+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2020/11/AP_20329708515079.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "The 'quiet' Indian films that made a mark in 2026",
-      "summary": "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
-      "url": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-30T23:17:53+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fcde/live/24011a20-0430-11f2-867a-3f6d23f2a099.png"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
