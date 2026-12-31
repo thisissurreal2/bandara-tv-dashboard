@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-31T19:45:36.236714+00:00",
+  "updated_at": "2026-12-31T20:00:54.485327+00:00",
   "national": [
+    {
+      "title": "Dugaan Rumah Pompa Disabotase di Jakbar, Satpol PP Dikerahkan Jaga",
+      "summary": "Kepala Sudin SDA Jakarta Barat buka suara soal pengerahan Satpol PP jaga rumah pompa dan dugaan upaya sabotase.",
+      "url": "https://www.cnnindonesia.com/nasional/20261231195307-20-1445041/dugaan-rumah-pompa-disabotase-di-jakbar-satpol-pp-dikerahkan-jaga",
+      "source": "CNN Indonesia",
+      "published": "2026-12-31T20:00:08+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2021/02/16/rumah-pompa-kedoya-taman-ratu-2_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Penumpang Menumpuk di Stasiun Sudirman, KAI Batasi Akses Masuk",
       "summary": "Masyarakat memadati Stasiun Sudirman usai Tahun Baru 2027. KAI Commuter memberlakukan pembatasan akses demi keselamatan dan kenyamanan penumpang.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2026-12-31T19:37:30+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2027/01/01/kepadatan-di-stasiun-sudirman-jakarta-1798745815281_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Menhan Minta Prajurit Yonif TP Tak Cuma Jago Tempur",
-      "summary": "Menteri Pertahanan Sjafrie Sjamsoeddin menekankan pentingnya prajurit Yonif TP mengoptimalkan kemampuan tempur dan teritorial.",
-      "url": "https://www.cnnindonesia.com/nasional/20261231222056-20-1445075/menhan-minta-prajurit-yonif-tp-tak-cuma-jago-tempur",
-      "source": "CNN Indonesia",
-      "published": "2026-12-31T19:15:00+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/01/kunjungi-yonif-tp-sjafrie-ingatkan-prajurit-tni-tak-jadi-pengkhianat-1796099483452_169.jpeg?w=360&q=90"
     },
     {
       "title": "Presiden Prabowo: Selamat Tahun Baru 2027",
@@ -36,7 +36,7 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26363654988019-1798614614.jpg?resize=1920%2C1440"
     },
     {
-      "title": "Huge crowds brave the rain for Sydney’s New Year celebrations",
+      "title": "Huge crowds brave rain for Sydney’s new year celebrations as police officer hit by illegal firework",
       "summary": "Crowds welcome the start of 2027 despite grim weather, while 500,000 packed into Melbourne and pyrotechnics also entertained crowds in other capitals Get our breaking news email , free app or daily news podcast Huge crowds defied some grim weather to gather around Sydney Harbour to celebrate the New Year and see the traditional fireworks display. A dazzling display lit up the Harbour Bridge as other towns and cities across Australia marked the beginning of 2027 with their own celebrations. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
       "source": "The Guardian",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
