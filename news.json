@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-31T04:15:39.320340+00:00",
+  "updated_at": "2026-12-31T04:30:43.439857+00:00",
   "national": [
     {
-      "title": "Bupati Trenggalek: Kantor dan Rumah Warga Rusak, Tak Ada Korban Jiwa",
-      "summary": "Bupati Trenggalek Mochamad Nur Arifin mengatakan sejumlah kantor dan rumah warga dilaporkan rusak ringan imbas gempa bumi magnitudo 6,4.",
-      "url": "https://www.cnnindonesia.com/nasional/20261231105725-20-1444753/bupati-trenggalek-kantor-dan-rumah-warga-rusak-tak-ada-korban-jiwa",
+      "title": "Kesaksian Warga Trenggalek Diguncang Gempa: Kuenceng Pol Mas",
+      "summary": "Anita Dwi (28) sedang memberi makan ternak saat gempa M 6,4 mengguncang Trenggalek. Guncangan besar itu sampai membuat ia ketakutan kandang ternak ambruk.",
+      "url": "https://www.cnnindonesia.com/nasional/20261231111215-20-1444762/kesaksian-warga-trenggalek-diguncang-gempa-kuenceng-pol-mas",
       "source": "CNN Indonesia",
-      "published": "2026-12-31T04:10:08+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2025/12/23/mochamad-nur-arifin-1766477834285_169.jpeg?w=360&q=90"
+      "published": "2026-12-31T04:24:33+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/31/gempa-magnitudo-68-di-trenggalek-terasa-di-bali-1798685980313_169.png?w=360&q=90"
     },
     {
       "title": "Buntut Tewasnya Silva, MK Diminta Atur Pelaku Anak Dihukum Seperti Orang Dewasa",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798686335.jpg?resize=1200%2C675"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
