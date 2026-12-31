@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-31T02:00:48.131133+00:00",
+  "updated_at": "2026-12-31T02:15:35.951775+00:00",
   "national": [
+    {
+      "title": "Indonesia di Bayang-bayang Bencana Sepanjang 2026",
+      "summary": "BNPB mencatat 2.758 bencana alam di Indonesia sepanjang 2026, dengan kebakaran hutan sebagai yang terbanyak. 6,8 juta jiwa terdampak, 471 meninggal.",
+      "url": "https://www.cnnindonesia.com/nasional/20261230142803-20-1444492/indonesia-di-bayang-bayang-bencana-sepanjang-2026",
+      "source": "CNN Indonesia",
+      "published": "2026-12-31T01:59:20+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/10/19/asap-karhutla-palangka-raya-1792386939952_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Paus Leo dorong AS-Kuba gelar dialog pascaserangan di Havana",
       "summary": "Paus Leo XIV mendesak Amerika Serikat (AS) dan Kuba menjalin dialog yang konstruktif menyusul serangan udara AS di ...",
@@ -10,20 +18,12 @@
       "image": "https://img.antaranews.com/cache/800x533/2026/12/30/thumbs_b_6069f96eda0e2adfe9736fcb169b027b.jpg"
     },
     {
-      "title": "Penampakan Ledi dan Rombongan Kasus Narkoba Diboyong ke Jakarta",
-      "summary": "Polri membawa 31 tersangka kasus peredaran narkoba jaringan Ledi dari Sumatra Selatan dan Aceh pada Rabu (30/12).",
-      "url": "https://www.cnnindonesia.com/nasional/20261231081116-16-1444691/penampakan-ledi-dan-rombongan-kasus-narkoba-diboyong-ke-jakarta",
-      "source": "CNN Indonesia",
-      "published": "2026-12-31T01:42:42+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/31/polri-boyong-31-tersangka-jaringan-narkoba-ledi-ke-jakarta-1798679606397_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "21 KA Berhenti di Stasiun Jatinegara Saat Malam Tahun Baru, Ini Daftarnya",
-      "summary": "Sebanyak 21 perjalanan Kereta Api Jarak Jauh (KAJJ) bisa berhenti di Stasiun Jatinegara.",
-      "url": "https://news.detik.com/berita/d-8820941/21-ka-berhenti-di-stasiun-jatinegara-saat-malam-tahun-baru-ini-daftarnya",
+      "title": "Pencabutan Permohonan Suntik Mati 3 Warga Batam Dikabulkan Hakim",
+      "summary": "Permohonan penetapan terkait suntik mati atau euthanasia yang diajukan tiga warga Kampung Aceh, Muka Kuning, Kota Batam, resmi dicabut.",
+      "url": "https://news.detik.com/berita/d-8820979/pencabutan-permohonan-suntik-mati-3-warga-batam-dikabulkan-hakim",
       "source": "Detik",
-      "published": "2026-12-31T01:22:12+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/31/ilustrasi-antaraho-kai-daop-1-jakarta-1798680074458_169.jpeg?w=360&q=90"
+      "published": "2026-12-31T01:50:18+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/30/permohonan-suntik-mati-1798617542413_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b35536a6723b-1798656874.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
