@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-31T14:45:32.085803+00:00",
+  "updated_at": "2026-12-31T15:00:43.539384+00:00",
   "national": [
+    {
+      "title": "4 Terdakwa Pembunuhan Berencana Silva Dituntut 20 Tahun Penjara",
+      "summary": "Empat terdakwa kasus pembunuhan berencana siswi SMAN 7 Malang dituntut 20 tahun penjara.",
+      "url": "https://www.cnnindonesia.com/nasional/20261231213634-12-1445069/4-terdakwa-pembunuhan-berencana-silva-dituntut-20-tahun-penjara",
+      "source": "CNN Indonesia",
+      "published": "2026-12-31T14:45:44+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/31/sidang-pemeriksaan-tiga-abh-kasus-perundungan-silva-1798716603925_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Tarif Mikrotrans Rp 2.000 Mulai Berlaku 2027, Sopir Akan Dilatih",
       "summary": "Dishub DKI Jakarta menyesuaikan tarif Mikrotrans menjadi Rp 2.000. Sopir akan dilatih untuk meningkatkan pelayanan.",
@@ -16,24 +24,24 @@
       "source": "ANTARA",
       "published": "2026-12-31T14:17:03+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/18/IMG_5834.jpeg"
-    },
-    {
-      "title": "FOTO: Penjagaan di Tengah Hujan Lebat Bundaran HI Jelang 2027",
-      "summary": "Warga memadati Bundaran HI Jakarta siap menyambut perayaan tahun baru 2027.",
-      "url": "https://www.cnnindonesia.com/nasional/20261231203952-22-1445054/foto-penjagaan-di-tengah-hujan-lebat-bundaran-hi-jelang-2027",
-      "source": "CNN Indonesia",
-      "published": "2026-12-31T14:15:43+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/31/penjagaan-lalulintas-di-bundaran-hi-jelang-pergantian-tahun-2027-1798724315931_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
     {
-      "title": "China accused of crackdown on unofficial Christian groups in 2026",
-      "summary": "Guardian review of data from church and rights groups reveals raids and arrests across nine provinces China has been accused by rights organisations and churches of steadily pursuing a crackdown on unregistered Christian groups throughout 2026, with services raided and dozens of people reportedly detained. As early as 6 January, Early Rain Covenant Church in south-western Sichuan province said its leaders had been detained in a coordinated operation. Every month this year there have been incidents that resulted in at least one detention, a Guardian review of rights groups’ reports suggests. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests",
+      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+      "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-31T14:55:56+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg"
+    },
+    {
+      "title": "Indian farmers threaten to take their own lives as El Niño ruins crops",
+      "summary": "More than 50 Maharashtra farmers beg minister for help over failed soya, cotton and black gram More than 50 farmers in India have threatened to kill themselves as El Niño devastates crops. The record-breaking El Niño, a periodic climatic event in which the eastern reaches of the Pacific heat up causing weather extremities globally, has had an impact on weather and climate across the world. Continue reading...",
+      "url": "https://www.theguardian.com/environment/2026/dec/31/indian-farmers-el-nino-ruins-crops",
       "source": "The Guardian",
-      "published": "2026-12-31T14:18:30+00:00",
-      "image": "https://i.guim.co.uk/img/media/3867c409617d7a1e5705bf08add2f91a7cf2d863/322_0_1704_1364/master/1704.jpg?width=140&quality=85&auto=format&fit=max&s=99fe09359cd5d96a4b7f9cd5b1528e24"
+      "published": "2026-12-31T14:49:08+00:00",
+      "image": "https://i.guim.co.uk/img/media/4e823dd0dd6682496a2c4b2b243f3d9d1754304f/357_0_2560_2047/master/2560.jpg?width=140&quality=85&auto=format&fit=max&s=7ab8d649c6e966aac39487b614403e3b"
     },
     {
       "title": "New report on Epstein abuses at his Zorro Ranch: Key takeaways",
@@ -42,15 +50,11 @@
       "source": "Al Jazeera",
       "published": "2026-12-31T13:55:28+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26048716314224-1798722094_8c7430-1798722587.jpg?resize=1200%2C630&quality=80"
-    },
-    {
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-31T13:29:33+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
