@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-31T19:30:37.133424+00:00",
+  "updated_at": "2026-12-31T19:45:36.236714+00:00",
   "national": [
+    {
+      "title": "Penumpang Menumpuk di Stasiun Sudirman, KAI Batasi Akses Masuk",
+      "summary": "Masyarakat memadati Stasiun Sudirman usai Tahun Baru 2027. KAI Commuter memberlakukan pembatasan akses demi keselamatan dan kenyamanan penumpang.",
+      "url": "https://news.detik.com/berita/d-8822612/penumpang-menumpuk-di-stasiun-sudirman-kai-batasi-akses-masuk",
+      "source": "Detik",
+      "published": "2026-12-31T19:37:30+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2027/01/01/kepadatan-di-stasiun-sudirman-jakarta-1798745815281_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Menhan Minta Prajurit Yonif TP Tak Cuma Jago Tempur",
       "summary": "Menteri Pertahanan Sjafrie Sjamsoeddin menekankan pentingnya prajurit Yonif TP mengoptimalkan kemampuan tempur dan teritorial.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2026-12-31T19:15:00+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/01/kunjungi-yonif-tp-sjafrie-ingatkan-prajurit-tni-tak-jadi-pengkhianat-1796099483452_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Perayaan Tahun Baru di HI Usai, Warga Mulai Padati Halte TransJ Tosari",
-      "summary": "Perayaan Tahun Baru 2027 di Bundaran HI Jakarta berakhir. Warga antre di Halte TransJakarta. TransJakarta kembali beroperasi hingga pukul 02.00 WIB.",
-      "url": "https://news.detik.com/berita/d-8822610/perayaan-tahun-baru-di-hi-usai-warga-mulai-padati-halte-transj-tosari",
-      "source": "Detik",
-      "published": "2026-12-31T19:10:14+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2027/01/01/kepadatan-di-halte-tosari-usai-perayaan-tahun-baru-selesai-1798744172776_169.jpeg?w=360&q=90"
     },
     {
       "title": "Presiden Prabowo: Selamat Tahun Baru 2027",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "FCC approves second US data centre project in space",
-      "summary": "US regulator approves Starcloud's plan for 88,000 orbital satellites serving as data centres in low-Earth orbit.",
-      "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space?traffic_source=rss",
+      "title": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
+      "summary": "Rights office says killings, displacement and annexation of Palestinian land persisted through December with impunity.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-31T19:05:20+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2abe74-1797963380.jpg?resize=1920%2C1440"
+      "published": "2026-12-31T19:25:01+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26363654988019-1798614614.jpg?resize=1920%2C1440"
     },
     {
       "title": "Huge crowds brave the rain for Sydney’s New Year celebrations",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
