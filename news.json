@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-31T01:00:46.193472+00:00",
+  "updated_at": "2026-12-31T01:15:31.034342+00:00",
   "national": [
     {
-      "title": "Daftar 14 Titik Perayaan Malam Tahu Baru di Jakarta",
-      "summary": "Pemerintah Provinsi (Pemprov) DKI Jakarta menyiapkan perayaan malam tahun baru di 14 lokasi, pada hari ini, Kamis (31/12).",
-      "url": "https://www.cnnindonesia.com/nasional/20261231072714-20-1444685/daftar-14-titik-perayaan-malam-tahu-baru-di-jakarta",
+      "title": "LDII Tolak Ajakan Demo ke MUI: Jangan Terpancing",
+      "summary": "DPP LDII menegaskan tidak pernah menginisiasi maupun merencanakan aksi demonstrasi ke Majelis Ulama Indonesia (MUI).",
+      "url": "https://www.cnnindonesia.com/nasional/20261231071523-20-1444683/ldii-tolak-ajakan-demo-ke-mui-jangan-terpancing",
       "source": "CNN Indonesia",
-      "published": "2026-12-31T00:48:47+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/29/persiapan-panggung-pergantian-tahun-1798544792688_169.jpeg?w=360&q=90"
+      "published": "2026-12-31T01:01:17+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/29/lembaga-dakwah-islam-indonesia-ldii-sulawesi-selatan-tanggapi-pernyataan-kelakar-ketua-umum-pkb-abdul-muhaimin-iskandar-alias--1798530302057_169.jpeg?w=360&q=90"
     },
     {
       "title": "BMKG: Malam Tahun Baru Boleh Freekitiew tapi Langit Belum Tentu Free Hujan",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Organisers halt Rose Parade as California pummelled by relentless storm",
-      "summary": "It marked the first time the parade, a popular New Year's Day event with flower-covered floats, was cancelled due to weather in it's 137-year history.",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "summary": "It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.",
       "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-31T01:00:16+00:00",
+      "published": "2026-12-31T01:09:09+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg"
+    },
+    {
+      "title": "Judge rejects Google, Meta and TikTok bid to block California youth social media law",
+      "summary": "Ruling paves way for prohibitions on ‘psychologically exploitative features’ to take effect on 1 January A federal judge has rejected a bid by Google, ⁠Meta and ​TikTok to block California from enforcing ⁠a new state law that aims to rein in excessive social media use by children and teens – paving the way for new limitations on the companies to take effect on 1 January. In a 61-page order on Wednesday, US district judge Edward Davila denied the social media companies’ motions for a preliminary injunction that would block portions of the California law. He said the companies were unlikely to succeed ‌on their claims that the law violated free ⁠speech protections and other federal laws. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok",
+      "source": "The Guardian",
+      "published": "2026-12-31T00:57:15+00:00",
+      "image": "https://i.guim.co.uk/img/media/a05f302a791892c3feafd0140e700cb0447bfab7/788_0_3782_3026/master/3782.jpg?width=140&quality=85&auto=format&fit=max&s=a0e282075c8daa3faf503323f61898a0"
     },
     {
       "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
@@ -42,14 +50,6 @@
       "source": "Al Jazeera",
       "published": "2026-12-31T00:45:45+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798677938.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Rose Parade postponed as potentially ‘life-threatening’ storm to hit southern California",
-      "summary": "Pasadena organizers say they hope famed New Year’s Day parade can go ahead a day later on Saturday California’s annual Rose Parade has been postponed as a potentially “life-threatening” storm is predicted to hit the Los Angeles area on New Year’s Day. Organizers announced on Wednesday that the famous parade would be delayed due to the expected heavy rain and dangerous winds throughout southern California. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm",
-      "source": "The Guardian",
-      "published": "2026-12-31T00:11:28+00:00",
-      "image": "https://i.guim.co.uk/img/media/1bcbdde05d8767d68279d805391b81df4d69ba1c/85_0_2531_2025/master/2531.jpg?width=140&quality=85&auto=format&fit=max&s=4a8d0f64c343424b22cb83c81f0fe9da"
     }
   ],
   "feed_warnings": [
