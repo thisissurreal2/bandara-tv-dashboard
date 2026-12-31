@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T21:15:48.386400+00:00",
+  "updated_at": "2026-12-31T21:30:35.183769+00:00",
   "national": [
     {
       "title": "Padatnya Tugu Kujang Kota Bogor Saat Malam Tahun Baru",
@@ -52,5 +52,9 @@
       "image": "https://i.guim.co.uk/img/media/9a06316a7fd1bd59aa65824463ca8cbda7302eae/315_0_3136_2510/master/3136.jpg?width=140&quality=85&auto=format&fit=max&s=b2cf4b4dc37e0d00386c4ebda6038fdc"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
