@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-31T04:00:50.225997+00:00",
+  "updated_at": "2026-12-31T04:15:39.320340+00:00",
   "national": [
     {
-      "title": "Daftar Daerah Terguncang Gempa Bumi Magnitudo 6,4 Trenggalek",
-      "summary": "Sejumlah daerah terdampak guncangan gempa bumi dengan magnitudo 6,4 yang mengguncang Trenggalek, Jawa Timur, Kamis (31/12) pagi.",
-      "url": "https://www.cnnindonesia.com/nasional/20261231104330-20-1444747/daftar-daerah-terguncang-gempa-bumi-magnitudo-64-trenggalek",
+      "title": "Bupati Trenggalek: Kantor dan Rumah Warga Rusak, Tak Ada Korban Jiwa",
+      "summary": "Bupati Trenggalek Mochamad Nur Arifin mengatakan sejumlah kantor dan rumah warga dilaporkan rusak ringan imbas gempa bumi magnitudo 6,4.",
+      "url": "https://www.cnnindonesia.com/nasional/20261231105725-20-1444753/bupati-trenggalek-kantor-dan-rumah-warga-rusak-tak-ada-korban-jiwa",
       "source": "CNN Indonesia",
-      "published": "2026-12-31T03:47:01+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/31/gempa-magnitudo-68-di-trenggalek-terasa-di-bali-1798685980313_169.png?w=360&q=90"
+      "published": "2026-12-31T04:10:08+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2025/12/23/mochamad-nur-arifin-1766477834285_169.jpeg?w=360&q=90"
     },
     {
-      "title": "Penyebab Gempa M 6,8 M di Trenggalek: Deformasi di Lempeng Samudera",
-      "summary": "Gempa bumi M 6,8 yang mengguncang Trenggalek, Jawa Timur (Jatim) akibat aktivitas deformasi batuan dalam lempeng di dasar laut atau intraslab.",
-      "url": "https://news.detik.com/berita/d-8821132/penyebab-gempa-m-6-8-m-di-trenggalek-deformasi-di-lempeng-samudera",
+      "title": "Buntut Tewasnya Silva, MK Diminta Atur Pelaku Anak Dihukum Seperti Orang Dewasa",
+      "summary": "Advokat mengajukan permohonan pengujian materiil pasal-pasal dalam Sistem Peradilan Pidana Anak (UU SPPA) ke Mahkamah Konstitusi (MK).",
+      "url": "https://news.detik.com/berita/d-8821188/buntut-tewasnya-silva-mk-diminta-atur-pelaku-anak-dihukum-seperti-orang-dewasa",
       "source": "Detik",
-      "published": "2026-12-31T03:25:59+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/31/dampak-gempa-di-trenggalek-1798686504923_169.jpeg?w=360&q=90"
+      "published": "2026-12-31T04:01:44+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2024/03/25/gedung-mahkamah-konstitusi-mk-anggi-muliawatidetikcom-5_169.jpeg?w=360&q=90"
     },
     {
       "title": "Penguatan rupiah dipengaruhi intervensi BI di tengah suasana liburan",
@@ -28,33 +28,29 @@
   ],
   "international": [
     {
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-31T04:03:45+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa00/live/deace920-04cc-11f2-9537-e3c511590280.jpg"
+    },
+    {
+      "title": "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
+      "summary": "Brodie Trembath, 24, did not apply for bail during brief court appearance after crash in Greta, with police alleging ‘there was premeditation’ Get our breaking news email , free app or daily news podcast A driver of a ute who allegedly fled the scene after hitting a motorcyclist in the New South Wales Hunter Valley has been charged with murder by police. Emergency services were called to High Street in Greta at about 11pm on Wednesday after a 28-year-old man was critically injured. The motorcyclist was treated by paramedics but died at the scene. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/31/ute-driver-charged-murder-alleged-hit-and-run-killed-motorcyclist-greta-nsw-ntwnfb",
+      "source": "The Guardian",
+      "published": "2026-12-31T03:56:28+00:00",
+      "image": "https://i.guim.co.uk/img/media/0dd8d500bb82d23f4f62b813daf1d506d5751ec9/335_0_2155_1724/master/2155.jpg?width=140&quality=85&auto=format&fit=max&s=452e397a0373765b1205cbc7311b9277"
+    },
+    {
       "title": "Israeli president condemns racist attacks against Arab minority",
       "summary": "Israeli President, Isaac Herzog, condemned racist attacks against Palestinian citizens of Israel.",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-31T03:05:58+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798686335.jpg?resize=1200%2C675"
-    },
-    {
-      "title": "Trump reportedly mulling new attacks on Iran",
-      "summary": "Trump administration said to be frustrated by 10-month conflict and may act before Democrats seize control of Congress next week Donald Trump is considering new military strikes against Iran, several US media outlets reported on Wednesday, just days after ordering airstrikes on Cuba. The New York Times, Axios and Reuters reported that Trump was convening a meeting on Iran with his national security team on Wednesday at his Mar-a-Lago residence in Florida, a day after US officials led by Vice-president JD Vance met in Ohio with an Israeli national security delegation. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
-      "source": "The Guardian",
-      "published": "2026-12-31T02:29:02+00:00",
-      "image": "https://i.guim.co.uk/img/media/630265380230bfd440f87704926c0b69d4e15532/511_0_2917_2334/master/2917.jpg?width=140&quality=85&auto=format&fit=max&s=3899873441070478daa850c558bbd915"
-    },
-    {
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-31T02:19:56+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
