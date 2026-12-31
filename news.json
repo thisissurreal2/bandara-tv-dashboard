@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-31T19:15:34.996479+00:00",
+  "updated_at": "2026-12-31T19:30:37.133424+00:00",
   "national": [
     {
-      "title": "Desak Tunda Rapermen SPM, Forum MTI Siap ke MA Cegah Tarif Tol Naik",
-      "summary": "Forum Jalan Tol ancam upaya hukum jika Rapermen SPM disahkan tanpa kajian mendalam dan partisipasi publik.",
-      "url": "https://www.cnnindonesia.com/nasional/20261231215852-20-1445073/desak-tunda-rapermen-spm-forum-mti-siap-ke-ma-cegah-tarif-tol-naik",
+      "title": "Menhan Minta Prajurit Yonif TP Tak Cuma Jago Tempur",
+      "summary": "Menteri Pertahanan Sjafrie Sjamsoeddin menekankan pentingnya prajurit Yonif TP mengoptimalkan kemampuan tempur dan teritorial.",
+      "url": "https://www.cnnindonesia.com/nasional/20261231222056-20-1445075/menhan-minta-prajurit-yonif-tp-tak-cuma-jago-tempur",
       "source": "CNN Indonesia",
-      "published": "2026-12-31T19:10:58+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/24/korlantas-berlakukan-contraflow-di-tol-jakarta-cikampek-1798098046639_169.jpeg?w=360&q=90"
+      "published": "2026-12-31T19:15:00+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/01/kunjungi-yonif-tp-sjafrie-ingatkan-prajurit-tni-tak-jadi-pengkhianat-1796099483452_169.jpeg?w=360&q=90"
     },
     {
       "title": "Perayaan Tahun Baru di HI Usai, Warga Mulai Padati Halte TransJ Tosari",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "FCC approves second US data centre project in space",
+      "summary": "US regulator approves Starcloud's plan for 88,000 orbital satellites serving as data centres in low-Earth orbit.",
+      "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-31T19:05:20+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2abe74-1797963380.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "Huge crowds brave the rain for Sydney’s New Year celebrations",
       "summary": "Crowds welcome the start of 2027 despite grim weather, while 500,000 packed into Melbourne and pyrotechnics also entertained crowds in other capitals Get our breaking news email , free app or daily news podcast Huge crowds defied some grim weather to gather around Sydney Harbour to celebrate the New Year and see the traditional fireworks display. A dazzling display lit up the Harbour Bridge as other towns and cities across Australia marked the beginning of 2027 with their own celebrations. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
@@ -42,15 +50,11 @@
       "source": "BBC",
       "published": "2026-12-31T18:59:27+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg"
-    },
-    {
-      "title": "Trump signs law targeting Chinese vehicle technology over US security fears",
-      "summary": "The new legislation expands restrictions on foreign involvement in the US auto industry, drawing criticism from Beijing.",
-      "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-31T18:20:35+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b367e82-1798733442.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
