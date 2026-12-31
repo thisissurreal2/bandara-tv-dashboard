@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T20:45:34.971190+00:00",
+  "updated_at": "2026-12-31T21:00:43.038791+00:00",
   "national": [
     {
       "title": "Polisi: Gangguan Kamtibmas di Tangerang Kota Naik 72 Persen pada 2026",
@@ -23,10 +23,18 @@
       "url": "https://www.antaranews.com/berita/5945567/presiden-prabowo-selamat-tahun-baru-2027",
       "source": "ANTARA",
       "published": "2026-12-31T17:32:53+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2027/01/01/IMG_1083.jpeg"
+      "image": "https://img.antaranews.com/cache/800x533/2027/01/01/IMG_1083_1.jpeg"
     }
   ],
   "international": [
+    {
+      "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+      "summary": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-31T20:46:16+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2022/02/PAKISTAN-NOSHKI-PANJGUR-1000x562-1.jpg?resize=1200%2C675"
+    },
     {
       "title": "Trump says US working to get stranded Americans out of Cuba",
       "summary": "Commercial flights disrupted after US attack as state department says ‘no higher priority’ than Americans’ safety Donald Trump has said his administration is working to get Americans stranded in Cuba out of the country, after commercial flights to the island nation were disrupted following the US strike on a naval shipyard . “We’re working to get them out,” Trump told NBC News , following reports that thousands of US citizens had been stranded after the first direct US military action against Cuba since the failed Bay of Pigs invasion in 1961. Continue reading...",
@@ -37,19 +45,11 @@
     },
     {
       "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-      "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+      "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day. The mayor of Ukraine's Kharkiv city said a drone attack had killed a 16-year-old boy and injured two other people. Ukrainian military officials said on Thursday evening that three people had been killed and 11 injured since the ceasefire went into effect.",
       "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-31T20:15:31+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg"
-    },
-    {
-      "title": "Cities across the world are welcoming 2027",
-      "summary": "From fireworks over Sydney Harbour to ringing bells in Japan, people are celebrating the arrival of 2027.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/cities-across-the-world-are-welcoming-2027?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-31T20:14:31+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798747912.jpg?resize=1920%2C1080&quality=80"
     }
   ],
   "feed_warnings": [
