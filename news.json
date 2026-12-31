@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T11:30:47.027025+00:00",
+  "updated_at": "2026-12-31T11:32:31.030716+00:00",
   "national": [
     {
       "title": "Desa di Parigi Moutong Sulteng Terisolasi Akibat 8 Jembatan Putus",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Turkiye expects return to F-35 programme after removal of S-400s",
+      "summary": "Ankara says it expects US to lift sanctions, restrictions on Turkiye after Russia's S-400 systems left the country.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-31T11:29:04+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/getty_6ad93dbdd2-1792622013.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
       "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
       "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
@@ -42,14 +50,6 @@
       "source": "The Guardian",
       "published": "2026-12-31T11:12:01+00:00",
       "image": "https://i.guim.co.uk/img/media/9217058f4fff08d13ad76fc9cbb7301c2995a054/584_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=172856db0c82e954acc1f469279e6dea"
-    },
-    {
-      "title": "What happened to the year of peacemaking?",
-      "summary": "Some world leaders expected 2026 to be a year of peacemaking. AJLabs tracks how instead it became a year of war.",
-      "url": "https://www.aljazeera.com/video/by-the-numbers-3/2026/12/31/what-happened-to-the-year-of-peacemaking?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-31T11:01:45+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/BTN_Thumbnail_Landscape_V07-1798714846.png?resize=1920%2C1008&quality=80"
     }
   ],
   "feed_warnings": []
