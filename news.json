@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T22:30:50.422792+00:00",
+  "updated_at": "2027-01-01T22:45:29.406489+00:00",
   "national": [
     {
       "title": "Anggota DPR Minta Pemerintah RI Tekan AS Akhiri Invasi ke Kuba",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798840176.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
