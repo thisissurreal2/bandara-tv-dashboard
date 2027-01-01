@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T19:00:43.209790+00:00",
+  "updated_at": "2027-01-01T19:15:28.700417+00:00",
   "national": [
     {
       "title": "Tolak Ajakan Minum Miras, Pria di Tabanan Malah Diserang Pakai Airsoft Gun",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Truck explosion in New York City injures eight people",
+      "summary": "The blast happened in the East Village neighbourhood at midday and could be heard blocks away.",
+      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2027-01-01T19:12:43+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6bc9/live/7a0720b0-0604-11f2-9482-1fe8b740ebf2.jpg"
+    },
+    {
       "title": "Three people injured as truck explodes on Manhattan street",
       "summary": "Vehicle extensively damaged in East Village but authorities say there does not appear to be any criminality At least three people were rushed to the hospital after a box truck exploded on a street in the East Village neighborhood of Manhattan in New York city. The New York police department confirmed that police responded to a 911 call regarding an explosion that took place at approximately 11.31am EST outside 219 East 10th Street, between First and Second Avenues. Continue reading...",
       "url": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
@@ -42,14 +50,6 @@
       "source": "Al Jazeera",
       "published": "2027-01-01T18:37:02+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798826714.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
-      "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
-      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2027-01-01T18:18:02+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg"
     }
   ],
   "feed_warnings": [
