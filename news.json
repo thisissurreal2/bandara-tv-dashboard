@@ -1,13 +1,13 @@
 {
-  "updated_at": "2027-01-01T01:30:41.414854+00:00",
+  "updated_at": "2027-01-01T01:45:31.974475+00:00",
   "national": [
     {
-      "title": "Maling Bobol Rumah di Tangerang, TV hingga Tabung Gas Raib",
-      "summary": "Polsek Cikupa menangkap tiga pencuri spesialis rumah kosong yang menguras barang berharga. Total kerugian mencapai Rp90 juta. Pelaku terancam 7 tahun penjara.",
-      "url": "https://news.detik.com/berita/d-8822719/maling-bobol-rumah-di-tangerang-tv-hingga-tabung-gas-raib",
+      "title": "MUI: Tak Ada Maksud Musuhi dan Kucilkan Warga LDII",
+      "summary": "MUI menegaskan tidak memusuhi LDII, tetapi meluruskan paham keagamaan yang dianggap sesat. Dialog telah dilakukan untuk menjaga kemurnian akidah umat.",
+      "url": "https://news.detik.com/berita/d-8822743/mui-tak-ada-maksud-musuhi-dan-kucilkan-warga-ldii",
       "source": "Detik",
-      "published": "2027-01-01T01:12:42+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/09/01/ilustrasi-pencurian-1788236913538_169.jpeg?w=360&q=90"
+      "published": "2027-01-01T01:34:48+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2022/05/24/ilustrasi-gedung-mui_169.jpeg?w=360&q=90"
     },
     {
       "title": "AKP Faldo Diduga Dapat Rp5 M, Kombes Romylus Rp2,4 M dari Bad Boy",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Nigeria recalls UN ambassador over Cuba remarks",
+      "summary": "Abuja distances itself from comments attributed to Jimoh Ibrahim condemning US attacks on Cuba.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2027-01-01T01:34:18+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b36f7c4-1798764484.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "Potentially catastrophic new year storm bears down on California",
       "summary": "Evacuation orders issued as forecasters warn of ‘life-threatening’ floods, heavy snow rain and even tornadoes Southern California is ringing in the new year while facing a potentially catastrophic rainstorm, with forecasters warning of “life-threatening” flooding risk from Los Angeles to San Diego . Heavy rain and snow was already falling across the state on Thursday afternoon, causing flash floods, a tornado , and other damage, with forecasters warning that the worst of the storm would not hit southern California until later on Thursday night. Continue reading...",
       "url": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
@@ -42,14 +50,6 @@
       "source": "BBC",
       "published": "2027-01-01T01:08:55+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2568/live/69dc1ab0-057d-11f2-bd70-b5ca13a48d89.jpg"
-    },
-    {
-      "title": "Betting on the Cuba strike: What we know",
-      "summary": "US enacts new law banning bets on wars as Polymarket traders again reap profits minutes after Cuba attack.",
-      "url": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2027-01-01T00:58:06+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b33d4fea986-1798558974.jpg?resize=1920%2C1440"
     }
   ],
   "feed_warnings": []
