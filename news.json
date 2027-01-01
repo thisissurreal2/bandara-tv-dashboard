@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T18:00:40.789221+00:00",
+  "updated_at": "2027-01-01T18:15:29.718050+00:00",
   "national": [
     {
       "title": "Niat Evakuasi Bangkai Ayam Berujung Kakek di OKU Timur Tewas dalam Sumur Tua",
@@ -28,7 +28,7 @@
   ],
   "international": [
     {
-      "title": "Cuba relying on China to develop drones, US intel assessment claims: Report",
+      "title": "Cuba relying on China to develop drones, US intel assessment claims",
       "summary": "The new report reveals Havana's growing military ties with Beijing amid growing questions over the US attack.",
       "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
       "source": "Al Jazeera",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
