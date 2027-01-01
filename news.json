@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T15:54:24.551170+00:00",
+  "updated_at": "2027-01-01T16:00:45.044647+00:00",
   "national": [
     {
       "title": "Pencarian Korban Banjir Parigi Dihentikan Sementara Imbas Cuaca Buruk",
@@ -36,20 +36,20 @@
       "image": "https://i.guim.co.uk/img/media/7a94a6270b556d68fcf4c99dccf5fc99a3b48456/325_0_3555_2844/master/3555.jpg?width=140&quality=85&auto=format&fit=max&s=cb997de5574eaee7f32d2310432c6492"
     },
     {
+      "title": "Kashmiri man mourns 28 family members killed in avalanche",
+      "summary": "At least 73 people are feared dead after avalanches hit Indian-administered Kashmir’s Gurez Valley.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2027-01-01T15:42:13+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798818121.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
       "title": "Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say",
       "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
       "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2027-01-01T15:39:51+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg"
-    },
-    {
-      "title": "Tens of thousands rally in Istanbul in support of Palestine",
-      "summary": "Fourth New Year's Day rally in Turkiye calls for end to Israel's genocidal war in Gaza.",
-      "url": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2027-01-01T15:14:24+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/AFP__20270101__E3RP89G__v1__HighRes__TurkeyIsraelPalestinianConflictDemo-1798813447.jpg?resize=1920%2C1440"
     }
   ],
   "feed_warnings": [
