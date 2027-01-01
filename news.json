@@ -1,13 +1,21 @@
 {
-  "updated_at": "2027-01-01T02:00:45.226936+00:00",
+  "updated_at": "2027-01-01T02:15:27.204773+00:00",
   "national": [
     {
-      "title": "MUI: Tak Ada Maksud Musuhi dan Kucilkan Warga LDII",
-      "summary": "MUI menegaskan tidak memusuhi LDII, tetapi meluruskan paham keagamaan yang dianggap sesat. Dialog telah dilakukan untuk menjaga kemurnian akidah umat.",
-      "url": "https://news.detik.com/berita/d-8822743/mui-tak-ada-maksud-musuhi-dan-kucilkan-warga-ldii",
+      "title": "MUI Tegaskan Fatwa 1978 Terkait LDII Sesat Masih Berlaku",
+      "summary": "MUI menegaskan fatwa 1978 tentang Islam Jamaah masih berlaku untuk LDII.",
+      "url": "https://www.cnnindonesia.com/nasional/20261231162932-20-1444943/mui-tegaskan-fatwa-1978-terkait-ldii-sesat-masih-berlaku",
+      "source": "CNN Indonesia",
+      "published": "2027-01-01T02:10:30+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/07/25/ilustrasi-gedung-mui-1784968361783_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Dunia Berganti Tahun, Ini Negara Pertama dan Terakhir Masuki 2027",
+      "summary": "Pergantian Tahun Baru 2027 berlangsung bertahap di seluruh dunia akibat perbedaan zona waktu, membuat setiap negara merayakannya pada waktu berbeda.",
+      "url": "https://news.detik.com/foto-news/d-8822653/dunia-berganti-tahun-ini-negara-pertama-dan-terakhir-masuki-2027",
       "source": "Detik",
-      "published": "2027-01-01T01:34:48+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2022/05/24/ilustrasi-gedung-mui_169.jpeg?w=360&q=90"
+      "published": "2027-01-01T02:00:39+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2027/01/01/dunia-berganti-tahun-ini-negara-pertama-dan-terakhir-masuki-2027-1798760093754_169.jpeg?w=360&q=90"
     },
     {
       "title": "DKI Jakarta kumpulkan 102,4 ton sampah malam tahun baru",
@@ -15,15 +23,7 @@
       "url": "https://www.antaranews.com/berita/5945851/dki-jakarta-kumpulkan-1024-ton-sampah-malam-tahun-baru",
       "source": "ANTARA",
       "published": "2027-01-01T01:33:44+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2027/01/01/IMG_20270101_073931.jpg"
-    },
-    {
-      "title": "AKP Faldo Diduga Dapat Rp5 M, Kombes Romylus Rp2,4 M dari Bad Boy",
-      "summary": "Dua anggota polisi diduga menerima uang miliaran rupiah dari bandar narkoba Muhammad Faturahman alias Bad Boy.",
-      "url": "https://www.cnnindonesia.com/nasional/20270101072123-12-1445108/akp-faldo-diduga-dapat-rp5-m-kombes-romylus-rp24-m-dari-bad-boy",
-      "source": "CNN Indonesia",
-      "published": "2027-01-01T01:10:36+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2018/07/09/ff391994-f854-4e86-8d5c-eeb8d4433042_169.jpeg?w=360&q=90"
+      "image": "https://img.antaranews.com/cache/800x533/2027/01/01/IMG_20270101_073931_1.jpg"
     }
   ],
   "international": [
@@ -52,9 +52,5 @@
       "image": "https://i.guim.co.uk/img/media/96ebfc93135187c09831d41447470593efac5840/598_0_2403_1923/master/2403.jpg?width=140&quality=85&auto=format&fit=max&s=13cc21a964bc23f766903f7a71ec9101"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
