@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T05:15:29.301590+00:00",
+  "updated_at": "2027-01-01T05:30:35.814829+00:00",
   "national": [
     {
       "title": "Kembang Api Berujung Petaka, Kebakaran Melanda Bangunan di Frankfurt",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Tesla showcases humanoids amid growing fears over AI-related job losseds",
+      "summary": "Tesla showcases humanoid robots amid growing fears over AI-related job losses.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/tesla-showcases-humanoids-amid-growing-fears-over-ai-related-job-losseds?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2027-01-01T05:17:12+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798780594.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
       "title": "UK bans sale of cigarettes and other tobacco products to anyone born after 2008",
       "summary": "Health leaders and politicians hail landmark law designed to create country’s first smoke-free generation The UK has permanently banned the sale or supply of cigarettes to anyone born after 2008 in a landmark moment for public health, becoming only the second country in the world to launch a generational ban on tobacco sales. On Friday, it became illegal to sell cigarettes and other tobacco products, herbal smoking products and cigarette papers to anyone born on or after 1 January 2009. The move, approved by parliament last April , aims to create the nation’s first “smoke-free generation”. Continue reading...",
       "url": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008",
       "source": "The Guardian",
       "published": "2027-01-01T05:00:10+00:00",
       "image": "https://i.guim.co.uk/img/media/c03d132e8ab9b1ec9f0165ccbcbc49fb9858ccf8/695_0_3542_2832/master/3542.jpg?width=140&quality=85&auto=format&fit=max&s=f46fab0e61f1d18b29667c8578675fbb"
-    },
-    {
-      "title": "California Supreme Court blocks Newsom’s bid to commute all death sentences",
-      "summary": "Outgoing governor sought to commute the sentences of all 548 prisoners.",
-      "url": "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2027-01-01T04:47:57+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2025/11/2025-11-11T220719Z_1486360491_RC2LUHAJ1AOK_RTRMADP_3_CLIMATE-COP30-US-GOVERNORS-1763073477.jpg?resize=1920%2C1440"
     },
     {
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
