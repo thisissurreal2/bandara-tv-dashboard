@@ -1,6 +1,14 @@
 {
-  "updated_at": "2027-01-01T14:15:30.398445+00:00",
+  "updated_at": "2027-01-01T14:30:51.234801+00:00",
   "national": [
+    {
+      "title": "Hari Pertama 2027, 138 Ribu Penumpang KRL Padati Stasiun Bogor",
+      "summary": "Ratusan ribu penumpang memadati Stasiun Bogor pada hari pertama tahun 2027, dengan 138 ribu penumpang KRL tercatat. Pengamanan ditingkatkan.",
+      "url": "https://news.detik.com/berita/d-8823546/hari-pertama-2027-138-ribu-penumpang-krl-padati-stasiun-bogor",
+      "source": "Detik",
+      "published": "2027-01-01T14:17:46+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/07/krl-bogor-line-tambah-empat-perjalanan-pada-hari-kerja-1796656557364_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Rutan Surabaya Bantah Beri Nasi Basi ke Terdakwa Kasus Silva",
       "summary": "Rutan Perempuan Kelas IIA Surabaya membantah memberikan nasi basi ke Terdakwa anak kasus dugaan pembunuhan berencana Silva Nur Intania Putri.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2027-01-01T14:10:34+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/30/idh-terdakwa-kembali-ke-pn-surabaya-usai-dilarikan-ke-rs-karena-muntah-darah-1798622526191_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Viral 2 Pria di Jakut Tewas Diserang Kelompok Bersajam, Polisi Selidiki",
-      "summary": "Dua pria tewas di Cilincing, Jakarta Utara, setelah diserang sekelompok orang dengan senjata tajam. Polisi masih menyelidiki insiden tersebut.",
-      "url": "https://news.detik.com/berita/d-8823536/viral-2-pria-di-jakut-tewas-diserang-kelompok-bersajam-polisi-selidiki",
-      "source": "Detik",
-      "published": "2027-01-01T13:49:57+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2017/07/07/fa7647fa-9da0-4b13-ab11-d8f93cb54e2f_169.jpg?w=360&q=90"
     },
     {
       "title": "Tradisi Nyadran Perdamaian di Temanggung, Jawa Tengah",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Ballet without barriers: how smart fashion is evolving for dancers in wheelchairs",
-      "summary": "Tutus used to get caught in the wheels of Suzie Birchwood’s chair. Now costumes fitted with electrodes are freeing her to dance without fear Suzie Birchwood has spent years mastering classical ballet from her wheelchair, learning to use its movement as an extension of her body. She can glide across a stage and appear to hover, or tilt backwards before sweeping upright again. Pushing against the chair to stand, she stretches her body into long lines that would be the envy of an able-bodied ballet dancer. Continue reading...",
-      "url": "https://www.theguardian.com/stage/2027/jan/01/ballet-without-barriers-smart-fashion-evolving-wheelchair-dancers",
+      "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+      "summary": "Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing China has proposed new rules to govern runaway AI systems, giving Beijing powers to destroy models that escape control or cause casualties in a move experts hope could encourage a US-China AI safety pact. The draft 81-article AI law includes measures to prevent extreme risks, including AI models escaping human control, manipulation of people, spreading biological and nuclear weapons and launching autonomous cyber-attacks. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
       "source": "The Guardian",
-      "published": "2027-01-01T14:00:20+00:00",
-      "image": "https://i.guim.co.uk/img/media/6e41875d304fb42297fc2c820e4b31ad5f484954/527_74_5435_4348/master/5435.jpg?width=140&quality=85&auto=format&fit=max&s=58ed05515c2e970f41d106659b8a26b1"
+      "published": "2027-01-01T14:11:33+00:00",
+      "image": "https://i.guim.co.uk/img/media/22011b3a86b7ea84b7af025ffded64c9c9f57009/1004_0_5300_4240/master/5300.jpg?width=140&quality=85&auto=format&fit=max&s=3e099255f637154dc7c60d2ab91e10f4"
     },
     {
-      "title": "Pope Leo warns against ‘worship of power’ in New Year address",
-      "summary": "Celebrating Mass at St Peter’s Basilica, Pope Leo warned against the ‘worship of power’ in his New Year’s Day address.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/pope-leo-warns-against-worship-of-power-in-new-year-address?traffic_source=rss",
+      "title": "Hundreds of thousands march in Istanbul in solidarity with Gaza",
+      "summary": "Hundreds of thousands of people gathered in Istanbul on New Year’s Day to demand an end to Israel’s war on Gaza.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hundreds-of-thousands-march-in-istanbul-in-solidarity-with-gaza-2?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2027-01-01T13:25:57+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798809944.jpg?resize=1920%2C1080&quality=80"
+      "published": "2027-01-01T13:54:17+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/Screenshot-2027-01-01-at-13.49.40-1798811484.png?resize=1200%2C675"
     },
     {
       "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
