@@ -1,6 +1,14 @@
 {
-  "updated_at": "2027-01-01T03:45:26.400700+00:00",
+  "updated_at": "2027-01-01T04:00:46.124719+00:00",
   "national": [
+    {
+      "title": "Gempa Trenggalek: 21 Rumah di Malang Rusak, Lumajang 48 Bangunan",
+      "summary": "Gempa magnitudo 6,4 yang mengguncang Trenggalek merusak 21 rumah di Malang dan 48 bangunan di Lumajang. Tidak ada korban jiwa dilaporkan.",
+      "url": "https://www.cnnindonesia.com/nasional/20270101095748-20-1445132/gempa-trenggalek-21-rumah-di-malang-rusak-lumajang-48-bangunan",
+      "source": "CNN Indonesia",
+      "published": "2027-01-01T03:48:02+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2027/01/01/imbas-gempa-trenggalek-1798772606450_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Pagi Hari Pertama di 2027, One Way Jakarta Arah Puncak Bogor Diterapkan",
       "summary": "Satlantas Polres Bogor terapkan rekayasa lalu lintas one way dari Jakarta menuju Puncak untuk antisipasi lonjakan kendaraan. Penerapan dimulai pukul 08.30 WIB.",
@@ -16,14 +24,6 @@
       "source": "ANTARA",
       "published": "2027-01-01T03:28:15+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2027/01/01/1000642954.jpg"
-    },
-    {
-      "title": "FOTO: Gemerlap Tahun Baru 2027, Jam Gadang hingga IKN Bermandi Cahaya",
-      "summary": "Berbagai daerah di Indonesia menggelar perayaan malam Tahun Baru 2027 dengan beragam acara, termasuk pesta kembang api meriah.",
-      "url": "https://www.cnnindonesia.com/nasional/20270101092907-22-1445119/foto-gemerlap-tahun-baru-2027-jam-gadang-hingga-ikn-bermandi-cahaya",
-      "source": "CNN Indonesia",
-      "published": "2027-01-01T03:20:14+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2027/01/01/keceriaan-sambut-2027-dari-jam-gadang-hingga-ikn-bermandi-cahaya-1798770387079_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-03-14T215053Z_1018645171_RC2L4KA3QO75_RTRMADP_3_NORTHKOREA-MISSILES-1797849416.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
