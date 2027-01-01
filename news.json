@@ -1,13 +1,13 @@
 {
-  "updated_at": "2027-01-01T16:45:27.675414+00:00",
+  "updated_at": "2027-01-01T17:01:08.013055+00:00",
   "national": [
     {
-      "title": "ART di Sidoarjo Curi Tas Gucci Majikan demi Flexing di Kondangan Ponakan",
-      "summary": "Seorang asisten rumah tangga di Sidoarjo ditangkap setelah mencuri tas Gucci senilai Rp 27,7 juta untuk kondangan. Pelaku mengaku nekat melakukan pencurian.",
-      "url": "https://news.detik.com/berita/d-8823610/art-di-sidoarjo-curi-tas-gucci-majikan-demi-flexing-di-kondangan-ponakan",
+      "title": "Korban Tewas Banjir Bandang Parimo Bertambah Jadi 4 Orang, 13 Lainnya Hilang",
+      "summary": "Tim SAR menemukan tiga korban baru banjir bandang di Parigi Moutong, total korban tewas kini empat. 13 orang masih dalam pencarian.",
+      "url": "https://news.detik.com/berita/d-8823618/korban-tewas-banjir-bandang-parimo-bertambah-jadi-4-orang-13-lainnya-hilang",
       "source": "Detik",
-      "published": "2027-01-01T16:10:49+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2027/01/01/prt-pencuri-tas-mewah-gucci-milik-majikannya-di-sidoarjo-1798796956844_169.jpeg?w=360&q=90"
+      "published": "2027-01-01T16:44:44+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2027/01/01/tim-sar-menemukan-tiga-korban-banjir-bandang-di-parigi-moutong-sulawesi-tengah-1798786461099_169.jpeg?w=360&q=90"
     },
     {
       "title": "Pencarian Korban Banjir Parigi Dihentikan Sementara Imbas Cuaca Buruk",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Nigel Farage marries partner Laure Ferrari with Reform ally George Cottrell as best man",
+      "summary": "Groom reportedly wore blue tuxedo and union flag shoes and guests were not told in advance that it was a wedding Nigel Farage has married his longtime partner, Laure Ferrari, on New Year’s Eve, with his close ally the convicted fraudster George Cottrell as his best man. The Reform UK leader invited about 60 guests for a secret ceremony at the St Osyth Priory estate in Essex, with those attending not told in advance that it was a wedding, the Sun reported. Reform’s honorary treasurer, Nick Candy, was among the guests. Continue reading...",
+      "url": "https://www.theguardian.com/politics/2027/jan/01/nigel-farage-marries-laure-ferrari-george-cottrell-best-man",
+      "source": "The Guardian",
+      "published": "2027-01-01T16:54:55+00:00",
+      "image": "https://i.guim.co.uk/img/media/b88495d8437b219046b7aea397d8ebf9d8ea6663/185_0_3145_2515/master/3145.jpg?width=140&quality=85&auto=format&fit=max&s=27ed034c832be03ebcdec68563c64f93"
+    },
+    {
       "title": "Powerful storm threatens second tornado near Los Angeles",
       "summary": "Southern California grappling with excessive rainfall, high winds, and potential flooding.",
       "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
@@ -42,19 +50,7 @@
       "source": "Al Jazeera",
       "published": "2027-01-01T16:30:47+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798821041.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Icy weather warnings in place across UK as Storm Eric leaves drivers stranded",
-      "summary": "New Year’s Day racing meet at Cheltenham cancelled as southern England and Wales hit with heavy snow Weather warnings for ice have been issued across large parts of the UK after snow and heavy rain caused widespread disruption in southern Wales and central England. Drivers were stranded on roads during heavy snow on Friday and a New Year’s Day horse racing meet at Cheltenham was cancelled despite having sold 50,000 tickets for the event as Storm Eric swept through southern England and Wales. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2027/jan/01/storm-eric-ushers-in-uk-new-year-with-snow-ice-and-wind-warnings",
-      "source": "The Guardian",
-      "published": "2027-01-01T16:18:14+00:00",
-      "image": "https://i.guim.co.uk/img/media/c3e3625a00449b892c774074bfcf3ed8ccabf16b/395_0_3934_3149/master/3934.jpg?width=140&quality=85&auto=format&fit=max&s=199ee94532fe8e68c75e96484bdfd45a"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
