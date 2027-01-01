@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T20:45:33.140352+00:00",
+  "updated_at": "2027-01-01T21:00:39.439399+00:00",
   "national": [
     {
       "title": "Bocah SMP di Lampung Tewas Dibegal, Motor hingga HP Dicuri Pelaku",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
-      "title": "Truck explosion in New York City injures eight people",
-      "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
-      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+      "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2027-01-01T20:38:39+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6bc9/live/7a0720b0-0604-11f2-9482-1fe8b740ebf2.jpg"
+      "published": "2027-01-01T20:52:08+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07c4/live/37e377f0-0619-11f2-9cac-438565e350c9.jpg"
+    },
+    {
+      "title": "Goma residents cling to hope for 2027 amid persistent insecurity",
+      "summary": "Goma residents welcomed 2027 with hope for peace despite ongoing conflict and a deepening humanitarian crisis.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2027-01-01T20:41:10+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798836059.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
@@ -42,14 +50,6 @@
       "source": "The Guardian",
       "published": "2027-01-01T20:35:00+00:00",
       "image": "https://i.guim.co.uk/img/media/75fa25631f66a357b3977345ea74113f0bc7a7ce/683_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=070f2da284d1c6ec16d2ffdcaaca133f"
-    },
-    {
-      "title": "Thousands take part in Dutch new year dive into sea",
-      "summary": "More than 10,000 people have welcomed the new year by diving into the North Sea as part of an annual tradition.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2027-01-01T20:00:43+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798833629.jpg?resize=1920%2C1080&quality=80"
     }
   ],
   "feed_warnings": []
