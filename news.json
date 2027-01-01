@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T20:00:40.843931+00:00",
+  "updated_at": "2027-01-01T20:15:31.358237+00:00",
   "national": [
     {
       "title": "Kuba Bantah Trump soal Ancaman Drone: Untuk Pertahanan Negara, Bukan Menyerang",
@@ -10,23 +10,31 @@
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/30/penampakan-drone-yang-disebut-as-dikembangkan-oleh-kuba-dok-situs-resmi-departemen-perang-as-1798607757947_169.jpeg?w=360&q=90"
     },
     {
+      "title": "Jadwal Liga Inggris: MU diuji Brighton, Arsenal jamu Ipswich",
+      "summary": "Liga Inggris musim 2026/2027 memasuki pekan ke-19 pada Sabtu hingga Minggu dengan sejumlah pertandingan menarik, antara ...",
+      "url": "https://www.antaranews.com/berita/5946675/jadwal-liga-inggris-mu-diuji-brighton-arsenal-jamu-ipswich",
+      "source": "ANTARA",
+      "published": "2027-01-01T15:58:32+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/09/image-2026-12-09T054535.604.jpg"
+    },
+    {
       "title": "Pencarian Korban Banjir Parigi Dihentikan Sementara Imbas Cuaca Buruk",
       "summary": "Tim SAR menghentikan pencarian 14 korban hilang akibat banjir bandang di Parigi Moutong karena cuaca buruk. Pencarian dilanjutkan pada hari ketiga.",
       "url": "https://www.cnnindonesia.com/nasional/20270101220242-20-1445317/pencarian-korban-banjir-parigi-dihentikan-sementara-imbas-cuaca-buruk",
       "source": "CNN Indonesia",
       "published": "2027-01-01T15:35:42+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/08/30/banjir-bandang-parigi-moutong-1788101168045_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Kemenpar sambut wisman di bandara pada awal tahun 2027",
-      "summary": "Kementerian Pariwisata bersama PT Aviasi Pariwisata Indonesia (Persero) atau InJourney menyambut kedatangan wisatawan ...",
-      "url": "https://www.antaranews.com/berita/5946583/kemenpar-sambut-wisman-di-bandara-pada-awal-tahun-2027",
-      "source": "ANTARA",
-      "published": "2027-01-01T14:22:23+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2027/01/01/WhatsApp-Image-2027-01-01-at-13.51.57_1.jpeg"
     }
   ],
   "international": [
+    {
+      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2027-01-01T20:09:27+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg"
+    },
     {
       "title": "Five people rushed to hospital after truck explodes on Manhattan street",
       "summary": "Vehicle extensively damaged in East Village, New York, but authorities say there does not appear to be any criminality Five people were rushed to the hospital after a box truck exploded on a street in the East Village neighborhood of Manhattan in New York city. The New York police department confirmed that police responded to a 911 call regarding an explosion that took place at approximately 11.31am EST outside 210 East 10th Street, between First and Second Avenues. Continue reading...",
@@ -42,15 +50,11 @@
       "source": "Al Jazeera",
       "published": "2027-01-01T19:23:44+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798831417.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Truck explosion in New York City injures eight people",
-      "summary": "The blast happened in the East Village neighbourhood at midday and could be heard blocks away.",
-      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2027-01-01T19:12:43+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6bc9/live/7a0720b0-0604-11f2-9482-1fe8b740ebf2.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
