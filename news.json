@@ -1,13 +1,21 @@
 {
-  "updated_at": "2027-01-01T11:30:35.534604+00:00",
+  "updated_at": "2027-01-01T11:45:28.199806+00:00",
   "national": [
     {
-      "title": "Luwu Direndam Banjir, Status Siaga Darurat Bencana Diberlakukan",
-      "summary": "Banjir yang terjadi di Luwu, Sulawesi Selatan, mengganggu kehidupan warga karena berdampak pada kerusakan rumah dan persawahan. Status darurat pun diambil.",
-      "url": "https://www.cnnindonesia.com/nasional/20270101173137-20-1445261/luwu-direndam-banjir-status-siaga-darurat-bencana-diberlakukan",
+      "title": "Pemkab Parigi Moutong Tetapkan Status Tanggap Darurat Banjir 2 Minggu",
+      "summary": "Pemerintah Kabupaten Parigi Moutong menetapkan status tanggap darurat banjir selama 14 hari. Banjir menyebabkan korban jiwa dan kerusakan infrastruktur.",
+      "url": "https://www.cnnindonesia.com/nasional/20270101175247-20-1445267/pemkab-parigi-moutong-tetapkan-status-tanggap-darurat-banjir-2-minggu",
       "source": "CNN Indonesia",
-      "published": "2027-01-01T11:25:33+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2024/05/04/banjir-rendam-13-kecamatan-di-kabupaten-luwu-4_169.jpeg?w=360&q=90"
+      "published": "2027-01-01T11:40:20+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2024/06/23/banjir-kembali-landa-parigi-moutong-tiga-orang-jadi-korban-jiwa_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Mobil Jip Terbakar Usai Isi BBM di SPBU Bogor, Sopir Terluka",
+      "summary": "Sebuah mobil jip terbakar di SPBU Ciapus, Bogor, saat mengisi BBM. Pengemudi mengalami luka dan dilarikan ke rumah sakit untuk perawatan.",
+      "url": "https://news.detik.com/berita/d-8823379/mobil-jip-terbakar-usai-isi-bbm-di-spbu-bogor-sopir-terluka",
+      "source": "Detik",
+      "published": "2027-01-01T11:33:53+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2027/01/01/mobil-jip-terbakar-di-spbu-kawasan-ciapus-kecamatan-tamansari-bogor-ketika-selesai-mengisi-bbm-1798803198186_169.jpeg?w=360&q=90"
     },
     {
       "title": "Deretan film terlaris 2026",
@@ -16,17 +24,17 @@
       "source": "ANTARA",
       "published": "2027-01-01T11:15:00+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2027/01/01/20270101-Deretan-film-terlaris-2026_1.jpg"
-    },
-    {
-      "title": "Kembang Api dan Bentrokan, Protes Mahasiswa Warnai Tahun Baru di Albania",
-      "summary": "Tahun Baru 2027 di Tirana, Albania, diwarnai aksi protes mahasiswa anti-pemerintah dan bentrokan dengan polisi antihuru-hara.",
-      "url": "https://news.detik.com/foto-news/d-8822832/kembang-api-dan-bentrokan-protes-mahasiswa-warnai-tahun-baru-di-albania",
-      "source": "Detik",
-      "published": "2027-01-01T11:00:30+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2027/01/01/kembang-api-dan-bentrokan-protes-mahasiswa-warnai-tahun-baru-di-albania-1798774278864_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
+    {
+      "title": "Stolen cars, lost livelihoods: Sudanese pledge to recover losses from war",
+      "summary": "War-displaced owners face fraud and extortion while trying to recover stolen vehicles in Sudan.",
+      "url": "https://www.aljazeera.com/features/2027/1/1/stolen-cars-lost-livelihoods-sudanese-pledge-to-recover-losses-from-war?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2027-01-01T11:15:34+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/2-1-1798796426.jpeg?resize=1536%2C1080"
+    },
     {
       "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
       "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
@@ -42,19 +50,7 @@
       "source": "The Guardian",
       "published": "2027-01-01T11:00:17+00:00",
       "image": "https://i.guim.co.uk/img/media/bcf148ecfd652da6411370ca4774a5431862079c/0_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=14606f402ef02ac0556a8f9b51402dc0"
-    },
-    {
-      "title": "Ukraine reports six civilians killed during new year truce with Russia",
-      "summary": "Fighting continued on parts of the front line, but the truce largely held for civilians in Ukrainian and Russian cities.",
-      "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2027-01-01T10:43:59+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/afp_6b376c4f7484-1798794319.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
