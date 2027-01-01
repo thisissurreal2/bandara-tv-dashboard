@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T14:45:32.461174+00:00",
+  "updated_at": "2027-01-01T15:00:41.870032+00:00",
   "national": [
     {
       "title": "Kemenpar sambut wisman di bandara pada awal tahun 2027",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
+      "summary": "Lebanese army says two people were arrested in connection with Thursday's Hezbollah protests in Beirut.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2027-01-01T14:47:35+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/afp_6b37b0d9e451-1798811866.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "As war drags on, what are Russians' hopes and fears for 2027?",
       "summary": "The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.",
       "url": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
@@ -42,15 +50,11 @@
       "source": "The Guardian",
       "published": "2027-01-01T14:33:03+00:00",
       "image": "https://i.guim.co.uk/img/media/6dd8dd35372a5b99a9719eb320ef749070c83fc8/221_0_3333_2668/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=4782f5780ae7af81a2d269226d5276c5"
-    },
-    {
-      "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
-      "summary": "Parts once shielded by a trade deal will now be taxed, adding to the strain on Canada's struggling car plants.",
-      "url": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2027-01-01T14:16:47+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/epa_6b37736b0550-1798796139_bb62a8-1798808937.jpg?resize=1200%2C630&quality=80"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
