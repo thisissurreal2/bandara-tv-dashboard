@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T11:15:27.268352+00:00",
+  "updated_at": "2027-01-01T11:30:35.534604+00:00",
   "national": [
+    {
+      "title": "Luwu Direndam Banjir, Status Siaga Darurat Bencana Diberlakukan",
+      "summary": "Banjir yang terjadi di Luwu, Sulawesi Selatan, mengganggu kehidupan warga karena berdampak pada kerusakan rumah dan persawahan. Status darurat pun diambil.",
+      "url": "https://www.cnnindonesia.com/nasional/20270101173137-20-1445261/luwu-direndam-banjir-status-siaga-darurat-bencana-diberlakukan",
+      "source": "CNN Indonesia",
+      "published": "2027-01-01T11:25:33+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2024/05/04/banjir-rendam-13-kecamatan-di-kabupaten-luwu-4_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "Deretan film terlaris 2026",
+      "summary": "Industri layar lebar terus menghasilkan karya terbaik untuk menghibur penonton di seluruh dunia. Berikut film terlaris ...",
+      "url": "https://www.antaranews.com/infografik/5946391/deretan-film-terlaris-2026",
+      "source": "ANTARA",
+      "published": "2027-01-01T11:15:00+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2027/01/01/20270101-Deretan-film-terlaris-2026_1.jpg"
+    },
     {
       "title": "Kembang Api dan Bentrokan, Protes Mahasiswa Warnai Tahun Baru di Albania",
       "summary": "Tahun Baru 2027 di Tirana, Albania, diwarnai aksi protes mahasiswa anti-pemerintah dan bentrokan dengan polisi antihuru-hara.",
@@ -8,22 +24,6 @@
       "source": "Detik",
       "published": "2027-01-01T11:00:30+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2027/01/01/kembang-api-dan-bentrokan-protes-mahasiswa-warnai-tahun-baru-di-albania-1798774278864_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Jadwal rekomendasi imunisasi anak 2027",
-      "summary": "Orang tua perlu memperhatikan jadwal imunisasi pada anak guna memberikan pelindungan yang optimal. Ikatan Dokter Anak ...",
-      "url": "https://www.antaranews.com/infografik/5945835/jadwal-rekomendasi-imunisasi-anak-2027",
-      "source": "ANTARA",
-      "published": "2027-01-01T11:00:00+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2027/01/01/20270101-Jadwal-rekomendasi-imunisasi-anak-2027.jpg"
-    },
-    {
-      "title": "FOTO: Malam Tahun Baru Mencekam, Longsor Timbun Rumah dan Kendaraan",
-      "summary": "Longsor dan banjir bandang di Jorong Taratak 12, Nagari Atar, Tanah Datar, Sumatera Barat, membuat sejumlah kendaraan tertimbun serta merusak rumah warga.",
-      "url": "https://www.cnnindonesia.com/nasional/20270101153500-22-1445222/foto-malam-tahun-baru-mencekam-longsor-timbun-rumah-dan-kendaraan",
-      "source": "CNN Indonesia",
-      "published": "2027-01-01T10:05:14+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2027/01/01/longsor-dan-banjir-bandang-di-tanah-datar-1798792442367_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
@@ -37,7 +37,7 @@
     },
     {
       "title": "Pimlico Plumbers used workaround to avoid classing engineers as workers, supreme court rules",
-      "summary": "Judge says in newly emerged ruling that firm contrived workaround of 2018 decision which would have entitled engineers to sick pay and holiday Hundreds of Pimlico Plumbers engineers may have been deprived of benefits such as holiday and sickness pay for years after the supreme court confirmed they were entitled to them, it has emerged. Rather than respect the court’s landmark 2018 decision that, one of its engineers was legally defined as a worker rather than being self-employed, an employment tribunal judge has said Pimlico Plumbers contrived a legal workaround designed to reimpose bogus self-employment. Continue reading...",
+      "summary": "Judge says in newly emerged ruling that firm sought to avoid liability for rights that would have entitled engineers to sick pay and holiday Hundreds of Pimlico Plumbers engineers may have been deprived of benefits such as holiday and sickness pay for years after the supreme court confirmed they were entitled to them, it has emerged. Rather than respect the court’s landmark 2018 decision that, one of its engineers was legally defined as a worker rather than being self-employed, an employment tribunal judge has said Pimlico Plumbers contrived a legal workaround designed to reimpose bogus self-employment. Continue reading...",
       "url": "https://www.theguardian.com/law/2027/jan/01/pimlico-plumbers-mischief-avoid-classing-engineers-as-workers-supreme-court-rules",
       "source": "The Guardian",
       "published": "2027-01-01T11:00:17+00:00",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/afp_6b376c4f7484-1798794319.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
