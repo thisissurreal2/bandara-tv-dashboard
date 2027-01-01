@@ -1,9 +1,9 @@
 {
-  "updated_at": "2027-01-01T08:15:27.836400+00:00",
+  "updated_at": "2027-01-01T08:30:36.887521+00:00",
   "national": [
     {
       "title": "Awal Tahun 2027, Tawuran 'Perang' Petasan Pecah di Duren Sawit",
-      "summary": "Tawuran pecah di Duren Sawit, Jakarta Timur, pagi setelah Tahun Baru 2027. Polisi berhasil membubarkan kerumunan tanpa laporan korban.",
+      "summary": "Tawuran pecah di Duren Sawit, Jakarta Timur, pagi setelah perayaan tahun baru 2027. Polisi berhasil membubarkan kerumunan tanpa laporan korban.",
       "url": "https://news.detik.com/berita/d-8823105/awal-tahun-2027-tawuran-perang-petasan-pecah-di-duren-sawit",
       "source": "Detik",
       "published": "2027-01-01T07:51:34+00:00",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Iran to host foreign ministers of five nations for regional security talks",
+      "summary": "The move comes as tensions between Washington and Tehran mount amid fears of renewed US military action against Iran.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2027-01-01T08:07:19+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/05/AA-20260504-41285112-41285102-SPOKESPERSON_FOR_THE_MINISTRY_OF_FOREIGN_AFFAIRS_OF_IRAN_ESMAIL_BAGHAEI-1777896643.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "‘I’ve completely stopped using the oven’: how British households cope with ever-higher energy bills",
       "summary": "Even before the 26% Ofgem price cap rise some people were finding normal activities such as cooking and putting on the heating out of reach Energy bills for millions of British households are due to leap from Friday, as the Ofgem price cap rises by 26% to the equivalent of £2,166 for a typical household’s annual use of gas and electricity. Many have been left worrying about how they are going to afford to heat and light their homes, while others have fixed their tariff to try to reduce the hit. Here are responses from some of those who got in touch via an online callout asking about preparations for the impending rise. Continue reading...",
       "url": "https://www.theguardian.com/money/2027/jan/01/how-readers-cope-with-ever-higher-energy-bills",
@@ -42,19 +50,7 @@
       "source": "BBC",
       "published": "2027-01-01T07:50:49+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg"
-    },
-    {
-      "title": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
-      "summary": "Two-time NBA All-Star Wembanyama was devastating at the rim against the Hornets, throwing down half a dozen dunks.",
-      "url": "https://www.aljazeera.com/sports/2027/1/1/victor-wembanyama-san-antonio-spurs-charlotte-hornets-nba-basketball?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2027-01-01T07:19:03+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/AFP__20261231__2311751838__v1__HighRes__SanAntonioSpursVCharlotteHornets-1798784242.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
