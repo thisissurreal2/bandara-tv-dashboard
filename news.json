@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T18:45:29.422295+00:00",
+  "updated_at": "2027-01-01T19:00:43.209790+00:00",
   "national": [
     {
       "title": "Tolak Ajakan Minum Miras, Pria di Tabanan Malah Diserang Pakai Airsoft Gun",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
-      "title": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
-      "summary": "At least 72 people killed by avalanches including one that ​buried Gund Gul Sheikh village, with at least 10 missing Deep snow and freezing temperatures are hampering rescue efforts in ⁠a remote avalanche-hit village in Indian-administered Kashmir, officials said as the number of casualties increased on Friday. At least 72 people have been ⁠killed by avalanches in the Gurez valley in the Himalayas, police said on Friday, with at least 10 people missing. Continue reading...",
-      "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+      "title": "Three people injured as truck explodes on Manhattan street",
+      "summary": "Vehicle extensively damaged in East Village but authorities say there does not appear to be any criminality At least three people were rushed to the hospital after a box truck exploded on a street in the East Village neighborhood of Manhattan in New York city. The New York police department confirmed that police responded to a 911 call regarding an explosion that took place at approximately 11.31am EST outside 219 East 10th Street, between First and Second Avenues. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
       "source": "The Guardian",
-      "published": "2027-01-01T18:28:40+00:00",
-      "image": "https://i.guim.co.uk/img/media/aa8b0d33b3dc6fa4a65e2c086095cb8b7e157f6d/72_0_815_652/master/815.jpg?width=140&quality=85&auto=format&fit=max&s=3e33686dcbe08102d15faa74e48b3d27"
+      "published": "2027-01-01T18:40:05+00:00",
+      "image": "https://i.guim.co.uk/img/media/319aa48480b23352b8a6ff2827cafcb12db7854b/64_0_1919_1536/master/1919.jpg?width=140&quality=85&auto=format&fit=max&s=cfb2b311ff808370164d40b8055692f5"
     },
     {
-      "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
-      "summary": "Yemen’s army says it has launched a counterattack in Mashraa and Hadnan, in the mountains overlooking Taiz.",
-      "url": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
+      "title": "What might happen if the global cost of living crisis continues?",
+      "summary": "Governments grapple with domestic impact of international crises.",
+      "url": "https://www.aljazeera.com/video/inside-story/2027/1/1/what-might-happen-if-the-global-cost-of-living-crisis-continues?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2027-01-01T18:19:04+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b37d09f-1798819999.jpg?resize=1920%2C1440"
+      "published": "2027-01-01T18:37:02+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798826714.jpg?resize=1920%2C1080&quality=80"
     },
     {
-      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-      "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2027-01-01T17:37:50+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg"
+      "published": "2027-01-01T18:18:02+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
