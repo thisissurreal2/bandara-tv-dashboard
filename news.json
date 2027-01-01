@@ -1,6 +1,14 @@
 {
-  "updated_at": "2027-01-01T12:00:42.618611+00:00",
+  "updated_at": "2027-01-01T12:15:35.822470+00:00",
   "national": [
+    {
+      "title": "Kaleidoskop 2026: Ketika Jakarta Mulai Menuntaskan yang Tertunda",
+      "summary": "Di penghujung 2026, refleksi kepemimpinan Pramono Anung di Jakarta menunjukkan kemajuan infrastruktur dan program sosial. Harapan untuk Jakarta ke-500 tahun.",
+      "url": "https://news.detik.com/kolom/d-8823419/kaleidoskop-2026-ketika-jakarta-mulai-menuntaskan-yang-tertunda",
+      "source": "Detik",
+      "published": "2027-01-01T12:09:03+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2027/01/01/gubernur-dki-jakarta-pramono-anung-1798805267460_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Tren kesehatan dan diet yang sebaiknya tidak diikuti",
       "summary": "Keinginan untuk mencoba hal baru pada awal tahun baru bisa membuat tren kesehatan dan diet yang sedang naik daun ...",
@@ -8,14 +16,6 @@
       "source": "ANTARA",
       "published": "2027-01-01T11:49:02+00:00",
       "image": "https://img.antaranews.com/cache/800x533/2025/08/09/Aktif.jpg"
-    },
-    {
-      "title": "KRL Jakarta-Nambo Alami Gangguan, Perjalanan Lintas Bogor Sempat Padat",
-      "summary": "KRL rute Jakarta Kota-Nambo mengalami gangguan di antara Stasiun Universitas Indonesia-Depok Baru. KAI Commuter mohon maaf atas keterlambatan.",
-      "url": "https://news.detik.com/berita/d-8823392/krl-jakarta-nambo-alami-gangguan-perjalanan-lintas-bogor-sempat-padat",
-      "source": "Detik",
-      "published": "2027-01-01T11:47:04+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/03/31/ilustrasi-krl-jabodetabek-harisdetikcom-1774950923694_169.jpeg?w=360&q=90"
     },
     {
       "title": "Pemkab Parigi Moutong Tetapkan Status Tanggap Darurat Banjir 2 Minggu",
@@ -27,6 +27,14 @@
     }
   ],
   "international": [
+    {
+      "title": "US school group that educates children using AI prepares to open London branch",
+      "summary": "Alpha School in US dispenses with traditional teachers and uses screen-based learning with staff ‘guides’ A US private school group that replaces teachers with motivational “guides” and boasts of educating children at double speed using AI-powered apps is preparing to open a London branch in 2027. Alpha School, which relies on screen-based learning while charging US students up to £55,000 a year, has been wining and dining groups of prospective parents at upmarket London restaurants, while embarking on a hiring spree to staff its operation. Continue reading...",
+      "url": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
+      "source": "The Guardian",
+      "published": "2027-01-01T12:00:19+00:00",
+      "image": "https://i.guim.co.uk/img/media/457439fd3342fac20dc0b800cae82ff0a0733388/1397_0_5397_4320/master/5397.jpg?width=140&quality=85&auto=format&fit=max&s=d6f71364ce65e46efa9e7ae7bf86d0a3"
+    },
     {
       "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
       "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
@@ -42,14 +50,6 @@
       "source": "Al Jazeera",
       "published": "2027-01-01T11:50:58+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/2027-01-01T103052Z_1111571410_RC2MJPAENGWE_RTRMADP_3_INDONESIA-FLOODS-1798799773.jpg?resize=1200%2C630"
-    },
-    {
-      "title": "Pimlico Plumbers used workaround to avoid classing engineers as workers, supreme court rules",
-      "summary": "Judge says in newly emerged ruling that firm sought to avoid liability for rights that would have entitled engineers to sick pay and holiday Hundreds of Pimlico Plumbers engineers may have been deprived of benefits such as holiday and sickness pay for years after the supreme court confirmed they were entitled to them, it has emerged. Rather than respect the court’s landmark 2018 decision that, one of its engineers was legally defined as a worker rather than being self-employed, an employment tribunal judge has said Pimlico Plumbers contrived a legal workaround designed to reimpose bogus self-employment. Continue reading...",
-      "url": "https://www.theguardian.com/law/2027/jan/01/pimlico-plumbers-mischief-avoid-classing-engineers-as-workers-supreme-court-rules",
-      "source": "The Guardian",
-      "published": "2027-01-01T11:00:17+00:00",
-      "image": "https://i.guim.co.uk/img/media/bcf148ecfd652da6411370ca4774a5431862079c/0_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=14606f402ef02ac0556a8f9b51402dc0"
     }
   ],
   "feed_warnings": []
