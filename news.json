@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T22:07:07.062944+00:00",
+  "updated_at": "2027-01-01T22:15:30.117680+00:00",
   "national": [
     {
       "title": "Anggota DPR Minta Pemerintah RI Tekan AS Akhiri Invasi ke Kuba",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor",
-      "summary": "Dassey, 37, who was featured in Netflix true crime series, will now leave prison in 2036 Governor Tony Evers of Wisconsin on Friday commuted the life sentence of a man who was convicted of rape and murder as a teenager and whose story was documented in the 2015 Netflix series Making a Murderer. Evers’s action means that Brendan Dassey will enter extended supervision outside prison in 2036, rather than having to wait until 2048 – an additional 12 years – even to become eligible. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2027/jan/01/brendan-dassey-commutation-making-a-murderer-wisconsin",
+      "title": "Man in custody after woman dies and another hospitalised after alleged attack in WA",
+      "summary": "Public helps track down Tristan Lemuel Archer, 37, after Friday morning incident Get our breaking news email , free app or daily news podcast A major manhunt is over after the public helped track down a man being sought by police after the death of a woman in a “serious incident”. Western Australian police were searching for Tristan Lemuel Archer, 37, after an alleged attack at about 11am, local time, on Friday on a section of road between the Wheatbelt towns of Wagin and Dumbleyung, south-east of Perth. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2027/jan/02/man-in-custody-after-woman-dies-and-another-hospitalised-after-alleged-attack-in-wa-ntwnfb",
       "source": "The Guardian",
-      "published": "2027-01-01T21:54:17+00:00",
-      "image": "https://i.guim.co.uk/img/media/a2ef006f60a710a5d6c402b5662c437e29e95dea/226_0_2645_2117/master/2645.jpg?width=140&quality=85&auto=format&fit=max&s=9656e41641be25ac2f5fa4cf3c8e6bf4"
+      "published": "2027-01-01T21:59:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/cee938625cc5da861328cc84900f73d0b6c0b170/0_86_762_610/master/762.jpg?width=140&quality=85&auto=format&fit=max&s=b9e8139fd5d6fa75e25b84380aea635f"
     },
     {
       "title": "Several injured after truck explodes in New York",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c4a/live/a7952830-062a-11f2-9eb8-877b30e7c4ae.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
