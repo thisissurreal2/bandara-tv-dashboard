@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T12:15:35.822470+00:00",
+  "updated_at": "2027-01-01T12:30:33.758516+00:00",
   "national": [
     {
       "title": "Kaleidoskop 2026: Ketika Jakarta Mulai Menuntaskan yang Tertunda",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
+      "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+      "summary": "Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations.",
+      "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2027-01-01T12:16:53+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a858/live/5d376420-05d9-11f2-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "title": "Indian-administered Kashmir mourns avalanche victims",
+      "summary": "People in Indian-administered Kashmir have offered funeral prayers for victims of a devastating avalanche that killed at",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2027-01-01T12:01:22+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798804760.jpg?resize=1620%2C1080&quality=80"
+    },
+    {
       "title": "US school group that educates children using AI prepares to open London branch",
       "summary": "Alpha School in US dispenses with traditional teachers and uses screen-based learning with staff ‘guides’ A US private school group that replaces teachers with motivational “guides” and boasts of educating children at double speed using AI-powered apps is preparing to open a London branch in 2027. Alpha School, which relies on screen-based learning while charging US students up to £55,000 a year, has been wining and dining groups of prospective parents at upmarket London restaurants, while embarking on a hiring spree to staff its operation. Continue reading...",
       "url": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
       "source": "The Guardian",
       "published": "2027-01-01T12:00:19+00:00",
       "image": "https://i.guim.co.uk/img/media/457439fd3342fac20dc0b800cae82ff0a0733388/1397_0_5397_4320/master/5397.jpg?width=140&quality=85&auto=format&fit=max&s=d6f71364ce65e46efa9e7ae7bf86d0a3"
-    },
-    {
-      "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-      "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
-      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2027-01-01T11:53:42+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a4f/live/93db24b0-05c7-11f2-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "title": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
-      "summary": "Search and rescue teams continue looking for 13 missing residents, official says.",
-      "url": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2027-01-01T11:50:58+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/2027-01-01T103052Z_1111571410_RC2MJPAENGWE_RTRMADP_3_INDONESIA-FLOODS-1798799773.jpg?resize=1200%2C630"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
