@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-31T23:45:28.999405+00:00",
+  "updated_at": "2027-01-01T00:00:48.306333+00:00",
   "national": [
+    {
+      "title": "Mengenang Thareq Putra Bungsu BJ Habibie yang Berpulang",
+      "summary": "Putra bungsu Presiden ke-3 RI BJ Habibie, Thareq Kenal Habibie, meninggal dunia. Thareq selama ini dikenal sebagai pengusaha dan tokoh dalam bidang teknologi.",
+      "url": "https://news.detik.com/berita/d-8822652/mengenang-thareq-putra-bungsu-bj-habibie-yang-berpulang",
+      "source": "Detik",
+      "published": "2026-12-31T23:45:36+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/31/thareq-kemal-habibie-1798703542903_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Layanan SIM dan Samsat keliling tutup pada 1 Januari 2027",
       "summary": "Direktorat Lalu Lintas (Ditlantas) Polda Metro Jaya menutup layanan Surat Izin Mengemudi (SIM) keliling di lima lokasi ...",
@@ -16,17 +24,17 @@
       "source": "CNN Indonesia",
       "published": "2026-12-31T23:30:44+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/28/tarif-transjakarta-disesuaikan-setelah-22-tahun-bertahan-1798448373518_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Bercermin dari AS Serang Kuba, Indonesia Wajib Perkuat Pertahanan",
-      "summary": "Teuku Rezasyah menekankan pentingnya Indonesia memperkuat pertahanan nasional, belajar dari serangan AS ke Kuba",
-      "url": "https://news.detik.com/berita/d-8822646/bercermin-dari-as-serang-kuba-indonesia-wajib-perkuat-pertahanan",
-      "source": "Detik",
-      "published": "2026-12-31T23:25:02+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/09/28/ranpur-amfibi-baru-korps-marinir-1790577330684_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
+    {
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-31T23:49:15+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg"
+    },
     {
       "title": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
       "summary": "PM says in new year message that now is the time to get UK ‘back on the right track’ – but makes no mention of energy price cap rise Andy Burnham has said his government has “done the talking” as he put tackling the cost of living crisis at the heart of his plans for 2027. In his first new year message as prime minister, Burnham pointed to a £100 payment towards the energy bills of 20m households, but made no mention of the 26% rise in the energy price cap taking effect on New Year’s Day. Continue reading...",
@@ -34,14 +42,6 @@
       "source": "The Guardian",
       "published": "2026-12-31T23:30:03+00:00",
       "image": "https://i.guim.co.uk/img/media/94c2c64f8450bdd4d19bd704f1864a165b279cc4/401_0_4007_3205/master/4007.jpg?width=140&quality=85&auto=format&fit=max&s=d252852bfae1bd6848ce73a4e8fd56c5"
-    },
-    {
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-31T23:26:28+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg"
     },
     {
       "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/08/ap_6a723b652ac83-1785871205.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
