@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T01:45:31.974475+00:00",
+  "updated_at": "2027-01-01T02:00:45.226936+00:00",
   "national": [
     {
       "title": "MUI: Tak Ada Maksud Musuhi dan Kucilkan Warga LDII",
@@ -10,30 +10,38 @@
       "image": "https://akcdn.detik.net.id/community/media/visual/2022/05/24/ilustrasi-gedung-mui_169.jpeg?w=360&q=90"
     },
     {
+      "title": "DKI Jakarta kumpulkan 102,4 ton sampah malam tahun baru",
+      "summary": "Dinas Lingkungan Hidup (DLH) DKI Jakarta mengumpulkan sebanyak 102,4 ton sampah dengan volume mencapai 465 meter kubik ...",
+      "url": "https://www.antaranews.com/berita/5945851/dki-jakarta-kumpulkan-1024-ton-sampah-malam-tahun-baru",
+      "source": "ANTARA",
+      "published": "2027-01-01T01:33:44+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2027/01/01/IMG_20270101_073931.jpg"
+    },
+    {
       "title": "AKP Faldo Diduga Dapat Rp5 M, Kombes Romylus Rp2,4 M dari Bad Boy",
       "summary": "Dua anggota polisi diduga menerima uang miliaran rupiah dari bandar narkoba Muhammad Faturahman alias Bad Boy.",
       "url": "https://www.cnnindonesia.com/nasional/20270101072123-12-1445108/akp-faldo-diduga-dapat-rp5-m-kombes-romylus-rp24-m-dari-bad-boy",
       "source": "CNN Indonesia",
       "published": "2027-01-01T01:10:36+00:00",
       "image": "https://akcdn.detik.net.id/visual/2018/07/09/ff391994-f854-4e86-8d5c-eeb8d4433042_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Hari pertama 2027 harga emas Antam kini dibanderol Rp2,427 juta/gram",
-      "summary": "Harga emas Antam yang dipantau dari laman Logam Mulia, Jakarta, Jumat (1/1/2027) 07.00 WIB, mengalami sedikit kenaikan ...",
-      "url": "https://www.antaranews.com/berita/5945815/hari-pertama-2027-harga-emas-antam-kini-dibanderol-rp2427-juta-gram",
-      "source": "ANTARA",
-      "published": "2027-01-01T00:21:20+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/10/31/harga-emas-antam-turun-2829983.jpg"
     }
   ],
   "international": [
     {
-      "title": "Nigeria recalls UN ambassador over Cuba remarks",
-      "summary": "Abuja distances itself from comments attributed to Jimoh Ibrahim condemning US attacks on Cuba.",
-      "url": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
+      "title": "At least 60 dead after avalanche buries Kashmir village",
+      "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2027-01-01T01:43:18+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg"
+    },
+    {
+      "title": "Trump announces 15 percent tariff on copper imports to US",
+      "summary": "White House says tariff will take effect from Friday and double to 30 percent in January 2028.",
+      "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2027-01-01T01:34:18+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b36f7c4-1798764484.jpg?resize=1920%2C1440"
+      "published": "2027-01-01T01:41:26+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/AP26349842324456-1798766216.jpg?resize=1920%2C1440"
     },
     {
       "title": "Potentially catastrophic new year storm bears down on California",
@@ -42,15 +50,11 @@
       "source": "The Guardian",
       "published": "2027-01-01T01:10:05+00:00",
       "image": "https://i.guim.co.uk/img/media/96ebfc93135187c09831d41447470593efac5840/598_0_2403_1923/master/2403.jpg?width=140&quality=85&auto=format&fit=max&s=13cc21a964bc23f766903f7a71ec9101"
-    },
-    {
-      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-      "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
-      "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2027-01-01T01:08:55+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2568/live/69dc1ab0-057d-11f2-bd70-b5ca13a48d89.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
