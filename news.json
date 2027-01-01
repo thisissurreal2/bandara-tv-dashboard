@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T06:30:37.118256+00:00",
+  "updated_at": "2027-01-01T06:45:28.957966+00:00",
   "national": [
     {
       "title": "3 Negara Ini Jadi Tujuan Favorit saat Libur Natal dan Tahun Baru",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
