@@ -1,6 +1,14 @@
 {
-  "updated_at": "2027-01-01T12:45:29.750049+00:00",
+  "updated_at": "2027-01-01T13:00:40.747991+00:00",
   "national": [
+    {
+      "title": "Bule Bawa Motor Terobos Jalur Mobil di Tol Bali Mandara hingga Tabrak Petugas",
+      "summary": "Dua WNA menerobos gerbang Tol Bali Mandara dengan sepeda motor, menabrak petugas saat diminta pindah jalur.",
+      "url": "https://news.detik.com/berita/d-8823479/bule-bawa-motor-terobos-jalur-mobil-di-tol-bali-mandara-hingga-tabrak-petugas",
+      "source": "Detik",
+      "published": "2027-01-01T12:55:40+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2027/01/01/tol-bali-mandara-1798803947931_169.png?w=360&q=90"
+    },
     {
       "title": "Keluarga Silva Tak Puas Tuntutan 20 Tahun Bui: Seharusnya Seumur Hidup",
       "summary": "Keluarga Silva Nur Intania Putri berharap majelis hakim PN Surabaya menjatuhkan hukuman penjara seumur hidup kepada empat Terdakwa anak, berbeda dengan JPU.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2027-01-01T12:40:05+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/31/sidang-pemeriksaan-tiga-abh-kasus-perundungan-silva-1798716603987_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Kaleidoskop 2026: Ketika Jakarta Mulai Menuntaskan yang Tertunda",
-      "summary": "Di penghujung 2026, refleksi kepemimpinan Pramono Anung di Jakarta menunjukkan kemajuan infrastruktur dan program sosial. Harapan untuk Jakarta ke-500 tahun.",
-      "url": "https://news.detik.com/kolom/d-8823419/kaleidoskop-2026-ketika-jakarta-mulai-menuntaskan-yang-tertunda",
-      "source": "Detik",
-      "published": "2027-01-01T12:09:03+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2027/01/01/gubernur-dki-jakarta-pramono-anung-1798805267460_169.jpeg?w=360&q=90"
     },
     {
       "title": "Tren kesehatan dan diet yang sebaiknya tidak diikuti",
@@ -32,7 +32,7 @@
       "summary": "Why dwell on political events when a chow chow has entered the Vatican and there is a nice slice of schadenfreude to enjoy? Like massages and like sex, Christmas is lovely when it stops. At last we have reached the far side, the calm after the storm, the bit where there are no people (goodbye family! Goodbye friends! Goodbye guest of all kinds! It was a particular kind of torture to have you. Yes, absolutely, same again next year, no way), where there’s no cooking – just the microwaving of leftovers and conscientious ploughing through the festive nuts and chocolate – and, if you booked your annual leave early enough, no work. Continue reading...",
       "url": "https://www.theguardian.com/uk-news/2027/jan/01/digested-week-joy-of-missing-out-returned-wigs-2026-end-on-a-high",
       "source": "The Guardian",
-      "published": "2027-01-01T12:25:31+00:00",
+      "published": "2027-01-01T12:43:08+00:00",
       "image": "https://i.guim.co.uk/img/media/9b292ed15e1988df015ae4cf451aec620bdd5c88/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=ad637dfaa25164fc8d73231d32bfb6e3"
     },
     {
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798804760.jpg?resize=1620%2C1080&quality=80"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
