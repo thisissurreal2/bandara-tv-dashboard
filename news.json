@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T08:00:42.029903+00:00",
+  "updated_at": "2027-01-01T08:15:27.836400+00:00",
   "national": [
     {
       "title": "Awal Tahun 2027, Tawuran 'Perang' Petasan Pecah di Duren Sawit",
@@ -23,10 +23,18 @@
       "url": "https://www.antaranews.com/berita/5946095/kai-commuter-layani-13-juta-pengguna-saat-malam-tahun-baru-2027",
       "source": "ANTARA",
       "published": "2027-01-01T06:59:08+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2027/01/01/IMG_6358.jpeg"
+      "image": "https://img.antaranews.com/cache/800x533/2027/01/01/IMG_6358.jpg"
     }
   ],
   "international": [
+    {
+      "title": "‘I’ve completely stopped using the oven’: how British households cope with ever-higher energy bills",
+      "summary": "Even before the 26% Ofgem price cap rise some people were finding normal activities such as cooking and putting on the heating out of reach Energy bills for millions of British households are due to leap from Friday, as the Ofgem price cap rises by 26% to the equivalent of £2,166 for a typical household’s annual use of gas and electricity. Many have been left worrying about how they are going to afford to heat and light their homes, while others have fixed their tariff to try to reduce the hit. Here are responses from some of those who got in touch via an online callout asking about preparations for the impending rise. Continue reading...",
+      "url": "https://www.theguardian.com/money/2027/jan/01/how-readers-cope-with-ever-higher-energy-bills",
+      "source": "The Guardian",
+      "published": "2027-01-01T08:00:14+00:00",
+      "image": "https://i.guim.co.uk/img/media/3538c16a1da34a9eecac3a188917c025d7a29d4b/642_23_6172_4940/master/6172.jpg?width=140&quality=85&auto=format&fit=max&s=6806490dc8241918efc4bea7c9aa8381"
+    },
     {
       "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
       "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
@@ -42,15 +50,11 @@
       "source": "Al Jazeera",
       "published": "2027-01-01T07:19:03+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/AFP__20261231__2311751838__v1__HighRes__SanAntonioSpursVCharlotteHornets-1798784242.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Record numbers sought help with energy debt in 2026, says Citizens Advice",
-      "summary": "Charity ‘bracing’ for an increase in inquiries from those on prepayment meters after Friday’s price rise Energy bills jump: how to switch providers and is it worth it? A record number of people turned to Citizens Advice for help with energy debt in 2026, and the charity said it was “bracing” for an increase in inquiries from those on prepayment meters after Friday’s 26% rise in prices . More than 100,000 people sought help from the charity for arrears on energy bills, a 15.7% increase year on year and 11% higher than in 2024, the previous record year. Continue reading...",
-      "url": "https://www.theguardian.com/money/2027/jan/01/energy-debt-in-2026-citizens-advice-price-rise",
-      "source": "The Guardian",
-      "published": "2027-01-01T07:00:14+00:00",
-      "image": "https://i.guim.co.uk/img/media/8b24427436e772250b7e4ae2b347a1bae80f49c8/286_0_2701_2162/master/2701.jpg?width=140&quality=85&auto=format&fit=max&s=ff7b2e809415488eeaf5ff29404e96f5"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
