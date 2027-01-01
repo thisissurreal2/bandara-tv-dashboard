@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T11:45:28.199806+00:00",
+  "updated_at": "2027-01-01T12:00:42.618611+00:00",
   "national": [
+    {
+      "title": "Tren kesehatan dan diet yang sebaiknya tidak diikuti",
+      "summary": "Keinginan untuk mencoba hal baru pada awal tahun baru bisa membuat tren kesehatan dan diet yang sedang naik daun ...",
+      "url": "https://www.antaranews.com/berita/5946439/tren-kesehatan-dan-diet-yang-sebaiknya-tidak-diikuti",
+      "source": "ANTARA",
+      "published": "2027-01-01T11:49:02+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2025/08/09/Aktif.jpg"
+    },
+    {
+      "title": "KRL Jakarta-Nambo Alami Gangguan, Perjalanan Lintas Bogor Sempat Padat",
+      "summary": "KRL rute Jakarta Kota-Nambo mengalami gangguan di antara Stasiun Universitas Indonesia-Depok Baru. KAI Commuter mohon maaf atas keterlambatan.",
+      "url": "https://news.detik.com/berita/d-8823392/krl-jakarta-nambo-alami-gangguan-perjalanan-lintas-bogor-sempat-padat",
+      "source": "Detik",
+      "published": "2027-01-01T11:47:04+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/03/31/ilustrasi-krl-jabodetabek-harisdetikcom-1774950923694_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Pemkab Parigi Moutong Tetapkan Status Tanggap Darurat Banjir 2 Minggu",
       "summary": "Pemerintah Kabupaten Parigi Moutong menetapkan status tanggap darurat banjir selama 14 hari. Banjir menyebabkan korban jiwa dan kerusakan infrastruktur.",
@@ -8,40 +24,24 @@
       "source": "CNN Indonesia",
       "published": "2027-01-01T11:40:20+00:00",
       "image": "https://akcdn.detik.net.id/visual/2024/06/23/banjir-kembali-landa-parigi-moutong-tiga-orang-jadi-korban-jiwa_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Mobil Jip Terbakar Usai Isi BBM di SPBU Bogor, Sopir Terluka",
-      "summary": "Sebuah mobil jip terbakar di SPBU Ciapus, Bogor, saat mengisi BBM. Pengemudi mengalami luka dan dilarikan ke rumah sakit untuk perawatan.",
-      "url": "https://news.detik.com/berita/d-8823379/mobil-jip-terbakar-usai-isi-bbm-di-spbu-bogor-sopir-terluka",
-      "source": "Detik",
-      "published": "2027-01-01T11:33:53+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2027/01/01/mobil-jip-terbakar-di-spbu-kawasan-ciapus-kecamatan-tamansari-bogor-ketika-selesai-mengisi-bbm-1798803198186_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Deretan film terlaris 2026",
-      "summary": "Industri layar lebar terus menghasilkan karya terbaik untuk menghibur penonton di seluruh dunia. Berikut film terlaris ...",
-      "url": "https://www.antaranews.com/infografik/5946391/deretan-film-terlaris-2026",
-      "source": "ANTARA",
-      "published": "2027-01-01T11:15:00+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2027/01/01/20270101-Deretan-film-terlaris-2026_1.jpg"
     }
   ],
   "international": [
     {
-      "title": "Stolen cars, lost livelihoods: Sudanese pledge to recover losses from war",
-      "summary": "War-displaced owners face fraud and extortion while trying to recover stolen vehicles in Sudan.",
-      "url": "https://www.aljazeera.com/features/2027/1/1/stolen-cars-lost-livelihoods-sudanese-pledge-to-recover-losses-from-war?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2027-01-01T11:15:34+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/2-1-1798796426.jpeg?resize=1536%2C1080"
+      "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+      "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2027-01-01T11:53:42+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a4f/live/93db24b0-05c7-11f2-b462-6bbda1ac84cb.jpg"
     },
     {
-      "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2027-01-01T11:03:29+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg"
+      "title": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
+      "summary": "Search and rescue teams continue looking for 13 missing residents, official says.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2027-01-01T11:50:58+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/2027-01-01T103052Z_1111571410_RC2MJPAENGWE_RTRMADP_3_INDONESIA-FLOODS-1798799773.jpg?resize=1200%2C630"
     },
     {
       "title": "Pimlico Plumbers used workaround to avoid classing engineers as workers, supreme court rules",
