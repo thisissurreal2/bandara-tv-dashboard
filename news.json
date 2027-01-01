@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T10:45:40.371037+00:00",
+  "updated_at": "2027-01-01T11:00:43.122605+00:00",
   "national": [
     {
       "title": "Suasana Haru, Thareq Kemal Habibie Dimakamkan di TPU Tanah Kusir",
@@ -23,10 +23,26 @@
       "url": "https://www.antaranews.com/berita/5946275/as-larang-impor-mobil-china-beijing-pertegas-akan-pertahankan-hak",
       "source": "ANTARA",
       "published": "2027-01-01T09:55:56+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/31/3.v1.jpg"
+      "image": "https://img.antaranews.com/cache/800x533/2027/01/01/3.v1.jpg"
     }
   ],
   "international": [
+    {
+      "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+      "summary": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola The Democratic Republic of the Congo has agreed to a one-month ceasefire with rebel groups in the country’s east, where conflict has made it harder to contain an outbreak of Ebola. The ceasefire, described as a “humanitarian pause”, between the DRC’s government and the Front for the Refoundation of the Nation (FRN) rebel alliance, came into force late on 31 December 2026 and covers areas of North Kivu and South Kivu provinces. Continue reading...",
+      "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+      "source": "The Guardian",
+      "published": "2027-01-01T10:45:20+00:00",
+      "image": "https://i.guim.co.uk/img/media/7a94a6270b556d68fcf4c99dccf5fc99a3b48456/325_0_3555_2844/master/3555.jpg?width=140&quality=85&auto=format&fit=max&s=cb997de5574eaee7f32d2310432c6492"
+    },
+    {
+      "title": "Ukraine reports six civilians killed during new year truce with Russia",
+      "summary": "Fighting continued on parts of the front line, but the truce largely held for civilians in Ukrainian and Russian cities.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2027-01-01T10:43:59+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/afp_6b376c4f7484-1798794319.jpg?resize=1920%2C1440"
+    },
     {
       "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
       "summary": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
@@ -34,23 +50,11 @@
       "source": "BBC",
       "published": "2027-01-01T10:41:37+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82e9/live/707c5390-05cc-11f2-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "title": "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?",
-      "summary": "The Communist Control Act has rarely been used. Critics fear Trump might use it to target opponents on the left.",
-      "url": "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2027-01-01T10:31:00+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/afp_6b3764a88e47-1798792360.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Storm Eric ushers in UK new year with snow, ice and wind warnings",
-      "summary": "Snow expected in parts of Wales, Midlands and southern England after man dies in Cairngorms ‘small avalanche’ Storm Eric will bring heavy rain, strong winds and snow in England and Wales on New Year’s Day, while climbers in the Scottish Highlands have been urged to take extra care after the death of a mountaineer in the Cairngorms. Weather warnings remain in place across large parts of the UK on Friday. A yellow weather warning for ice stretches from the Shetland islands down to north Wales, while the Met Office has issued another yellow warning for snow in southern Wales and central England. All of Northern Ireland is covered by a warning for ice, with icy surfaces posing a risk of injuries from slips and falls. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2027/jan/01/storm-eric-ushers-in-uk-new-year-with-snow-ice-and-wind-warnings",
-      "source": "The Guardian",
-      "published": "2027-01-01T10:18:09+00:00",
-      "image": "https://i.guim.co.uk/img/media/084a90b0b31a0a7b7a38dd8a2c6918603bcff5f8/270_0_2834_2268/master/2834.jpg?width=140&quality=85&auto=format&fit=max&s=f147fbaf7b9d4b66c052745004061400"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
