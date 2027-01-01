@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T04:15:27.935655+00:00",
+  "updated_at": "2027-01-01T04:30:36.446347+00:00",
   "national": [
+    {
+      "title": "Thareq Habibie Rutin Jalani Cuci Darah Sejak 5 Tahun Terakhir",
+      "summary": "Putra bungsu BJ Habibie, Thareq Kemal, meninggal dunia setelah 10 tahun menderita diabetes. Ilham Habibie berbagi kenangan dan harapan untuk adiknya.",
+      "url": "https://news.detik.com/berita/d-8822885/thareq-habibie-rutin-jalani-cuci-darah-sejak-5-tahun-terakhir",
+      "source": "Detik",
+      "published": "2027-01-01T04:20:35+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2027/01/01/jenazah-thareq-habibie-akan-dimakamkan-di-tpu-tanah-kusir-jaksel-jumat-112027-siang-ini-1798776950485_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "BTS berjanji untuk buat banyak kenangan bersama penggemar di 2027",
+      "summary": "Grup K-pop ternama asal Korea Selatan, BTS, menyampaikan ucapan tahun baru kepada para penggemar sekaligus menjanjikan ...",
+      "url": "https://www.antaranews.com/berita/5945951/bts-berjanji-untuk-buat-banyak-kenangan-bersama-penggemar-di-2027",
+      "source": "ANTARA",
+      "published": "2027-01-01T04:15:21+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/30/b3a67328-1335-4d76-8e16-8ec2c3aa6d66.jpeg"
+    },
     {
       "title": "Pagi 1 Januari 2027, Polisi Terapkan One Way Arah Puncak Bogor",
       "summary": "Satuan Lalu Lintas (Satlantas) Polres Bogor memberlakukan rekayasa lalu lintas berupa sistem satu arah atau one way di kawasan Jalan Raya Puncak, Bogor, Jabar.",
@@ -8,22 +24,6 @@
       "source": "CNN Indonesia",
       "published": "2027-01-01T04:05:27+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/25/kepadatan-jalur-puncak-bogor-saat-libur-natal-1798177876388_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Pagi Hari Pertama di 2027, One Way Jakarta Arah Puncak Bogor Diterapkan",
-      "summary": "Satlantas Polres Bogor terapkan rekayasa lalu lintas one way dari Jakarta menuju Puncak untuk antisipasi lonjakan kendaraan. Penerapan dimulai pukul 08.30 WIB.",
-      "url": "https://news.detik.com/berita/d-8822844/pagi-hari-pertama-di-2027-one-way-jakarta-arah-puncak-bogor-diterapkan",
-      "source": "Detik",
-      "published": "2027-01-01T03:42:55+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/08/25/ribuan-kendaraan-padati-jalur-wisata-puncak-1787639002928_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "11 ribu kendaraan melintas di GT Cikampek Utama pada pagi pertama 2027",
-      "summary": "Sebanyak 11.485 kendaraan tercatat melintasi dua arah perjalanan di Gerbang Tol (GT) Cikampek Utama, Karawang, Jawa ...",
-      "url": "https://www.antaranews.com/berita/5945903/11-ribu-kendaraan-melintas-di-gt-cikampek-utama-pada-pagi-pertama-2027",
-      "source": "ANTARA",
-      "published": "2027-01-01T03:28:15+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2027/01/01/1000642954.jpg"
     }
   ],
   "international": [
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-03-14T215053Z_1018645171_RC2L4KA3QO75_RTRMADP_3_NORTHKOREA-MISSILES-1797849416.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
