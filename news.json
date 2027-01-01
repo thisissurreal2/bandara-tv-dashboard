@@ -1,21 +1,21 @@
 {
-  "updated_at": "2027-01-01T15:15:37.616016+00:00",
+  "updated_at": "2027-01-01T15:30:38.865683+00:00",
   "national": [
+    {
+      "title": "Perayaan Tahun Baru Ala Kim Jong Un",
+      "summary": "Presiden Korea Utara Kim Jong Un turut merayakan Tahun Baru 2027. Dalam perayaan itu, Kim menyampaikan pidato sekaligus memuji pencapaian negaranya.",
+      "url": "https://news.detik.com/internasional/d-8823575/perayaan-tahun-baru-ala-kim-jong-un",
+      "source": "Detik",
+      "published": "2027-01-01T15:02:37+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2027/01/01/kim-jong-un-rayakan-tahun-baru-2027-1798776493202_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Kemenpar sambut wisman di bandara pada awal tahun 2027",
       "summary": "Kementerian Pariwisata bersama PT Aviasi Pariwisata Indonesia (Persero) atau InJourney menyambut kedatangan wisatawan ...",
       "url": "https://www.antaranews.com/berita/5946583/kemenpar-sambut-wisman-di-bandara-pada-awal-tahun-2027",
       "source": "ANTARA",
       "published": "2027-01-01T14:22:23+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2027/01/01/WhatsApp-Image-2027-01-01-at-13.51.57.jpeg"
-    },
-    {
-      "title": "Hari Pertama 2027, 138 Ribu Penumpang KRL Padati Stasiun Bogor",
-      "summary": "Ratusan ribu penumpang memadati Stasiun Bogor pada hari pertama tahun 2027, dengan 138 ribu penumpang KRL tercatat. Pengamanan ditingkatkan.",
-      "url": "https://news.detik.com/berita/d-8823546/hari-pertama-2027-138-ribu-penumpang-krl-padati-stasiun-bogor",
-      "source": "Detik",
-      "published": "2027-01-01T14:17:46+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/07/krl-bogor-line-tambah-empat-perjalanan-pada-hari-kerja-1796656557364_169.jpeg?w=360&q=90"
+      "image": "https://img.antaranews.com/cache/800x533/2027/01/01/WhatsApp-Image-2027-01-01-at-13.51.57_1.jpeg"
     },
     {
       "title": "Rutan Surabaya Bantah Beri Nasi Basi ke Terdakwa Kasus Silva",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Tens of thousands rally in Istanbul in support of Palestine",
+      "summary": "Fourth New Year's Day rally in Turkiye calls for end to Israel's genocidal war in Gaza.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2027-01-01T15:14:24+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/AFP__20270101__E3RP89G__v1__HighRes__TurkeyIsraelPalestinianConflictDemo-1798813447.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "Israeli strikes in Gaza kill at least 14",
-      "summary": "At least seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza killed at least 14 Palestinians on Friday, one of the bloodiest single days since the new government of Gadi Eisenkot took power in Israel early last month. Casualties included at least seven members of a single family killed in a series of strikes on and around an apartment in the Tuffah neighbourhood of Gaza City, near the so-called yellow line that separates Israeli-controlled parts of Gaza from those controlled by Hamas. Continue reading...",
+      "summary": "At least seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza have killed at least 14 Palestinians in one of the bloodiest single days since the new government of Gadi Eisenkot took power in Israel early last month. Casualties included at least seven members of a single family killed in a series of strikes on and around an apartment in the Tuffah neighbourhood of Gaza City, near the “yellow line” that separates Israeli-controlled parts of Gaza from those controlled by Hamas. Continue reading...",
       "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
       "source": "The Guardian",
       "published": "2027-01-01T15:01:43+00:00",
       "image": "https://i.guim.co.uk/img/media/4d3fdd8a41a04404b244b22093959f2af3a1345c/406_0_4076_3260/master/4076.jpg?width=140&quality=85&auto=format&fit=max&s=5c51a67fea3e5571828fe0fff3e85d53"
-    },
-    {
-      "title": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
-      "summary": "Lebanese army says two people were arrested in connection with Thursday's Hezbollah protests in Beirut.",
-      "url": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2027-01-01T14:47:35+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/afp_6b37b0d9e451-1798811866.jpg?resize=1920%2C1440"
     },
     {
       "title": "As war drags on, what are Russians' hopes and fears for 2027?",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f20/live/4f775550-05ef-11f2-b462-6bbda1ac84cb.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
