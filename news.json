@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T22:15:30.117680+00:00",
+  "updated_at": "2027-01-01T22:30:50.422792+00:00",
   "national": [
     {
       "title": "Anggota DPR Minta Pemerintah RI Tekan AS Akhiri Invasi ke Kuba",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2027-01-01T22:20:53+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg"
+    },
+    {
       "title": "Man in custody after woman dies and another hospitalised after alleged attack in WA",
       "summary": "Public helps track down Tristan Lemuel Archer, 37, after Friday morning incident Get our breaking news email , free app or daily news podcast A major manhunt is over after the public helped track down a man being sought by police after the death of a woman in a “serious incident”. Western Australian police were searching for Tristan Lemuel Archer, 37, after an alleged attack at about 11am, local time, on Friday on a section of road between the Wheatbelt towns of Wagin and Dumbleyung, south-east of Perth. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2027/jan/02/man-in-custody-after-woman-dies-and-another-hospitalised-after-alleged-attack-in-wa-ntwnfb",
@@ -42,19 +50,7 @@
       "source": "Al Jazeera",
       "published": "2027-01-01T21:49:52+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798840176.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
-      "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
-      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2027-01-01T21:48:47+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c4a/live/a7952830-062a-11f2-9eb8-877b30e7c4ae.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
