@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T15:00:41.870032+00:00",
+  "updated_at": "2027-01-01T15:15:37.616016+00:00",
   "national": [
     {
       "title": "Kemenpar sambut wisman di bandara pada awal tahun 2027",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Israeli strikes in Gaza kill at least 14",
+      "summary": "At least seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza killed at least 14 Palestinians on Friday, one of the bloodiest single days since the new government of Gadi Eisenkot took power in Israel early last month. Casualties included at least seven members of a single family killed in a series of strikes on and around an apartment in the Tuffah neighbourhood of Gaza City, near the so-called yellow line that separates Israeli-controlled parts of Gaza from those controlled by Hamas. Continue reading...",
+      "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+      "source": "The Guardian",
+      "published": "2027-01-01T15:01:43+00:00",
+      "image": "https://i.guim.co.uk/img/media/4d3fdd8a41a04404b244b22093959f2af3a1345c/406_0_4076_3260/master/4076.jpg?width=140&quality=85&auto=format&fit=max&s=5c51a67fea3e5571828fe0fff3e85d53"
+    },
+    {
       "title": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
       "summary": "Lebanese army says two people were arrested in connection with Thursday's Hezbollah protests in Beirut.",
       "url": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss",
@@ -42,14 +50,6 @@
       "source": "BBC",
       "published": "2027-01-01T14:39:55+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f20/live/4f775550-05ef-11f2-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "title": "Hundreds of people in Birmingham attend fake NYE fireworks – for third year",
-      "summary": "Despite explicit warnings from the council that no display was planned, crowds gathered in Centenary Square As predictable as the clock striking midnight, hundreds of people have been tricked into attending a non-existent New Year’s Eve fireworks display in Birmingham – for the third year running. Birmingham city council had warned revellers there would be no pyrotechnics in the city centre, as has been the case for nearly a decade. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2027/jan/01/hundreds-of-people-in-birmingham-attend-fake-nye-fireworks-for-third-year",
-      "source": "The Guardian",
-      "published": "2027-01-01T14:33:03+00:00",
-      "image": "https://i.guim.co.uk/img/media/6dd8dd35372a5b99a9719eb320ef749070c83fc8/221_0_3333_2668/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=4782f5780ae7af81a2d269226d5276c5"
     }
   ],
   "feed_warnings": [
