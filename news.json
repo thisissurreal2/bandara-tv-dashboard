@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T21:45:28.698319+00:00",
+  "updated_at": "2027-01-01T22:00:45.359028+00:00",
   "national": [
     {
       "title": "Bocah SMP di Lampung Tewas Dibegal, Motor hingga HP Dicuri Pelaku",
@@ -28,33 +28,29 @@
   ],
   "international": [
     {
+      "title": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor",
+      "summary": "Dassey, 37, who was featured in Netflix true crime series, will now leave prison in 2036 Governor Tony Evers of Wisconsin on Friday commuted the life sentence of a man who was convicted of rape and murder as a teenager and whose story was documented in the 2015 Netflix series Making a Murderer. Evers’s action means that Brendan Dassey will enter extended supervision outside prison in 2036, rather than having to wait until 2048 – an additional 12 years – even to become eligible. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/brendan-dassey-commutation-making-a-murderer-wisconsin",
+      "source": "The Guardian",
+      "published": "2027-01-01T21:54:17+00:00",
+      "image": "https://i.guim.co.uk/img/media/a2ef006f60a710a5d6c402b5662c437e29e95dea/226_0_2645_2117/master/2645.jpg?width=140&quality=85&auto=format&fit=max&s=9656e41641be25ac2f5fa4cf3c8e6bf4"
+    },
+    {
+      "title": "Several injured after truck explodes in New York",
+      "summary": "At least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2027-01-01T21:49:52+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798840176.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
       "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
       "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
       "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2027-01-01T21:44:49+00:00",
+      "published": "2027-01-01T21:48:47+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c4a/live/a7952830-062a-11f2-9eb8-877b30e7c4ae.jpg"
-    },
-    {
-      "title": "California supreme court blocks Newsom’s mass commutations for death row inmates",
-      "summary": "Governor responds by resubmitting request to commute death sentences of all 548 people on state’s death row California’s supreme court has blocked the outgoing governor, Gavin Newsom, from carrying out mass commutations for hundreds of people with death sentences. In November, in one of his final major acts in office, the Democrat announced that he was granting clemency to all 548 people in California’s prisons who have been condemned to execution, saying he was changing their sentences to life without the possibility of parole. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2027/jan/01/california-supreme-court-gavin-newsom-mass-commutations-death-row",
-      "source": "The Guardian",
-      "published": "2027-01-01T21:32:45+00:00",
-      "image": "https://i.guim.co.uk/img/media/248b745f75ca59277855b92689db47d59cda7bd4/420_994_4351_3481/master/4351.jpg?width=140&quality=85&auto=format&fit=max&s=2d49347fc69db364c7bd8aef3804b1f9"
-    },
-    {
-      "title": "French police investigate new year explosion that injured dozens",
-      "summary": "French police are examining the wreckage after a New Year’s Eve explosion in northern France left 36 people injured",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2027-01-01T21:27:54+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798838867.jpg?resize=1728%2C1080&quality=80"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
