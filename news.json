@@ -1,6 +1,14 @@
 {
-  "updated_at": "2027-01-01T14:00:52.653067+00:00",
+  "updated_at": "2027-01-01T14:15:30.398445+00:00",
   "national": [
+    {
+      "title": "Rutan Surabaya Bantah Beri Nasi Basi ke Terdakwa Kasus Silva",
+      "summary": "Rutan Perempuan Kelas IIA Surabaya membantah memberikan nasi basi ke Terdakwa anak kasus dugaan pembunuhan berencana Silva Nur Intania Putri.",
+      "url": "https://www.cnnindonesia.com/nasional/20270101202218-12-1445295/rutan-surabaya-bantah-beri-nasi-basi-ke-terdakwa-kasus-silva",
+      "source": "CNN Indonesia",
+      "published": "2027-01-01T14:10:34+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/30/idh-terdakwa-kembali-ke-pn-surabaya-usai-dilarikan-ke-rs-karena-muntah-darah-1798622526191_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Viral 2 Pria di Jakut Tewas Diserang Kelompok Bersajam, Polisi Selidiki",
       "summary": "Dua pria tewas di Cilincing, Jakarta Utara, setelah diserang sekelompok orang dengan senjata tajam. Polisi masih menyelidiki insiden tersebut.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2027-01-01T13:49:57+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2017/07/07/fa7647fa-9da0-4b13-ab11-d8f93cb54e2f_169.jpg?w=360&q=90"
-    },
-    {
-      "title": "Tim Sar Masih Cari 12 Warga Korban Banjir di Parigi Moutong",
-      "summary": "Tim SAR masih mencari 12 orang yang hilang akibat banjir di Kabupaten Parigi Moutong, Sulawesi Tengah. Status darurat bencana sudah diterapkan.",
-      "url": "https://www.cnnindonesia.com/nasional/20270101194743-20-1445287/tim-sar-masih-cari-12-warga-korban-banjir-di-parigi-moutong",
-      "source": "CNN Indonesia",
-      "published": "2027-01-01T13:10:05+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2024/06/23/banjir-kembali-landa-parigi-moutong-tiga-orang-jadi-korban-jiwa-1_169.jpeg?w=360&q=90"
     },
     {
       "title": "Tradisi Nyadran Perdamaian di Temanggung, Jawa Tengah",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Crans-Montana bereaved have ‘right to justice’, says Swiss president on anniversary of fire",
-      "summary": "Survivors, relatives and emergency workers attend ceremony marking a year since blaze that killed 41 people Switzerland’s president has told survivors and bereaved families they have a “right to justice” at a ceremony marking the first anniversary of a deadly new year fire that swept through a crowded ski resort bar, killing 41 mainly young partygoers. As a criminal investigation into the blaze at Le Constellation bar in Crans-Montana continues, Ignazio Cassis told the several hundred people attending Friday’s ceremony that authorities’ duty to them went beyond remembrance and solidarity. Continue reading...",
-      "url": "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland",
+      "title": "Ballet without barriers: how smart fashion is evolving for dancers in wheelchairs",
+      "summary": "Tutus used to get caught in the wheels of Suzie Birchwood’s chair. Now costumes fitted with electrodes are freeing her to dance without fear Suzie Birchwood has spent years mastering classical ballet from her wheelchair, learning to use its movement as an extension of her body. She can glide across a stage and appear to hover, or tilt backwards before sweeping upright again. Pushing against the chair to stand, she stretches her body into long lines that would be the envy of an able-bodied ballet dancer. Continue reading...",
+      "url": "https://www.theguardian.com/stage/2027/jan/01/ballet-without-barriers-smart-fashion-evolving-wheelchair-dancers",
       "source": "The Guardian",
-      "published": "2027-01-01T13:49:01+00:00",
-      "image": "https://i.guim.co.uk/img/media/ec6c7915e4307094084c176f0c0d510321434f55/986_0_4931_3945/master/4931.jpg?width=140&quality=85&auto=format&fit=max&s=203ffb2103f5bcf79be5a4aff65c6e12"
+      "published": "2027-01-01T14:00:20+00:00",
+      "image": "https://i.guim.co.uk/img/media/6e41875d304fb42297fc2c820e4b31ad5f484954/527_74_5435_4348/master/5435.jpg?width=140&quality=85&auto=format&fit=max&s=58ed05515c2e970f41d106659b8a26b1"
     },
     {
       "title": "Pope Leo warns against ‘worship of power’ in New Year address",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
