@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T21:15:28.223733+00:00",
+  "updated_at": "2027-01-01T21:30:35.363955+00:00",
   "national": [
     {
       "title": "Bocah SMP di Lampung Tewas Dibegal, Motor hingga HP Dicuri Pelaku",
@@ -28,6 +28,14 @@
   ],
   "international": [
     {
+      "title": "Manhattan explosion linked to makeshift stove on truck injures eight",
+      "summary": "NYPD says ‘no evidence of nefarious intent’ after apparently accidental blast in East Village, New York Five people were rushed to the hospital after a box truck exploded due to an apparent accident involving a cooking stove on a street in the East Village neighborhood of Manhattan in New York city. The New York police department confirmed that police responded to a 911 call regarding an explosion that took place at approximately 11.31am EST outside 210 East 10th Street, between First and Second Avenues. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
+      "source": "The Guardian",
+      "published": "2027-01-01T21:20:29+00:00",
+      "image": "https://i.guim.co.uk/img/media/ab4a72447805ba128eaaaeb2d7c78d5fe4aae467/257_0_7678_6144/master/7678.jpg?width=140&quality=85&auto=format&fit=max&s=05a87d6c24b35a5c4773fc69836243c5"
+    },
+    {
       "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
       "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
       "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
@@ -42,15 +50,11 @@
       "source": "Al Jazeera",
       "published": "2027-01-01T20:41:10+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798836059.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
-      "summary": "Britain withdraws diplomatic staff and Israeli military on high alert as Tehran holds talks with neighbours A flurry of diplomatic moves unfurled on Friday amid rising fears that the US may be about to unleash new military strikes on Iran following reports that Donald Trump and top White House advisers met last week to discuss options for renewed military action. The diplomatic developments include a decision by Britain to withdraw all Foreign Office staff from Iran amid concerns about the security situation in the country. Continue reading...",
-      "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
-      "source": "The Guardian",
-      "published": "2027-01-01T20:35:00+00:00",
-      "image": "https://i.guim.co.uk/img/media/75fa25631f66a357b3977345ea74113f0bc7a7ce/683_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=070f2da284d1c6ec16d2ffdcaaca133f"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
