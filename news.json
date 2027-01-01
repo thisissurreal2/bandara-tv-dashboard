@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T18:15:29.718050+00:00",
+  "updated_at": "2027-01-01T18:30:36.492919+00:00",
   "national": [
     {
       "title": "Niat Evakuasi Bangkai Ayam Berujung Kakek di OKU Timur Tewas dalam Sumur Tua",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "California starts new year drenched by powerful winter storm",
+      "summary": "Rain expected to last through much of Friday after brief respite following three days of thunderstorms Another powerful winter storm battered California on New Year’s Day with downpours flooding streets, unleashing mudslides across southern areas and releasing so much snow during a blizzard in the mountains that it was being measured in feet rather than inches. After a brief respite following three days of thunderstorms, meteorologists warned that the strongest rain was expected to begin around the time revelers rang in the new year at midnight, and last through much of Friday. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain",
+      "source": "The Guardian",
+      "published": "2027-01-01T18:12:38+00:00",
+      "image": "https://i.guim.co.uk/img/media/055452fc165b650bc72805846467ac69b9fe63d4/794_0_4383_3507/master/4383.jpg?width=140&quality=85&auto=format&fit=max&s=f7b8ffdc0bec74eaa821e93398adb953"
+    },
+    {
       "title": "Cuba relying on China to develop drones, US intel assessment claims",
       "summary": "The new report reveals Havana's growing military ties with Beijing amid growing questions over the US attack.",
       "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2027-01-01T17:42:13+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b34e36e0681-1798628206.jpg?resize=1920%2C1440"
-    },
-    {
-      "title": "Virginia governor declares state of emergency to tackle cyber threats",
-      "summary": "Abigail Spanberger makes Virginia fifth state to move to combat AI-powered attacks on agencies in past month Virginia’s governor, Abigail Spanberger, has declared a state of emergency in response to “escalating cyber threats”, making it the fifth state in the US to combat AI-powered attacks on government agencies in the past month. The Democrat issued the declaration on 31 December, and stated in a press release that the action “ensures Virginia can rapidly deploy resources, coordinate across all levels of government, and strengthen our defenses against bad actors and AI agents working to disrupt essential services”. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats",
-      "source": "The Guardian",
-      "published": "2027-01-01T17:41:06+00:00",
-      "image": "https://i.guim.co.uk/img/media/48c56a811bf6d62062d36dff2069cf0cbc155856/250_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=de8e68db8a146c2c1f9bb791329c9b77"
     },
     {
       "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
