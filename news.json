@@ -1,6 +1,14 @@
 {
-  "updated_at": "2027-01-02T08:45:27.757033+00:00",
+  "updated_at": "2027-01-02T09:00:42.581255+00:00",
   "national": [
+    {
+      "title": "Warga Cakung Sengaja Pilih Liburan ke Ragunan: Cari Suasana yang Hijau-hijau",
+      "summary": "Warga Jakarta memanfaatkan libur Tahun Baru 2027 dengan berkunjung ke Ragunan. Salah satunya, Zahra, yang ingin menikmati suasana alam.",
+      "url": "https://news.detik.com/berita/d-8824123/warga-cakung-sengaja-pilih-liburan-ke-ragunan-cari-suasana-yang-hijau-hijau",
+      "source": "Detik",
+      "published": "2027-01-02T08:46:56+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2027/01/02/suasan-ragunan-di-libur-tahun-baru-2027-sabtu-212027-1798879526998_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Amran Singgung Bahaya Hoaks: Mengkritik Bagus, tapi Jangan Fitnah",
       "summary": "Wakil Presiden RI, Andi Amran Sulaiman, menyatakan kritik merupakan sesuatu yang baik asal tidak disertai dengan fitnah dan hoaks.",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2027-01-02T08:45:10+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/28/pemerintah-siapkan-anggaran-bangun-10-pabrik-sagu-di-papua-1798430904262_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Libur Awal Tahun, Jalur Wisata Puncak Bogor Dipadati Kendaraan",
-      "summary": "Sebanyak 17 ribu kendaraan mengarah ke kawasan wisata Puncak, Bogor, saat libur awal tahun. Polisi memberlakukan rekayasa lalu lintas untuk mengurai kepadatan.",
-      "url": "https://news.detik.com/foto-news/d-8823929/libur-awal-tahun-jalur-wisata-puncak-bogor-dipadati-kendaraan",
-      "source": "Detik",
-      "published": "2027-01-02T08:02:53+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2027/01/02/kepadatan-jalur-wisata-puncak-bogor-saat-libur-awal-tahun-1798869646551.jpeg?w=360&q=90"
     },
     {
       "title": "Bulog perluas pasokan beras premium jaga stok di ritel modern",
@@ -28,12 +28,20 @@
   ],
   "international": [
     {
+      "title": "Three reasons the US used the ‘Mother of All Bombs’ on Iran",
+      "summary": "The US used its largest non-nuclear bomb against an Iranian island in the Strait of Hormuz.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2027-01-02T08:48:47+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798879641.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
       "title": "Trump says ‘50-50’ chance Iran’s supreme leader killed as US and Israel launch wave of attacks – live",
       "summary": "The US also said it had dropped the ‘mother of all bombs’ on an island in the strait of Hormuz Full report: US and Israel launch airstrikes against Iran Analysis: Trump lashes out with madness and fire What we know so far about the latest strikes Incoming US Senate majority leader Chuck Schumer has posted on social media saying he has spoken to US secretary of state Marco Rubio tonight, saying that he told Rubio that the military campaign in Iran “must end immediately”. “Trump has spent ten months digging America deeper into this disastrous war. The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in.” Continue reading...",
       "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
       "source": "The Guardian",
-      "published": "2027-01-02T08:31:22+00:00",
-      "image": "https://i.guim.co.uk/img/media/a246a5c27deb475a595d1c3261ce52c010051ca3/285_0_2915_2333/master/2915.jpg?width=140&quality=85&auto=format&fit=max&s=c6c999f39be03278394e5cf2def48bd2"
+      "published": "2027-01-02T08:45:54+00:00",
+      "image": "https://i.guim.co.uk/img/media/b677732b4d6b93f15b281201fa5d374950d0d836/0_0_2118_1696/master/2118.jpg?width=140&quality=85&auto=format&fit=max&s=23220ef399aae713c8e81b2883d5c830"
     },
     {
       "title": "What we know about US and Israel's latest strikes on Iran",
@@ -42,19 +50,7 @@
       "source": "BBC",
       "published": "2027-01-02T08:23:17+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg"
-    },
-    {
-      "title": "US-Israeli strikes hit cities across Iran as casualties mount",
-      "summary": "US-Israeli strikes hit Iranian cities, including residential areas, triggering explosions and air defence activity.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-cities-across-iran-as-casualties-mount?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2027-01-02T08:13:06+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798877544.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
