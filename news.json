@@ -1,13 +1,13 @@
 {
-  "updated_at": "2027-01-02T15:30:37.663227+00:00",
+  "updated_at": "2027-01-02T15:45:29.869801+00:00",
   "national": [
     {
-      "title": "Kata Trump soal Kondisi Mojtaba Khamenei Usai Serang Iran Lagi",
-      "summary": "Trump menyebut peluang Mojtaba Khamenei tewas '50:50' usai serangan terbaru AS-Iran. Sampai saat ini, belum ada informasi resmi terkait kondisi Mojtaba.",
-      "url": "https://news.detik.com/internasional/d-8824539/kata-trump-soal-kondisi-mojtaba-khamenei-usai-serang-iran-lagi",
+      "title": "Pesawat JetBlue Tergelincir Saat Mendarat Darurat di Florida",
+      "summary": "Pesawat JetBlue mendarat darurat di Bandara Fort Lauderdale, Florida, AS. Lima penumpang dilarikan ke rumah sakit setelah insiden tersebut.",
+      "url": "https://news.detik.com/foto-news/d-8824275/pesawat-jetblue-tergelincir-saat-mendarat-darurat-di-florida",
       "source": "Detik",
-      "published": "2027-01-02T14:47:14+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/30/cuba-crisistrump-security-1798603624067_169.jpeg?w=360&q=90"
+      "published": "2027-01-02T15:30:18+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2027/01/02/pesawat-jetblue-tergelincir-saat-mendarat-darurat-di-florida-1798886589480.jpeg?w=360&q=90"
     },
     {
       "title": "Tiga Pendaki Ilegal Gunung Semeru Dikabarkan Hilang Kontak",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Trump rails against Tehran, Democrats and former presidents after US-Israel strikes on Iran – live",
-      "summary": "US president takes aim at his predecessors and domestic critics after US-Israel strikes on Iran lead to retaliation across the Middle East Full report: US-Israeli airstrikes provoke retaliation by Iran Analysis: Trump lashes out with madness and fire What we know so far about the latest strikes Incoming US Senate majority leader Chuck Schumer has posted on social media saying he has spoken to US secretary of state Marco Rubio tonight, saying that he told Rubio that the military campaign in Iran “must end immediately”. “Trump has spent ten months digging America deeper into this disastrous war. The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in.” Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+      "title": "World leaders urge US, Israel and Iran to return to diplomacy as conflict spirals",
+      "summary": "Moscow accuses US and Israel of aggression as leaders around globe appeal for end to major escalation US and Israel attack Iran – latest updates World leaders have reacted to the US-Israeli strikes on Iran by urging all parties to exercise restraint and return to diplomacy, while China and Russia have condemned the major escalation of the conflict, with Moscow accusing the US and Israel of aggression. In Oman, a country which has previously mediated talks between the US and Iran, the foreign minister, Badr Albusaidi, said: “We must all remind ourselves: there are no military solutions. History will remember those who exercise restraint, but in the meantime, so many lives are being lost and so much economic pain is being inflicted on the entire global community.” He added: “Recourse to international law and the UN charter is the only way out of this crisis.” Continue reading...",
+      "url": "https://www.theguardian.com/world/2027/jan/02/world-leaders-urge-us-israel-and-iran-to-return-to-diplomacy-as-conflict-spirals",
       "source": "The Guardian",
-      "published": "2027-01-02T15:24:11+00:00",
-      "image": "https://i.guim.co.uk/img/media/824c2c936fa1cac16f24f60a8ec82380f156d239/1598_1787_3964_3171/master/3964.jpg?width=140&quality=85&auto=format&fit=max&s=f6d6273fa8be7bd8d1ea2cc2afa0d0a3"
+      "published": "2027-01-02T15:36:10+00:00",
+      "image": "https://i.guim.co.uk/img/media/b4592cf1fd6d00b0919536e4ac7f6b5f3fc0f210/355_0_2536_2029/master/2536.jpg?width=140&quality=85&auto=format&fit=max&s=0dd58f76f2c8c88597d94c14b7ee75d4"
     },
     {
       "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
@@ -44,17 +44,13 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd67/live/0b9d4bf0-06b2-11f2-b295-c93e3a4dcb90.jpg"
     },
     {
-      "title": "The curious case of India’s lost property detective",
-      "summary": "For Rakesh Sharma, retirement has done little to curb an obsession that has seen him return 2,000 forgotten belongings.",
-      "url": "https://www.aljazeera.com/features/longform/2027/1/2/the-curious-case-of-indias-lost-property-detective?traffic_source=rss",
+      "title": "Qatar condemns Iranian drone attack on learning disabilities school in Doha",
+      "summary": "Qatar’s foreign ministry says attack on school for students with learning difficulties 'violation of international law'.",
+      "url": "https://www.aljazeera.com/news/2027/1/2/qatar-condemns-iranian-drone-attack-on-learning-disabilities-school-in-doha?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2027-01-02T14:49:25+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/DSC05313-1798111971.jpg?resize=1920%2C1440"
+      "published": "2027-01-02T15:14:25+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b390cad-1798900909.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
