@@ -1,13 +1,13 @@
 {
-  "updated_at": "2027-01-02T01:15:28.356628+00:00",
+  "updated_at": "2027-01-02T01:30:57.373672+00:00",
   "national": [
     {
-      "title": "Riwayat Sakit Thareq Habibie Sebelum Wafat",
-      "summary": "Putra bungsu BJ Habibie, Thareq Kemal Habibie, wafat. Ilham Habibie mengungkap Thareq sakit gula sejak 10 tahun dan rutin cuci darah dalam 5 tahun terakhir.",
-      "url": "https://news.detik.com/berita/d-8823685/riwayat-sakit-thareq-habibie-sebelum-wafat",
+      "title": "Serangan Balasan! Rudal Iran Bidik Target AS dan Israel",
+      "summary": "IRGC meluncurkan serangan balasan terhadap AS dan Israel setelah serangan gabungan. Mereka berjanji akan menentukan kapan perang berakhir.",
+      "url": "https://news.detik.com/internasional/d-8823720/serangan-balasan-rudal-iran-bidik-target-as-dan-israel",
       "source": "Detik",
-      "published": "2027-01-02T00:44:56+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2019/09/10/4f6da384-0d01-4aa4-b774-2e27e0e63b92_169.jpeg?w=360&q=90"
+      "published": "2027-01-02T01:26:22+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2021/02/15/ilustrasi-rudal-iran_169.jpeg?w=360&q=90"
     },
     {
       "title": "Tarif Baru TransJakarta Mulai Berlaku Hari Ini, Simak Rinciannya",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
