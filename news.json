@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T11:15:28.463663+00:00",
+  "updated_at": "2027-01-02T11:30:36.016335+00:00",
   "national": [
+    {
+      "title": "AS-Israel Serang Iran Lagi, Penerbangan dari Berbagai Negara Dibatalkan",
+      "summary": "Gangguan penerbangan meluas di seluruh kawasan Timur tengah pada Sabtu (2/1) waktu setempat, setelah AS dan Israel kembali menyerang Iran.",
+      "url": "https://news.detik.com/internasional/d-8824344/as-israel-serang-iran-lagi-penerbangan-dari-berbagai-negara-dibatalkan",
+      "source": "Detik",
+      "published": "2027-01-02T11:27:05+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2024/06/20/ilustrasi-pesawat_169.jpeg?w=360&q=90"
+    },
+    {
+      "title": "BMKG: Ada 2.810 kejadian gempa di Tanah Papua sepanjang 2026",
+      "summary": "Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) mencatat sebanyak 2.810 kejadian gempa bumi di wilayah Papua, ...",
+      "url": "https://www.antaranews.com/berita/5947495/bmkg-ada-2810-kejadian-gempa-di-tanah-papua-sepanjang-2026",
+      "source": "ANTARA",
+      "published": "2027-01-02T11:21:04+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2027/01/02/1002583868.jpg"
+    },
     {
       "title": "FOTO: 14 Warga Hilang saat Banjir Bandang Menyapu Parigi Moutong",
       "summary": "Tim SAR gabungan terus melakukan pencarian terhadap 14 warga korban banjir di Kabupaten Parigi Moutong, Sulawesi Tengah. Lokasi pencarian sudah dipetakan.",
@@ -8,32 +24,16 @@
       "source": "CNN Indonesia",
       "published": "2027-01-02T11:15:19+00:00",
       "image": "https://akcdn.detik.net.id/visual/2027/01/02/14-warga-hilang-saat-banjir-bandang-menyapu-parigi-moutong-1798883255407_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Mengintip peluang usaha di 2027",
-      "summary": "Ingin mulai berbisnis tapi masih bingung memilih sektor yang tepat? Berdasarkan tren di tahun sebelumnya, berikut ...",
-      "url": "https://www.antaranews.com/infografik/5947107/mengintip-peluang-usaha-di-2027",
-      "source": "ANTARA",
-      "published": "2027-01-02T11:00:00+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2027/01/02/20270102-Mengintip-peluang-usaha-di-2027.jpg"
-    },
-    {
-      "title": "Modus Penyelewengan BBM Subsidi Pemicu Kelangkaan di Bali Dibongkar Bareskrim",
-      "summary": "Bareskrim Polri menetapkan 10 orang tersangka kasus penyelewengan BBM subsidi di wilayah Bali yang sempat memicu kelangkaan beberapa waktu lalu.",
-      "url": "https://news.detik.com/berita/d-8824265/modus-penyelewengan-bbm-subsidi-pemicu-kelangkaan-di-bali-dibongkar-bareskrim",
-      "source": "Detik",
-      "published": "2027-01-02T10:39:24+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2022/04/08/dna-pro-akademik-diusut-polisi-ini-5-fakta-kasusnya_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
     {
       "title": "Why have the US and Israel launched fresh strikes on Iran?",
-      "summary": "New US-Israeli strikes on Iran have sparked a new wave of hostilities across the Gulf, as explosions have been in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait also say they are responding to missile threats",
+      "summary": "The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.",
       "url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2027-01-02T11:15:04+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8b57/live/5f8a7140-069c-11f2-b95c-3b742ce37f43.png"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb56/live/a8834a90-069f-11f2-b95c-3b742ce37f43.png"
     },
     {
       "title": "Trump says ‘50-50’ chance Iran’s supreme leader killed as US and Israel launch wave of attacks – live",
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2021/04/2019-02-15T101344Z_1018502762_RC1263A11080_RTRMADP_3_EMIRATES-DRONES.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
