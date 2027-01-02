@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T16:01:01.665410+00:00",
+  "updated_at": "2027-01-02T16:15:29.652465+00:00",
   "national": [
     {
       "title": "Pesawat JetBlue Tergelincir Saat Mendarat Darurat di Florida",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Why have US and Israel launched fresh airstrikes on Iran?",
-      "summary": "Targeting Iran’s supreme leader and head of military signals goal is to bring about regime change The US and Israel have launched a fresh campaign of airstrikes against Iran and targeted Iran’s supreme leader, Mojtaba Khamenei, marking a serious escalation of the war. Here is what happened and why, and what could come next. Continue reading...",
-      "url": "https://www.theguardian.com/world/2027/jan/02/why-us-israel-launched-fresh-airstrikes-iran",
-      "source": "The Guardian",
-      "published": "2027-01-02T15:53:47+00:00",
-      "image": "https://i.guim.co.uk/img/media/54504cc7d4f32485cc642ed9bda9dfd1e797d4b6/515_0_5153_4123/master/5153.jpg?width=140&quality=85&auto=format&fit=max&s=7fb3b8bbc4ab991663d210937da5f64e"
+      "title": "Why has Trump reignited the war on Iran now?",
+      "summary": "Researcher Ali Akbar Dareini breaks down the four reasons behind the timing of the renewed US-Israeli strikes on Iran.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-has-trump-reignited-the-war-on-iran-now?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2027-01-02T16:06:00+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798905953.jpg?resize=1920%2C1080&quality=80"
     },
     {
-      "title": "Brighton beat Manchester United 4-2 to move second in Premier League",
-      "summary": "Brighton overcome an improved United, but defensive woes haunt relegation-threatened giants once again.",
-      "url": "https://www.aljazeera.com/sports/2027/1/2/brighton-beat-manchester-united-4-2-to-move-second-in-premier-league?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2027-01-02T15:29:46+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/GettyImages-2312585327-1798894714.jpg?resize=1200%2C675"
+      "title": "Climate denial thinktank advising Reform UK on environment policy",
+      "summary": "Nigel Farage addressed Christmas gathering of Heartland UK which until last month was led by his friend Lois Perry A climate denial thinktank with close ties to the Trump administration is advising Reform UK at the highest level on environmental policies, the Guardian can reveal. Nigel Farage, the Reform leader, addressed the Heartland Institute at its first UK Christmas gathering, held at 55 Tufton Street in Westminster in December, and complained he had been treated like a witch in the Salem trials for his many years questioning climate action. “It’s marvellous to see you all here and I love you all,” he said. Continue reading...",
+      "url": "https://www.theguardian.com/politics/2027/jan/02/climate-denial-thinktank-heartland-reform-uk-nigel-farage",
+      "source": "The Guardian",
+      "published": "2027-01-02T16:00:52+00:00",
+      "image": "https://i.guim.co.uk/img/media/fc224d1dea45db71e9cf7eab8a05a09d0841b44a/817_0_5152_4122/master/5152.jpg?width=140&quality=85&auto=format&fit=max&s=e75737cb774873a56b2b713ce10e39bc"
     },
     {
       "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd67/live/0b9d4bf0-06b2-11f2-b295-c93e3a4dcb90.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
