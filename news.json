@@ -1,6 +1,14 @@
 {
-  "updated_at": "2027-01-02T04:30:34.058383+00:00",
+  "updated_at": "2027-01-02T04:45:28.503011+00:00",
   "national": [
+    {
+      "title": "Polri Catat Ada 148 Kecelakaan di Hari Pertama 2027, Korban Jiwa 31 Orang",
+      "summary": "Juru Bicara Satgas Humas Operasi Lilin 2026 Kombes Areis Aminnulla menyampaikan ada 148 kecelakaan pada hari pertama 2027. Korban jiwa sebanyak 31 orang.",
+      "url": "https://news.detik.com/berita/d-8823856/polri-catat-ada-148-kecelakaan-di-hari-pertama-2027-korban-jiwa-31-orang",
+      "source": "Detik",
+      "published": "2027-01-02T04:41:30+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2027/01/02/juru-bicara-satgas-humas-operasi-lilin-2026-kombes-areis-aminnulla-1798864847859_169.jpeg?w=360&q=90"
+    },
     {
       "title": "Kementerian Kehutanan amankan 862 ribu hektare kawasan hutan pada 2026",
       "summary": "Kementerian Kehutanan sepanjang tahun 2026 mengamankan 862.538 hektare kawasan hutan melalui 85 operasi pengamanan ...",
@@ -16,17 +24,17 @@
       "source": "CNN Indonesia",
       "published": "2027-01-02T03:02:02+00:00",
       "image": "https://akcdn.detik.net.id/visual/2026/12/28/pemerintah-siapkan-anggaran-bangun-10-pabrik-sagu-di-papua-1798430904262_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Lancarkan Balasan, Rudal-rudal Iran Melesat ke Tel Aviv hingga Yerusalem",
-      "summary": "Serangan balasan Iran yang diberi nama Operation Manifest Triumph menargetkan Tel Aviv hingga Yerusalem, juga negara-negara Teluk yang menampung militer AS.",
-      "url": "https://news.detik.com/internasional/d-8823774/lancarkan-balasan-rudal-rudal-iran-melesat-ke-tel-aviv-hingga-yerusalem",
-      "source": "Detik",
-      "published": "2027-01-02T02:36:44+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2024/11/23/iran-pamerkan-rudal-di-tengah-konflik-timur-tengah_169.jpeg?w=360&q=90"
     }
   ],
   "international": [
+    {
+      "title": "US and Israel attack Iran again: What we know so far",
+      "summary": "Israel reportedly tried to kill Iran's supreme leader as Tehran fires missiles and Gulf states brace for attacks.",
+      "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2027-01-02T04:35:53+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/ap_6b3861dcb92c0-1798857180.jpg?resize=1920%2C1440"
+    },
     {
       "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; US deploys ‘mother of all bombs’ in attacks",
       "summary": "The US said it dropped the GBU-43 Massive Ordnance Air Blast munition - considered to be the military’s most powerful non-nuclear bomb - on an island in the strait of Hormuz US and Israel launch airstrikes against Iran as Trump issues new threat What we know so far about the latest strikes Incoming US Senate majority leader Chuck Schumer has posted on social media saying he has spoken to US secretary of state Marco Rubio tonight, saying that he told Rubio that the military campaign in Iran “must end immediately”. “Trump has spent ten months digging America deeper into this disastrous war. The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in.” Continue reading...",
@@ -34,14 +42,6 @@
       "source": "The Guardian",
       "published": "2027-01-02T04:15:29+00:00",
       "image": "https://i.guim.co.uk/img/media/a246a5c27deb475a595d1c3261ce52c010051ca3/285_0_2915_2333/master/2915.jpg?width=140&quality=85&auto=format&fit=max&s=c6c999f39be03278394e5cf2def48bd2"
-    },
-    {
-      "title": "Eyewitness captures moment US-Israel strike hits Iran",
-      "summary": "Eyewitness footage from Iran’s northeastern city of Mashhad captures the moment US-Israeli strike hits Iran.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2027-01-02T04:03:12+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798862580.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
