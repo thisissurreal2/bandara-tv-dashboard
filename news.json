@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T15:00:44.843937+00:00",
+  "updated_at": "2027-01-02T15:15:28.701542+00:00",
   "national": [
     {
       "title": "Kata Trump soal Kondisi Mojtaba Khamenei Usai Serang Iran Lagi",
@@ -28,29 +28,33 @@
   ],
   "international": [
     {
+      "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+      "summary": "The US says it has struck Iran's Farsi island using a bomb thought to be one of the most powerful non-nuclear weapons in its arsenal.",
+      "url": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2027-01-02T15:08:12+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd67/live/0b9d4bf0-06b2-11f2-b295-c93e3a4dcb90.jpg"
+    },
+    {
+      "title": "Trump rails against Tehran, Democrats and former presidents after US-Israel strikes on Iran – live",
+      "summary": "US president takes aim at his predecessors and domestic critics after US-Israel strikes on Iran lead to retaliation across the Middle East Full report: US-Israeli airstrikes provoke retaliation by Iran Analysis: Trump lashes out with madness and fire What we know so far about the latest strikes Incoming US Senate majority leader Chuck Schumer has posted on social media saying he has spoken to US secretary of state Marco Rubio tonight, saying that he told Rubio that the military campaign in Iran “must end immediately”. “Trump has spent ten months digging America deeper into this disastrous war. The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in.” Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+      "source": "The Guardian",
+      "published": "2027-01-02T15:04:54+00:00",
+      "image": "https://i.guim.co.uk/img/media/824c2c936fa1cac16f24f60a8ec82380f156d239/1598_1787_3964_3171/master/3964.jpg?width=140&quality=85&auto=format&fit=max&s=f6d6273fa8be7bd8d1ea2cc2afa0d0a3"
+    },
+    {
       "title": "Eisenkot says joint US-Israel campaign against Iran was long planned",
       "summary": "Israeli Prime Minister Gadi Eisenkot says the joint US-Israeli military campaign against Iran was planned.",
       "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-1-clip-eisenkot-us-israel-joint-campaign-iran-planned?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2027-01-02T14:48:19+00:00",
       "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798901122.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "title": "Trump rails against Tehran, Democrats and former presidents after US-Israel strikes on Iran – live",
-      "summary": "Iran claims Mojtaba Khamenei not dead after Donald Trump says 50-70% chance assassination attempt was successful Full report: US-Israeli airstrikes provoke retaliation by Iran Analysis: Trump lashes out with madness and fire What we know so far about the latest strikes Incoming US Senate majority leader Chuck Schumer has posted on social media saying he has spoken to US secretary of state Marco Rubio tonight, saying that he told Rubio that the military campaign in Iran “must end immediately”. “Trump has spent ten months digging America deeper into this disastrous war. The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in.” Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-      "source": "The Guardian",
-      "published": "2027-01-02T14:45:09+00:00",
-      "image": "https://i.guim.co.uk/img/media/824c2c936fa1cac16f24f60a8ec82380f156d239/1598_1787_3964_3171/master/3964.jpg?width=140&quality=85&auto=format&fit=max&s=f6d6273fa8be7bd8d1ea2cc2afa0d0a3"
-    },
-    {
-      "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
-      "summary": "The US says it has struck Iran's Farsi island using a bomb thought to be one of the most powerful non-nuclear weapons in its arsenal.",
-      "url": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2027-01-02T14:34:29+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd67/live/0b9d4bf0-06b2-11f2-b295-c93e3a4dcb90.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
