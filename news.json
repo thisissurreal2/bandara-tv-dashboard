@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T02:00:58.502161+00:00",
+  "updated_at": "2027-01-02T02:15:30.168775+00:00",
   "national": [
     {
       "title": "Komisi I DPR Minta Pemerintah Siapkan Skenario Evakuasi WNI di Kuba",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
-      "title": "Perth in line for hottest day of summer as extreme heatwave grips WA and northern Australia",
-      "summary": "Weather bureau warns of possible flash flooding as tropical lows develop off Queensland coast Perth is anticipating its hottest day of the summer so far, with temperatures forecast to reach 42C and heatwave warnings in place across western and northern Australia, while tropical lows develop off Queensland. The Bureau of Meteorology has issued an extreme heatwave warnings extending into Monday for the Kimberley in northern WA, and a severe warning for the Pilbara, where temperatures were forecast to reach the high 40s inland. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia",
+      "title": "Middle East crisis live: Trump says US conducted major strikes on Iran",
+      "summary": "President claimed ‘Iran’s increasingly brazen conduct in recent months’ led to latest attack US and Israel launch airstrikes against Iran as Trump issues new threat Sign up for the Breaking News US email Incoming US Senate majority leader Chuck Schumer has posted on social media saying he has spoken to US secretary of state Marco Rubio tonight, saying that he told Rubio that the military campaign in Iran “must end immediately”. “Trump has spent ten months digging America deeper into this disastrous war. The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in.” Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
       "source": "The Guardian",
-      "published": "2027-01-02T01:52:09+00:00",
-      "image": "https://i.guim.co.uk/img/media/2825869abbda329a5d4a17e4c2b32bbbfea7fcb8/78_66_514_411/master/514.jpg?width=140&quality=85&auto=format&fit=max&s=c2b8890fca68b6f21af437683a4ae07c"
+      "published": "2027-01-02T01:57:10+00:00",
+      "image": "https://i.guim.co.uk/img/media/a246a5c27deb475a595d1c3261ce52c010051ca3/285_0_2915_2333/master/2915.jpg?width=140&quality=85&auto=format&fit=max&s=c6c999f39be03278394e5cf2def48bd2"
     },
     {
-      "title": "California hit by flash floods on New Year’s Day",
-      "summary": "A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
+      "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+      "summary": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2027-01-02T01:07:09+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798851984.jpg?resize=1920%2C1080&quality=80"
+      "published": "2027-01-02T01:30:16+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798853302.jpg?resize=1620%2C1080&quality=80"
     },
     {
       "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
@@ -52,5 +52,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
