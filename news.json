@@ -1,13 +1,13 @@
 {
-  "updated_at": "2027-01-02T12:45:27.317213+00:00",
+  "updated_at": "2027-01-02T13:00:40.990751+00:00",
   "national": [
     {
-      "title": "2 Remaja Meninggal Terseret Arus saat Memancing di Bendungan Labandu",
-      "summary": "Dua remaja diduga terpeleset dan terseret arus saat memancing di Sungai Bendungan Labandu, Kabupaten Barru, Sulawesi Selatan, ditemukan dalam kondisi meninggal.",
-      "url": "https://www.cnnindonesia.com/nasional/20270102173435-20-1445513/2-remaja-meninggal-terseret-arus-saat-memancing-di-bendungan-labandu",
+      "title": "Polisi Kerahkan 2 Anjing K9 Cari Korban Hilang Banjir Parigi Moutong",
+      "summary": "Dua anjing K9 diterjunkan untuk membantu tim SAR gabungan mencari 14 korban hilang akibat banjir di Kabupaten Parigi Moutong, Sulawesi Tengah.",
+      "url": "https://www.cnnindonesia.com/nasional/20270102181207-20-1445519/polisi-kerahkan-2-anjing-k9-cari-korban-hilang-banjir-parigi-moutong",
       "source": "CNN Indonesia",
-      "published": "2027-01-02T12:30:08+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2018/08/24/ca0b6319-3d8e-4930-997e-f25dd1479c26_169.jpeg?w=360&q=90"
+      "published": "2027-01-02T12:50:08+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2027/01/02/banjir-parigi-moutong-1798855370439_169.jpeg?w=360&q=90"
     },
     {
       "title": "AS-Israel Serang Iran Lagi, Penerbangan dari Berbagai Negara Dibatalkan",
@@ -28,28 +28,28 @@
   ],
   "international": [
     {
+      "title": "Burnham urged Trump to consider ‘alternatives’ to Iran attacks in call",
+      "summary": "British leader reiterated need for ‘meaningful diplomacy’ and ‘restraint’ in call with US president, No 10 says US and Israel attack Iran – latest updates Full report Andy Burnham attempted to persuade Donald Trump to consider “alternatives” to attacking Iran during a telephone call before renewed US military action in Iran. The British prime minister’s appeal for “restraint” went unheeded, with the US president confirming on Saturday morning that joint action with Israel had resumed . Continue reading...",
+      "url": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
+      "source": "The Guardian",
+      "published": "2027-01-02T12:46:06+00:00",
+      "image": "https://i.guim.co.uk/img/media/94c2c64f8450bdd4d19bd704f1864a165b279cc4/401_0_4007_3205/master/4007.jpg?width=140&quality=85&auto=format&fit=max&s=d252852bfae1bd6848ce73a4e8fd56c5"
+    },
+    {
+      "title": "Rafael Benitez appointed relegation-threatened Ipswich Town’s new manager",
+      "summary": "Ex-Real Madrid boss Benitez will be tasked with navigating Ipswich out of the Premier League relegation zone.",
+      "url": "https://www.aljazeera.com/sports/2027/1/2/rafael-benitez-ipswich-town-new-manager-relegation-premier-league?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2027-01-02T12:39:03+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/GettyImages-2259024305-1798892038.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "What we know about US and Israel's latest strikes on Iran",
       "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
       "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2027-01-02T12:31:31+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg"
-    },
-    {
-      "title": "At least 97 people killed and hundreds wounded in joint US-Israel strikes on Iran, health ministry says – live",
-      "summary": "Iran claims Mojtaba Khamenei not dead, though no independent confirmation is available Full report: US-Israeli airstrikes provoke retaliation by Iran Analysis: Trump lashes out with madness and fire What we know so far about the latest strikes Incoming US Senate majority leader Chuck Schumer has posted on social media saying he has spoken to US secretary of state Marco Rubio tonight, saying that he told Rubio that the military campaign in Iran “must end immediately”. “Trump has spent ten months digging America deeper into this disastrous war. The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in.” Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-      "source": "The Guardian",
-      "published": "2027-01-02T12:29:08+00:00",
-      "image": "https://i.guim.co.uk/img/media/b677732b4d6b93f15b281201fa5d374950d0d836/0_0_2118_1696/master/2118.jpg?width=140&quality=85&auto=format&fit=max&s=23220ef399aae713c8e81b2883d5c830"
-    },
-    {
-      "title": "Photos: Aftermath of US-Israeli strikes on Iran",
-      "summary": "Explosions in Tehran, Mashhad and Isfahan provoke fears of escalation as Iran vows retaliation for new attacks.",
-      "url": "https://www.aljazeera.com/gallery/2027/1/2/photos-aftermath-of-us-israeli-strikes-on-iran?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2027-01-02T12:08:01+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/AA-20270102-43517594-43517580-USISRAELI_AIRSTRIKE_HITS_SHAHID_KHARRAZI_COMPLEX_IN_TEHRAN-1798878459.jpg?resize=1920%2C1440"
     }
   ],
   "feed_warnings": [
