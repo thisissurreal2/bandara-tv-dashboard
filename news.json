@@ -1,6 +1,14 @@
 {
-  "updated_at": "2027-01-02T06:45:28.443535+00:00",
+  "updated_at": "2027-01-02T07:00:41.833488+00:00",
   "national": [
+    {
+      "title": "Iran minta DK PBB gelar rapat darurat pascaserangan terbaru AS-Israel",
+      "summary": "Iran meminta Dewan Keamanan Perserikatan Bangsa-Bangsa (DK PBB) menggelar rapat darurat menyusul kembali dilancarkannya ...",
+      "url": "https://www.antaranews.com/berita/5947091/iran-minta-dk-pbb-gelar-rapat-darurat-pascaserangan-terbaru-as-israel",
+      "source": "ANTARA",
+      "published": "2027-01-02T06:55:38+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2027/01/02/thumbs_b_c_2b31494a37ec4dfb49cc812cbe34cf9c.jpg"
+    },
     {
       "title": "Tim SAR Petakan Lokasi Pencarian 14 Korban Banjir Parigi Moutong",
       "summary": "Tim SAR gabungan membagi personel ke dalam beberapa kelompok dan memperluas area pencarian 14 warga korban banjir di Kabupaten Parigi Moutong, Sulawesi Tengah.",
@@ -16,41 +24,37 @@
       "source": "Detik",
       "published": "2027-01-02T06:37:31+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2027/01/02/bulog-1798871824866.png?w=360&q=90"
-    },
-    {
-      "title": "Arus lalu lintas di Tol Cipali didominasi kendaraan menuju Jakarta",
-      "summary": "Arus lalu lintas di jalan Tol Cikopo-Palimanan (Cipali) terpantau lancar dengan didominasi kendaraan menuju arah ...",
-      "url": "https://www.antaranews.com/berita/5947059/arus-lalu-lintas-di-tol-cipali-didominasi-kendaraan-menuju-jakarta",
-      "source": "ANTARA",
-      "published": "2027-01-02T06:27:43+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2027/01/02/IMG_20270102_131837.jpg"
     }
   ],
   "international": [
+    {
+      "title": "Trump wants all of Latin America to do as he says",
+      "summary": "The bombing of Cuba is the latest attempt to enforce a 200-year-old vision of US dominance over the Americas.",
+      "url": "https://www.aljazeera.com/opinions/2027/1/2/trump-wants-all-of-latin-america-to-do-as-he-says?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2027-01-02T06:55:13+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b35f5e819d1-1798698472.jpg?resize=1920%2C1440"
+    },
     {
       "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; US deploys ‘mother of all bombs’ in attacks",
       "summary": "The US said it dropped the GBU-43 Massive Ordnance Air Blast munition - considered to be the military’s most powerful non-nuclear bomb - on an island in the strait of Hormuz US and Israel launch airstrikes against Iran as Trump issues new threat What we know so far about the latest strikes Incoming US Senate majority leader Chuck Schumer has posted on social media saying he has spoken to US secretary of state Marco Rubio tonight, saying that he told Rubio that the military campaign in Iran “must end immediately”. “Trump has spent ten months digging America deeper into this disastrous war. The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in.” Continue reading...",
       "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
       "source": "The Guardian",
-      "published": "2027-01-02T06:39:57+00:00",
+      "published": "2027-01-02T06:53:23+00:00",
       "image": "https://i.guim.co.uk/img/media/a246a5c27deb475a595d1c3261ce52c010051ca3/285_0_2915_2333/master/2915.jpg?width=140&quality=85&auto=format&fit=max&s=c6c999f39be03278394e5cf2def48bd2"
     },
     {
-      "title": "What we know about US and Israel's latest strikes on Iran",
-      "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
-      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+      "summary": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+      "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2027-01-02T06:21:36+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "title": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
-      "summary": "Representatives Khanna and Gonzales-Torres to introduce impeachment articles as Congress eyes blocking war funding.",
-      "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2027-01-02T06:01:19+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/afp_6b3880ddb7ec-1798865117.jpg?resize=1920%2C1440"
+      "published": "2027-01-02T06:53:12+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/360a/live/de52d7c0-0678-11f2-ae2e-3b4238893bcf.jpg"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
