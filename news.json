@@ -1,6 +1,14 @@
 {
-  "updated_at": "2027-01-02T10:45:39.453340+00:00",
+  "updated_at": "2027-01-02T11:00:43.990197+00:00",
   "national": [
+    {
+      "title": "ASDP siapkan arus balik Nataru, kendaraan listrik jadi perhatian",
+      "summary": "PT ASDP Indonesia Ferry (Persero) memperkuat kesiapan menghadapi puncak arus balik Natal dan Tahun Baru (Nataru) ...",
+      "url": "https://www.antaranews.com/berita/5947459/asdp-siapkan-arus-balik-nataru-kendaraan-listrik-jadi-perhatian",
+      "source": "ANTARA",
+      "published": "2027-01-02T10:53:36+00:00",
+      "image": "https://img.antaranews.com/cache/800x533/2027/01/02/8ecee59c-5ffb-425d-b3c8-969c68ba1962.jpeg"
+    },
     {
       "title": "Modus Penyelewengan BBM Subsidi Pemicu Kelangkaan di Bali Dibongkar Bareskrim",
       "summary": "Bareskrim Polri menetapkan 10 orang tersangka kasus penyelewengan BBM subsidi di wilayah Bali yang sempat memicu kelangkaan beberapa waktu lalu.",
@@ -16,41 +24,37 @@
       "source": "CNN Indonesia",
       "published": "2027-01-02T10:30:43+00:00",
       "image": "https://akcdn.detik.net.id/visual/2027/01/02/17-ribu-kendaraan-serbu-puncak-polisi-terapkan-one-way-1798879978803_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Dua rudal hantam kantor Kedutaan Besar AS di Arab Saudi",
-      "summary": "Dua rudal dilaporkan menghantam Kedutaan Besar Amerika Serikat (AS) di Riyadh, ibu kota Arab Saudi, yang sebelumnya ...",
-      "url": "https://www.antaranews.com/berita/5947331/dua-rudal-hantam-kantor-kedutaan-besar-as-di-arab-saudi",
-      "source": "ANTARA",
-      "published": "2027-01-02T09:28:18+00:00",
-      "image": "https://img.antaranews.com/cache/800x533/2027/01/02/Rudal.jpg"
     }
   ],
   "international": [
-    {
-      "title": "Trump says ‘50-50’ chance Iran’s supreme leader killed as US and Israel launch wave of attacks – live",
-      "summary": "The US also said it had dropped the ‘mother of all bombs’ on an island in the strait of Hormuz Full report: US and Israel launch airstrikes against Iran Analysis: Trump lashes out with madness and fire What we know so far about the latest strikes Incoming US Senate majority leader Chuck Schumer has posted on social media saying he has spoken to US secretary of state Marco Rubio tonight, saying that he told Rubio that the military campaign in Iran “must end immediately”. “Trump has spent ten months digging America deeper into this disastrous war. The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in.” Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-      "source": "The Guardian",
-      "published": "2027-01-02T10:28:16+00:00",
-      "image": "https://i.guim.co.uk/img/media/b677732b4d6b93f15b281201fa5d374950d0d836/0_0_2118_1696/master/2118.jpg?width=140&quality=85&auto=format&fit=max&s=23220ef399aae713c8e81b2883d5c830"
-    },
-    {
-      "title": "As US, Israel resume strikes on Iran, what happens next?",
-      "summary": "Trump says attacks are 'not over by a long shot', while Tehran warns Washington, Israel to face unprecedented strikes.",
-      "url": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2027-01-02T10:00:45+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/epa_6b385a2a8a77-1798855210.jpg?resize=1920%2C1440"
-    },
     {
       "title": "What we know about US and Israel's latest strikes on Iran",
       "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
       "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2027-01-02T09:33:32+00:00",
+      "published": "2027-01-02T10:58:36+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg"
+    },
+    {
+      "title": "Trump says ‘50-50’ chance Iran’s supreme leader killed as US and Israel launch wave of attacks – live",
+      "summary": "Iran claims Mojtaba Khamenei not dead, though no independent confirmation is available Full report: US and Israel launch airstrikes against Iran Analysis: Trump lashes out with madness and fire What we know so far about the latest strikes Incoming US Senate majority leader Chuck Schumer has posted on social media saying he has spoken to US secretary of state Marco Rubio tonight, saying that he told Rubio that the military campaign in Iran “must end immediately”. “Trump has spent ten months digging America deeper into this disastrous war. The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in.” Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+      "source": "The Guardian",
+      "published": "2027-01-02T10:46:32+00:00",
+      "image": "https://i.guim.co.uk/img/media/b677732b4d6b93f15b281201fa5d374950d0d836/0_0_2118_1696/master/2118.jpg?width=140&quality=85&auto=format&fit=max&s=23220ef399aae713c8e81b2883d5c830"
+    },
+    {
+      "title": "New wave of US-Iran strikes disrupts air travel across Middle East",
+      "summary": "Gulf and global airlines have delayed and cancelled flights to, from and within the region.",
+      "url": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2027-01-02T10:43:57+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2021/04/2019-02-15T101344Z_1018502762_RC1263A11080_RTRMADP_3_EMIRATES-DRONES.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
