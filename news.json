@@ -1,6 +1,14 @@
 {
-  "updated_at": "2027-01-02T16:45:49.319367+00:00",
+  "updated_at": "2027-01-02T17:00:42.706970+00:00",
   "national": [
+    {
+      "title": "Konflik Timur Tengah Memanas, KBRI Doha Imbau WNI di Bandara Qatar Waspada",
+      "summary": "KBRI Doha imbau WNI di Qatar tingkatkan kewaspadaan akibat konflik. WNI diminta pantau penerbangan dan tidak meninggalkan bandara tanpa arahan resmi.",
+      "url": "https://news.detik.com/berita/d-8824599/konflik-timur-tengah-memanas-kbri-doha-imbau-wni-di-bandara-qatar-waspada",
+      "source": "Detik",
+      "published": "2027-01-02T16:47:10+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2025/03/25/ilustrasi-bandara-1742880214135_169.jpeg?w=360&q=90"
+    },
     {
       "title": "FOTO: Belum Sepekan, Banjir Kembali Kepung Sungai Penuh Jambi",
       "summary": "Banjir merendah sejumlah wilayah Sungai Penuh, Jambi, tak sampai sepekan dari banjir sebelumnya. Sungai Batang Merao meluap seiring tingginya intensitas hujan",
@@ -8,14 +16,6 @@
       "source": "CNN Indonesia",
       "published": "2027-01-02T16:30:45+00:00",
       "image": "https://akcdn.detik.net.id/visual/2027/01/02/belum-sepekan-banjir-kembali-kepung-sungai-penuh-jambi-1798867242893_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "AS Minta Warganya Waspada Serangan dan Gangguan Perjalanan di Timur Tengah",
-      "summary": "Departemen Luar Negeri AS mengeluarkan peringatan bagi warganya di Timur Tengah untuk waspada terhadap ancaman serangan bersenjata dan gangguan perjalanan.",
-      "url": "https://news.detik.com/internasional/d-8824592/as-minta-warganya-waspada-serangan-dan-gangguan-perjalanan-di-timur-tengah",
-      "source": "Detik",
-      "published": "2027-01-02T16:12:36+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/08/07/ilustrasi-pasukan-houthi-iran-crisisyemen-saudi-1786099269303_169.jpeg?w=360&q=90"
     },
     {
       "title": "Kemlu: Belum ada laporan WNI jadi korban serangan AS-Israel ke Iran",
@@ -28,11 +28,19 @@
   ],
   "international": [
     {
+      "title": "Republicans slow to back new Iran strikes as Democrats set to lead Congress",
+      "summary": "Trump's party increasingly divided over renewed strikes as Democrats pledge to challenge president's military campaign.",
+      "url": "https://www.aljazeera.com/news/2027/1/2/republicans-slow-to-back-new-iran-strikes-as-democrats-set-to-lead-congress?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2027-01-02T16:47:11+00:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/AP26314824504785-1798905797.jpg?resize=1920%2C1440"
+    },
+    {
       "title": "Trump says US will ‘continue until we have destroyed Iran’s war machine’ as he rails against Democrats and his predecessors – live",
       "summary": "US president says ‘we’re not leaving’ Iran and attacks previous presidents and domestic critics after US-Israel strikes on Iran lead to retaliation across the Middle East Full report: US-Israeli airstrikes provoke retaliation by Iran Analysis: Trump lashes out with madness and fire What we know so far about the latest strikes Incoming US Senate majority leader Chuck Schumer has posted on social media saying he has spoken to US secretary of state Marco Rubio tonight, saying that he told Rubio that the military campaign in Iran “must end immediately”. “Trump has spent ten months digging America deeper into this disastrous war. The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in.” Continue reading...",
       "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
       "source": "The Guardian",
-      "published": "2027-01-02T16:39:44+00:00",
+      "published": "2027-01-02T16:41:41+00:00",
       "image": "https://i.guim.co.uk/img/media/755ef0b99a6ce951cddf20d631ef20aede8c9776/274_0_4394_3515/master/4394.jpg?width=140&quality=85&auto=format&fit=max&s=6af61f3ebbc7de81150b02309ab9f6b6"
     },
     {
@@ -42,14 +50,6 @@
       "source": "BBC",
       "published": "2027-01-02T16:21:30+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg"
-    },
-    {
-      "title": "Why has Trump reignited the war on Iran now?",
-      "summary": "Researcher Ali Akbar Dareini breaks down the four reasons behind the timing of the renewed US-Israeli strikes on Iran.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-has-trump-reignited-the-war-on-iran-now?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2027-01-02T16:06:00+00:00",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798905953.jpg?resize=1920%2C1080&quality=80"
     }
   ],
   "feed_warnings": []
