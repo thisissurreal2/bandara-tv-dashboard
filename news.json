@@ -1,6 +1,14 @@
 {
-  "updated_at": "2027-01-02T16:30:33.788918+00:00",
+  "updated_at": "2027-01-02T16:39:10.593883+00:00",
   "national": [
+    {
+      "title": "FOTO: Belum Sepekan, Banjir Kembali Kepung Sungai Penuh Jambi",
+      "summary": "Banjir merendah sejumlah wilayah Sungai Penuh, Jambi, tak sampai sepekan dari banjir sebelumnya. Sungai Batang Merao meluap seiring tingginya intensitas hujan",
+      "url": "https://www.cnnindonesia.com/nasional/20270102122052-22-1445432/foto-belum-sepekan-banjir-kembali-kepung-sungai-penuh-jambi",
+      "source": "CNN Indonesia",
+      "published": "2027-01-02T16:30:45+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2027/01/02/belum-sepekan-banjir-kembali-kepung-sungai-penuh-jambi-1798867242893_169.jpeg?w=360&q=90"
+    },
     {
       "title": "AS Minta Warganya Waspada Serangan dan Gangguan Perjalanan di Timur Tengah",
       "summary": "Departemen Luar Negeri AS mengeluarkan peringatan bagi warganya di Timur Tengah untuk waspada terhadap ancaman serangan bersenjata dan gangguan perjalanan.",
@@ -8,14 +16,6 @@
       "source": "Detik",
       "published": "2027-01-02T16:12:36+00:00",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/08/07/ilustrasi-pasukan-houthi-iran-crisisyemen-saudi-1786099269303_169.jpeg?w=360&q=90"
-    },
-    {
-      "title": "Tiga Pendaki Ilegal Gunung Semeru Dikabarkan Hilang Kontak",
-      "summary": "Tiga orang pendaki ilegal dikabarkan hilang kontak di kawasan Gunung Semeru. Informasi ini menyebar luas di media sosial.",
-      "url": "https://www.cnnindonesia.com/nasional/20270102201827-20-1445534/tiga-pendaki-ilegal-gunung-semeru-dikabarkan-hilang-kontak",
-      "source": "CNN Indonesia",
-      "published": "2027-01-02T14:05:10+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2026/11/07/guguran-awan-panas-gunung-semeru-1794032702760_169.jpeg?w=360&q=90"
     },
     {
       "title": "Kemlu: Belum ada laporan WNI jadi korban serangan AS-Israel ke Iran",
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798905953.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
