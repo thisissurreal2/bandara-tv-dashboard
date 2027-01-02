@@ -1,21 +1,21 @@
 {
-  "updated_at": "2027-01-02T13:00:40.990751+00:00",
+  "updated_at": "2027-01-02T13:15:27.404190+00:00",
   "national": [
     {
-      "title": "Polisi Kerahkan 2 Anjing K9 Cari Korban Hilang Banjir Parigi Moutong",
-      "summary": "Dua anjing K9 diterjunkan untuk membantu tim SAR gabungan mencari 14 korban hilang akibat banjir di Kabupaten Parigi Moutong, Sulawesi Tengah.",
-      "url": "https://www.cnnindonesia.com/nasional/20270102181207-20-1445519/polisi-kerahkan-2-anjing-k9-cari-korban-hilang-banjir-parigi-moutong",
+      "title": "Pencarian 14 Korban Banjir di Parimo Nihil, Operasi SAR Dilanjut Besok",
+      "summary": "Pencarian 14 korban banjir di Parigi Moutong hari ini nihil. Operasi SAR akan dilanjutkan pada Minggu, 3 Januari besok.",
+      "url": "https://www.cnnindonesia.com/nasional/20270102185648-20-1445521/pencarian-14-korban-banjir-di-parimo-nihil-operasi-sar-dilanjut-besok",
       "source": "CNN Indonesia",
-      "published": "2027-01-02T12:50:08+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2027/01/02/banjir-parigi-moutong-1798855370439_169.jpeg?w=360&q=90"
+      "published": "2027-01-02T13:08:00+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2027/01/02/banjir-parigi-moutong-1798869695279_169.jpeg?w=360&q=90"
     },
     {
-      "title": "AS-Israel Serang Iran Lagi, Penerbangan dari Berbagai Negara Dibatalkan",
-      "summary": "Gangguan penerbangan meluas di seluruh kawasan Timur tengah pada Sabtu (2/1) waktu setempat, setelah AS dan Israel kembali menyerang Iran.",
-      "url": "https://news.detik.com/internasional/d-8824344/as-israel-serang-iran-lagi-penerbangan-dari-berbagai-negara-dibatalkan",
+      "title": "7 Hal Tentang AS-Israel yang Kembali Serang Iran",
+      "summary": "Serangan gabungan AS dan Israel menghantam Iran di awal tahun ini. Sedikitnya 13 orang tewas di wilayah Provinsi Fars, Iran bagian selatan.",
+      "url": "https://news.detik.com/internasional/d-8824431/7-hal-tentang-as-israel-yang-kembali-serang-iran",
       "source": "Detik",
-      "published": "2027-01-02T11:27:05+00:00",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2024/06/20/ilustrasi-pesawat_169.jpeg?w=360&q=90"
+      "published": "2027-01-02T13:04:13+00:00",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2027/01/02/serangan-baru-as-dan-israel-guncang-iran-khamenei-jadi-target-1798878256432_169.jpeg?w=360&q=90"
     },
     {
       "title": "BMKG: Ada 2.810 kejadian gempa di Tanah Papua sepanjang 2026",
@@ -28,12 +28,12 @@
   ],
   "international": [
     {
-      "title": "Burnham urged Trump to consider ‘alternatives’ to Iran attacks in call",
-      "summary": "British leader reiterated need for ‘meaningful diplomacy’ and ‘restraint’ in call with US president, No 10 says US and Israel attack Iran – latest updates Full report Andy Burnham attempted to persuade Donald Trump to consider “alternatives” to attacking Iran during a telephone call before renewed US military action in Iran. The British prime minister’s appeal for “restraint” went unheeded, with the US president confirming on Saturday morning that joint action with Israel had resumed . Continue reading...",
-      "url": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
+      "title": "Bank of England faces biggest credibility test among G7 central banks, former officials warn",
+      "summary": "Four ex-policymakers voice concerns over UK’s record on tackling inflation amid forecasts it could reach 5% next year Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027 The Bank of England is facing the biggest challenge to its credibility among the world’s leading central banks, former senior policymakers at Threadneedle Street have warned. Four former officials at the UK central bank told the Guardian it was facing the toughest test of its inflation-fighting credentials among G7 institutions as the conflict in the Middle East rattles the global economy. Continue reading...",
+      "url": "https://www.theguardian.com/business/2027/jan/02/bank-of-england-g7-inflation",
       "source": "The Guardian",
-      "published": "2027-01-02T12:46:06+00:00",
-      "image": "https://i.guim.co.uk/img/media/94c2c64f8450bdd4d19bd704f1864a165b279cc4/401_0_4007_3205/master/4007.jpg?width=140&quality=85&auto=format&fit=max&s=d252852bfae1bd6848ce73a4e8fd56c5"
+      "published": "2027-01-02T13:00:48+00:00",
+      "image": "https://i.guim.co.uk/img/media/1de633a37f63706bfa1bf28ef313ee24ceddf3a2/279_0_4874_3900/master/4874.jpg?width=140&quality=85&auto=format&fit=max&s=72861cb753cdd5acef17fb4b5cb05d41"
     },
     {
       "title": "Rafael Benitez appointed relegation-threatened Ipswich Town’s new manager",
@@ -52,9 +52,5 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
