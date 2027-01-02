@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T16:39:10.593883+00:00",
+  "updated_at": "2027-01-02T16:45:49.319367+00:00",
   "national": [
     {
       "title": "FOTO: Belum Sepekan, Banjir Kembali Kepung Sungai Penuh Jambi",
@@ -28,20 +28,20 @@
   ],
   "international": [
     {
+      "title": "Trump says US will ‘continue until we have destroyed Iran’s war machine’ as he rails against Democrats and his predecessors – live",
+      "summary": "US president says ‘we’re not leaving’ Iran and attacks previous presidents and domestic critics after US-Israel strikes on Iran lead to retaliation across the Middle East Full report: US-Israeli airstrikes provoke retaliation by Iran Analysis: Trump lashes out with madness and fire What we know so far about the latest strikes Incoming US Senate majority leader Chuck Schumer has posted on social media saying he has spoken to US secretary of state Marco Rubio tonight, saying that he told Rubio that the military campaign in Iran “must end immediately”. “Trump has spent ten months digging America deeper into this disastrous war. The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in.” Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+      "source": "The Guardian",
+      "published": "2027-01-02T16:39:44+00:00",
+      "image": "https://i.guim.co.uk/img/media/755ef0b99a6ce951cddf20d631ef20aede8c9776/274_0_4394_3515/master/4394.jpg?width=140&quality=85&auto=format&fit=max&s=6af61f3ebbc7de81150b02309ab9f6b6"
+    },
+    {
       "title": "What we know about US and Israel's latest strikes on Iran",
       "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
       "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2027-01-02T16:21:30+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg"
-    },
-    {
-      "title": "Two Democrats call for Trump’s impeachment over US military strikes in Iran",
-      "summary": "Representative Ro Khanna and representative-elect Angela Gonzales-Torres said they’d work with fellow Democrats to impeach US president Middle East crisis – latest updates What next for Cuba’s government and could Trump’s attack backfire? What you need to know Two Democrats have vowed to introduce articles of impeachment against Donald Trump this weekend after he resumed US military strikes against Iran , arguing they had “no choice”. Progressive Democratic congressman Ro Khanna announced he was working with the representative-elect Angela Gonzales-Torres, another California Democrat, to introduce the measure when the 120th Congress is sworn in on Sunday. Continue reading...",
-      "url": "https://www.theguardian.com/world/2027/jan/02/democrats-call-for-trump-impeachment-us-strikes-iran",
-      "source": "The Guardian",
-      "published": "2027-01-02T16:10:06+00:00",
-      "image": "https://i.guim.co.uk/img/media/e10a8437fe1b757f98d9872b1860d3d3e650ed28/334_0_3334_2667/master/3334.jpg?width=140&quality=85&auto=format&fit=max&s=bb0dcf5292543e38bb28bd674e86e61e"
     },
     {
       "title": "Why has Trump reignited the war on Iran now?",
@@ -52,9 +52,5 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798905953.jpg?resize=1920%2C1080&quality=80"
     }
   ],
-  "feed_warnings": [
-    "Detik: URLError",
-    "Detik: no fresh stories",
-    "Detik: keeping previous story"
-  ]
+  "feed_warnings": []
 }
