@@ -1,13 +1,13 @@
 {
-  "updated_at": "2027-01-02T09:45:28.663368+00:00",
+  "updated_at": "2027-01-02T10:00:42.720860+00:00",
   "national": [
     {
-      "title": "FOTO: Tarif Transjakarta Rp5 Ribu, Warga Antre Kartu Gratis di Tosari",
-      "summary": "Sejumlah warga tampak mengantre di Halte Tosari, Jakarta saat hari pertama penerapan tarif Rp5 ribu TransJakarta, Sabtu (2/1) untuk mendapatkan kartu gratis.",
-      "url": "https://www.cnnindonesia.com/nasional/20270102115302-22-1445420/foto-tarif-transjakarta-rp5-ribu-warga-antre-kartu-gratis-di-tosari",
+      "title": "BNPB Ungkap Update Penanganan 4 Bencana di RI",
+      "summary": "BNPB melaporkan perkembangan penanganan bencana di Indonesia, termasuk banjir bandang, gempa, dan bencana hidrometeorologi di berbagai wilayah.",
+      "url": "https://www.cnnindonesia.com/nasional/20270102162604-20-1445493/bnpb-ungkap-update-penanganan-4-bencana-di-ri",
       "source": "CNN Indonesia",
-      "published": "2027-01-02T09:40:03+00:00",
-      "image": "https://akcdn.detik.net.id/visual/2027/01/02/tarif-transjakarta-rp5000-warga-antre-kartu-gratis-di-tosari-1798865508050_169.jpeg?w=360&q=90"
+      "published": "2027-01-02T09:45:01+00:00",
+      "image": "https://akcdn.detik.net.id/visual/2027/01/01/malam-tahun-baru-mencekam-longsor-timbun-rumah-dan-kendaraan-1798792442301_169.jpeg?w=360&q=90"
     },
     {
       "title": "Polisi Gerebek Toko Miras di Ciputat saat Tahun Baru, Sita 4 Dus Anggur Merah",
@@ -32,7 +32,7 @@
       "summary": "The US also said it had dropped the ‘mother of all bombs’ on an island in the strait of Hormuz Full report: US and Israel launch airstrikes against Iran Analysis: Trump lashes out with madness and fire What we know so far about the latest strikes Incoming US Senate majority leader Chuck Schumer has posted on social media saying he has spoken to US secretary of state Marco Rubio tonight, saying that he told Rubio that the military campaign in Iran “must end immediately”. “Trump has spent ten months digging America deeper into this disastrous war. The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in.” Continue reading...",
       "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
       "source": "The Guardian",
-      "published": "2027-01-02T09:38:21+00:00",
+      "published": "2027-01-02T09:45:52+00:00",
       "image": "https://i.guim.co.uk/img/media/b677732b4d6b93f15b281201fa5d374950d0d836/0_0_2118_1696/master/2118.jpg?width=140&quality=85&auto=format&fit=max&s=23220ef399aae713c8e81b2883d5c830"
     },
     {
@@ -52,5 +52,9 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/2026-12-30T202227Z_1788199880_UP1EMCU1KLDHE_RTRMADP_3_SOCCER-ENGLAND-MUN-SUN-1798853764.jpg?resize=1920%2C1440"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Detik: URLError",
+    "Detik: no fresh stories",
+    "Detik: keeping previous story"
+  ]
 }
